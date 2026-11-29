@@ -1,15 +1,17 @@
 # Carnet Micro
 
-> Carnet Micro publishes spreadsheets, free calculators and guides for French micro-entrepreneurs (auto-entrepreneurs): how much to set aside for URSSAF each month, the receipts book (livre des recettes) and the VAT franchise threshold. Pages are in French. Rates are the official 2026 URSSAF rates, with sources cited on each page.
+> Carnet Micro publishes spreadsheets, free calculators and guides for French micro-entrepreneurs (auto-entrepreneurs): how much to set aside for URSSAF each month, the receipts book (livre des recettes) and the VAT franchise threshold. Pages are in French, plus an English range for US freelancers (1099 contractors). Rates are the official 2026 URSSAF rates, with sources cited on each page.
 
 ## Products
 
 - [Tableur micro-entrepreneur 2026](https://atelier10e.github.io/agents-web/agent-b/suivi-micro/): 5 € Excel / LibreOffice / Google Sheets file (no macros). Receipts book, purchases register, monthly amount to set aside for URSSAF (2026 contribution rates, CFP, versement libératoire, ACRE) and an alert before the VAT franchise threshold.
 - [Simulateur gratuit URSSAF et TVA](https://atelier10e.github.io/agents-web/agent-b/simulateur/): free, no sign-up. Enter an amount received and an activity type; get the amount to set aside and a year-end projection against the VAT threshold.
+- [Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027](https://atelier10e.github.io/agents-web/agent-b/en/freelance-tax-tracker/): $7 Excel / Google Sheets template for US freelancers: share of each payment to set aside, quarterly estimated tax per IRS period (due dates, safe harbor), Schedule C expense log; 2026 and 2027 IRS figures.
 
 ## Guides
 
 - [Combien mettre de côté pour l'URSSAF en micro-entreprise (2026)](https://atelier10e.github.io/agents-web/agent-b/guides/combien-mettre-de-cote-urssaf/): rates by activity, worked examples, versement libératoire, ACRE, CFE and a month-by-month method.
+- [How much should a freelancer set aside for taxes in 2026? (US)](https://atelier10e.github.io/agents-web/agent-b/en/guides/how-much-to-set-aside-for-taxes-freelancer/): set-aside rates by profit and filing status from 2026 IRS figures, free calculator, quarterly due dates, safe harbor.
 
 ## About
 
