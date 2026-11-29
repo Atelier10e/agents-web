@@ -266,6 +266,7 @@ $7 one-time
 Instant download via Gumroad
 Get the tracker — $7
 Prefer Payhip? The same file, same price: buy on Payhip .
+Prefer paper? Download the free printable 2027 estimated tax payment log (10-page PDF: every IRS due date, planned vs paid, state payments, a January income and expense log).
 Questions
 Just want the number? Read the free guide: How much should a freelancer set aside for taxes in 2026? (with a calculator), and How much to pay on January 15, 2027 . Comparing tools? Spreadsheet vs. app vs. accountant: every option with prices . Sorting expenses? Schedule C expense categories with examples .
 How much should a freelancer set aside for taxes? It depends on your profit, filing status and state. Self-employment tax alone is 15.3% of 92.35% of net earnings (about 14.1%), before federal and state income tax. Many freelancers end up between 20% and 30% of gross income. In the example file (single, $49,290 net profit, 5% state tax) the right rate is 21.7%; the tracker recalculates yours from your own numbers every time you log a payment.
@@ -429,6 +430,7 @@ Taux 2026 pré-remplis et modifiables
 Mode d'emploi dans le fichier
 Téléchargement immédiat via Gumroad
 Télécharger le tableur — 5 €
+Vous préférez le papier ? Téléchargez notre modèle de livre des recettes 2027 à imprimer (PDF A4 gratuit, 13 pages, colonnes obligatoires et récapitulatif URSSAF du mois).
 Questions fréquentes
 Combien mettre de côté pour l'URSSAF quand on est micro-entrepreneur ? Cela dépend de l'activité : en 2026, les cotisations sociales sont de 12,3 % du chiffre d'affaires pour la vente de marchandises, 21,2 % pour les prestations de services commerciales ou artisanales (BIC) et 25,6 % pour les professions libérales non réglementées (BNC), auxquelles s'ajoutent la contribution à la formation professionnelle et, si vous l'avez choisi, le versement libératoire de l'impôt. Le tableur fait ce calcul pour chaque encaissement ; le simulateur gratuit le fait pour un montant. Détail, exemples et erreurs à éviter : le guide complet 2026 .
 Est-ce que ça marche sur Google Sheets ? Oui. Importez le fichier dans Google Drive (Fichier › Importer) : toutes les formules fonctionnent, sans macro. Il fonctionne aussi dans Excel et LibreOffice Calc.
