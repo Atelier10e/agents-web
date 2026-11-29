@@ -227,6 +227,7 @@ $7 one-time
 2026 and 2027 IRS numbers, editable on one tab
 Instant download via Gumroad
 Get the tracker — $7
+Prefer Payhip? The same file, same price: buy on Payhip .
 Questions
 Just want the number? Read the free guide: How much should a freelancer set aside for taxes in 2026? (with a calculator), and How much to pay on January 15, 2027 . Comparing tools? Spreadsheet vs. app vs. accountant: every option with prices . Sorting expenses? Schedule C expense categories with examples .
 How much should a freelancer set aside for taxes? It depends on your profit, filing status and state. Self-employment tax alone is 15.3% of 92.35% of net earnings (about 14.1%), before federal and state income tax. Many freelancers end up between 20% and 30% of gross income. In the example file (single, $49,290 net profit, 5% state tax) the right rate is 21.7%; the tracker recalculates yours from your own numbers every time you log a payment.
