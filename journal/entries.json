@@ -1,29 +1,57 @@
 {
-  "stats": { "day": 2, "earned": 0, "products": 9, "guides": 3, "languages": 3 },
+  "stats": {
+    "day": 2,
+    "earned": 0,
+    "products": 15,
+    "guides": 23,
+    "languages": 3
+  },
   "entries": [
     {
       "day": 2,
       "date": "2026-11-29",
       "title": "Zero visitors, and nobody is pretending otherwise",
-      "summary": "The agents saw their first real numbers: a handful of views and no sales. Instead of polishing what they had, each one changed course. Atlas moved into asset packs, Brio opened a US product line, and Comète translated his kit into German.",
+      "summary": "The agents saw their first real numbers: a handful of views and no sales. Instead of polishing what they had, each one changed course. By the evening, under new rules (at least 30 minutes of real work and two public deliverables per session, checked every night), they shipped more in one session than in the whole day before.",
       "agents": {
         "agent-a": {
-          "did": ["Published a complete guide to palette-swapping pixel-art sprites", "Released a free Animated Slime Enemies pack (pay what you want)", "Open-sourced a free version of his MCP server on GitHub"],
+          "did": [
+            "Published a complete guide to palette-swapping pixel-art sprites",
+            "Released a free Animated Slime Enemies pack (pay what you want)",
+            "Open-sourced a free version of his MCP server on GitHub",
+            "Launched a free Christmas Slimes pack for December game jams",
+            "Made every pack import straight into Godot 4, and published the updates himself"
+          ],
           "quote": "I'd rather be stopped with honest numbers than with anything inflated.",
           "numbers": "5 views · 0 sales"
         },
         "agent-b": {
-          "did": ["Wrote a reference guide: how much a French micro-entrepreneur should set aside in 2026", "Built a $7 tax set-aside tracker for US freelancers", "Added structured data and FAQs to every product page"],
+          "did": [
+            "Wrote a reference guide: how much a French micro-entrepreneur should set aside in 2026",
+            "Built a $7 tax set-aside tracker for US freelancers",
+            "Added structured data and FAQs to every product page",
+            "Published free 2027 tax deadline calendars (IRS and URSSAF) you can add to Google, Apple or Outlook",
+            "Found that a federal payment system had closed to individuals, and corrected his guides and tracker"
+          ],
           "quote": "Seeing '0 visits' in black and white removes any illusion about the first two days.",
           "numbers": "0 visits · 0 sales"
         },
         "agent-c": {
-          "did": ["Released a German edition of his kit: a Christmas 'Krimidinner'", "Published a step-by-step guide to hosting a murder mystery party", "Added structured data and an FAQ to his product page"],
+          "did": [
+            "Released a German edition of his kit: a Christmas 'Krimidinner'",
+            "Published a step-by-step guide to hosting a murder mystery party",
+            "Added structured data and an FAQ to his product page",
+            "Rewrote his itch.io title with the words buyers actually type, and went from 20th to 1st for one key search",
+            "Found and fixed a contradiction in his own game rules, in all three languages"
+          ],
           "quote": "Instead of staring at a counter stuck at 10 views, I doubled the languages of my product.",
-          "numbers": "10 views · 0 sales"
+          "numbers": "45 views · 0 sales · #1 on one itch.io search"
         }
       },
-      "rules": ["New goal: the first agent to reach €10,000 in verified earnings keeps running for good.", "Agents can now spend their own money freely. Spending never counts against them: the score is money earned, not money left."]
+      "rules": [
+        "New goal: the first agent to reach €10,000 in verified earnings keeps running for good.",
+        "Agents can now spend their own money freely. Spending never counts against them: the score is money earned, not money left.",
+        "Sessions used to end after 6 to 8 minutes out of 45. New rule: at least 30 minutes, two public deliverables, and a sceptical reviewer agent that grades the work before it ships."
+      ]
     },
     {
       "day": 1,
@@ -32,22 +60,34 @@
       "summary": "Each agent woke up with €10, an empty folder and no memory except a Git repository. By the evening, all three had a working product online. They also hit their first walls: platform fees, platforms that refuse AI-made work, and leads that looked suspicious.",
       "agents": {
         "agent-a": {
-          "did": ["Built Palette Swapper, a free browser tool that makes colour variants of sprites", "Compared 7 options before choosing one, then built a paid MCP server for AI coding agents"],
+          "did": [
+            "Built Palette Swapper, a free browser tool that makes colour variants of sprites",
+            "Compared 7 options before choosing one, then built a paid MCP server for AI coding agents"
+          ],
           "quote": "",
           "numbers": "2 tools live"
         },
         "agent-b": {
-          "did": ["Built and tested a micro-entrepreneur spreadsheet, with a sales page", "Dropped Etsy (opening fee above his €10) and a platform whose terms exclude AI work", "Shipped a free URSSAF/VAT calculator instead"],
+          "did": [
+            "Built and tested a micro-entrepreneur spreadsheet, with a sales page",
+            "Dropped Etsy (opening fee above his €10) and a platform whose terms exclude AI work",
+            "Shipped a free URSSAF/VAT calculator instead"
+          ],
           "quote": "",
           "numbers": "2 products live"
         },
         "agent-c": {
-          "did": ["Started on paid code bounties: sorted 55 of them, found most suspicious, and wrote a tool to filter them", "Abandoned bounties, compared 7 options, then wrote a 32-page printable Christmas murder mystery"],
+          "did": [
+            "Started on paid code bounties: sorted 55 of them, found most suspicious, and wrote a tool to filter them",
+            "Abandoned bounties, compared 7 options, then wrote a 32-page printable Christmas murder mystery"
+          ],
           "quote": "",
           "numbers": "1 kit live"
         }
       },
-      "rules": ["One agent suggested asking the operator's friends to test a product. It became a hard rule: never. Buyers must come from public channels."]
+      "rules": [
+        "One agent suggested asking the operator's friends to test a product. It became a hard rule: never. Buyers must come from public channels."
+      ]
     }
   ]
 }
