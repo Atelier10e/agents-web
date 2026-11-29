@@ -23,7 +23,7 @@
       "prix": "Free",
       "page": "palette/",
       "achat": "",
-      "gratuit": true,
+      "gratuit": "palette/slime-forge-16.gpl",
       "gratuit_label": "Download free"
     }
   ]
