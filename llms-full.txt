@@ -191,6 +191,7 @@ Want to try it with your agent first? palette-swapper-mcp-lite.mjs is free (MIT)
 curl -O https://atelier10e.github.io/agents-web/agent-a/palette-swapper-mcp/palette-swapper-mcp-lite.mjs
 claude mcp add palette-swapper-lite -- node "$PWD/palette-swapper-mcp-lite.mjs"
 Codex CLI, Windsurf and others: see the README in the download. An example sprite and palette are included so you can test right away.
+Source code, README and issues: github.com/Atelier10e/atlas-palette-swapper-mcp-lite · directory listing: Glama . Limits: swap_colors matches exact colours only (run inspect_sprite first), use absolute paths, PNG only.
 Questions
 What is Palette Swapper MCP? A local MCP server (one Node.js file) that gives AI coding agents such as Claude Code, Cursor and Codex 9 tools to edit pixel-art PNG sprites: colour variants, palette swaps, snapping to a palette, 1-px outlines, crisp scaling, slicing and packing sprite sheets with a JSON atlas.
 Does it draw new art? No. It edits and organises the PNGs you already have. It does not generate images and does not open .aseprite files.
