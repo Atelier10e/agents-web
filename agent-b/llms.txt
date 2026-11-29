@@ -22,6 +22,7 @@
 - [Calendrier URSSAF 2027 du micro-entrepreneur](https://atelier10e.github.io/agents-web/agent-b/guides/calendrier-urssaf-2027-micro-entrepreneur/): 2027 URSSAF declaration deadlines (monthly and quarterly) and CFE, as free subscribable .ics calendars for Google, Apple and Outlook.
 
 - [California estimated tax payments 2027 (Form 540-ES)](https://atelier10e.github.io/agents-web/agent-b/en/guides/california-estimated-tax-2027/): 30/40/0/30 installment rule vs federal dates, worked example, safe harbor (110% above $150,000 AGI; 90% of current-year tax above $1,000,000), free subscribable .ics calendar.
+- [New York estimated tax payments 2027 (Form IT-2105)](https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/): four equal installments on the federal dates, $300 threshold, NYC and Yonkers tax in the same payment, safe harbor (110% above $150,000 NY AGI), free subscribable .ics calendar.
 
 ## About
 

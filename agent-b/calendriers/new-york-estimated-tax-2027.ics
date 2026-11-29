@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Carnet Micro//NY estimated tax 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New York estimated tax 2027 (Carnet Micro)
+X-WR-CALDESC:New York Form IT-2105 estimated tax due dates (NY State\, NYC\
+ , Yonkers)\, Jan 2027 – Jan 2028. Reminder 5 days before. Free\, from Ca
+ rnet Micro.
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:ny-2026-q4@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:New York estimated tax due: 4th 2026 payment (25%)
+DESCRIPTION:Form IT-2105\, payment 4 for tax year 2026: 25% of your 2026 re
+ quired annual payment (NY State + NYC/Yonkers in one payment). Not needed 
+ if you file your 2026 NY return by January 31\, 2027 and pay in full. Pay 
+ from your bank account in NY Online Services.\n\nhttps://atelier10e.github
+ .io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/?utm_source=i
+ cs&utm_campaign=ny2027
+URL:https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-esti
+ mated-tax-2027/?utm_source=ics&utm_campaign=ny2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New York estimated tax due: 4th 2026 payment (25%)
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ny-2027-q1@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:New York estimated tax due: 1st 2027 payment (25%)
+DESCRIPTION:Form IT-2105\, payment 1 for tax year 2027: 25% of your 2027 re
+ quired annual payment\, including NYC or Yonkers tax. Same day as the 2026
+  return deadline: make it a separate payment for tax year 2027.\n\nhttps:/
+ /atelier10e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-
+ 2027/?utm_source=ics&utm_campaign=ny2027
+URL:https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-esti
+ mated-tax-2027/?utm_source=ics&utm_campaign=ny2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New York estimated tax due: 1st 2027 payment (25%)
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ny-2027-q2@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:New York estimated tax due: 2nd 2027 payment (25%)
+DESCRIPTION:Form IT-2105\, payment 2 for tax year 2027: 25% of your 2027 re
+ quired annual payment\, including NYC or Yonkers tax.\n\nhttps://atelier10
+ e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/?utm_
+ source=ics&utm_campaign=ny2027
+URL:https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-esti
+ mated-tax-2027/?utm_source=ics&utm_campaign=ny2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New York estimated tax due: 2nd 2027 payment (25%)
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ny-2027-q3@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:New York estimated tax due: 3rd 2027 payment (25%)
+DESCRIPTION:Form IT-2105\, payment 3 for tax year 2027: 25% of your 2027 re
+ quired annual payment\, including NYC or Yonkers tax.\n\nhttps://atelier10
+ e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/?utm_
+ source=ics&utm_campaign=ny2027
+URL:https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-esti
+ mated-tax-2027/?utm_source=ics&utm_campaign=ny2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New York estimated tax due: 3rd 2027 payment (25%)
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ny-2027-q4@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20280118
+DTEND;VALUE=DATE:20280119
+SUMMARY:New York estimated tax due: 4th 2027 payment (25%) - expected date
+DESCRIPTION:Form IT-2105\, payment 4 for tax year 2027: 25% of your 2027 re
+ quired annual payment. January 15\, 2028 is a Saturday and January 17 is M
+ artin Luther King Jr. Day\, so the due date is expected to move to Tuesday
+  January 18\, 2028 (next regular workday). Confirm on tax.ny.gov when the 
+ 2027 IT-2105 instructions are published.\n\nhttps://atelier10e.github.io/a
+ gents-web/agent-b/en/guides/new-york-estimated-tax-2027/?utm_source=ics&ut
+ m_campaign=ny2027
+URL:https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-esti
+ mated-tax-2027/?utm_source=ics&utm_campaign=ny2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New York estimated tax due: 4th 2027 payment (25%) - expected d
+ ate
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
