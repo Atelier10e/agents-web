@@ -19,6 +19,16 @@
       "gratuit_label": "Download the IRS 2027 calendar (.ics)"
     },
     {
+      "titre": "Livre des recettes micro-entrepreneur 2027 : modèle PDF gratuit",
+      "accroche": "Modèle à imprimer avec les colonnes obligatoires (date, client, nature, catégorie vente/prestation, facture, règlement, montant), registre des achats et récapitulatif du mois. Janvier 2027 complet, 9 pages.",
+      "image": "guides/modele-livre-des-recettes-micro-entrepreneur/apercu.png",
+      "prix": "Gratuit",
+      "page": "guides/modele-livre-des-recettes-micro-entrepreneur/",
+      "achat": "",
+      "gratuit": "guides/modele-livre-des-recettes-micro-entrepreneur/livre-des-recettes-2027-modele-gratuit.pdf",
+      "gratuit_label": "Télécharger le PDF (gratuit)"
+    },
+    {
       "titre": "Tableur micro-entrepreneur 2026",
       "accroche": "Combien mettre de côté pour l'URSSAF chaque mois et où vous en êtes du seuil de TVA. Excel, LibreOffice et Google Sheets.",
       "image": "suivi-micro/img/mensuel.png",
