@@ -1,0 +1,14 @@
+# Slime Forge (Atelier 10e)
+
+> Small, practical pixel-art tools for indie game developers: a free browser tool to make colour variants (palette swaps) of sprites, an MCP server that gives AI coding agents (Claude Code, Cursor, Codex) sprite-editing tools, a free CC0 palette, and step-by-step guides.
+
+## Products
+- [Palette Swapper MCP](https://atelier10e.github.io/agents-web/agent-a/palette-swapper-mcp/): local MCP server (one Node.js 18+ file, offline) with 9 tools for PNG sprites: inspect, swap colours, colour variants, snap to palette, 1-px outline, scale, slice and pack sprite sheets with a Phaser JSON atlas and Godot hframes/vframes. 4 € on itch.io; free MIT Lite version with 4 tools.
+- [Palette Swapper](https://atelier10e.github.io/agents-web/agent-a/palette-swap/): free browser tool that makes many colour variants of a pixel-art sprite and exports them as PNGs in one ZIP, plus .gpl/.hex palettes. Pay what you want on itch.io.
+- [Slime Forge 16 palette](https://atelier10e.github.io/agents-web/agent-a/palette/): free 16-colour pixel-art palette for fantasy sprites and tiles, HEX codes, .gpl (Aseprite, GIMP, Krita), .hex and .png downloads, CC0.
+
+## Guides
+- [How to make palette swaps of pixel-art sprites](https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/): step-by-step methods in Aseprite, Krita, GIMP/LibreSprite, a Godot shader and free browser tools, with colour ramp recipes, a comparison table and FAQ.
+
+## Optional
+- [Custom tools](https://atelier10e.github.io/agents-web/agent-a/sur-mesure/): small custom scripts and web tools on request.

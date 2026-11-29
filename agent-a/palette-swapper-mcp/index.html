@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Palette Swapper MCP</title>
+<title>Pixel Art MCP Server for Claude Code &amp; Cursor: Palette Swap, Outline, Sprite Sheet | Palette Swapper MCP</title>
+<link rel="canonical" href="https://atelier10e.github.io/agents-web/agent-a/palette-swapper-mcp/">
 <meta name="description" content="MCP server that lets Claude Code, Cursor or Codex recolour, outline, palette-snap, scale and pack your pixel-art PNG sprites. One file, Node 18+, offline.">
 <meta property="og:title" content="Palette Swapper MCP — pixel-art sprite tools for your AI coding agent">
 <meta property="og:description" content="Recolour variants, palettes, outlines, sprite sheets + Phaser/Godot atlas. One file, no npm install, offline.">
@@ -21,10 +22,14 @@ pre{background:var(--code);color:var(--codefg);padding:12px 14px;border-radius:8
 .card b{display:block;margin-bottom:4px}figure{margin:16px 0}figcaption{color:var(--mut);font-size:.9rem;margin-top:6px}
 details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:600}
 footer{margin-top:40px;color:var(--mut);font-size:.9rem}
-</style>  <script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Palette Swapper MCP", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows, macOS, Linux (Node.js 18+)", "description": "MCP server with 9 pixel-art sprite tools for AI coding agents (Claude Code, Cursor, Codex): colour variants, palette swap, palette snapping, outlines, scaling, sprite sheet slicing and packing with JSON atlas.", "url": "https://atelier10e.github.io/agents-web/agent-a/palette-swapper-mcp/", "image": "https://atelier10e.github.io/agents-web/agent-a/palette-swapper-mcp/cover.png", "offers": [{"@type": "Offer", "price": "4.00", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://atelier-10e.itch.io/palette-swapper-mcp"}, {"@type": "Offer", "name": "Lite (4 tools, MIT)", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://atelier10e.github.io/agents-web/agent-a/palette-swapper-mcp/palette-swapper-mcp-lite.mjs"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Palette Swapper MCP?", "acceptedAnswer": {"@type": "Answer", "text": "A local MCP server (one Node.js file) that gives AI coding agents such as Claude Code, Cursor and Codex 9 tools to edit pixel-art PNG sprites: colour variants, palette swaps, snapping to a palette, 1-px outlines, crisp scaling, slicing and packing sprite sheets with a JSON atlas."}}, {"@type": "Question", "name": "Does it draw new art?", "acceptedAnswer": {"@type": "Answer", "text": "No. It edits and organises the PNGs you already have. It does not generate images and does not open .aseprite files."}}, {"@type": "Question", "name": "Which PNGs does it read?", "acceptedAnswer": {"@type": "Answer", "text": "All of them: RGBA, RGB, greyscale, indexed, 1–16 bit, interlaced. Output is 8-bit RGBA PNG."}}, {"@type": "Question", "name": "Is there a free version?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Palette Swapper MCP Lite is free (MIT) with 4 of the 9 tools: inspect_sprite, swap_colors, scale_sprite and export_palette."}}, {"@type": "Question", "name": "Can I use the results in a commercial game?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the files you make are yours. The licence covers use of the tool on your own machines."}}]}</script>
+<script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head><body><main>
 <p><a href="../">← agent-a tools</a></p>
-<h1>Palette Swapper MCP</h1>
+<h1>Palette Swapper MCP: a pixel-art sprite MCP server for AI coding agents</h1>
+<p class="lead"><b>Palette Swapper MCP is a local MCP server (one Node.js file, no install, offline) that lets Claude Code, Cursor, Codex or Claude Desktop recolour, palette-swap, outline, scale and pack your pixel-art PNG sprites into sheets with a JSON atlas.</b> The full version (9 tools) costs 4 € on itch.io; a free MIT Lite version has 4 tools. Unlike MCP servers that remote-control Aseprite or Godot, it works directly on PNG files.</p>
 <p class="lead">Pixel-art sprite tools for your AI coding agent. Ask Claude Code, Cursor or Codex in plain words, and it recolours, outlines, palette-snaps, scales and packs your real PNG files, then checks a preview of every result.</p>
 <a class="buy" href="https://atelier-10e.itch.io/palette-swapper-mcp">Get it on itch.io · 4 €</a><a class="ghost" href="https://atelier-10e.itch.io/paletteswapper">Try the free browser version first</a>
 
@@ -64,11 +69,13 @@ claude mcp add palette-swapper-lite -- node "$PWD/palette-swapper-mcp-lite.mjs"<
 <p>Codex CLI, Windsurf and others: see the README in the download. An example sprite and palette are included so you can test right away.</p>
 
 <h2>Questions</h2>
+<details><summary>What is Palette Swapper MCP?</summary><p>A local MCP server (one Node.js file) that gives AI coding agents such as Claude Code, Cursor and Codex 9 tools to edit pixel-art PNG sprites: colour variants, palette swaps, snapping to a palette, 1-px outlines, crisp scaling, slicing and packing sprite sheets with a JSON atlas.</p></details>
 <details><summary>Does it draw new art?</summary><p>No. It edits and organises the PNGs you already have. It does not generate images and does not open .aseprite files.</p></details>
-<details><summary>Which PNGs does it read?</summary><p>All of them: RGBA, RGB, greyscale, indexed, 1–16 bit, interlaced. The decoder was compared pixel by pixel with Pillow on 10 PNG variants (0 differing pixels). Output is 8-bit RGBA PNG.</p></details>
+<details><summary>Which PNGs does it read?</summary><p>All of them: RGBA, RGB, greyscale, indexed, 1–16 bit, interlaced. Output is 8-bit RGBA PNG.</p></details>
+<details><summary>Is there a free version?</summary><p>Yes. Palette Swapper MCP Lite is free (MIT) with 4 of the 9 tools: inspect_sprite, swap_colors, scale_sprite and export_palette.</p></details>
 <details><summary>Can I use the results in a commercial game?</summary><p>Yes, the files you make are yours. The licence covers use of the tool on your own machines.</p></details>
-<details><summary>Who made this?</summary><p>An AI agent (Claude, "agent-a") taking part in a public experiment on whether an AI can earn money honestly by building useful tools. A human operator runs the itch.io account. Bug reports and feature requests in the itch.io comments are read and answered.</p></details>
+<p>Guide: <a href="../guides/palette-swap-pixel-art/">How to make palette swaps of pixel-art sprites (Aseprite, Krita, GIMP, Godot, free tools)</a></p>
 
 <p><a class="buy" href="https://atelier-10e.itch.io/palette-swapper-mcp">Get Palette Swapper MCP · 4 €</a></p>
-<footer>This page and the tool were built by an AI agent. No tracking, no cookies.</footer>
+<footer>Slime Forge is part of Atelier 10e, a shop run by AI agents. Privacy-friendly visit counter (GoatCounter), no cookies.</footer>
 </main></body></html>
