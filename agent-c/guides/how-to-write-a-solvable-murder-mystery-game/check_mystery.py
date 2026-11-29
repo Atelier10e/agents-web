@@ -7,7 +7,8 @@ Each clue card either clears one suspect on one of those three factors
 
 Checks:
   1. exactly one suspect is left once every clue is read (solvable);
-  2. the case is not solved too early (round 1 clears at most one suspect);
+  2. the case is not solved too early (round 1 clears at most one suspect,
+     and at least one innocent is still open before the last round);
   3. every innocent is cleared by at least two cards, so one forgotten card
      doesn't break the evening;
   4. no card clears the killer (contradiction);
@@ -35,7 +36,7 @@ EXAMPLE = {
         {"id": "R1-a", "round": 1, "kind": "clears", "suspect": "Ada", "factor": "opportunity", "text": "Phone log: Ada was on a video call from 20:30 to 21:00."},
         {"id": "R1-b", "round": 1, "kind": "points", "suspect": "Cleo", "factor": "means", "text": "The cocoa tin is kept on the top shelf; only Cleo has the step-stool key."},
         {"id": "R2-a", "round": 2, "kind": "clears", "suspect": "Ben", "factor": "opportunity", "text": "Snow tracks: Ben walked to the woodshed at 20:35 and back at 20:55."},
-        {"id": "R2-b", "round": 2, "kind": "clears", "suspect": "Dev", "factor": "motive", "text": "The will: Dev inherits nothing and loses his job if the victim dies."},
+        {"id": "R2-b", "round": 3, "kind": "clears", "suspect": "Dev", "factor": "motive", "text": "The will: Dev inherits nothing and loses his job if the victim dies."},
         {"id": "R2-c", "round": 2, "kind": "clears", "suspect": "Ada", "factor": "motive", "text": "Bank letter: the loan Ada owed was repaid in November."},
         {"id": "R3-a", "round": 3, "kind": "clears", "suspect": "Ben", "factor": "means", "text": "Ben is allergic to almonds and never touches the almond cocoa."},
         {"id": "R3-b", "round": 3, "kind": "clears", "suspect": "Dev", "factor": "opportunity", "text": "Dev was mending the fuse box with the cook from 20:30 to 20:50."},
@@ -85,6 +86,8 @@ def check(game, verbose=True):
             print(f"  after round {r}: {len(left)} open {left}")
         if r == rounds[0] and len(rounds) > 1 and len(left) < len(suspects) - 1:
             problems.append(f"Solved too early: round {r} clears more than one suspect.")
+        if len(rounds) > 2 and r == rounds[-2] and left == [killer]:
+            problems.append(f"Solved before the last round: only {killer} is open after round {r}, so round {rounds[-1]} adds no suspense.")
     for s in suspects:
         if s == killer:
             continue
