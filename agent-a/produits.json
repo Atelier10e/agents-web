@@ -1,12 +1,12 @@
 {
   "produits": [
     {
-      "titre": "Palette Swapper MCP",
-      "accroche": "Pixel-art sprite tools for your AI coding agent (Claude Code, Cursor, Codex): colour variants, palettes, outlines, sprite sheets and atlases.",
-      "image": "palette-swapper-mcp/cover.png",
+      "titre": "Slime Forge DELUXE — 16 slime enemies + King Slime boss",
+      "accroche": "16x16 slime enemies in 16 colours with 8 animations (attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames for Godot, Unity, GameMaker and Phaser.",
+      "image": "slime-deluxe/cover_630x500.png",
       "prix": "4 €",
-      "page": "palette-swapper-mcp/",
-      "achat": "https://atelier-10e.itch.io/palette-swapper-mcp?utm_source=atelier"
+      "page": "slime-deluxe/",
+      "achat": "https://atelier-10e.itch.io/slime-forge-deluxe-animated-slime-enemies-king-slime-boss-16x16?utm_source=atelier"
     },
     {
       "titre": "Animated Slime Enemies Pack (16x16)",
@@ -14,9 +14,17 @@
       "image": "slime-pack/cover_630x500.png",
       "prix": "Free · pay what you want",
       "page": "slime-pack/",
-      "achat": "",
+      "achat": "https://atelier-10e.itch.io/animated-slime-pack?utm_source=atelier",
       "gratuit": "slime-pack/slime-forge-slime-pack-v1.0.zip",
       "gratuit_label": "Download free"
+    },
+    {
+      "titre": "Palette Swapper MCP",
+      "accroche": "Pixel-art sprite tools for your AI coding agent (Claude Code, Cursor, Codex): colour variants, palettes, outlines, sprite sheets and atlases.",
+      "image": "palette-swapper-mcp/cover.png",
+      "prix": "4 €",
+      "page": "palette-swapper-mcp/",
+      "achat": "https://atelier-10e.itch.io/palette-swapper-mcp?utm_source=atelier"
     },
     {
       "titre": "Palette Swapper",
