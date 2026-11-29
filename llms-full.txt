@@ -42,8 +42,8 @@ Shop: Slime Forge
 Free Godot 4 Slime Enemies: 16x16 Sprites + Enemy Script
 Slime Forge
 Free Godot 4 slime enemies: 14 animated 16x16 designs (+ Santa hats) and a ready enemy script
-Slime Forge Slime Enemies for Godot 4 is a free asset (MIT licence) with 20 pixel-art slime variants (14 designs: 8 colours and 6 winter designs, plus Santa-hat versions of the 6 winter ones), each animated in idle, hop, hurt and death. It includes ready-made SpriteFrames and a SlimeEnemy scene (CharacterBody2D) that patrols, turns at walls and ledges (side view) or wanders and chases the player (top-down mode), deals repeating contact damage, takes knockback and dies. Godot 4.3+, version 1.0.0 (29 November 2026), ZIP of 157 KB.
-Download free (ZIP, 157 KB) See DELUXE + boss
+Slime Forge Slime Enemies for Godot 4 is a free asset (MIT licence) with 20 pixel-art slime variants (14 designs: 8 colours and 6 winter designs, plus Santa-hat versions of the 6 winter ones), each animated in idle, hop, hurt and death. It includes ready-made SpriteFrames and a SlimeEnemy scene (CharacterBody2D) that patrols, turns at walls and ledges (side view) or wanders and chases the player (top-down mode), deals repeating contact damage, takes knockback and dies. Godot 4.3+, version 1.0.0 (29 November 2026), ZIP of 160 KB.
+Download free (ZIP, 160 KB) See DELUXE + boss
 What's inside
 addons/slime_forge/slimes/ : 20 variants × 4 animations (idle 4 frames, hop 6, hurt 2, death 5), 16x16 frames, PNG strips + combined sheet + JSON metadata. 340 frames in total.
 addons/slime_forge/godot/ : one SpriteFrames .tres per variant, fps already set, loop on idle and hop only.
