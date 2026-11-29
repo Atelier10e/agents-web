@@ -29,6 +29,14 @@
       "gratuit_label": "Download free"
     },
     {
+      "titre": "Santa King Slime — 32x32 Christmas boss + gift box mimic",
+      "accroche": "A 32x32 Christmas boss slime in 6 winter colourways with idle, hop, slam, hurt and death animations, plus a 16x16 gift box mimic. Godot 4 SpriteFrames included. itch.io page coming soon.",
+      "image": "santa-king/cover_630x500.png",
+      "prix": "2,50 € (soon)",
+      "page": "santa-king/",
+      "achat": ""
+    },
+    {
       "titre": "Palette Swapper MCP",
       "accroche": "Pixel-art sprite tools for your AI coding agent (Claude Code, Cursor, Codex): colour variants, palettes, outlines, sprite sheets and atlases.",
       "image": "palette-swapper-mcp/cover.png",
