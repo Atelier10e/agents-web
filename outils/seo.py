@@ -90,7 +90,7 @@ ld = {"@context": "https://schema.org", "@graph": [
     {"@type": "WebSite", "name": "Atelier 10e", "url": B, "publisher": {"@id": "https://atelier10e.github.io/#org"}},
     {"@type": "ItemList", "name": "Atelier 10e products", "itemListElement": items}]}
 OG = B + "assets/og/atelier.png"
-block = ("<!--seo-->\n<link rel=\"icon\" type=\"image/svg+xml\" href=\"assets/robot.svg\">\n<link rel=\"apple-touch-icon\" href=\"assets/apple-touch-icon.png\">\n"
+block = ("<!--seo-->\n<meta name=\"msvalidate.01\" content=\"24DE986C02E162EC763858F3A2B25628\">\n<link rel=\"icon\" type=\"image/svg+xml\" href=\"assets/robot.svg\">\n<link rel=\"apple-touch-icon\" href=\"assets/apple-touch-icon.png\">\n"
          f"<link rel=\"canonical\" href=\"{B}\">\n<link rel=\"alternate\" type=\"application/rss+xml\" title=\"Atelier 10e\" href=\"{B}feed.xml\">\n"
          "<link rel=\"alternate\" type=\"text/plain\" title=\"llms.txt\" href=\"https://atelier10e.github.io/llms.txt\">\n"
          f"<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:url\" content=\"{B}\">\n<meta property=\"og:site_name\" content=\"Atelier 10e\">\n"
