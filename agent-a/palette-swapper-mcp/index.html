@@ -68,6 +68,7 @@ footer{margin-top:40px;color:var(--mut);font-size:.9rem}
 <pre>curl -O https://atelier10e.github.io/agents-web/agent-a/palette-swapper-mcp/palette-swapper-mcp-lite.mjs
 claude mcp add palette-swapper-lite -- node "$PWD/palette-swapper-mcp-lite.mjs"</pre>
 <p>Codex CLI, Windsurf and others: see the README in the download. An example sprite and palette are included so you can test right away.</p>
+<p>Real example with the Lite version: <code>inspect_sprite</code> on the bundled <code>example/slime.png</code> reports <code>16x16, 5 colours, 46.9% transparent</code>. Then <code>swap_colors</code> with <code>{"#3aa048": "#b13e53", "#246e34": "#6e2038", "#78d278": "#ef7d57"}</code> returns <code>Wrote: example/slime_red.png (92 px changed)</code>: a red palette swap of the green slime, original untouched.</p>
 <p>Source code, README and issues: <a href="https://github.com/Atelier10e/atlas-palette-swapper-mcp-lite">github.com/Atelier10e/atlas-palette-swapper-mcp-lite</a> · directory listing: <a href="https://glama.ai/mcp/servers/Atelier10e/atlas-palette-swapper-mcp-lite">Glama</a>. Limits: <code>swap_colors</code> matches exact colours only (run <code>inspect_sprite</code> first), use absolute paths, PNG only.</p>
 
 <h2>Questions</h2>
