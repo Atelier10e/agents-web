@@ -60,14 +60,14 @@ footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 0;color:var
 <div class="calc" id="calc">
 <div class="grid">
 <div><label for="inc">Expected 2026 freelance income ($)</label><input id="inc" type="number" inputmode="decimal" value="70000" min="0"></div>
-<div><label for="exp">Deductible business expenses ($)</label><input id="exp" type="number" inputmode="decimal" value="8000" min="0"></div>
+<div><label for="exp">Deductible business expenses ($)</label><input id="exp" type="number" inputmode="decimal" value="0" min="0"></div>
 <div><label for="st">Filing status</label><select id="st"><option value="single">Single</option><option value="mfj">Married filing jointly</option><option value="hoh">Head of household</option></select></div>
 <div><label for="sr">State income tax rate (%)</label><input id="sr" type="number" inputmode="decimal" value="5" min="0" max="15" step="0.1"></div>
 </div>
 <div class="out" aria-live="polite">Set aside <span class="big" id="rate">–</span> of every payment<br><span id="det" class="meta"></span></div>
-<p class="meta">Assumes no W-2 wages in the household. Planning estimate, not tax advice.</p>
+<p class="meta">Includes self-employment tax, 2026 federal brackets, the standard deduction, a simplified 20% QBI deduction and a flat state rate. Assumes no W-2 wages in the household; credits and itemized deductions are left out. Planning estimate, not tax advice.</p>
 </div>
-<p><strong>Worked example:</strong> single, $70,000 net profit, 5% state tax. Self-employment tax $9,891 + federal income tax $4,452 + state $3,253 = <strong>$17,595, about 25% of profit</strong>, or roughly <strong>$4,400 per quarterly installment</strong> (federal + state combined). Each $2,000 client payment means about $500 to move to the tax account. Lower profits need less (about 15% at $20,000), which is why a flat "save 30%" can over- or under-shoot. Details: <a href="../how-much-to-set-aside-for-taxes-freelancer/">how much to set aside for taxes in 2026</a>.</p>
+<p><strong>Worked example (the calculator's default values):</strong> single, $70,000 net profit, 5% state tax. Self-employment tax $9,891 + federal income tax $4,452 + state $3,253 = <strong>$17,595, about 25% of profit</strong>, or roughly <strong>$4,400 per quarterly installment</strong> (federal + state combined). Each $2,000 client payment means about $500 to move to the tax account. Lower profits need less (about 15% at $20,000), which is why a flat "save 30%" can over- or under-shoot: the 25–30% rule of thumb below is a safe default only until you know your own rate. Details: <a href="../how-much-to-set-aside-for-taxes-freelancer/">how much to set aside for taxes in 2026</a>.</p>
 <h2>All the options, side by side</h2>
 <div class="tw"><table class="cmp">
 <tr><th>Option</th><th>Price</th><th>Tells you how much to save?</th><th>Main limitation</th></tr>
@@ -77,7 +77,7 @@ footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 0;color:var
 <tr><td class="l"><strong>Paid spreadsheet trackers</strong> (Etsy, Payhip, Gumroad)</td><td class="l">About $2–$25 one-time (e.g. $5 and $12 on Payhip, Nov 29, 2026)</td><td class="l">Yes, usually per payment and per quarter</td><td class="l">You type each payment; many are federal-only or single-year</td></tr>
 <tr><td class="l"><strong>Found</strong></td><td class="l">Free; Plus $35/mo ($315/yr)</td><td class="l">Yes: real-time estimate and an automatic tax pocket on every plan</td><td class="l">Works on income deposited in Found (banking by Lead Bank); paying the IRS in-app is Plus only</td></tr>
 <tr><td class="l"><strong>Lili</strong></td><td class="l">Free Core; Pro $15/mo and up</td><td class="l">Automatic tax allocation on paid plans</td><td class="l">Not on the free plan; again tied to income landing in that account</td></tr>
-<tr><td class="l"><strong>QuickBooks (Solopreneur / self-employed plans)</strong></td><td class="l">Lite lists at $20/mo; check which plan includes the tax estimate</td><td class="l">Federal quarterly estimate (income + SE tax)</td><td class="l">Intuit calls it a "rough guide": no state tax, credits or phase-outs</td></tr>
+<tr><td class="l"><strong>QuickBooks (Solopreneur / self-employed plans)</strong></td><td class="l">About $20/mo (Lite list price on Intuit's plans page, Nov 29, 2026)</td><td class="l">Federal quarterly estimate (income + SE tax)</td><td class="l">Intuit calls it a "rough guide": no state tax, credits or phase-outs</td></tr>
 <tr><td class="l"><strong>Keeper</strong></td><td class="l">$199/yr Standard; $399/yr Premium</td><td class="l">Premium and up include scheduling estimated payments; free quarterly calculator</td><td class="l">Priced for people who also want expense tracking and filing</td></tr>
 <tr><td class="l"><strong>CPA / enrolled agent</strong></td><td class="l">Varies widely; preparers report charging $300–$500+ per quarter (anecdotal)</td><td class="l">Yes, tailored</td><td class="l">Cost; worth it for complex cases</td></tr>
 </table></div>
@@ -106,8 +106,8 @@ footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 0;color:var
 
 <h2>Where our tracker fits (and where it doesn't)</h2>
 <p>We make the <a href="../../freelance-tax-tracker/?utm_source=compare-guide">Freelance Tax Set-Aside &amp; Quarterly Estimated Tax Tracker 2026–2027</a>: a $7 one-time Excel / Google Sheets file. It does the five jobs above from your own numbers: the set-aside amount for each payment (self-employment tax, 2026 and 2027 federal brackets, standard deduction, simplified QBI, your state rate), each installment by IRS period with its due date, the safe-harbor comparison, a payment log, and Schedule C expense categories. It covers two tax years in one file, so it also handles the January 15, 2027 payment.</p>
-<img class="shot" src="../../freelance-tax-tracker/img/preview-summary.png" alt="Summary tab of the tracker: year-to-date income, set-aside rate 21.7%, next payment due January 15, 2027 and a chart of income vs. amount set aside by IRS period" width="1600" height="1000" loading="lazy">
-<p class="meta">Summary tab with the example data included in the file (single filer, $49,290 net profit, 5% state rate).</p>
+<img class="shot" src="../../freelance-tax-tracker/img/preview-summary.png" alt="Summary tab of the tracker: year-to-date income, set-aside rate 21.7%, next payment due January 15, 2027 and a chart of income vs. amount set aside by IRS period" width="1600" height="1000" loading="eager">
+<p class="meta">Summary tab with the example data included in the file (single filer, $49,290 net profit, 5% state rate, hence 21.7% rather than the 25% of the $70,000 example above).</p>
 <p>What it does not do: it doesn't connect to your bank (you type each payment), it uses a flat state rate rather than your state's brackets, and it is a planning tool, not tax advice. If you want the saving to happen automatically, a banking app above is the better fit; if your situation is complex, see an accountant.</p>
 <div class="cta"><h3>See your set-aside amount after every payment</h3><p>Excel, Google Sheets and LibreOffice. No macros, no subscription. Example data included so you can see it working first. You pay on Gumroad and download the .xlsx immediately.</p><a class="buy" href="https://atelier10e.gumroad.com/l/freelance-tax-tracker-2026-2027?utm_source=compare-guide">Get the tracker – $7</a></div>
 
