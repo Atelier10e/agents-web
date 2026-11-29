@@ -9,6 +9,16 @@
       "achat": "https://atelier-10e.itch.io/slime-forge-deluxe-animated-slime-enemies-king-slime-boss-16x16?utm_source=atelier"
     },
     {
+      "titre": "Free Godot 4 Slime Enemies — 20 animated 16x16 sprites + enemy script",
+      "accroche": "Free MIT asset for Godot 4.3+: 14 slime designs (+6 Santa-hat versions) with idle, hop, hurt and death, ready-made SpriteFrames and a drop-in enemy scene with patrol, ledge turns, contact damage and knockback.",
+      "image": "godot-slime-enemies/cover.png",
+      "prix": "Free",
+      "page": "godot-slime-enemies/",
+      "achat": "",
+      "gratuit": "godot-slime-enemies/slime-forge-godot-slime-enemies-v1.0.zip",
+      "gratuit_label": "Download the Godot 4 asset (ZIP, 154 KB)"
+    },
+    {
       "titre": "Animated Slime Enemies Pack (16x16)",
       "accroche": "Cute 16x16 slime enemies in 8 colours with idle, hop, hurt and death animations — sprite sheets + JSON for Godot, Unity, GameMaker and Phaser.",
       "image": "slime-pack/cover_630x500.png",

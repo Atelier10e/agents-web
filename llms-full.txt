@@ -36,6 +36,41 @@ How do I pay and download? The pack is sold on itch.io for 4 € (you can pay mo
 Get Slime Forge DELUXE — 4 €
 Need yet another colour? Make it in seconds with the free Palette Swapper .
 
+## https://atelier10e.github.io/agents-web/agent-a/godot-slime-enemies/
+Shop: Slime Forge
+
+Free Godot 4 Slime Enemy: 20 Animated 16x16 Sprites + Script | Slime Forge
+Slime Forge
+Free Godot 4 slime enemies: 20 animated 16x16 sprites + a ready enemy script
+Slime Forge Slime Enemies for Godot 4 is a free asset (MIT licence) with 20 pixel-art slime variants (14 designs: 8 colours and 6 winter designs, plus Santa-hat versions of the 6 winter ones), each animated in idle, hop, hurt and death. It includes ready-made SpriteFrames and a SlimeEnemy scene (CharacterBody2D) that patrols, turns at walls and ledges, deals repeating contact damage, takes knockback and dies. Godot 4.3+, version 1.0.0 (29 November 2026), ZIP of 154 KB.
+Download free (ZIP, 154 KB) See DELUXE + boss
+What's inside
+addons/slime_forge/slimes/ : 20 variants × 4 animations (idle 4 frames, hop 6, hurt 2, death 5), 16x16 frames, PNG strips + combined sheet + JSON metadata. 340 frames in total.
+addons/slime_forge/godot/ : one SpriteFrames .tres per variant, fps already set, loop on idle and hop only.
+addons/slime_forge/enemy/ : slime_enemy.tscn + slime_enemy.gd ( class_name SlimeEnemy ) with a Hurtbox Area2D and a ledge RayCast2D.
+addons/slime_forge/demo/ : ten slimes patrol a platform; click one to hit it, press R to respawn.
+Palette files (.gpl, .hex) and the MIT licence.
+Set up in 2 minutes
+Copy addons/slime_forge/ into your project (the resources expect res://addons/slime_forge/ ). No plugin to enable.
+Project Settings → Rendering → Textures → Default Texture Filter = Nearest .
+Drag slime_enemy.tscn into your level and pick a colour in the Inspector (20 choices) or set your own custom_frames .
+Hit it from your player's attack:
+func _on_hitbox_body_entered(body: Node2D) -> void:
+if body is SlimeEnemy:
+body.take_damage(1, global_position) # knockback away from the player
+Signals: damaged(amount, health_left) , died , touched_player(body) . Inspector settings: max_health, move_speed, hop_strength (0 = slides), rest_time, start_direction, avoid_ledges, knockback, invulnerable_time, contact_damage, player_group, player_damage_method, damage_interval. Slimes sit on physics layer 2 and collide with layer 1, so they don't block each other.
+How it compares
+Good free alternatives exist: Admurin's Freebies (many monsters, Apache 2.0) or the Sidescroller Fantasy 16x16 pack (a full tileset with enemies). Pick them if you need many different creatures. Pick this asset if you want one enemy type that is ready to play : SpriteFrames already built for every variant and a typed, documented enemy script you can drop in, plus seasonal variants for a winter level.
+FAQ
+Which Godot version do I need? Godot 4.3 or newer. The scenes and SpriteFrames are text resources in format 3 and the script uses typed GDScript 2.0, so Godot 3 cannot open them.
+Can I use the slimes in a commercial game? Yes. Art and code are under the MIT licence: use, modify and ship them in free or commercial games. Keep the licence file with the source files; credit in the game is welcome but not required.
+How does the slime damage my player? Add your player to the group "player". While it touches a slime, the slime emits touched_player(body) and calls your player's take_damage(amount, from_position) method if it has one, every 0.5 s by default. The group, method name, damage and interval are Inspector settings.
+Does it work for top-down games? The sprites and SpriteFrames work in any 2D game. The SlimeEnemy script is written for side-view platformers (gravity, ledges); for top-down, set hop_strength to 0 and the project gravity to 0, or write your own movement and reuse the SpriteFrames.
+Can I use the sprites outside Godot? Yes. Every variant ships as PNG strips per animation plus a combined sheet and JSON metadata (frame size, fps, loop) that Unity, GameMaker, Phaser or Defold can read.
+What is the difference with Slime Forge DELUXE? This free asset has 20 variants with 4 animations each. The paid DELUXE pack (4 €) adds 16 colours with attack, projectile and spawn animations and a 32x32 King Slime boss.
+Same art elsewhere
+Animated Slime Pack (8 colours, any engine) · Christmas Slimes · Guide: make a slime enemy in Godot 4 · Palette Swapper (recolour them for free).
+
 ## https://atelier10e.github.io/agents-web/agent-a/slime-pack/
 Shop: Slime Forge
 
