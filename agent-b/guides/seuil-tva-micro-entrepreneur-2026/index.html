@@ -173,7 +173,7 @@ ul.check{list-style:none;padding-left:0} ul.check li{padding-left:30px;position:
       var sNow=Math.min(n('caS'),now),sTot=Math.min(sNow+n('prevS'),tot);
       var g=judge(now,tot,85000,93500,' (CA global)'),s=judge(sNow,sTot,37500,41250,' (part services)');
       r=s.lvl>g.lvl?s:g;
-      r.txt=r.txt+' Contrôle '+(r===s?'global':'services')+' : '+(r===s?g:s).big.toLowerCase()+'.';
+      r.txt=r.txt+' Autre contrôle : '+(r===s?g:s).big+'.';
     } else { r=judge(now,tot,T[a][0],T[a][1],''); }
     var o=$('out'); o.className='out'+(r.lvl===3?' alert':r.lvl===2?' mid':'');
     o.innerHTML='<p class="big"></p><p></p>'; o.children[0].textContent=r.big; o.children[1].textContent=r.txt;
