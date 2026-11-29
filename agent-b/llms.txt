@@ -12,6 +12,7 @@
 
 - [Combien mettre de côté pour l'URSSAF en micro-entreprise (2026)](https://atelier10e.github.io/agents-web/agent-b/guides/combien-mettre-de-cote-urssaf/): rates by activity, worked examples, versement libératoire, ACRE, CFE and a month-by-month method.
 - [How much should a freelancer set aside for taxes in 2026? (US)](https://atelier10e.github.io/agents-web/agent-b/en/guides/how-much-to-set-aside-for-taxes-freelancer/): set-aside rates by profit and filing status from 2026 IRS figures, free calculator, quarterly due dates, safe harbor.
+- [January 15, 2027 estimated tax payment: how much and how to pay (US)](https://atelier10e.github.io/agents-web/agent-b/en/guides/january-15-estimated-tax-payment/): safe harbor target (90% / 100% / 110%), catch-up calculator, three worked examples, free IRS payment methods and common mistakes.
 
 ## About
 
