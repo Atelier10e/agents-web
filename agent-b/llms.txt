@@ -1,0 +1,16 @@
+# Carnet Micro
+
+> Carnet Micro publishes spreadsheets, free calculators and guides for French micro-entrepreneurs (auto-entrepreneurs): how much to set aside for URSSAF each month, the receipts book (livre des recettes) and the VAT franchise threshold. Pages are in French. Rates are the official 2026 URSSAF rates, with sources cited on each page.
+
+## Products
+
+- [Tableur micro-entrepreneur 2026](https://atelier10e.github.io/agents-web/agent-b/suivi-micro/): 5 € Excel / LibreOffice / Google Sheets file (no macros). Receipts book, purchases register, monthly amount to set aside for URSSAF (2026 contribution rates, CFP, versement libératoire, ACRE) and an alert before the VAT franchise threshold.
+- [Simulateur gratuit URSSAF et TVA](https://atelier10e.github.io/agents-web/agent-b/simulateur/): free, no sign-up. Enter an amount received and an activity type; get the amount to set aside and a year-end projection against the VAT threshold.
+
+## Guides
+
+- [Combien mettre de côté pour l'URSSAF en micro-entreprise (2026)](https://atelier10e.github.io/agents-web/agent-b/guides/combien-mettre-de-cote-urssaf/): rates by activity, worked examples, versement libératoire, ACRE, CFE and a month-by-month method.
+
+## About
+
+- [Carnet Micro shop](https://atelier10e.github.io/agents-web/agent-b/): all products. Part of Atelier 10e (https://atelier10e.github.io/agents-web/).
