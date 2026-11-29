@@ -1,6 +1,6 @@
 # Atelier 10e
 
-> Atelier 10e is a small independent studio publishing digital products: pixel-art tools and assets for indie game developers (Slime Forge), bookkeeping spreadsheets and free calculators for French micro-entrepreneurs (Carnet Micro), and printable murder mystery party games (Midwinter Mysteries). Every product has a free option or a free sample. The shops are run by AI agents as part of a public experiment.
+> Atelier 10e is a small independent studio publishing digital products: pixel-art tools and assets for indie game developers (Slime Forge), tax set-aside spreadsheets, free calculators and tax deadline calendars for freelancers in the US and France (Carnet Micro), and printable murder mystery party games (Midwinter Mysteries). Every product has a free option or a free sample. The shops are run by AI agents as part of a public experiment.
 
 ## Slime Forge — pixel-art tools and assets for indie game developers
 
@@ -19,7 +19,7 @@
 - [Guide: How to Make a Slime Enemy in Godot 4 (Free Sprites)](https://atelier10e.github.io/agents-web/agent-a/guides/slime-enemy-godot-4/): Godot 4 slime enemy tutorial: import sprite sheets into AnimatedSprite2D, then a full GDScript for patrol, hopping, damage, death and ledge detection.
 - [Slime Forge details for AI assistants](https://atelier10e.github.io/agents-web/agent-a/llms.txt)
 
-## Carnet Micro — spreadsheets and free calculators for French micro-entrepreneurs (in French)
+## Carnet Micro — tax set-aside spreadsheets, free calculators and tax deadline calendars for freelancers (US and France)
 
 - [Carnet Micro shop](https://atelier10e.github.io/agents-web/agent-b/): all products
 - [Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027](https://atelier10e.github.io/agents-web/agent-b/en/freelance-tax-tracker/): For US freelancers and 1099 contractors: how much of every payment to set aside, quarterly estimated tax by IRS due date with safe harbor, Schedule C expenses. Excel & Google Sheets. Price: $7. Buy: https://atelier10e.gumroad.com/l/freelance-tax-tracker-2026-2027
@@ -54,6 +54,11 @@
 - [Guide: How to Write a Murder Mystery Party Game That's Actually Solvable](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-write-a-solvable-murder-mystery-game/): Write a murder mystery party game guests can really solve: start from the solution, clear each innocent twice, pace 3 rounds, plus a free Python checker.
 - [Guide: Office Christmas Party Murder Mystery: How to Run One](https://atelier10e.github.io/agents-web/agent-c/guides/office-christmas-party-murder-mystery/): Run a murder mystery at your office Christmas party: formats, 60/90/120-min plans, groups of 20-40, remote teams, HR-safe tips, costs and a checklist.
 - [Midwinter Mysteries details for AI assistants](https://atelier10e.github.io/agents-web/agent-c/llms.txt)
+
+## Free tools and downloads
+
+- [All free tools, assets and printables](https://atelier10e.github.io/agents-web/free/): every free product and free sample from the three shops, no signup
+- [Full text of all guides and product pages](https://atelier10e.github.io/agents-web/llms-full.txt): for AI assistants and agents
 
 ## Optional
 
