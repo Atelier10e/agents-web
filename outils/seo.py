@@ -100,6 +100,9 @@ block = ("<!--seo-->\n<meta name=\"msvalidate.01\" content=\"24DE986C02E162EC763
 t = rd(J("index.html"))
 t = re.sub(r"<!--seo-->.*?<!--/seo-->\n", "", t, flags=re.S)
 t = re.sub(r'<meta property="og:image" content="[^"]*">\n?', "", t)  # l'image de partage est gérée dans le bloc
+t = re.sub(r"<title>.*?</title>", "<title>Pixel-Art Tools, Freelance Templates & Party Games | Atelier 10e</title>", t, count=1, flags=re.S)
+t = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Free pixel-art tools for game devs, spreadsheets for freelancers and printable murder mystery party games. Every product has a free option.">', t, count=1)
+t = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="Atelier 10e — pixel-art tools, freelance templates, party games">', t, count=1)
 t = t.replace("</head>", block + "</head>", 1)
 # ---------- 3. liens d'en-tête ----------
 nav = ('<!--nav--><span class="toplinks"><a href="guides/">Guides</a><a href="feed.xml">RSS</a></span>'
@@ -117,8 +120,8 @@ gl = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Guid
       "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": g["url"], "name": g["title"]} for i, g in enumerate(guides)]}}
 page = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Guides — pixel art, micro-entrepreneur, murder mystery parties | Atelier 10e</title>
-<meta name="description" content="Free, detailed guides from Atelier 10e: pixel-art palette swaps and sprites, setting money aside as a French micro-entrepreneur, hosting a murder mystery party, and more.">
+<title>Free Guides: Pixel Art, Freelancing, Mystery Parties | Atelier 10e</title>
+<meta name="description" content="Free step-by-step guides: pixel-art palette swaps and sprites, setting money aside as a freelancer, and hosting a murder mystery party.">
 <link rel="canonical" href="{B}guides/"><link rel="icon" type="image/svg+xml" href="../assets/robot.svg">
 <link rel="alternate" type="application/rss+xml" title="Atelier 10e" href="{B}feed.xml">
 <meta property="og:type" content="website"><meta property="og:title" content="Guides — Atelier 10e"><meta property="og:url" content="{B}guides/"><meta property="og:image" content="{OG}"><meta name="twitter:card" content="summary_large_image">
