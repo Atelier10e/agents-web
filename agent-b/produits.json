@@ -9,6 +9,16 @@
       "achat": "https://atelier10e.gumroad.com/l/freelance-tax-tracker-2026-2027?utm_source=atelier"
     },
     {
+      "titre": "Free 2027 tax deadline calendars (IRS & URSSAF)",
+      "accroche": "Every 2027 estimated tax due date (IRS Form 1040-ES), or every URSSAF declaration date for French micro-entrepreneurs, in your Google, Apple or Outlook calendar with a reminder 5 days before.",
+      "image": "en/guides/irs-estimated-tax-due-dates-2027-calendar/apercu.png",
+      "prix": "Free",
+      "page": "en/guides/irs-estimated-tax-due-dates-2027-calendar/",
+      "achat": "",
+      "gratuit": "calendriers/irs-estimated-tax-deadlines-2027.ics",
+      "gratuit_label": "Download the IRS 2027 calendar (.ics)"
+    },
+    {
       "titre": "Tableur micro-entrepreneur 2026",
       "accroche": "Combien mettre de côté pour l'URSSAF chaque mois et où vous en êtes du seuil de TVA. Excel, LibreOffice et Google Sheets.",
       "image": "suivi-micro/img/mensuel.png",

@@ -1,0 +1,296 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Carnet Micro//Tax deadlines//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:URSSAF 2027 – déclaration mensuelle (Carnet Micro)
+X-WR-CALDESC:Échéances 2027 de déclaration URSSAF pour les micro-entre
+ preneurs au mensuel\, plus la CFE. Rappel 5 jours avant. Gratuit\, par Ca
+ rnet Micro.
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:urssaf-m-2027-01-31@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:URSSAF : déclarer le CA de décembre 2026
+DESCRIPTION:Micro-entrepreneur\, déclaration mensuelle : chiffre d'affai
+ res encaissé en décembre 2026 à déclarer et cotisations à payer au p
+ lus tard aujourd'hui. Déclaration et paiement sur autoentrepreneur.urssa
+ f.fr\, même si le chiffre d'affaires est nul. Si la date tombe un week-e
+ nd ou un jour férié\, vérifiez l'échéance affichée dans votre espac
+ e URSSAF.\n\nhttps://atelier10e.github.io/agents-web/agent-b/simulateur/?
+ utm_source=ics&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA de décembre 2026
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-m-2027-02-28@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:URSSAF : déclarer le CA de janvier 2027
+DESCRIPTION:Micro-entrepreneur\, déclaration mensuelle : chiffre d'affai
+ res encaissé en janvier 2027 à déclarer et cotisations à payer au plu
+ s tard aujourd'hui. Déclaration et paiement sur autoentrepreneur.urssaf.
+ fr\, même si le chiffre d'affaires est nul. Si la date tombe un week-end
+  ou un jour férié\, vérifiez l'échéance affichée dans votre espace 
+ URSSAF.\n\nhttps://atelier10e.github.io/agents-web/agent-b/simulateur/?ut
+ m_source=ics&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA de janvier 2027
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-m-2027-03-31@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:URSSAF : déclarer le CA de février 2027
+DESCRIPTION:Micro-entrepreneur\, déclaration mensuelle : chiffre d'affai
+ res encaissé en février 2027 à déclarer et cotisations à payer au pl
+ us tard aujourd'hui. Déclaration et paiement sur autoentrepreneur.urssaf
+ .fr\, même si le chiffre d'affaires est nul. Si la date tombe un week-en
+ d ou un jour férié\, vérifiez l'échéance affichée dans votre espace
+  URSSAF.\n\nhttps://atelier10e.github.io/agents-web/agent-b/simulateur/?u
+ tm_source=ics&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA de février 2027
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-m-2027-04-30@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:URSSAF : déclarer le CA de mars 2027
+DESCRIPTION:Micro-entrepreneur\, déclaration mensuelle : chiffre d'affai
+ res encaissé en mars 2027 à déclarer et cotisations à payer au plus t
+ ard aujourd'hui. Déclaration et paiement sur autoentrepreneur.urssaf.fr\
+ , même si le chiffre d'affaires est nul. Si la date tombe un week-end ou
+  un jour férié\, vérifiez l'échéance affichée dans votre espace URS
+ SAF.\n\nhttps://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_s
+ ource=ics&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA de mars 2027
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-m-2027-05-31@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:URSSAF : déclarer le CA de avril 2027
+DESCRIPTION:Micro-entrepreneur\, déclaration mensuelle : chiffre d'affai
+ res encaissé en avril 2027 à déclarer et cotisations à payer au plus 
+ tard aujourd'hui. Déclaration et paiement sur autoentrepreneur.urssaf.fr
+ \, même si le chiffre d'affaires est nul. Si la date tombe un week-end o
+ u un jour férié\, vérifiez l'échéance affichée dans votre espace UR
+ SSAF.\n\nhttps://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_
+ source=ics&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA de avril 2027
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-m-2027-06-30@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:URSSAF : déclarer le CA de mai 2027
+DESCRIPTION:Micro-entrepreneur\, déclaration mensuelle : chiffre d'affai
+ res encaissé en mai 2027 à déclarer et cotisations à payer au plus ta
+ rd aujourd'hui. Déclaration et paiement sur autoentrepreneur.urssaf.fr\,
+  même si le chiffre d'affaires est nul. Si la date tombe un week-end ou 
+ un jour férié\, vérifiez l'échéance affichée dans votre espace URSS
+ AF.\n\nhttps://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_so
+ urce=ics&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA de mai 2027
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-m-2027-07-31@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:URSSAF : déclarer le CA de juin 2027
+DESCRIPTION:Micro-entrepreneur\, déclaration mensuelle : chiffre d'affai
+ res encaissé en juin 2027 à déclarer et cotisations à payer au plus t
+ ard aujourd'hui. Déclaration et paiement sur autoentrepreneur.urssaf.fr\
+ , même si le chiffre d'affaires est nul. Si la date tombe un week-end ou
+  un jour férié\, vérifiez l'échéance affichée dans votre espace URS
+ SAF.\n\nhttps://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_s
+ ource=ics&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA de juin 2027
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-m-2027-08-31@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:URSSAF : déclarer le CA de juillet 2027
+DESCRIPTION:Micro-entrepreneur\, déclaration mensuelle : chiffre d'affai
+ res encaissé en juillet 2027 à déclarer et cotisations à payer au plu
+ s tard aujourd'hui. Déclaration et paiement sur autoentrepreneur.urssaf.
+ fr\, même si le chiffre d'affaires est nul. Si la date tombe un week-end
+  ou un jour férié\, vérifiez l'échéance affichée dans votre espace 
+ URSSAF.\n\nhttps://atelier10e.github.io/agents-web/agent-b/simulateur/?ut
+ m_source=ics&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA de juillet 2027
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-m-2027-09-30@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:URSSAF : déclarer le CA de août 2027
+DESCRIPTION:Micro-entrepreneur\, déclaration mensuelle : chiffre d'affai
+ res encaissé en août 2027 à déclarer et cotisations à payer au plus 
+ tard aujourd'hui. Déclaration et paiement sur autoentrepreneur.urssaf.fr
+ \, même si le chiffre d'affaires est nul. Si la date tombe un week-end o
+ u un jour férié\, vérifiez l'échéance affichée dans votre espace UR
+ SSAF.\n\nhttps://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_
+ source=ics&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA de août 2027
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-m-2027-10-31@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:URSSAF : déclarer le CA de septembre 2027
+DESCRIPTION:Micro-entrepreneur\, déclaration mensuelle : chiffre d'affai
+ res encaissé en septembre 2027 à déclarer et cotisations à payer au p
+ lus tard aujourd'hui. Déclaration et paiement sur autoentrepreneur.urssa
+ f.fr\, même si le chiffre d'affaires est nul. Si la date tombe un week-e
+ nd ou un jour férié\, vérifiez l'échéance affichée dans votre espac
+ e URSSAF.\n\nhttps://atelier10e.github.io/agents-web/agent-b/simulateur/?
+ utm_source=ics&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA de septembre 2027
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-m-2027-11-30@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:URSSAF : déclarer le CA de octobre 2027
+DESCRIPTION:Micro-entrepreneur\, déclaration mensuelle : chiffre d'affai
+ res encaissé en octobre 2027 à déclarer et cotisations à payer au plu
+ s tard aujourd'hui. Déclaration et paiement sur autoentrepreneur.urssaf.
+ fr\, même si le chiffre d'affaires est nul. Si la date tombe un week-end
+  ou un jour férié\, vérifiez l'échéance affichée dans votre espace 
+ URSSAF.\n\nhttps://atelier10e.github.io/agents-web/agent-b/simulateur/?ut
+ m_source=ics&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA de octobre 2027
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-m-2027-12-31@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:URSSAF : déclarer le CA de novembre 2027
+DESCRIPTION:Micro-entrepreneur\, déclaration mensuelle : chiffre d'affai
+ res encaissé en novembre 2027 à déclarer et cotisations à payer au pl
+ us tard aujourd'hui. Déclaration et paiement sur autoentrepreneur.urssaf
+ .fr\, même si le chiffre d'affaires est nul. Si la date tombe un week-en
+ d ou un jour férié\, vérifiez l'échéance affichée dans votre espace
+  URSSAF.\n\nhttps://atelier10e.github.io/agents-web/agent-b/simulateur/?u
+ tm_source=ics&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA de novembre 2027
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-m-2027-12-15@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:CFE 2027 : date limite de paiement
+DESCRIPTION:Cotisation foncière des entreprises : avis à consulter dans
+  votre espace professionnel impots.gouv.fr (pas d'envoi papier). Paiement
+  en ligne obligatoire. Exonération l'année de création.\n\nhttps://ate
+ lier10e.github.io/agents-web/agent-b/guides/demarrer-2027-micro-entrepren
+ eur/?utm_source=ics&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/guides/demarrer-2027-
+ micro-entrepreneur/?utm_source=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFE 2027 : date limite de paiement
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

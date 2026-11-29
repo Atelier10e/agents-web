@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Carnet Micro//Tax deadlines//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:URSSAF 2027 – déclaration trimestrielle (Carnet Micro)
+X-WR-CALDESC:Échéances 2027 de déclaration URSSAF pour les micro-entre
+ preneurs au trimestre\, plus la CFE. Rappel 5 jours avant. Gratuit\, par 
+ Carnet Micro.
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:urssaf-t-2027-01-31@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:URSSAF : déclarer le CA du 4e trimestre 2026
+DESCRIPTION:Déclaration trimestrielle : CA encaissé d'octobre à décem
+ bre 2026. Déclaration et paiement sur autoentrepreneur.urssaf.fr\, même
+  si le chiffre d'affaires est nul. Si la date tombe un week-end ou un jou
+ r férié\, vérifiez l'échéance affichée dans votre espace URSSAF.\n\
+ nhttps://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_source=i
+ cs&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA du 4e trimestre 2026
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-t-2027-04-30@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:URSSAF : déclarer le CA du 1er trimestre 2027
+DESCRIPTION:Déclaration trimestrielle : CA encaissé de janvier à mars 
+ 2027. Déclaration et paiement sur autoentrepreneur.urssaf.fr\, même si 
+ le chiffre d'affaires est nul. Si la date tombe un week-end ou un jour f
+ érié\, vérifiez l'échéance affichée dans votre espace URSSAF.\n\nht
+ tps://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_source=ics&
+ utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA du 1er trimestre 2027
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-t-2027-07-31@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:URSSAF : déclarer le CA du 2e trimestre 2027
+DESCRIPTION:Déclaration trimestrielle : CA encaissé d'avril à juin 202
+ 7. Déclaration et paiement sur autoentrepreneur.urssaf.fr\, même si le 
+ chiffre d'affaires est nul. Si la date tombe un week-end ou un jour féri
+ é\, vérifiez l'échéance affichée dans votre espace URSSAF.\n\nhttps:
+ //atelier10e.github.io/agents-web/agent-b/simulateur/?utm_source=ics&utm_
+ campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA du 2e trimestre 2027
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-t-2027-10-31@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:URSSAF : déclarer le CA du 3e trimestre 2027
+DESCRIPTION:Déclaration trimestrielle : CA encaissé de juillet à septe
+ mbre 2027. Déclaration et paiement sur autoentrepreneur.urssaf.fr\, mêm
+ e si le chiffre d'affaires est nul. Si la date tombe un week-end ou un jo
+ ur férié\, vérifiez l'échéance affichée dans votre espace URSSAF.\n
+ \nhttps://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_source=
+ ics&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_sourc
+ e=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:URSSAF : déclarer le CA du 3e trimestre 2027
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urssaf-t-2027-12-15@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:CFE 2027 : date limite de paiement
+DESCRIPTION:Cotisation foncière des entreprises : avis à consulter dans
+  votre espace professionnel impots.gouv.fr (pas d'envoi papier). Paiement
+  en ligne obligatoire. Exonération l'année de création.\n\nhttps://ate
+ lier10e.github.io/agents-web/agent-b/guides/demarrer-2027-micro-entrepren
+ eur/?utm_source=ics&utm_campaign=urssaf2027
+URL:https://atelier10e.github.io/agents-web/agent-b/guides/demarrer-2027-
+ micro-entrepreneur/?utm_source=ics&utm_campaign=urssaf2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFE 2027 : date limite de paiement
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

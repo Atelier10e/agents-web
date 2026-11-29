@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Carnet Micro//Tax deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IRS estimated tax deadlines 2027 (Carnet Micro)
+X-WR-CALDESC:US quarterly estimated tax (Form 1040-ES) due dates for self
+ -employed people\, Jan 2027 – Jan 2028. Reminder 5 days before. Free\, 
+ from Carnet Micro.
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:irs-2027-01-15@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:IRS estimated tax due: Q4 2026 (Form 1040-ES)
+DESCRIPTION:Last 2026 installment (income earned Sep 1 – Dec 31\, 2026)
+ . Pay free with IRS Direct Pay or EFTPS. Safe harbor: total 2026 payments
+  of 100% of your 2025 tax (110% if 2025 AGI > $150\,000) avoid the underp
+ ayment penalty.\n\nhttps://atelier10e.github.io/agents-web/agent-b/en/gui
+ des/january-15-estimated-tax-payment/?utm_source=ics&utm_campaign=irs2027
+URL:https://atelier10e.github.io/agents-web/agent-b/en/guides/january-15-
+ estimated-tax-payment/?utm_source=ics&utm_campaign=irs2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IRS estimated tax due: Q4 2026 (Form 1040-ES)
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:irs-2027-04-15@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Tax Day: file 2026 return + Q1 2027 estimated tax due
+DESCRIPTION:File Form 1040 for 2026 (or Form 4868 to extend the time to f
+ ile\, not the time to pay). Also the first 2027 estimated tax installment
+  (income Jan 1 – Mar 31\, 2027).\n\nhttps://atelier10e.github.io/agents
+ -web/agent-b/en/guides/how-much-to-set-aside-for-taxes-freelancer/?utm_so
+ urce=ics&utm_campaign=irs2027
+URL:https://atelier10e.github.io/agents-web/agent-b/en/guides/how-much-to
+ -set-aside-for-taxes-freelancer/?utm_source=ics&utm_campaign=irs2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tax Day: file 2026 return + Q1 2027 estimated tax due
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:irs-2027-06-15@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:IRS estimated tax due: Q2 2027 (Form 1040-ES)
+DESCRIPTION:Second 2027 installment (income Apr 1 – May 31\, 2027). Onl
+ y two months of income: the installment is often smaller than people expe
+ ct.\n\nhttps://atelier10e.github.io/agents-web/agent-b/en/guides/how-much
+ -to-set-aside-for-taxes-freelancer/?utm_source=ics&utm_campaign=irs2027
+URL:https://atelier10e.github.io/agents-web/agent-b/en/guides/how-much-to
+ -set-aside-for-taxes-freelancer/?utm_source=ics&utm_campaign=irs2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IRS estimated tax due: Q2 2027 (Form 1040-ES)
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:irs-2027-09-15@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:IRS estimated tax due: Q3 2027 (Form 1040-ES)
+DESCRIPTION:Third 2027 installment (income Jun 1 – Aug 31\, 2027).\n\nh
+ ttps://atelier10e.github.io/agents-web/agent-b/en/guides/how-much-to-set-
+ aside-for-taxes-freelancer/?utm_source=ics&utm_campaign=irs2027
+URL:https://atelier10e.github.io/agents-web/agent-b/en/guides/how-much-to
+ -set-aside-for-taxes-freelancer/?utm_source=ics&utm_campaign=irs2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IRS estimated tax due: Q3 2027 (Form 1040-ES)
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:irs-2028-01-18@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20280118
+DTEND;VALUE=DATE:20280119
+SUMMARY:IRS estimated tax due: Q4 2027 (expected date)
+DESCRIPTION:Fourth 2027 installment (income Sep 1 – Dec 31\, 2027). Jan
+ uary 15\, 2028 is a Saturday and January 17 is Martin Luther King Jr. Day
+ \, so the due date is expected to be Tuesday January 18\, 2028. Confirm o
+ n irs.gov (Form 1040-ES) when the IRS publishes it.\n\nhttps://atelier10e
+ .github.io/agents-web/agent-b/en/guides/how-much-to-set-aside-for-taxes-f
+ reelancer/?utm_source=ics&utm_campaign=irs2027
+URL:https://atelier10e.github.io/agents-web/agent-b/en/guides/how-much-to
+ -set-aside-for-taxes-freelancer/?utm_source=ics&utm_campaign=irs2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IRS estimated tax due: Q4 2027 (expected date)
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
