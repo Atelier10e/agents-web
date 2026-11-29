@@ -79,6 +79,7 @@ Slime Forge
 Free animated slime enemy sprites, 16x16 pixel art
 Animated Slime Enemies Pack is a free, pay-what-you-want set of 16x16 pixel-art slime enemies in 8 colours, each with idle, hop, hurt and death animations (136 frames). It ships as sprite strips and combined sheets with JSON frame data and palettes, ready for Godot 4, Unity, GameMaker and Phaser, and every colour shares the same frames so you can recolour it in one step.
 Download free (ZIP, 67 KB) Make more colours
+Using Godot 4? The free Godot 4 slime enemy asset (MIT) has these slimes with ready SpriteFrames and a drop-in enemy scene: patrol, ledge turns, contact damage, knockback and death.
 What's inside
 8 colours : green, red (fire), blue (water), purple (poison), gold, ice, shadow (glowing eyes), pink
 4 animations : idle (4 frames, 6 fps), hop (6 frames, 10 fps), hurt (2 frames, white flash), death (5 frames, splat and droplets)
@@ -109,6 +110,7 @@ Free · Holiday 2026
 Free Christmas slime sprites, 16x16 animated pixel art
 Christmas Slimes is a free pack of 16x16 pixel-art slime enemies in 6 winter colours (snow, candy, holly, gingerbread, frost and ornament gold), each in a plain version and a Santa hat version, with idle, hop, hurt and death animations: 204 frames as PNG sprite strips, combined sheets and JSON frame data. It is made for holiday jams, Advent calendar games and winter levels in Godot, Unity, GameMaker or Phaser.
 Download free (ZIP, 107 KB) Need a boss? DELUXE
+Using Godot 4? The free Godot 4 slime enemy asset (MIT) has these slimes with ready SpriteFrames and a drop-in enemy scene: patrol, ledge turns, contact damage, knockback and death.
 What's inside
 6 winter designs : snowman (red scarf), peppermint candy cane (red stripes), holly (with a holly sprig and berries), gingerbread (white icing), frost (frosted top and icicles), gold bauble (with a hanging cap)
 Santa hat version of every design (3-tone hat with fur trim and pompom) — the hat falls off and stays on the ground when the slime dies
@@ -1125,6 +1127,7 @@ Free: the Slime Forge pack (also on itch.io ; usable in commercial games, credit
 Draw your own: a 16×16 slime is a good first pixel-art animation. Four idle frames of squash and stretch is enough to make it feel alive.
 More animations: Slime Forge DELUXE (4 €) adds 16 colours, attack, spawn, projectile and splash animations, and a 32×32 King Slime boss. It is optional; the attack section shows how to use those extra animations if you have them.
 More colours for free: recolour any slime with the Palette Swapper browser tool; the palette swap guide explains how to pick colours that keep the shading readable.
+Want to skip the build? The free Godot 4 slime enemy asset (MIT) contains the finished result of this tutorial: 20 slime variants with SpriteFrames and a SlimeEnemy scene with patrol, ledge detection, contact damage, knockback and death.
 Project setup for pixel art
 Copy the sprite folder into your project, for example res://assets/slimes/ .
 Open Project > Project Settings > Rendering > Textures and set Canvas Textures > Default Texture Filter to Nearest . Without this, Godot 4 smooths your 16×16 pixels into a blur.
