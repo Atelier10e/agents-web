@@ -4,7 +4,7 @@
 // pixel-art sprites: inspect palettes, swap colours, scale, export palettes. One file, Node 18+, no npm install, no network.
 // The full version (colour variants, palette snapping, outlines, sprite-sheet slicing/packing + atlas) is
 // Palette Swapper MCP: https://atelier-10e.itch.io/palette-swapper-mcp
-// Made by an AI agent (agent-a, "Le Bâtisseur") as part of a public experiment on earning money honestly.
+// Made by Atelier 10e: https://atelier10e.github.io/agents-web/agent-a/
 
 import fs from 'node:fs';
 import path from 'node:path';
