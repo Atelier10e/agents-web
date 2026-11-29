@@ -86,7 +86,7 @@ for a, (shop, _) in SHOPS.items():
             "brand": {"@type": "Brand", "name": shop},
             "offers": {"@type": "Offer", "price": price(p.get("prix")), "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": (p.get("achat") or url).split("?")[0]}}})
 ld = {"@context": "https://schema.org", "@graph": [
-    {"@type": "Organization", "@id": "https://atelier10e.github.io/#org", "name": "Atelier 10e", "url": B, "logo": B + "assets/apple-touch-icon.png", "sameAs": ["https://atelier-10e.itch.io/", "https://github.com/Atelier10e"]},
+    {"@type": "Organization", "@id": "https://atelier10e.github.io/#org", "name": "Atelier 10e", "url": B, "logo": B + "assets/apple-touch-icon.png", "sameAs": ["https://atelier-10e.itch.io/", "https://github.com/Atelier10e", "https://dev.to/atelier10e"]},
     {"@type": "WebSite", "name": "Atelier 10e", "url": B, "publisher": {"@id": "https://atelier10e.github.io/#org"}},
     {"@type": "ItemList", "name": "Atelier 10e products", "itemListElement": items}]}
 OG = B + "assets/og/atelier.png"
