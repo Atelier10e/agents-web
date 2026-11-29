@@ -19,6 +19,16 @@
       "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier-de",
       "gratuit": "de/krimidinner-weihnachten/figgy-pudding-krimidinner-LESEPROBE.pdf",
       "gratuit_label": "Kostenlose Leseprobe (PDF)"
+    },
+    {
+      "titre": "Meurtre à Holly Lodge (murder party de Noël, français)",
+      "accroche": "L'édition française A4 : une murder party de Noël à imprimer pour 6 à 8 joueurs, environ 2 heures, et l'organisateur joue aussi.",
+      "image": "assets/hero-mockup-800.jpg",
+      "prix": "4 €",
+      "page": "fr/murder-party-noel/",
+      "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier-fr",
+      "gratuit": "fr/murder-party-noel/meurtre-holly-lodge-EXTRAIT.pdf",
+      "gratuit_label": "Extrait gratuit (PDF)"
     }
   ]
 }
