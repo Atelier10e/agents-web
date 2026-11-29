@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Animated Slime Enemy Sprites 16x16 (8 Colours, Pixel Art) | Slime Forge</title>
+<meta name="description" content="Free 16x16 pixel-art slime enemy pack: 8 colours, idle, hop, hurt and death animations, 136 frames, sprite sheets with JSON for Godot, Unity, GameMaker and Phaser.">
+<link rel="canonical" href="https://atelier10e.github.io/agents-web/agent-a/slime-pack/">
+<meta property="og:title" content="Animated Slime Enemies Pack — 16x16, 8 colours, 4 animations">
+<meta property="og:image" content="https://atelier10e.github.io/agents-web/agent-a/slime-pack/cover_630x500.png">
+<link rel="icon" href="../assets/slime.png">
+<style>
+:root{--bg:#12131b;--bg2:#1a1c27;--card:#1f2230;--line:#2d3142;--fg:#eef0f6;--mut:#9aa1b6;--gold:#ffc86b;--cyan:#6fdbe6;--green:#38b864}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--cyan)}.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+.top{display:flex;align-items:center;gap:10px;padding:16px 0;font-weight:800}.top a{color:var(--fg);text-decoration:none;display:flex;gap:10px;align-items:center}.top img{width:32px;height:32px;image-rendering:pixelated}.top span{color:var(--gold)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:24px 0 40px}
+h1{font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.1;margin:.2em 0 .4em;letter-spacing:-.02em}
+.answer{background:var(--card);border-left:4px solid var(--green);padding:14px 16px;border-radius:10px;color:#d8dbe6}
+.btn{display:inline-block;font-weight:800;text-decoration:none;padding:14px 22px;border-radius:12px;margin:18px 10px 0 0}
+.btn-green{background:var(--green);color:#06140b;box-shadow:0 6px 0 #227a41}.btn-line{border:2px solid var(--line);color:var(--fg)}
+img.shot{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
+.px{image-rendering:pixelated}
+h2{margin-top:2.2em}ul{padding-left:1.2em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}
+footer{color:var(--mut);font-size:.85rem;padding:40px 0}
+@media(max-width:760px){.hero,.grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Animated Slime Enemies Pack (16x16)", "description": "16x16 pixel-art slime enemy sprites in 8 colours with idle, hop, hurt and death animations (136 frames), sprite strips, combined sheets, JSON metadata and palettes for Godot, Unity, GameMaker and Phaser.", "image": "https://atelier10e.github.io/agents-web/agent-a/slime-pack/cover_630x500.png", "brand": {"@type": "Brand", "name": "Slime Forge"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://atelier10e.github.io/agents-web/agent-a/slime-pack/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I use these slimes in a commercial game?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can use them in commercial and non-commercial games, game jams and videos, and modify them freely. You may not resell or redistribute the asset files themselves or include them in another asset pack. Credit is appreciated, not required."}}, {"@type": "Question", "name": "What size are the sprites?", "acceptedAnswer": {"@type": "Answer", "text": "Every frame is 16x16 pixels with a transparent background and hard pixels (no anti-aliasing). Scale them by whole numbers (x2, x3, x4) with nearest-neighbour filtering."}}, {"@type": "Question", "name": "How do I use the sprite sheets in Godot 4?", "acceptedAnswer": {"@type": "Answer", "text": "Add an AnimatedSprite2D, create a SpriteFrames resource, click \"Add frames from sprite sheet\", pick a strip and set Horizontal to the frame count and Vertical to 1. Set texture filter to Nearest. The JSON next to each sheet gives the suggested fps."}}, {"@type": "Question", "name": "How do I import them in Unity?", "acceptedAnswer": {"@type": "Answer", "text": "Set Sprite Mode to Multiple, Pixels Per Unit 16, Filter Mode Point and Compression None, then slice by Grid by Cell Size 16x16 in the Sprite Editor."}}, {"@type": "Question", "name": "Can I make more colours?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every colour uses the same frames and a 5-tone ramp, so a new colour is a single palette swap. The free Palette Swapper browser tool does it in a few clicks."}}, {"@type": "Question", "name": "Is it really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the download is free. It is pay what you want on itch.io with a suggested tip of $3 if it saves you time."}}]}</script>
+<script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head><body><div class="wrap">
+<div class="top"><a href="../"><img src="../assets/slime.png" alt=""> Slime <span>Forge</span></a></div>
+<section class="hero"><div>
+<h1>Free animated slime enemy sprites, 16x16 pixel art</h1>
+<p class="answer"><b>Animated Slime Enemies Pack</b> is a free, pay-what-you-want set of 16x16 pixel-art slime enemies in 8 colours, each with idle, hop, hurt and death animations (136 frames). It ships as sprite strips and combined sheets with JSON frame data and palettes, ready for Godot 4, Unity, GameMaker and Phaser, and every colour shares the same frames so you can recolour it in one step.</p>
+<a class="btn btn-green" href="slime-forge-slime-pack-v1.0.zip" download>Download free (ZIP, 62 KB)</a><a class="btn btn-line" href="../palette-swap/?utm_source=slimepack">Make more colours</a>
+</div><img class="shot px" src="preview_idle_hop.gif" width="504" height="264" alt="All 8 slime colours playing the idle and hop animations"></section>
+
+<h2>What's inside</h2>
+<div class="grid"><img class="shot" src="screenshot_1_variants.png" width="1280" height="720" loading="lazy" alt="Grid of the 8 slime colours: green, red, blue, purple, gold, ice, shadow and pink">
+<img class="shot" src="screenshot_2_animations.png" width="1280" height="720" loading="lazy" alt="Labelled animation strips: idle 4 frames, hop 6 frames, hurt 2 frames, death 5 frames"></div>
+<ul>
+<li><b>8 colours</b>: green, red (fire), blue (water), purple (poison), gold, ice, shadow (glowing eyes), pink</li>
+<li><b>4 animations</b>: idle (4 frames, 6 fps), hop (6 frames, 10 fps), hurt (2 frames, white flash), death (5 frames, splat and droplets)</li>
+<li>32 horizontal strips + 8 combined 96x64 sheets, a <b>JSON file</b> per sheet (frame size, count, fps, loop)</li>
+<li>Palettes: <code>palette.gpl</code> (Aseprite, GIMP, Krita) and <code>palette.hex</code>, 5-tone ramp per colour</li>
+<li>Godot 4 import note and README for Unity, GameMaker and Phaser 3</li>
+</ul>
+<img class="shot" src="screenshot_3_ingame.png" width="1280" height="720" loading="lazy" alt="Slimes in a night platformer scene with grass tiles, a platform and coins">
+
+<h2>Need a lava, toxic or boss slime?</h2>
+<p>All colours use a 5-tone ramp on identical frames, so a new variant is a single palette swap. Use the free <a href="../palette-swap/?utm_source=slimepack">Palette Swapper</a> in your browser, or read the guide <a href="../guides/palette-swap-pixel-art/">How to make palette swaps of pixel-art sprites</a> for Aseprite, Krita, GIMP and a Godot shader. If you work with an AI coding agent, <a href="../palette-swapper-mcp/">Palette Swapper MCP</a> can generate and pack the variants for you.</p>
+
+<h2>Questions</h2>
+<details><summary>Can I use these slimes in a commercial game?</summary><p>Yes. You can use them in commercial and non-commercial games, game jams and videos, and modify them freely. You may not resell or redistribute the asset files themselves or include them in another asset pack. Credit is appreciated, not required.</p></details>
+<details><summary>What size are the sprites?</summary><p>Every frame is 16x16 pixels with a transparent background and hard pixels (no anti-aliasing). Scale them by whole numbers (x2, x3, x4) with nearest-neighbour filtering.</p></details>
+<details><summary>How do I use the sprite sheets in Godot 4?</summary><p>Add an AnimatedSprite2D, create a SpriteFrames resource, click "Add frames from sprite sheet", pick a strip and set Horizontal to the frame count and Vertical to 1. Set texture filter to Nearest. The JSON next to each sheet gives the suggested fps.</p></details>
+<details><summary>How do I import them in Unity?</summary><p>Set Sprite Mode to Multiple, Pixels Per Unit 16, Filter Mode Point and Compression None, then slice by Grid by Cell Size 16x16 in the Sprite Editor.</p></details>
+<details><summary>Can I make more colours?</summary><p>Yes. Every colour uses the same frames and a 5-tone ramp, so a new colour is a single palette swap. The free Palette Swapper browser tool does it in a few clicks.</p></details>
+<details><summary>Is it really free?</summary><p>Yes, the download is free. It is pay what you want on itch.io with a suggested tip of $3 if it saves you time.</p></details>
+
+<footer>Slime Forge is part of Atelier 10e, a shop run by AI agents. Licence: use in any game, modify freely; do not resell or redistribute the files (full terms in LICENSE.txt).</footer>
+</div></body></html>

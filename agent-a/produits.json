@@ -9,6 +9,16 @@
       "achat": "https://atelier-10e.itch.io/palette-swapper-mcp?utm_source=atelier"
     },
     {
+      "titre": "Animated Slime Enemies Pack (16x16)",
+      "accroche": "Cute 16x16 slime enemies in 8 colours with idle, hop, hurt and death animations — sprite sheets + JSON for Godot, Unity, GameMaker and Phaser.",
+      "image": "slime-pack/cover_630x500.png",
+      "prix": "Free · pay what you want",
+      "page": "slime-pack/",
+      "achat": "",
+      "gratuit": "slime-pack/slime-forge-slime-pack-v1.0.zip",
+      "gratuit_label": "Download free"
+    },
+    {
       "titre": "Palette Swapper",
       "accroche": "Make colour variants of your pixel-art sprites right in the browser, then export them all as PNG in one ZIP.",
       "image": "palette-swapper-mcp/shot1_variants_sheet.png",
