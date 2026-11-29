@@ -162,6 +162,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 36px;colo
 
   <h2 id="sprites">The sprites (and where to get some)</h2>
   <p>This tutorial uses the free <a href="../../slime-pack/">Animated Slime Enemies Pack</a> from Slime Forge, but any sprite sheet laid out the same way works. The pack has 8 colours (green, red, blue, gold, ice, pink, purple, shadow), 16×16 frames, and one horizontal PNG strip per animation, for example <code>slimes/green/green_idle.png</code> and <code>slimes/green/green_hop.png</code>. A small <code>.json</code> next to each strip gives the frame count and speed:</p>
+  <p><strong>Shortcut (pack v1.1+):</strong> the pack now also ships a ready-made <code>godot/&lt;colour&gt;_spriteframes.tres</code> for every colour. Copy the pack folder to <code>res://slime_forge/</code> and assign that file to the AnimatedSprite2D to skip the slicing in step 2. To build such a file for your own sheets, see <a href="../godot-4-spriteframes-from-sprite-sheet/">Godot 4 SpriteFrames from a sprite sheet</a>.</p>
   <div class="tablewrap">
   <table>
     <thead><tr><th>Animation</th><th>File</th><th>Frames</th><th>FPS</th><th>Loop</th></tr></thead>
