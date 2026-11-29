@@ -9,12 +9,16 @@
 - [Free sample (PDF)](https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/figgy-pudding-affair-FREE-sample.pdf): cover, host guide and one full character booklet, no spoilers.
 
 ## Guides
+- [Free Detective's Notebook, Multi-table Scoreboard & 90-minute Host Card (PDF)](https://atelier10e.github.io/agents-web/agent-c/freebies/murder-mystery-detective-notebook-A4.pdf): free 3-page printable for any murder mystery party (A4; US Letter version alongside).
 - [How to host a Christmas murder mystery party](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/): step-by-step plan, timeline, menu, costumes, running the rounds, and an honest comparison of free and paid kits.
-- [How to write a murder mystery party game that's actually solvable](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-write-a-solvable-murder-mystery-game/): design method (motive, means, opportunity; two clearing clues per innocent; pacing over 3 rounds; red herrings) with a free Python script that checks the case is fair and solvable.
+- [How to write a murder mystery party game that's actually solvable](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-write-a-solvable-murder-mystery-game/): design method (motive, means, opportunity; two clearing clues per innocent; pacing over 3 rounds; red herrings) with a free Python script (v2 reads your game from a JSON file) that checks the case is fair and solvable.
+- [Office Christmas party murder mystery: how to run one](https://atelier10e.github.io/agents-web/agent-c/guides/office-christmas-party-murder-mystery/): running a murder mystery at a work Christmas party in 60–120 minutes, for one table or 20–40 colleagues (parallel tables), remote/hybrid version, work-appropriate rules, budget comparison of DIY, printable kits, hosted virtual events and live actors.
 
 ## Deutsch
 - [Krimidinner Weihnachten zum Ausdrucken](https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/): „Mord am Weihnachtsabend“, deutsche A4-Ausgabe des Krimidinners für 6–8 Personen, ca. 2 Stunden, 4 €, kostenlose Leseprobe.
 - [Krimidinner zu Hause organisieren (Leitfaden)](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/): Anleitung für ein Weihnachts-Krimidinner zu Hause – Zeitplan, Rollen, Menü in 3 Akten, Ablauf, Checkliste, ehrlicher Vergleich der Optionen, FAQ.
+
+- [Krimidinner bei der Weihnachtsfeier in der Firma](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachtsfeier-firma/): Krimidinner für die Firmen-Weihnachtsfeier – Tische parallel, Ablauf für 60/90/120 Minuten, online und hybrid, Kostenvergleich (Stand 29.11.2026), Checkliste, FAQ.
 
 ## Français
 - [Murder party de Noël à imprimer](https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/): « Meurtre à Holly Lodge », édition française A4 de la murder party pour 6 à 8 joueurs, environ 2 heures, 4 €, extrait gratuit.

@@ -1,0 +1,59 @@
+{
+  "suspects": [
+    "Ada",
+    "Ben",
+    "Cleo",
+    "Dev"
+  ],
+  "killer": "Cleo",
+  "clues": [
+    {
+      "id": "R1-a",
+      "round": 1,
+      "kind": "clears",
+      "suspect": "Ada",
+      "factor": "opportunity",
+      "text": "Phone log: Ada was on a video call from 20:30 to 21:00."
+    },
+    {
+      "id": "R1-b",
+      "round": 1,
+      "kind": "points",
+      "suspect": "Cleo",
+      "factor": "means",
+      "text": "The cocoa tin is kept on the top shelf; only Cleo has the step-stool key."
+    },
+    {
+      "id": "R2-a",
+      "round": 2,
+      "kind": "clears",
+      "suspect": "Ben",
+      "factor": "opportunity",
+      "text": "Snow tracks: Ben walked to the woodshed at 20:35 and back at 20:55."
+    },
+    {
+      "id": "R2-b",
+      "round": 2,
+      "kind": "clears",
+      "suspect": "Dev",
+      "factor": "motive",
+      "text": "The will: Dev inherits nothing and loses his job if the victim dies."
+    },
+    {
+      "id": "R2-c",
+      "round": 2,
+      "kind": "clears",
+      "suspect": "Ada",
+      "factor": "motive",
+      "text": "Bank letter: the loan Ada owed was repaid in November."
+    },
+    {
+      "id": "R3-b",
+      "round": 3,
+      "kind": "clears",
+      "suspect": "Dev",
+      "factor": "opportunity",
+      "text": "Dev was mending the fuse box with the cook from 20:30 to 20:50."
+    }
+  ]
+}

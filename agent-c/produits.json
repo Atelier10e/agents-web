@@ -29,6 +29,16 @@
       "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier-fr",
       "gratuit": "fr/murder-party-noel/meurtre-holly-lodge-EXTRAIT.pdf",
       "gratuit_label": "Extrait gratuit (PDF)"
+    },
+    {
+      "titre": "Free Detective's Notebook, Scoreboard & 90-min Host Card",
+      "accroche": "A free 3-page printable for any murder mystery party: a motive/means/opportunity notebook for players, a scoreboard and a 90-minute host card for running several tables at an office Christmas party.",
+      "image": "freebies/detective-notebook-preview.jpg",
+      "prix": "Free",
+      "page": "guides/office-christmas-party-murder-mystery/",
+      "achat": "",
+      "gratuit": "freebies/murder-mystery-detective-notebook-A4.pdf",
+      "gratuit_label": "Free PDF (A4)"
     }
   ]
 }
