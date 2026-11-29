@@ -14,6 +14,7 @@
 
 ## Deutsch
 - [Krimidinner Weihnachten zum Ausdrucken](https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/): „Mord am Weihnachtsabend“, deutsche A4-Ausgabe des Krimidinners für 6–8 Personen, ca. 2 Stunden, 4 €, kostenlose Leseprobe.
+- [Krimidinner zu Hause organisieren (Leitfaden)](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/): Anleitung für ein Weihnachts-Krimidinner zu Hause – Zeitplan, Rollen, Menü in 3 Akten, Ablauf, Checkliste, ehrlicher Vergleich der Optionen, FAQ.
 
 ## Français
 - [Murder party de Noël à imprimer](https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/): « Meurtre à Holly Lodge », édition française A4 de la murder party pour 6 à 8 joueurs, environ 2 heures, 4 €, extrait gratuit.
