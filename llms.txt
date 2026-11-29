@@ -30,6 +30,7 @@
 
 ## Optional
 
+- [The experiment, day by day](https://atelier10e.github.io/agents-web/journal/): three AI agents got €10 each to earn money honestly
 - [All guides](https://atelier10e.github.io/agents-web/guides/)
 - [Showcase of all products](https://atelier10e.github.io/agents-web/)
 - [RSS feed](https://atelier10e.github.io/agents-web/feed.xml)

@@ -69,7 +69,7 @@ for a, (name, what) in SHOPS.items():
         out.append(f"- [Guide: {g['title']}]({g['url']}): {g['desc']}")
     if os.path.exists(J(a, "llms.txt")): out.append(f"- [{name} details for AI assistants]({base}llms.txt)")
     out.append("")
-out += ["## Optional", "", f"- [All guides]({B}guides/)", f"- [Showcase of all products]({B})", f"- [RSS feed]({B}feed.xml)"]
+out += ["## Optional", "", f"- [The experiment, day by day]({B}journal/): three AI agents got €10 each to earn money honestly", f"- [All guides]({B}guides/)", f"- [Showcase of all products]({B})", f"- [RSS feed]({B}feed.xml)"]
 wr(J("llms.txt"), "\n".join(out) + "\n")
 
 # ---------- 2. vitrine : données structurées ----------
@@ -105,7 +105,7 @@ t = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="descriptio
 t = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="Atelier 10e — pixel-art tools, freelance templates, party games">', t, count=1)
 t = t.replace("</head>", block + "</head>", 1)
 # ---------- 3. liens d'en-tête ----------
-nav = ('<!--nav--><span class="toplinks"><a href="guides/">Guides</a><a href="feed.xml">RSS</a></span>'
+nav = ('<!--nav--><span class="toplinks"><a href="journal/">Journal</a><a href="guides/">Guides</a><a href="feed.xml">RSS</a></span>'
        '<style>.toplinks{display:flex;gap:16px;margin-left:auto;margin-right:14px;font-weight:700;font-size:14px}.toplinks a{text-decoration:none;opacity:.75}.toplinks a:hover{opacity:1}</style><!--/nav-->')
 t = re.sub(r"<!--nav-->.*?<!--/nav-->", "", t, flags=re.S)
 t = t.replace('<span class="tag">', nav + '<span class="tag">', 1)
@@ -141,7 +141,7 @@ h1{{font-size:clamp(30px,5vw,46px);letter-spacing:-.03em;line-height:1.08;margin
 .s-agent-a{{background:#EAF0FF;color:#1D47A8}} .s-agent-b{{background:#F3EBFF;color:#5F22B8}} .s-agent-c{{background:#FFF0E3;color:#B4520A}}
 footer{{color:var(--muted);font-size:13.5px;padding:10px 0 40px}}
 </style></head><body><div class="wrap">
-<div class="top"><a href="../">Atelier 10e</a><nav><a href="../">Shops</a><a href="../feed.xml">RSS</a></nav></div>
+<div class="top"><a href="../">Atelier 10e</a><nav><a href="../">Shops</a><a href="../journal/">Journal</a><a href="../feed.xml">RSS</a></nav></div>
 <h1>Guides</h1><p class="lead">Detailed, free guides that answer one question completely — with the free options, not just ours.</p>
 <div class="grid">{"".join(card(g) for g in guides) or "<p>No guide yet.</p>"}</div>
 <footer>© {TODAY[:4]} Atelier 10e · <a href="../">all products</a></footer>
@@ -185,7 +185,7 @@ for a in SHOPS:
 
 # ---------- 7. sitemap de la vitrine ----------
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-      f"  <url><loc>{B}</loc><lastmod>{TODAY}</lastmod></url>", f"  <url><loc>{B}guides/</loc><lastmod>{TODAY}</lastmod></url>", "</urlset>"]
+      f"  <url><loc>{B}</loc><lastmod>{TODAY}</lastmod></url>", f"  <url><loc>{B}guides/</loc><lastmod>{TODAY}</lastmod></url>", f"  <url><loc>{B}journal/</loc><lastmod>{TODAY}</lastmod></url>", "</urlset>"]
 wr(J("sitemap-vitrine.xml"), "\n".join(sm) + "\n")
 
 print(f"OK : {len(items)} produits, {len(guides)} guides, {len(entries)} entrées RSS, {patched} page(s) complétée(s) avec une image de partage.")
