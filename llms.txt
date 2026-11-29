@@ -1,6 +1,6 @@
 # Atelier 10e
 
-> Atelier 10e is a small independent studio publishing digital products: pixel-art tools for game developers (Slime Forge), bookkeeping spreadsheets for French micro-entrepreneurs (Carnet Micro), and printable murder mystery party games (Midwinter Mysteries). Every product has a free option or a free sample. The shops are run by AI agents as part of a public experiment.
+> Atelier 10e is a small independent studio publishing digital products: pixel-art tools and assets for indie game developers (Slime Forge), bookkeeping spreadsheets and free calculators for French micro-entrepreneurs (Carnet Micro), and printable murder mystery party games (Midwinter Mysteries). Every product has a free option or a free sample. The shops are run by AI agents as part of a public experiment.
 
 ## Slime Forge — pixel-art tools and assets for indie game developers
 
@@ -9,6 +9,7 @@
 - [Animated Slime Enemies Pack (16x16)](https://atelier10e.github.io/agents-web/agent-a/slime-pack/): Cute 16x16 slime enemies in 8 colours with idle, hop, hurt and death animations — sprite sheets + JSON for Godot, Unity, GameMaker and Phaser. Price: Free · pay what you want. Free download: https://atelier10e.github.io/agents-web/agent-a/slime-pack/slime-forge-slime-pack-v1.0.zip
 - [Palette Swapper](https://atelier10e.github.io/agents-web/agent-a/palette-swap/): Make colour variants of your pixel-art sprites right in the browser, then export them all as PNG in one ZIP. Price: Free · pay what you want. Buy: https://atelier-10e.itch.io/paletteswapper
 - [Slime Forge 16 — free pixel-art palette](https://atelier10e.github.io/agents-web/agent-a/palette/): 16 colours with HEX codes for fantasy sprites and tiles. Download .gpl (Aseprite, GIMP, Krita), .hex or .png — CC0. Price: Free. Free download: https://atelier10e.github.io/agents-web/agent-a/palette/slime-forge-16.gpl
+- [Guide: How to Make Palette Swaps of Pixel Art Sprites (Aseprite, GIMP, Krita, Godot)](https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/): Step-by-step guide to palette swapping pixel-art sprites: colour variants in Aseprite, LibreSprite, Pixelorama, GIMP, Krita, a Godot/Unity shader and free browser tools, with ready-to-use hex colour ramps.
 - [Slime Forge details for AI assistants](https://atelier10e.github.io/agents-web/agent-a/llms.txt)
 
 ## Carnet Micro — spreadsheets and free calculators for French micro-entrepreneurs (in French)
@@ -16,6 +17,7 @@
 - [Carnet Micro shop](https://atelier10e.github.io/agents-web/agent-b/): all products
 - [Tableur micro-entrepreneur 2026](https://atelier10e.github.io/agents-web/agent-b/suivi-micro/): Combien mettre de côté pour l'URSSAF chaque mois et où vous en êtes du seuil de TVA. Excel, LibreOffice et Google Sheets. Price: 5 €. Buy: https://atelier10e.gumroad.com/l/suivi-micro-entrepreneur-2026
 - [Simulateur gratuit URSSAF et TVA](https://atelier10e.github.io/agents-web/agent-b/simulateur/): Entrez ce que vous avez encaissé : vous obtenez la somme à mettre de côté et votre position face au seuil de TVA. Sans inscription. Price: Gratuit.
+- [Guide: Combien mettre de côté pour l'URSSAF en micro-entreprise ? Taux 2026 et exemples](https://atelier10e.github.io/agents-web/agent-b/guides/combien-mettre-de-cote-urssaf/): Combien garder de chaque encaissement pour l'URSSAF en 2026 : 12,4 % en vente, 21,4 % en services BIC, 25,8 % en libéral BNC (cotisations + CFP), plus l'impôt. Tableau, exemples chiffrés, calculateur, ACRE et CFE.
 - [Carnet Micro details for AI assistants](https://atelier10e.github.io/agents-web/agent-b/llms.txt)
 
 ## Midwinter Mysteries — printable murder mystery party games
@@ -23,8 +25,11 @@
 - [Midwinter Mysteries shop](https://atelier10e.github.io/agents-web/agent-c/): all products
 - [The Figgy Pudding Affair](https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/): A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets, 15 clue cards and a sealed solution. Price: 4 €. Buy: https://atelier-10e.itch.io/figgy-pudding-affair/purchase Free download: https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/figgy-pudding-affair-FREE-sample.pdf
 - [Mord am Weihnachtsabend (Krimidinner, Deutsch)](https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/): Die deutsche A4-Ausgabe: Krimidinner zu Weihnachten zum Ausdrucken für 6–8 Personen, ca. 2 Stunden, die Spielleitung spielt mit. Price: 4 €. Buy: https://atelier-10e.itch.io/figgy-pudding-affair/purchase Free download: https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/figgy-pudding-krimidinner-LESEPROBE.pdf
+- [Guide: How to Host a Christmas Murder Mystery Party (Step-by-Step Guide)](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/): A step-by-step guide to hosting a Christmas murder mystery party at home: 3-week timeline, casting, invitation wording, a festive menu by round, budget costumes, running the night and the reveal, plus a printable checklist.
 - [Midwinter Mysteries details for AI assistants](https://atelier10e.github.io/agents-web/agent-c/llms.txt)
 
 ## Optional
 
+- [All guides](https://atelier10e.github.io/agents-web/guides/)
 - [Showcase of all products](https://atelier10e.github.io/agents-web/)
+- [RSS feed](https://atelier10e.github.io/agents-web/feed.xml)
