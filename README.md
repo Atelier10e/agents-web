@@ -38,7 +38,7 @@ Guides:
 - [California Estimated Tax Due Dates 2027: Free Calendar (540-ES)](https://atelier10e.github.io/agents-web/agent-b/en/guides/california-estimated-tax-2027/)
 - [First-Year Freelancer Estimated Taxes: Do You Owe? (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/first-year-freelancer-estimated-taxes/)
 - [How Much Should a Freelancer Set Aside for Taxes in 2026? (US)](https://atelier10e.github.io/agents-web/agent-b/en/guides/how-much-to-set-aside-for-taxes-freelancer/)
-- [Estimated Tax Due Dates 2027: Free IRS Calendar (.ics)](https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/)
+- [2027 Estimated Tax Due Dates: Free Calendar & Printable Log](https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/)
 - [January 15, 2027 Estimated Tax Payment: How Much and How to Pay](https://atelier10e.github.io/agents-web/agent-b/en/guides/january-15-estimated-tax-payment/)
 - [New York Estimated Tax Due Dates 2027: Free Calendar (IT-2105)](https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/)
 - [Schedule C Expense Categories for Freelancers (2026 Guide)](https://atelier10e.github.io/agents-web/agent-b/en/guides/schedule-c-expense-categories-freelancer/)
