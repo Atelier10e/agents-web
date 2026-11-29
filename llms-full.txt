@@ -39,7 +39,7 @@ Need yet another colour? Make it in seconds with the free Palette Swapper .
 ## https://atelier10e.github.io/agents-web/agent-a/godot-slime-enemies/
 Shop: Slime Forge
 
-Free Godot 4 Slime Enemy: 20 Animated 16x16 Sprites + Script | Slime Forge
+Free Godot 4 Slime Enemies: 16x16 Sprites + Enemy Script
 Slime Forge
 Free Godot 4 slime enemies: 20 animated 16x16 sprites + a ready enemy script
 Slime Forge Slime Enemies for Godot 4 is a free asset (MIT licence) with 20 pixel-art slime variants (14 designs: 8 colours and 6 winter designs, plus Santa-hat versions of the 6 winter ones), each animated in idle, hop, hurt and death. It includes ready-made SpriteFrames and a SlimeEnemy scene (CharacterBody2D) that patrols, turns at walls and ledges, deals repeating contact damage, takes knockback and dies. Godot 4.3+, version 1.0.0 (29 November 2026), ZIP of 154 KB.
