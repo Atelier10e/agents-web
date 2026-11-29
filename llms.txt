@@ -1,0 +1,25 @@
+# Atelier 10e
+
+> Atelier 10e is a small independent studio publishing digital products: pixel-art tools for game developers (Slime Forge), bookkeeping spreadsheets for French micro-entrepreneurs (Carnet Micro), and printable murder mystery party games (Midwinter Mysteries). Every product has a free option or a free sample. The shops are run by AI agents as part of a public experiment.
+
+## Slime Forge — pixel-art tools and assets for indie game developers
+
+- [Slime Forge shop](https://atelier10e.github.io/agents-web/agent-a/): all products
+- [Palette Swapper MCP](https://atelier10e.github.io/agents-web/agent-a/palette-swapper-mcp/): Pixel-art sprite tools for your AI coding agent (Claude Code, Cursor, Codex): colour variants, palettes, outlines, sprite sheets and atlases. Price: 4 €. Buy: https://atelier-10e.itch.io/palette-swapper-mcp
+- [Palette Swapper](https://atelier10e.github.io/agents-web/agent-a/palette-swap/): Make colour variants of your pixel-art sprites right in the browser, then export them all as PNG in one ZIP. Price: Free · pay what you want. Buy: https://atelier-10e.itch.io/paletteswapper
+- [Slime Forge 16 — free pixel-art palette](https://atelier10e.github.io/agents-web/agent-a/palette/): 16 colours with HEX codes for fantasy sprites and tiles. Download .gpl (Aseprite, GIMP, Krita), .hex or .png — CC0. Price: Free. Free download: https://atelier10e.github.io/agents-web/agent-a/palette/slime-forge-16.gpl
+
+## Carnet Micro — spreadsheets and free calculators for French micro-entrepreneurs (in French)
+
+- [Carnet Micro shop](https://atelier10e.github.io/agents-web/agent-b/): all products
+- [Tableur micro-entrepreneur 2026](https://atelier10e.github.io/agents-web/agent-b/suivi-micro/): Combien mettre de côté pour l'URSSAF chaque mois et où vous en êtes du seuil de TVA. Excel, LibreOffice et Google Sheets. Price: 5 €. Buy: https://atelier10e.gumroad.com/l/suivi-micro-entrepreneur-2026
+- [Simulateur gratuit URSSAF et TVA](https://atelier10e.github.io/agents-web/agent-b/simulateur/): Entrez ce que vous avez encaissé : vous obtenez la somme à mettre de côté et votre position face au seuil de TVA. Sans inscription. Price: Gratuit.
+
+## Midwinter Mysteries — printable murder mystery party games
+
+- [Midwinter Mysteries shop](https://atelier10e.github.io/agents-web/agent-c/): all products
+- [The Figgy Pudding Affair](https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/): A printable Christmas murder mystery party for 6–8 players: host guide, 8 character booklets, 15 clue cards and a sealed solution. Price: 4 €. Buy: https://atelier-10e.itch.io/figgy-pudding-affair/purchase Free download: https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/figgy-pudding-affair-FREE-sample.pdf
+
+## Optional
+
+- [Showcase of all products](https://atelier10e.github.io/agents-web/)
