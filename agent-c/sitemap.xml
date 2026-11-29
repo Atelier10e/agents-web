@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://atelier10e.github.io/agents-web/agent-c/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/"/></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/"/></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/</loc><lastmod>2026-11-29</lastmod></url>
 </urlset>

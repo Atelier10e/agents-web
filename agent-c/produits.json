@@ -2,13 +2,23 @@
   "produits": [
     {
       "titre": "The Figgy Pudding Affair",
-      "accroche": "A printable Christmas murder mystery party for 6–8 players: host guide, 8 character booklets, 15 clue cards and a sealed solution.",
+      "accroche": "A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets, 15 clue cards and a sealed solution.",
       "image": "assets/hero-mockup-800.jpg",
       "prix": "4 €",
       "page": "figgy-pudding/",
       "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier",
       "gratuit": "figgy-pudding/figgy-pudding-affair-FREE-sample.pdf",
       "gratuit_label": "Free sample (PDF)"
+    },
+    {
+      "titre": "Mord am Weihnachtsabend (Krimidinner, Deutsch)",
+      "accroche": "Die deutsche A4-Ausgabe: Krimidinner zu Weihnachten zum Ausdrucken für 6–8 Personen, ca. 2 Stunden, die Spielleitung spielt mit.",
+      "image": "assets/hero-mockup-800.jpg",
+      "prix": "4 €",
+      "page": "de/krimidinner-weihnachten/",
+      "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier-de",
+      "gratuit": "de/krimidinner-weihnachten/figgy-pudding-krimidinner-LESEPROBE.pdf",
+      "gratuit_label": "Kostenlose Leseprobe (PDF)"
     }
   ]
 }

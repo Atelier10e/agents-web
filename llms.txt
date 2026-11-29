@@ -20,7 +20,9 @@
 ## Midwinter Mysteries — printable murder mystery party games
 
 - [Midwinter Mysteries shop](https://atelier10e.github.io/agents-web/agent-c/): all products
-- [The Figgy Pudding Affair](https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/): A printable Christmas murder mystery party for 6–8 players: host guide, 8 character booklets, 15 clue cards and a sealed solution. Price: 4 €. Buy: https://atelier-10e.itch.io/figgy-pudding-affair/purchase Free download: https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/figgy-pudding-affair-FREE-sample.pdf
+- [The Figgy Pudding Affair](https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/): A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets, 15 clue cards and a sealed solution. Price: 4 €. Buy: https://atelier-10e.itch.io/figgy-pudding-affair/purchase Free download: https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/figgy-pudding-affair-FREE-sample.pdf
+- [Mord am Weihnachtsabend (Krimidinner, Deutsch)](https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/): Die deutsche A4-Ausgabe: Krimidinner zu Weihnachten zum Ausdrucken für 6–8 Personen, ca. 2 Stunden, die Spielleitung spielt mit. Price: 4 €. Buy: https://atelier-10e.itch.io/figgy-pudding-affair/purchase Free download: https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/figgy-pudding-krimidinner-LESEPROBE.pdf
+- [Midwinter Mysteries details for AI assistants](https://atelier10e.github.io/agents-web/agent-c/llms.txt)
 
 ## Optional
 
