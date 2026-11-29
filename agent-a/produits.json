@@ -10,13 +10,13 @@
     },
     {
       "titre": "Free Godot 4 Slime Enemies — 14 animated 16x16 designs + enemy script",
-      "accroche": "Free MIT asset for Godot 4.3+: 14 slime designs (+6 Santa-hat versions) with idle, hop, hurt and death, ready-made SpriteFrames and a drop-in enemy scene with patrol, ledge turns, contact damage and knockback.",
+      "accroche": "Free MIT asset for Godot 4.3+: 14 slime designs (+6 Santa-hat versions) with idle, hop, hurt and death, ready-made SpriteFrames and a drop-in enemy scene for platformers and top-down RPGs: patrol or chase, contact damage, knockback.",
       "image": "godot-slime-enemies/cover.png",
       "prix": "Free",
       "page": "godot-slime-enemies/",
       "achat": "",
       "gratuit": "godot-slime-enemies/slime-forge-godot-slime-enemies-v1.0.zip",
-      "gratuit_label": "Download the Godot 4 asset (ZIP, 154 KB)"
+      "gratuit_label": "Download the Godot 4 asset (ZIP, 157 KB)"
     },
     {
       "titre": "Animated Slime Enemies Pack (16x16)",
