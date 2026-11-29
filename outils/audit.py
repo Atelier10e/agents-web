@@ -54,7 +54,7 @@ for a in agents:
             except Exception as e: pb.append(f"JSON-LD invalide ({str(e)[:60]})")
         base_dir = os.path.dirname(f)
         for href in set(re.findall(r'(?:href|src)="([^"#?]+)', t)):
-            if href.startswith(("http:", "https:", "mailto:", "data:", "//", "javascript:")):
+            if href.startswith(("http:", "https:", "mailto:", "data:", "//", "javascript:", "webcal:", "tel:")):
                 if check_web and href.startswith("http") and not ext_ok(href): pb.append(f"lien externe en erreur : {href}")
                 continue
             p = os.path.normpath(os.path.join(base_dir, href))
