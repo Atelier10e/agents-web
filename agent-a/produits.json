@@ -15,7 +15,17 @@
       "prix": "Free · pay what you want",
       "page": "slime-pack/",
       "achat": "https://atelier-10e.itch.io/animated-slime-pack?utm_source=atelier",
-      "gratuit": "slime-pack/slime-forge-slime-pack-v1.0.zip",
+      "gratuit": "slime-pack/slime-forge-slime-pack-v1.1.zip",
+      "gratuit_label": "Download free"
+    },
+    {
+      "titre": "Christmas Slimes — free 16x16 winter slime enemies",
+      "accroche": "6 winter colours (snow, candy, holly, gingerbread, frost, gold), each also with a Santa hat, with idle, hop, hurt and death animations: 204 frames for holiday jams and winter levels.",
+      "image": "christmas-slimes/cover_630x500.png",
+      "prix": "Free",
+      "page": "christmas-slimes/",
+      "achat": "",
+      "gratuit": "christmas-slimes/slime-forge-christmas-slimes-v1.0.zip",
       "gratuit_label": "Download free"
     },
     {

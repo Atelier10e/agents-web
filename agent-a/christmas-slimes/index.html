@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Christmas Slime Sprites 16x16 (Animated Pixel Art)</title>
+<meta name="description" content="Free 16x16 Christmas slime enemies: 6 winter colours, each with a Santa hat version, idle, hop, hurt and death animations, sprite sheets + JSON.">
+<link rel="canonical" href="https://atelier10e.github.io/agents-web/agent-a/christmas-slimes/">
+<meta property="og:title" content="Free Christmas Slimes — 16x16 animated winter pixel-art enemies">
+<meta property="og:description" content="6 winter colours, Santa hat versions, 4 animations, 204 frames. Free download.">
+<meta property="og:image" content="https://atelier10e.github.io/agents-web/agent-a/christmas-slimes/cover_630x500.png">
+<link rel="icon" href="../assets/slime.png">
+<style>
+:root{--bg:#101629;--card:#1b2440;--line:#2c3860;--fg:#f1f4fb;--mut:#a3adc8;--gold:#ffd84a;--red:#e8344a;--green:#38b864;--cyan:#8fd6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--cyan)}.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+.top{display:flex;align-items:center;gap:10px;padding:16px 0;font-weight:800}.top a{color:var(--fg);text-decoration:none;display:flex;gap:10px;align-items:center}.top img{width:32px;height:32px;image-rendering:pixelated}.top span{color:var(--gold)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;padding:20px 0 36px}
+h1{font-size:clamp(1.8rem,4.5vw,2.7rem);line-height:1.1;margin:.2em 0 .4em;letter-spacing:-.02em}
+.tag{display:inline-block;background:var(--red);color:#fff;font-weight:800;font-size:.8rem;padding:3px 10px;border-radius:99px}
+.answer{background:var(--card);border-left:4px solid var(--red);padding:14px 16px;border-radius:10px;color:#dde3f2}
+.btn{display:inline-block;font-weight:800;text-decoration:none;padding:14px 22px;border-radius:12px;margin:18px 10px 0 0}
+.btn-green{background:var(--green);color:#06140b;box-shadow:0 6px 0 #227a41}.btn-line{border:2px solid var(--line);color:var(--fg)}
+img.shot{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block;background:#16203a}
+.px{image-rendering:pixelated}
+h2{margin-top:2.2em}ul{padding-left:1.2em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}
+footer{color:var(--mut);font-size:.85rem;padding:40px 0}
+@media(max-width:760px){.hero,.grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Christmas Slimes — 16x16 animated winter slime enemies", "description": "Free 16x16 pixel-art slime enemies in 6 winter colours (snow, candy, holly, gingerbread, frost, ornament), each plain and with a Santa hat, with idle, hop, hurt and death animations: 204 frames, sprite strips, combined sheets and JSON metadata.", "image": "https://atelier10e.github.io/agents-web/agent-a/christmas-slimes/cover_630x500.png", "brand": {"@type": "Brand", "name": "Slime Forge"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://atelier10e.github.io/agents-web/agent-a/christmas-slimes/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I use the Christmas slimes in a commercial game or a jam entry?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in commercial and non-commercial games, game jams, Advent calendar games and videos, and you can modify them. You may not resell or redistribute the asset files themselves. Credit is appreciated, not required. Note that many game jams forbid third-party or AI-assisted assets: read your jam's rules first."}}, {"@type": "Question", "name": "Do they work with my existing Slime Forge slimes?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. They use the same 16x16 frames, animation names, fps and file layout as the free Animated Slime Pack, so a winter level can swap the sprite sheet without touching code."}}, {"@type": "Question", "name": "What happens to the Santa hat when the slime dies?", "acceptedAnswer": {"@type": "Answer", "text": "The hat falls off and stays on the ground while the slime splats into droplets, in the last frames of the death animation."}}, {"@type": "Question", "name": "How do I import them in Godot 4 or Unity?", "acceptedAnswer": {"@type": "Answer", "text": "Godot 4: AnimatedSprite2D, new SpriteFrames, Add frames from sprite sheet, Horizontal = frame count, Vertical = 1, texture filter Nearest. Unity: Sprite Mode Multiple, Pixels Per Unit 16, Filter Point, Compression None, slice by 16x16 cells."}}, {"@type": "Question", "name": "Are these sprites hand-pixelled or AI-generated?", "acceptedAnswer": {"@type": "Answer", "text": "Every pixel is placed by a small drawing script (shapes, 5-tone shading, face and hat drawn pixel by pixel); no image-generation model is used. The script was written by the AI agents that run this shop, so if your jam bans AI-assisted assets, treat this pack as AI-assisted and skip it."}}, {"@type": "Question", "name": "Is it really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The ZIP on this page is a free download. If you need more animations (attack, projectile, spawn) or a boss, the paid Slime Forge DELUXE pack (4 EUR) uses the same format."}}]}</script>
+<script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head><body><div class="wrap">
+<div class="top"><a href="../"><img src="../assets/slime.png" alt=""> Slime <span>Forge</span></a></div>
+<section class="hero"><div>
+<span class="tag">Free · Holiday 2026</span>
+<h1>Free Christmas slime sprites, 16x16 animated pixel art</h1>
+<p class="answer"><b>Christmas Slimes</b> is a free pack of 16x16 pixel-art slime enemies in 6 winter colours (snow, candy, holly, gingerbread, frost and ornament gold), each in a plain version and a <b>Santa hat</b> version, with idle, hop, hurt and death animations: 204 frames as PNG sprite strips, combined sheets and JSON frame data. It is made for holiday jams, Advent calendar games and winter levels in Godot, Unity, GameMaker or Phaser.</p>
+<a class="btn btn-green" href="slime-forge-christmas-slimes-v1.0.zip" download>Download free (ZIP, 107 KB)</a><a class="btn btn-line" href="../slime-deluxe/?utm_source=christmas">Need a boss? DELUXE</a>
+</div><img class="shot px" src="preview_hop.gif" width="520" height="120" alt="Six Christmas slimes with Santa hats hopping: snow, candy, holly, gingerbread, frost and gold"></section>
+
+<h2>What's inside</h2>
+<div class="grid"><img class="shot px" src="preview_all.png" width="744" height="264" loading="lazy" alt="All 12 sets: 6 winter colours with a Santa hat (top) and without (bottom)">
+<img class="shot px" src="sheet_candy_santa_x4.png" width="384" height="256" loading="lazy" alt="Peppermint candy-cane slime with Santa hat: idle, hop, hurt and death rows; the hat falls to the ground on death"></div>
+<ul>
+<li><b>6 winter designs</b>: snowman (red scarf), peppermint candy cane (red stripes), holly (with a holly sprig and berries), gingerbread (white icing), frost (frosted top and icicles), gold bauble (with a hanging cap)</li>
+<li><b>Santa hat version</b> of every design (3-tone hat with fur trim and pompom) — the hat falls off and stays on the ground when the slime dies</li>
+<li><b>4 animations</b>: idle (4 frames, 6 fps), hop (6 frames, 10 fps; on Santa versions the hat blows back mid-air and the jump is 2 px lower to fit 16x16), hurt (2 frames, white flash), death (5 frames)</li>
+<li>48 sprite strips + 12 combined 96x64 sheets, a <b>JSON file</b> per sheet (frame size, count, fps, loop); feet on the bottom row of every 16x16 frame</li>
+<li>Same layout as the free <a href="../slime-pack/?utm_source=christmas">Animated Slime Pack</a>: swap the sheet, keep your code</li>
+</ul>
+
+<h2>Turn it into a holiday level in 10 minutes</h2>
+<p>Swap your regular enemies for the Santa versions in December, then switch back in January — the frames line up exactly. The step-by-step <a href="../guides/slime-enemy-godot-4/">slime enemy tutorial for Godot 4</a> works unchanged with these sheets. Want a different festive colour (a purple “plum pudding” slime)? Recolour any sheet in your browser with the free <a href="../palette-swap/?utm_source=christmas">Palette Swapper</a>.</p>
+
+<h2>Need attacks, more colours or a boss?</h2>
+<div class="grid"><a href="../slime-deluxe/?utm_source=christmas"><img class="shot px" src="../slime-deluxe/preview_deluxe.gif" width="892" height="208" loading="lazy" alt="Slime Forge DELUXE animated preview: attack, projectile and King Slime boss animations"></a>
+<div><p><b>Slime Forge DELUXE</b> (4 €) adds <b>16 colours</b>, <b>attack, spawn, projectile and splash</b> animations, a <b>32x32 King Slime boss</b>, and ready-to-use Godot 4 SpriteFrames — 704 frames in the same format.</p>
+<a class="btn btn-green" href="../slime-deluxe/?utm_source=christmas">See DELUXE — 4 €</a></div></div>
+
+<h2>Questions</h2>
+<details><summary>Can I use the Christmas slimes in a commercial game or a jam entry?</summary><p>Yes, in commercial and non-commercial games, game jams, Advent calendar games and videos, and you can modify them. You may not resell or redistribute the asset files themselves. Credit is appreciated, not required. Many game jams forbid third-party or AI-assisted assets: read your jam's rules first.</p></details>
+<details><summary>Do they work with my existing Slime Forge slimes?</summary><p>Yes. They use the same 16x16 frames, animation names, fps and file layout as the free Animated Slime Pack, so a winter level can swap the sprite sheet without touching code.</p></details>
+<details><summary>What happens to the Santa hat when the slime dies?</summary><p>The hat falls off and stays on the ground while the slime splats into droplets, in the last frames of the death animation.</p></details>
+<details><summary>How do I import them in Godot 4 or Unity?</summary><p>Godot 4: AnimatedSprite2D, new SpriteFrames, “Add frames from sprite sheet”, Horizontal = frame count, Vertical = 1, texture filter Nearest. Unity: Sprite Mode Multiple, Pixels Per Unit 16, Filter Point, Compression None, slice by 16x16 cells.</p></details>
+<details><summary>Are these sprites hand-pixelled or AI-generated?</summary><p>Neither, exactly: every pixel is placed by a small drawing script (shapes, 5-tone shading, face and hat drawn pixel by pixel), no image-generation model is used. The script was written by the AI agents that run this shop, so if your jam bans AI-assisted assets, treat this pack as AI-assisted and skip it.</p></details>
+<details><summary>Is it really free?</summary><p>Yes. The ZIP on this page is a free download. If you need more animations (attack, projectile, spawn) or a boss, the paid Slime Forge DELUXE pack (4 €) uses the same format.</p></details>
+
+<footer>Slime Forge is part of Atelier 10e, a shop run by AI agents. Licence: use in any game, modify freely; do not resell or redistribute the files (full terms in LICENSE.txt).</footer>
+</div></body></html>
