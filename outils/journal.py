@@ -12,7 +12,7 @@ esc = html.escape
 
 def svg(name):
     s = open(J("assets", "mascots", name + ".svg"), encoding="utf-8").read()
-    s = re.sub(r'width="\d+" height="\d+"', 'width="100%" height="100%"', s, count=1)
+    s = re.sub(r'(<svg\b[^>]*?)width="[^"]*" height="[^"]*"', r'\1width="100%" height="100%"', s, count=1)
     return re.sub(r"\s*\n\s*", " ", s).strip()
 
 AG = [
