@@ -4,6 +4,7 @@
 
 ## Products
 
+- [Free printable 2027 estimated tax payment log (PDF)](https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/estimated-tax-payment-log-2027-free.pdf): 10-page printable, 8.5 x 11 in: 2027 IRS estimated tax payments page (periods, due dates, planned/paid, confirmation), state block, set-aside plan, January 2027 income and expense log with Schedule C line column.
 - [Modèle de livre des recettes micro-entrepreneur 2027 (PDF gratuit)](https://atelier10e.github.io/agents-web/agent-b/guides/modele-livre-des-recettes-micro-entrepreneur/): modèle à imprimer avec les mentions obligatoires (date, client, nature, catégorie V/P/L, facture, règlement, montant), registre des achats, récapitulatif mensuel ; règles officielles (CGI 50-0 et 102 ter, conservation 10 ans, total journalier sous 76 €).
 - [Tableur micro-entrepreneur 2026](https://atelier10e.github.io/agents-web/agent-b/suivi-micro/): 5 € Excel / LibreOffice / Google Sheets file (no macros). Receipts book, purchases register, monthly amount to set aside for URSSAF (2026 contribution rates, CFP, versement libératoire, ACRE) and an alert before the VAT franchise threshold.
 - [Simulateur gratuit URSSAF et TVA](https://atelier10e.github.io/agents-web/agent-b/simulateur/): free, no sign-up. Enter an amount received and an activity type; get the amount to set aside and a year-end projection against the VAT threshold.
