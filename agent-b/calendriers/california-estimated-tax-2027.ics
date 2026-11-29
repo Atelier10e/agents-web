@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Carnet Micro//CA estimated tax 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:California estimated tax 2027 (Carnet Micro)
+X-WR-CALDESC:California Form 540-ES estimated tax due dates (30/40/0/30 rul
+ e)\, Jan 2027 – Jan 2028. Reminder 5 days before. Free\, from Carnet Mic
+ ro.
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:ca-2026-q4@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:California estimated tax due: 4th 2026 payment (30%)
+DESCRIPTION:Form 540-ES\, payment 4 for tax year 2026: 30% of your 2026 req
+ uired annual payment. Pay free with FTB Web Pay (bank account).\n\nhttps:/
+ /atelier10e.github.io/agents-web/agent-b/en/guides/california-estimated-ta
+ x-2027/?utm_source=ics&utm_campaign=ca2027
+URL:https://atelier10e.github.io/agents-web/agent-b/en/guides/california-es
+ timated-tax-2027/?utm_source=ics&utm_campaign=ca2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:California estimated tax due: 4th 2026 payment (30%)
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2027-q1@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:California estimated tax due: 1st 2027 payment (30%)
+DESCRIPTION:Form 540-ES\, payment 1 for tax year 2027: 30% of your 2027 req
+ uired annual payment. Same day as the 2026 return deadline: make it a sepa
+ rate payment for tax year 2027.\n\nhttps://atelier10e.github.io/agents-web
+ /agent-b/en/guides/california-estimated-tax-2027/?utm_source=ics&utm_campa
+ ign=ca2027
+URL:https://atelier10e.github.io/agents-web/agent-b/en/guides/california-es
+ timated-tax-2027/?utm_source=ics&utm_campaign=ca2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:California estimated tax due: 1st 2027 payment (30%)
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2027-q2@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:California estimated tax due: 2nd 2027 payment (40%)
+DESCRIPTION:Form 540-ES\, payment 2 for tax year 2027: 40% of your 2027 req
+ uired annual payment (the biggest CA installment). After it you have paid 
+ 70%.\n\nhttps://atelier10e.github.io/agents-web/agent-b/en/guides/californ
+ ia-estimated-tax-2027/?utm_source=ics&utm_campaign=ca2027
+URL:https://atelier10e.github.io/agents-web/agent-b/en/guides/california-es
+ timated-tax-2027/?utm_source=ics&utm_campaign=ca2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:California estimated tax due: 2nd 2027 payment (40%)
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2027-q3@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:No California estimated payment due (0%) - federal only
+DESCRIPTION:California asks for 0% on September 15\, 2027. The federal (IRS
+ ) 1040-ES payment is still due today.\n\nhttps://atelier10e.github.io/agen
+ ts-web/agent-b/en/guides/california-estimated-tax-2027/?utm_source=ics&utm
+ _campaign=ca2027
+URL:https://atelier10e.github.io/agents-web/agent-b/en/guides/california-es
+ timated-tax-2027/?utm_source=ics&utm_campaign=ca2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2027-q4@carnet-micro
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20280118
+DTEND;VALUE=DATE:20280119
+SUMMARY:California estimated tax due: 4th 2027 payment (30%) - expected dat
+ e
+DESCRIPTION:Form 540-ES\, payment 4 for tax year 2027: 30% of your 2027 req
+ uired annual payment. January 15\, 2028 is a Saturday and January 17 is Ma
+ rtin Luther King Jr. Day\, so the due date is expected to move to Tuesday 
+ January 18\, 2028. Confirm on ftb.ca.gov when the 2027 Form 540-ES is publ
+ ished.\n\nhttps://atelier10e.github.io/agents-web/agent-b/en/guides/califo
+ rnia-estimated-tax-2027/?utm_source=ics&utm_campaign=ca2027
+URL:https://atelier10e.github.io/agents-web/agent-b/en/guides/california-es
+ timated-tax-2027/?utm_source=ics&utm_campaign=ca2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:California estimated tax due: 4th 2027 payment (30%) - expected
+  date
+TRIGGER:-P5D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

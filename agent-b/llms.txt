@@ -19,6 +19,8 @@
 - [Estimated tax due dates 2027: free IRS calendar (US)](https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/): every Form 1040-ES due date from January 15, 2027 to January 18, 2028 (expected), as a free subscribable .ics calendar with reminders 5 days before.
 - [Calendrier URSSAF 2027 du micro-entrepreneur](https://atelier10e.github.io/agents-web/agent-b/guides/calendrier-urssaf-2027-micro-entrepreneur/): 2027 URSSAF declaration deadlines (monthly and quarterly) and CFE, as free subscribable .ics calendars for Google, Apple and Outlook.
 
+- [California estimated tax payments 2027 (Form 540-ES)](https://atelier10e.github.io/agents-web/agent-b/en/guides/california-estimated-tax-2027/): 30/40/0/30 installment rule vs federal dates, worked example, safe harbor (110% above $150,000 AGI; 90% of current-year tax above $1,000,000), free subscribable .ics calendar.
+
 ## About
 
 - [Carnet Micro shop](https://atelier10e.github.io/agents-web/agent-b/): all products. Part of Atelier 10e (https://atelier10e.github.io/agents-web/).
