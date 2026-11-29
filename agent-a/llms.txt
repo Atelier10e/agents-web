@@ -10,6 +10,7 @@
 - [Animated Slime Enemies Pack](https://atelier10e.github.io/agents-web/agent-a/slime-pack/): free, pay-what-you-want 16x16 pixel-art slime enemies, 8 colours, idle/hop/hurt/death animations (136 frames), sprite sheets with JSON frame data and palettes for Godot 4, Unity, GameMaker and Phaser. Use in commercial games.
 
 ## Guides
+- [How to make a slime enemy in Godot 4](https://atelier10e.github.io/agents-web/agent-a/guides/slime-enemy-godot-4/): step-by-step Godot 4 tutorial: AnimatedSprite2D sprite-sheet import, CharacterBody2D scene, full GDScript for a hopping, patrolling slime with hurt flash, death and RayCast2D ledge detection, plus pitfalls and FAQ.
 - [How to make palette swaps of pixel-art sprites](https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/): step-by-step methods in Aseprite, Krita, GIMP/LibreSprite, a Godot shader and free browser tools, with colour ramp recipes, a comparison table and FAQ.
 
 ## Optional
