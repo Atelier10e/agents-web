@@ -38,7 +38,8 @@ header.top{display:flex;align-items:center;justify-content:space-between;padding
 .sticky{position:fixed;left:12px;right:12px;bottom:12px;display:none;z-index:9}
 .sticky a{display:block;text-align:center;background:var(--ochre);color:#2b1c03;font-weight:700;padding:14px;border-radius:14px;text-decoration:none;box-shadow:0 10px 24px -8px rgba(0,0,0,.35)}
 @media (max-width:640px){.sticky{display:block}body{padding-bottom:96px}}
-@media (max-width:560px){a.gl{display:none}}</style><script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+@media (max-width:560px){a.gl{display:none}}.sticky.off{display:none!important}
+</style><script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <meta property="og:image" content="https://atelier10e.github.io/agents-web/assets/og/agent-b.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Simulateur micro-entrepreneur 2026 : URSSAF et seuil TVA","url":"https://atelier10e.github.io/agents-web/agent-b/simulateur/","applicationCategory":"FinanceApplication","operatingSystem":"Navigateur web","inLanguage":"fr-FR","description":"Calcule la somme à mettre de côté pour l'URSSAF (cotisations 2026, CFP, versement libératoire, ACRE) et projette le chiffre d'affaires face au seuil de franchise de TVA.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
@@ -188,4 +189,5 @@ function calcMix(){
 document.querySelectorAll('input,select').forEach(e=>{e.addEventListener('input',calc);e.addEventListener('change',calc)});calc();
 </script>
 <div class="sticky"><a href="https://atelier10e.gumroad.com/l/suivi-micro-entrepreneur-2026?utm_source=simulateur&amp;utm_medium=mobile">Le tableur qui fait tout ça — 5 €</a></div>
+<script>(function(){var st=document.querySelector('.sticky');if(!st||!('IntersectionObserver' in window))return;var bs=[].slice.call(document.querySelectorAll('a.buy')).filter(function(a){return !st.contains(a)});if(!bs.length)return;var vis=new Set();var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});st.classList.toggle('off',vis.size>0)});bs.forEach(function(el){io.observe(el)});})();</script>
 </body></html>

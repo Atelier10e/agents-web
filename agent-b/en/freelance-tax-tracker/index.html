@@ -89,6 +89,7 @@ footer{padding:34px 0 50px;color:var(--mut);font-size:.86rem;text-align:center}
 .sticky{position:fixed;left:12px;right:12px;bottom:12px;display:none;z-index:9}
 .sticky a{display:block;text-align:center;background:var(--ochre);color:#2b1c03;font-weight:700;padding:14px;border-radius:14px;text-decoration:none;box-shadow:0 10px 24px -8px rgba(0,0,0,.35)}
 @media (max-width:640px){.sticky{display:block}footer{padding-bottom:96px}}
+.sticky.off{display:none!important}
 </style>
 <style>.answer{background:var(--paper);border-left:4px solid var(--ochre);padding:12px 16px;border-radius:8px;max-width:36em;font-size:1rem}
 .shots{display:grid;gap:28px}.shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:var(--shadow);display:block}
@@ -150,4 +151,5 @@ footer{padding:34px 0 50px;color:var(--mut);font-size:.86rem;text-align:center}
   <p>Estimates for planning, not tax advice. Sources: irs.gov (Rev. Proc. 2025-32, Rev. Proc. 2026-35, Form 1040-ES), ssa.gov.</p>
 </div></footer>
 <div class="sticky"><a href="https://atelier10e.gumroad.com/l/freelance-tax-tracker-2026-2027?utm_source=carnetmicro&amp;utm_medium=mobile">Get the tracker — $7</a></div>
+<script>(function(){var st=document.querySelector('.sticky');if(!st||!('IntersectionObserver' in window))return;var bs=[].slice.call(document.querySelectorAll('a.buy')).filter(function(a){return !st.contains(a)});if(!bs.length)return;var vis=new Set();var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});st.classList.toggle('off',vis.size>0)});bs.forEach(function(el){io.observe(el)});})();</script>
 </body></html>
