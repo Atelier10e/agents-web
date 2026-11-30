@@ -200,9 +200,9 @@ Replace one colour in all variants
 Click a source swatch, pick a colour, then press Lock. Click a swatch in the Source column above, then confirm or pick its replacement (nothing changes before that). The replacement covers every pixel of that RGB colour, whatever its alpha (alpha is kept). It is applied to every variant except original (overridden cells have a dashed outline). Imported-palette variants ignore replacements unless you tick “apply locks” in their column header, so they stay inside their palette. Useful to keep eyes, outlines or a logo identical across recolours.
 Reset all replacements
 Import a target palette
-Paste hex colours or upload a .hex / .gpl file. Paste hex colours (one RRGGBB per line, # optional, commas also work, as in a Lospec .hex file) or upload a .hex / .gpl file. Both mapping modes are deterministic: nearest colour picks the closest palette colour in the OKLab perceptual colour space (ties go to the first colour in the list); keep light-to-dark order sorts source and palette colours by lightness and maps them by rank, spread over the whole palette. You can fine-tune the new column afterwards (its ▾ button shows the palette as swatches).
+Paste hex colours or upload a .hex / .gpl file. Paste hex colours (one RRGGBB per line, # optional, commas also work, as in a Lospec .hex file) or upload a .hex / .gpl file. All mapping modes are deterministic. Keep hues and shading (default) groups source colours by hue family (greys apart), gives each group the palette colours closest in hue, then matches them by lightness in the same dark-to-light order, so a shading ramp stays a ramp. nearest colour picks the closest palette colour in the OKLab perceptual colour space (ties go to the first colour in the list); keep light-to-dark order sorts source and palette colours by lightness and maps them by rank, spread over the whole palette. You can fine-tune the new column afterwards (its ▾ button shows the palette as swatches).
 Name
-Mapping Nearest colour (OKLab) Keep light-to-dark order (luminance rank)
+Mapping Keep hues and shading (ramp-aware) Nearest colour (OKLab) Keep light-to-dark order (luminance rank)
 Upload .hex / .gpl
 Create variant from palette
 Preview
