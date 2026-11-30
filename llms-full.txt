@@ -44,7 +44,7 @@ Slime Forge
 Free animated 16x16 bat enemy sprite sheet
 A free pixel art bat enemy for retro games: 16x16 frames, 4 animations (fly, dive, hurt flash, death fall), a PNG sprite sheet with JSON frame data and a ready Godot 4 SpriteFrames file. Same palettes and style as the Slime Forge slime enemies, so your dungeon looks consistent. Free, commercial use allowed.
 Download free (ZIP, 1 colour)
-Matching free slime pack
+All 8 colours ($3)
 What's inside
 fly : 4 frames, 10 fps, loop
 dive : 4 frames, 12 fps, loop (attack swoop)
@@ -53,11 +53,38 @@ death : 5 frames, falls and vanishes
 Sheet bat_purple_all.png (one row per animation) + .json (frame size, fps, loop)
 Godot 4 bat_purple_spriteframes.tres : drop on an AnimatedSprite2D and play
 8 colours
-The free sample has the purple bat. The 8-colour version (green, red, blue, purple, gold, ice, shadow, pink, same frames) is coming to the Slime Forge itch.io shop; the colours match the 8 slimes so each dungeon zone can share one palette.
+The free sample has the purple bat. The 8-colour version (green, red, blue, purple, gold, ice, shadow, pink, same frames) is on itch.io for $3: get all 8 colours ; the colours match the 8 slimes so each dungeon zone can share one palette.
 FAQ
 How do I use it in Godot 4? Copy the slime_forge_bats folder to res://slime_forge_bats/ , add an AnimatedSprite2D, set Sprite Frames to godot/bat_purple_spriteframes.tres and call play("fly") . Set Project Settings › Rendering › Textures › Default Texture Filter to Nearest so pixels stay sharp.
 Can I use it in a commercial game? Yes, and you can modify it. Just don't resell or redistribute the sprites themselves as an asset pack. Credit is appreciated, not required.
 Other engines? Yes: plain PNG sheets with 16x16 frames and JSON frame data work in Unity, GameMaker, Phaser, Defold or PICO-8-style engines. Need different colours? Recolour it in seconds with the free Palette Swapper .
+Also free in the same style: skeleton warrior enemy , animated slimes .
+
+## https://atelier10e.github.io/agents-web/agent-a/skeleton-pack/
+Shop: Slime Forge
+
+Free 16x16 Skeleton Enemy Sprite Sheet, Animated (Godot 4)
+Slime Forge
+Free animated 16x16 skeleton enemy sprite sheet
+A free pixel art skeleton warrior for retro dungeon games: 16x16 frames, side view, 5 animations (idle, walk, sword attack, hurt flash, death that collapses into a bone pile), a PNG sprite sheet with JSON frame data and a ready Godot 4 SpriteFrames file. Same palettes and style as the Slime Forge slimes and bats. Free, commercial use allowed.
+Download free (ZIP, 1 colour)
+Matching bat enemies
+What's inside
+idle : 4 frames, 6 fps, loop (breathing bob)
+walk : 4 frames, 8 fps, loop
+attack : 5 frames, 12 fps: wind-up, sword swing, recover (hit on frame 3)
+hurt : 3 frames with white flash and knock-back
+death : 5 frames, collapses into a bone pile
+Sheet skeleton_red_all.png (one row per animation) + .json (frame size, fps, loop, facing)
+Godot 4 skeleton_red_spriteframes.tres : drop on an AnimatedSprite2D and play
+8 colours
+The colour sits on the scarf and the glowing eye; the bones stay bone-coloured. The free sample has the red skeleton. The 8-colour version (green, red, blue, purple, gold, ice, shadow, pink) is coming to the Slime Forge itch.io shop, with the same 8 ramps as the slimes and bats so each dungeon zone shares one palette.
+FAQ
+How do I use it in Godot 4? Copy the slime_forge_skeletons folder to res://slime_forge_skeletons/ , add an AnimatedSprite2D, set Sprite Frames to godot/skeleton_red_spriteframes.tres and call play("walk") . Set flip_h = true to face left. Set Project Settings › Rendering › Textures › Default Texture Filter to Nearest so pixels stay sharp.
+Platformer or top-down? It is drawn in side view facing right, so it drops straight into platformers and side-view action games. In a top-down game it works as a side-facing walker.
+Can I use it in a commercial game? Yes, and you can modify it. Just don't resell or redistribute the sprites themselves as an asset pack. Credit is appreciated, not required.
+Other engines? Yes: plain PNG sheets with 16x16 frames and JSON frame data work in Unity, GameMaker, Phaser or Defold. Want other colours? Recolour it with the free Palette Swapper .
+More free enemies in the same style: animated slimes , bats , Godot 4 slime enemy scene .
 
 ## https://atelier10e.github.io/agents-web/agent-a/godot-slime-enemies/
 Shop: Slime Forge
@@ -475,7 +502,7 @@ Télécharger le tableur — 5 €
 ## https://atelier10e.github.io/agents-web/agent-b/guides/modele-facture-micro-entrepreneur-2027/
 Shop: Carnet Micro
 
-Modèle de facture micro-entrepreneur 2027 gratuit (Excel) + mentions obligatoires
+Modèle de facture micro-entrepreneur 2027 gratuit (Excel)
 Guide et modèle gratuit · mis à jour le 30 novembre 2026
 Modèle de facture micro-entrepreneur 2027 (Excel gratuit) et mentions obligatoires
 En bref : ce modèle de facture gratuit pour micro-entrepreneur (fichier Excel, compatible LibreOffice et Google Sheets, sans inscription) contient toutes les mentions obligatoires en franchise de TVA, dont « TVA non applicable, art. 293 B du CGI », et déjà les 4 nouvelles mentions de la facturation électronique (SIREN du client, adresse de livraison, catégorie d'opération, option TVA sur les débits). Les totaux se calculent seuls ; un 2e onglet liste chaque mention et sa case.
