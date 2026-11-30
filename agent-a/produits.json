@@ -48,7 +48,7 @@
     },
     {
       "titre": "Palette Swapper v0.2 — free sprite recolor tool",
-      "accroche": "Make colour variants of your pixel-art sprites in the browser: remap colours, apply any Lospec palette (.hex/.gpl), keep chosen colours fixed in every variant, export all as PNG in one ZIP.",
+      "accroche": "Make colour variants of your pixel-art sprites in the browser: apply any Lospec palette (.hex/.gpl) while keeping each shading ramp, lock colours across variants, export every variant as exact PNGs in one ZIP.",
       "image": "palette-swapper-mcp/shot1_variants_sheet.png",
       "prix": "Free · pay what you want",
       "page": "palette-swap/",
