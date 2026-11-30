@@ -29,6 +29,16 @@
       "gratuit_label": "Download the free skeleton (ZIP)"
     },
     {
+      "titre": "Free 16x16 ghost enemy — animated, Godot 4 ready",
+      "accroche": "A floating pixel art ghost with float, wail attack, hurt and fade-out death animations: PNG sheet, JSON frame data and Godot 4 SpriteFrames. Matches the slimes, bats and skeletons.",
+      "image": "ghost-pack/cover_630x500.png",
+      "prix": "Free",
+      "page": "ghost-pack/",
+      "achat": "",
+      "gratuit": "ghost-pack/slime-forge-ghosts-free-v1.0.zip",
+      "gratuit_label": "Download the free ghost (ZIP)"
+    },
+    {
       "titre": "Free Godot 4 Slime Enemies — 14 designs, 20 variants + enemy script",
       "accroche": "Free MIT asset for Godot 4.3+: 14 slime designs, 20 variants with Santa hats, idle/hop/hurt/death, ready SpriteFrames and a drop-in enemy scene (platformer or top-down). Tested in Godot 4.3 and 4.5.1.",
       "image": "godot-slime-enemies/cover.png",

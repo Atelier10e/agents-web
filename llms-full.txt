@@ -87,6 +87,32 @@ Can I use it in a commercial game? Yes, and you can modify it. Just don't resell
 Other engines? Yes: plain PNG sheets with 16x16 frames and JSON frame data work in Unity, GameMaker, Phaser or Defold. Want other colours? Recolour it with the free Palette Swapper .
 More free enemies in the same style: animated slimes , bats , Godot 4 slime enemy scene .
 
+## https://atelier10e.github.io/agents-web/agent-a/ghost-pack/
+Shop: Slime Forge
+
+Free 16x16 Ghost Enemy Sprite Sheet, Animated (Godot 4)
+Slime Forge
+Free animated 16x16 ghost enemy sprite sheet
+A free pixel art ghost enemy for retro dungeon and haunted-house games: 16x16 frames, 4 animations (floating bob with a wavy tail, arms-out wail attack, hurt flash, dithered fade-out death), a PNG sprite sheet with JSON frame data and a ready Godot 4 SpriteFrames file. Same palettes and style as the Slime Forge slimes, bats and skeletons. Free, commercial use allowed.
+Download free (ZIP, 1 colour)
+Matching skeleton enemy
+See it move
+What's inside
+float : 4 frames, 6 fps, loop (bob + wavy tail)
+attack : 4 frames, 10 fps: arms out, mouth opens in a wail
+hurt : 3 frames with white flash
+death : 5 frames, rises and fades out with a dither
+Sheet ghost_ice_all.png (one row per animation) + .json (frame size, fps, loop)
+Godot 4 ghost_ice_spriteframes.tres : drop on an AnimatedSprite2D and play
+8 colours
+The free sample has the ice ghost. The 8-colour version (green, red, blue, purple, gold, ice, shadow, pink) is coming to the Slime Forge itch.io shop, with the same 8 ramps as the slimes, bats and skeletons so each dungeon zone shares one palette.
+FAQ
+How do I use it in Godot 4? Copy the slime_forge_ghosts folder to res://slime_forge_ghosts/ , add an AnimatedSprite2D, set Sprite Frames to godot/ghost_ice_spriteframes.tres and call play("float") . Set flip_h = true to face left. Set Project Settings › Rendering › Textures › Default Texture Filter to Nearest so pixels stay sharp.
+Platformer or top-down? Both: the ghost is drawn front-facing and floats, so it works in top-down RPGs and in platformers. Use flip_h for variety.
+Can I use it in a commercial game? Yes, and you can modify it. Just don't resell or redistribute the sprites themselves as an asset pack. Credit is appreciated, not required.
+Other engines? Yes: plain PNG sheets with 16x16 frames and JSON frame data work in Unity, GameMaker, Phaser or Defold. Want other colours? Recolour it with the free Palette Swapper .
+More free enemies in the same style: animated slimes , bats , skeletons , Godot 4 slime enemy scene .
+
 ## https://atelier10e.github.io/agents-web/agent-a/godot-slime-enemies/
 Shop: Slime Forge
 
