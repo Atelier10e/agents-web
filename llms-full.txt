@@ -422,7 +422,7 @@ Cotisations sociales, CFP et versement libératoire estimés pour chaque mois et
 ACRE (taux selon la date de création, arrêtée à sa date de fin) et versement libératoire en option
 Tous les taux restent modifiables
 Onglet Seuils Pas de mauvaise surprise sur la TVA
-Le pourcentage atteint du plafond micro (83 600 € / 203 100 €) et de la franchise de TVA (37 500 € / 85 000 €, seuils majorés 41 250 € / 93 500 €), avec une alerte à 80 % et une projection de fin d'année au rythme actuel. En activité mixte, la part prestations est comparée au seuil services. Un onglet Échéances 2027 liste chaque date de déclaration, avec les reports de week-end.
+Le pourcentage atteint du plafond micro (83 600 € / 203 100 €) et de la franchise de TVA (37 500 € / 85 000 €, seuils majorés 41 250 € / 93 500 €), avec une alerte à 80 % et une projection de fin d'année au rythme actuel. L'année de création, le plafond micro se calcule au prorata du temps d'activité : le tableur le rappelle sous les jauges. En activité mixte, la part prestations est comparée au seuil services. Un onglet Échéances 2027 liste chaque date de déclaration, avec les reports de week-end.
 Gratuit, sans inscription Pas encore sûr ? Faites le calcul en 10 secondes.
 Le simulateur vous donne la somme à mettre de côté pour un montant encaissé et projette votre chiffre d'affaires à la fin de l'année face au seuil de TVA.
 Ouvrir le simulateur gratuit →
@@ -2243,7 +2243,7 @@ Outil Prix Pour qui
 Simulateur officiel de l'URSSAF (mon-entreprise.urssaf.fr) Gratuit Estimer son revenu net annuel, avec tous les cas particuliers
 Simulateur Carnet Micro Gratuit La somme à garder pour un encaissement et la projection face au seuil de TVA, sur mobile
 Modèles Excel gratuits de livre des recettes (Legalplace, Créer Entreprise…) Gratuit Tenir le registre obligatoire, sans calcul automatique
-Tableur Carnet Micro 2026 5 € Livre des recettes + somme à garder chaque mois + alerte seuil TVA, dans Excel ou Google Sheets
+Tableur Carnet Micro 2027 5 € Livre des recettes + somme à garder chaque mois + alerte seuil TVA, dans Excel ou Google Sheets
 Logiciels de gestion pour indépendants (Indy, Abby, Freebe…) Gratuit à ~20 €/mois Facturation, rapprochement bancaire, déclarations : utile au-delà de quelques clients par mois
 Si vous préférez que le calcul se fasse tout seul , le tableur Carnet Micro reprend exactement cette méthode : vous saisissez vos encaissements, il affiche chaque mois la somme à virer, ce qu'il vous reste et votre position face au seuil de TVA. Taux 2026 pré-remplis et modifiables, sans macro.
 Télécharger le tableur — 5 €
