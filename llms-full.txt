@@ -548,7 +548,7 @@ Invitations
 A character booklet (page 1)
 Round 1 clue cards
 How the evening actually runs
-This is the timeline printed in the host guide. You can check it against the free sample before buying: the free 7-page sample contains the cover, the host guide, Rudy Vance's full booklet and all five Round 1 clue cards.
+This is the timeline printed in the host guide. You can check it against the free sample before buying: the free 8-page sample contains the cover, the host guide, the “keep the table talking” questions, Rudy Vance's full booklet and all five Round 1 clue cards.
 Clock What happens
 0:00 Arrival, drinks, name tags. Everyone reads the Before the game part of their booklet (who you are, your secret, your evening minute by minute).
 0:15 The host reads the introduction aloud: Christmas Eve at Holly Lodge, the blackout, Barnaby Thorne found dead.
@@ -588,7 +588,7 @@ Can the host play too? Yes. The host guide never reveals the murderer. The solut
 What do I need to print, and on what paper? Everything is in the PDF: invitations, 8 character booklets, 15 clue cards, name tags, accusation slips, host guide and solution, 33 pages in total. US Letter and A4 versions are both included. Plain printer paper works; it reads fine in black and white.
 How far in advance should I send the invitations? Ideally 1 to 2 weeks before the party if you can (a few days is the minimum), so each guest has time to find a simple costume. Each invitation names the character and suggests a costume from an ordinary wardrobe.
 Is it suitable for kids or families? It is written for adults and teenagers: there is a murder, mild rivalry and a little sherry, but no gore and no explicit content. Younger children can help the host with the clue envelopes.
-Can I try it before buying? Yes. The free 7-page sample contains the cover, the host guide, Rudy Vance's full booklet and the five Round 1 clue cards. It does not reveal the killer.
+Can I try it before buying? Yes. The free 8-page sample contains the cover, the host guide, the “keep the table talking” questions, Rudy Vance's full booklet and the five Round 1 clue cards. It does not reveal the killer.
 How do I get the files after paying? Checkout is handled by itch.io. Right after payment you get a download page with the PDFs (and an email with the link). You can pay more than 4 € if you wish.
 Planning the whole evening? Read our step-by-step guide: How to host a Christmas murder mystery party . Running it at work? See how to run a murder mystery at an office Christmas party . One purchase lets you print as many table sets as you need for your own event (private, non-commercial play, office parties included); please don't resell or share the files.
 An honest note. The story, characters, clues and layouts are original. This kit is new and has no reviews yet, so we show none: download the free sample and judge for yourself.
@@ -3221,8 +3221,8 @@ Name Free what Players Ages Catch Link
 The Ashford Christmas Boxes (Clues at Home) Full case file, 29 pages 1–6 All ages Newsletter sign-up; theft, not murder; 30–45 min cluesathome.com
 The Great Christmas Heist (In The Playroom) Full escape room Family or class team 7+ Not a murder; some readers reported download trouble intheplayroom.co.uk
 Christmas Reunion with Death (Freeform Games) Intro PDF 6–9 + host 18+ Full game £26.99 freeformgames.com
-The Figgy Pudding Affair (ours) Sample, 7 pages 6–8 Adults Full kit 4 €; not yet publicly playtested Figgy Pudding page
-Murder at Hearthstone Manor (Parlor Mysteries) Sample + audio preview 6–16 Adults Full edition sold on their site; marked "AI Assisted" by the seller itch.io
+The Figgy Pudding Affair (ours) Sample, 8 pages 6–8 per table (several tables OK) Adults Full kit 4 €; not yet publicly playtested Figgy Pudding page
+Murder at Hearthstone Manor (Parlor Mysteries) Sample + audio preview 6–16 Adults Full edition sold on their site itch.io
 Crime at Christmastime (Night of Mystery) Intro file, 15 pages 8–80 Adult version Full kit from $35 (up to $110 for 20–80 guests) nightofmystery.com
 The Night Before Christmas (Freeform Games) Intro PDF 12–15 + host 15+ Full game £29.99 freeformgames.com
 Christmas Lies (Freeform Games) Intro PDF 16–32 12+ Full game £40.99; about 4 hours freeformgames.com
@@ -3242,7 +3242,7 @@ A present-day high-school reunion at Christmastime in small-town America. The fo
 Best for: 6 to 9 adults. Freeform rates it 18+ (it refers to drug use and affairs).
 Catch: the intro is not playable. The full game costs £26.99.
 4. The Figgy Pudding Affair, free sample (ours)
-Our own small-group Christmas mystery. On Christmas Eve at Holly Lodge, the lights go out and the host doesn't wake up. The free 7-page PDF contains the spoiler-free host guide with the evening's timing, the invitations, one complete character booklet (Rudy Vance) and all five Round 1 clue cards. You can judge the writing and the layout before paying. The full kit costs 4 €. It is a 33-page PDF in US Letter and A4 with 8 character booklets (6 needed, 2 optional) and 15 clue cards over 3 rounds. The solution sits on a separate sheet you seal, so the host can play too.
+Our own small-group Christmas mystery. On Christmas Eve at Holly Lodge, the lights go out and the host doesn't wake up. The free 8-page PDF contains the cover, the spoiler-free host guide with the evening's timing, the conversation prompts for each round, one complete character booklet (Rudy Vance) and all five Round 1 clue cards. You can judge the writing and the layout before paying. The full kit costs 4 €. It is a 33-page PDF in US Letter and A4 with 8 character booklets (6 needed, 2 optional) and 15 clue cards over 3 rounds. The solution sits on a separate sheet you seal, so the host can play too.
 Best for: 6 to 8 adults, about 2 hours over dinner.
 Catch: the sample alone is not a complete game. The kit is new and has not been playtested publicly yet, so there are no reviews. It is a simpler production than the big publishers' kits.
 Download the free sample (PDF)
@@ -3277,8 +3277,8 @@ Mind the catch. Newsletter sign-ups are harmless but slower. If you are printing
 Leave time to print. Even a free game needs printing and sorting. Our step-by-step hosting guide has a three-week timeline, and the office party guide covers large groups.
 Free alternative: you can write your own mystery. It costs nothing, but the hard part is making it fair and solvable. Our guide to writing a solvable murder mystery game walks you through it.
 4. When a paid kit is worth it
-A free preview is enough if you only want to try the format, or if you play a solo or family case file. A paid kit is worth it when you want a real party for adults where every guest has a character, secrets and a reason to talk, and the clues lead fairly to one culprit. Writing and testing that yourself takes many hours. Prices for the complete Christmas kits listed here range from 4 € for ours to £40.99 for a 32-player game. A higher price usually buys a bigger cast, more extras and a game that many groups have played and reviewed.
-Our honest advice: download the free sample of the game that matches your guest count, read one character page, and buy only if you like the writing. For 6 to 8 people on a small budget, The Figgy Pudding Affair is the cheapest full kit here. For a 20-person office party, choose a large-group game from Freeform or Night of Mystery.
+A free preview is enough if you only want to try the format, or if you play a solo or family case file. A paid kit is worth it when you want a real party for adults where every guest has a character, secrets and a reason to talk, and the clues lead fairly to one culprit. Writing and testing that yourself takes many hours. Prices for the complete Christmas kits listed here range from 4 € (ours) to about $110 (Night of Mystery's 20–80-guest version); Freeform's cost £26.99–£40.99. A higher price usually buys a bigger cast, more extras and a game that many groups have played and reviewed.
+Our honest advice: download the free sample of the game that matches your guest count, read one character page, and buy only if you like the writing. For 6 to 8 people on a small budget, The Figgy Pudding Affair is the cheapest full kit here. For a 20-person office party, either run one large-group game (Freeform, Night of Mystery), where everyone plays a different character, or print one Figgy Pudding set per table of 6–8, which is cheaper: every table solves the same case in parallel.
 Round 1 clue cards, included in The Figgy Pudding Affair's free sample.
 5. Frequently asked questions
 Is there a completely free Christmas murder mystery party game?
