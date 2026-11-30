@@ -2728,7 +2728,7 @@ le numéro SIREN du client (il sert à acheminer la facture via l'annuaire) ;
 la catégorie de l'opération : livraison de biens, prestation de services, ou les deux ;
 l' adresse de livraison des biens, si elle diffère de l'adresse du client ;
 le cas échéant, l' option pour le paiement de la TVA d'après les débits (rarement utile en franchise en base).
-Les mentions habituelles restent obligatoires, dont « TVA non applicable, art. 293 B du CGI » si vous êtes en franchise.
+Les mentions habituelles restent obligatoires, dont « TVA non applicable, art. 293 B du CGI » si vous êtes en franchise. Pour les avoir toutes au même endroit : notre modèle de facture micro-entrepreneur 2027 (Excel gratuit) , qui contient déjà les nouvelles mentions.
 Checklist : quoi faire, et quand
 Maintenant (la réception est déjà obligatoire)
 Vérifiez que vous avez choisi une plateforme agréée pour recevoir vos factures : sinon, l'administration peut vous mettre en demeure, puis appliquer une amende de 500 € (FAQ DGFiP, question 2.5).
