@@ -69,6 +69,7 @@ Free animated 16x16 skeleton enemy sprite sheet
 A free pixel art skeleton warrior for retro dungeon games: 16x16 frames, side view, 5 animations (idle, walk, sword attack, hurt flash, death that collapses into a bone pile), a PNG sprite sheet with JSON frame data and a ready Godot 4 SpriteFrames file. Same palettes and style as the Slime Forge slimes and bats. Free, commercial use allowed.
 Download free (ZIP, 1 colour)
 Matching bat enemies
+See it move
 What's inside
 idle : 4 frames, 6 fps, loop (breathing bob)
 walk : 4 frames, 8 fps, loop
