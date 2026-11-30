@@ -110,11 +110,11 @@ a{color:var(--acc)}
 
   <section class="panel" id="palPanel" hidden>
     <strong>Import a target palette</strong>
-    <details class="hlp" open><summary>Paste hex colours or upload a .hex / .gpl file.</summary><p class="sub">Paste hex colours (one RRGGBB per line, # optional, commas also work, as in a Lospec .hex file) or upload a .hex / .gpl file. Both mapping modes are deterministic: <em>nearest colour</em> picks the closest palette colour in the OKLab perceptual colour space (ties go to the first colour in the list); <em>keep light-to-dark order</em> sorts source and palette colours by lightness and maps them by rank, spread over the whole palette. You can fine-tune the new column afterwards (its &#9662; button shows the palette as swatches).</p></details>
+    <details class="hlp" open><summary>Paste hex colours or upload a .hex / .gpl file.</summary><p class="sub">Paste hex colours (one RRGGBB per line, # optional, commas also work, as in a Lospec .hex file) or upload a .hex / .gpl file. All mapping modes are deterministic. <em>Keep hues and shading</em> (default) groups source colours by hue family (greys apart), gives each group the palette colours closest in hue, then matches them by lightness in the same dark-to-light order, so a shading ramp stays a ramp. <em>nearest colour</em> picks the closest palette colour in the OKLab perceptual colour space (ties go to the first colour in the list); <em>keep light-to-dark order</em> sorts source and palette colours by lightness and maps them by rank, spread over the whole palette. You can fine-tune the new column afterwards (its &#9662; button shows the palette as swatches).</p></details>
     <textarea id="palText" spellcheck="false" aria-label="Palette colours (hex)" placeholder="000000&#10;1d2b53&#10;7e2553&#10;..."></textarea>
     <div class="row" style="margin-top:6px">
       <label>Name <input type="text" id="palName" value="palette" size="12"></label>
-      <label>Mapping <select id="palMode"><option value="nearest" selected>Nearest colour (OKLab)</option><option value="rank">Keep light-to-dark order (luminance rank)</option></select></label>
+      <label>Mapping <select id="palMode"><option value="ramp" selected>Keep hues and shading (ramp-aware)</option><option value="nearest">Nearest colour (OKLab)</option><option value="rank">Keep light-to-dark order (luminance rank)</option></select></label>
       <button id="palFileBtn" type="button">Upload .hex / .gpl</button><input id="palFile" type="file" accept=".hex,.gpl,.txt,text/plain" hidden>
       <button id="palApply" type="button" class="primary">Create variant from palette</button>
     </div>
@@ -316,6 +316,7 @@ function oklab(r,g,b){
 const labOfHex = h => { const n = parseInt(h.slice(1),16); return oklab((n>>16)&255,(n>>8)&255,n&255); };
 const labOfKey = k => oklab((k>>>24)&255,(k>>>16)&255,(k>>>8)&255);
 function paletteMap(pal, mode){
+  if(mode === "ramp") return rampMap(pal);
   if(mode === "rank"){
     // ranked on RGB only: colours that differ only by alpha share one target (each pixel keeps its alpha)
     const rgbs = [...new Set(S.colors.map(k => k>>>8))].map(c => [c, labOfKey((c<<8)>>>0)[0]]).sort((a,b)=>a[1]-b[1] || a[0]-b[0]);
@@ -335,6 +336,45 @@ function paletteMap(pal, mode){
   }
   return map;
 }
+// ramp-aware: hue families (OKLCh, low chroma = greys) -> palette colours of the nearest hue -> matched by lightness, order kept
+const lch = lab => [lab[0], Math.hypot(lab[1],lab[2]), (Math.atan2(lab[2],lab[1])*180/Math.PI+360)%360];
+const hueDist = (a,b) => { const d = Math.abs(a-b)%360; return d>180 ? 360-d : d; };
+function rampMap(pal){
+  const GREY = 0.04, GAP = 30, BAND = 40;
+  const P = pal.map((h,i) => ({ h, i, c: lch(labOfHex(h)) }));
+  const rgbs = [...new Set(S.colors.map(k => k>>>8))].map(c => ({ c, v: lch(labOfKey((c<<8)>>>0)) }));
+  const greys = rgbs.filter(x => x.v[1] < GREY), chrom = rgbs.filter(x => x.v[1] >= GREY).sort((a,b)=>a.v[2]-b.v[2] || a.c-b.c);
+  const groups = [];
+  if(chrom.length){ // split the hue circle at gaps wider than GAP degrees
+    let start = 0, big = -1, bi = 0;
+    chrom.forEach((x,i) => { const n = chrom[(i+1)%chrom.length], g = i===chrom.length-1 ? n.v[2]+360-x.v[2] : n.v[2]-x.v[2]; if(g>big){ big=g; bi=i; } });
+    const ring = chrom.slice(bi+1).concat(chrom.slice(0,bi+1));
+    let cur = [ring[0]];
+    for(let i=1;i<ring.length;i++){ if(hueDist(ring[i].v[2], ring[i-1].v[2]) > GAP){ groups.push(cur); cur = []; } cur.push(ring[i]); }
+    groups.push(cur);
+  }
+  const byRgb = new Map();
+  const assign = (grp, cands) => { // monotonic lightness match, distinct targets while there are enough
+    cands = cands.slice().sort((a,b)=>a.c[0]-b.c[0] || a.i-b.i); grp = grp.slice().sort((a,b)=>a.v[0]-b.v[0] || a.c-b.c);
+    const N = grp.length, M = cands.length; let prev = -1;
+    grp.forEach((x,n) => {
+      const lo = M >= N ? prev+1 : Math.max(prev,0), hi = M >= N ? M-(N-n) : M-1;
+      let best = lo, bd = Infinity;
+      for(let j=lo;j<=hi;j++){ const d = Math.abs(cands[j].c[0]-x.v[0]); if(d<bd){ bd=d; best=j; } }
+      prev = best; byRgb.set(x.c, cands[best].h);
+    });
+  };
+  const pGrey = P.filter(x => x.c[1] < GREY), pChrom = P.filter(x => x.c[1] >= GREY);
+  if(greys.length) assign(greys, pGrey.length ? pGrey : P);
+  for(const g of groups){
+    const sx = g.reduce((a,x)=>a+Math.cos(x.v[2]*Math.PI/180),0), sy = g.reduce((a,x)=>a+Math.sin(x.v[2]*Math.PI/180),0);
+    const hue = (Math.atan2(sy,sx)*180/Math.PI+360)%360, pool = pChrom.length ? pChrom : P;
+    const dmin = Math.min(...pool.map(x => hueDist(x.c[2],hue)));
+    assign(g, pool.filter(x => hueDist(x.c[2],hue) <= dmin + BAND));
+  }
+  const map = {}; for(const k of S.colors) map[k] = byRgb.get(k>>>8);
+  return map;
+}
 function mergeReport(map){
   const by = new Map(); // target -> Map(rgb hex -> alphas)
   for(const k of S.colors){ const t = map[k]; if(!t) continue; if(!by.has(t)) by.set(t, new Map()); const g = by.get(t); if(!g.has(hex(k))) g.set(hex(k), []); g.get(hex(k)).push(alphaOf(k)); }
@@ -348,7 +388,7 @@ function addPaletteVariant(text, name, mode){
   mode = mode || $("palMode").value;
   const v = addVariant({ name: (name||"palette").trim() || "palette", map: paletteMap(pal, mode), pal, mode });
   const used = new Set(Object.values(v.map)).size;
-  $("palStatus").textContent = `Variant "${v.name}" created: ${S.colors.length} source colour(s) mapped onto ${used} of the ${pal.length} palette colour(s) (${mode === "rank" ? "light-to-dark order" : "nearest colour"}).`;
+  $("palStatus").textContent = `Variant "${v.name}" created: ${S.colors.length} source colour(s) mapped onto ${used} of the ${pal.length} palette colour(s) (${({rank:"light-to-dark order", ramp:"hues and shading kept"})[mode] || "nearest colour"}).`;
   const mg = mergeReport(v.map);
   $("palMerge").textContent = mg.length ? "Merged into the same palette colour: " + mg.join("; ") + "." : "No two source colours share a palette colour.";
   return v;
