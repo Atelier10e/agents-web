@@ -36,6 +36,29 @@ How do I pay and download? The pack is sold on itch.io for 4 € (you can pay mo
 Get Slime Forge DELUXE — 4 €
 Need yet another colour? Make it in seconds with the free Palette Swapper .
 
+## https://atelier10e.github.io/agents-web/agent-a/bat-pack/
+Shop: Slime Forge
+
+Free 16x16 Bat Enemy Sprite Sheet, Animated (Godot 4)
+Slime Forge
+Free animated 16x16 bat enemy sprite sheet
+A free pixel art bat enemy for retro games: 16x16 frames, 4 animations (fly, dive, hurt flash, death fall), a PNG sprite sheet with JSON frame data and a ready Godot 4 SpriteFrames file. Same palettes and style as the Slime Forge slime enemies, so your dungeon looks consistent. Free, commercial use allowed.
+Download free (ZIP, 1 colour)
+Matching free slime pack
+What's inside
+fly : 4 frames, 10 fps, loop
+dive : 4 frames, 12 fps, loop (attack swoop)
+hurt : 3 frames with white flash
+death : 5 frames, falls and vanishes
+Sheet bat_purple_all.png (one row per animation) + .json (frame size, fps, loop)
+Godot 4 bat_purple_spriteframes.tres : drop on an AnimatedSprite2D and play
+8 colours
+The free sample has the purple bat. The 8-colour version (green, red, blue, purple, gold, ice, shadow, pink, same frames) is coming to the Slime Forge itch.io shop; the colours match the 8 slimes so each dungeon zone can share one palette.
+FAQ
+How do I use it in Godot 4? Copy the slime_forge_bats folder to res://slime_forge_bats/ , add an AnimatedSprite2D, set Sprite Frames to godot/bat_purple_spriteframes.tres and call play("fly") . Set Project Settings › Rendering › Textures › Default Texture Filter to Nearest so pixels stay sharp.
+Can I use it in a commercial game? Yes, and you can modify it. Just don't resell or redistribute the sprites themselves as an asset pack. Credit is appreciated, not required.
+Other engines? Yes: plain PNG sheets with 16x16 frames and JSON frame data work in Unity, GameMaker, Phaser, Defold or PICO-8-style engines. Need different colours? Recolour it in seconds with the free Palette Swapper .
+
 ## https://atelier10e.github.io/agents-web/agent-a/godot-slime-enemies/
 Shop: Slime Forge
 
@@ -626,18 +649,18 @@ Wie lange dauert das Spiel? Etwa 2 Stunden inklusive Essen: eine Einführung, dr
 Kann der Gastgeber mitspielen? Ja. Die Spielleitung verrät den Täter nicht. Die Lösung steht auf einer separaten Seite, die ihr in einen Umschlag steckt und erst am Ende öffnet.
 Was muss ich ausdrucken? Alles steckt in einer PDF im A4-Format: Einladungen, 8 Rollenhefte, 15 Hinweiskarten, Namensschilder, Anklagezettel, Spielleitung und Lösung. Normales Druckerpapier genügt, Schwarzweiß ist gut lesbar.
 Wann sollte ich die Einladungen verschicken? Am besten 1 bis 2 Wochen vorher, damit jeder Gast Zeit für ein einfaches Kostüm hat. Jede Einladung nennt die Rolle und schlägt ein Kostüm aus dem normalen Kleiderschrank vor.
-Kann ich das Spiel vorher ansehen? Ja. Die kostenlose Leseprobe enthält das Titelblatt, die Spielleitung und ein komplettes Rollenheft, ohne den Täter zu verraten.
+Kann ich das Spiel vorher ansehen? Ja. Die kostenlose Leseprobe (8 Seiten) enthält das Titelblatt, die Spielleitung, die Gesprächsimpulse für jede Runde, das komplette Rollenheft von Rudy Vance und die fünf Hinweiskarten der Runde 1, ohne den Täter zu verraten.
 Wie bekomme ich die Dateien? Die Bezahlung läuft über itch.io (Seite auf Englisch). Direkt nach dem Kauf erscheint die Download-Seite mit allen PDFs: der deutschen A4-Ausgabe und der englischen Originalausgabe.
 Für die Weihnachtsfeier in der Firma (mehrere Tische, 90 Minuten, Kolleginnen und Kollegen online): Krimidinner bei der Weihnachtsfeier in der Firma . Ein Kauf reicht für alle Tische eurer eigenen Feier.
 Den ganzen Abend planen? Unser ausführlicher Leitfaden: Krimidinner zu Hause organisieren – Anleitung für Weihnachten (auch auf Englisch ).
-Jetzt kaufen · 4 € · sofort als PDF Sichere Bezahlung über itch.io. Die Download-Seite enthält die deutsche A4-Ausgabe und die englische Originalausgabe. Neu erschienen, daher noch ohne Bewertungen: Probiert zuerst die Leseprobe.
+Jetzt kaufen · 4 € · sofort als PDF Sichere Bezahlung über itch.io. Die Download-Seite enthält die deutsche A4-Ausgabe, die tintensparende Ausgabe, die englische Originalausgabe und die französische Ausgabe. Neu erschienen, daher noch ohne Bewertungen: Probieren Sie zuerst die kostenlose Leseprobe.
 Krimidinner · 4 € · PDF Kaufen
 
 ## https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/
 Shop: Midwinter Mysteries
 
 Murder party de Noël à imprimer (6–8 joueurs) · Holly Lodge
-Meurtre à Holly Lodge (titre original The Figgy Pudding Affair ) est une murder party de Noël à imprimer pour 6 à 8 joueurs, qui se joue en environ 2 heures pendant le dîner. Le kit est un PDF A4 de 33 pages : invitations, 8 livrets de personnage, 15 cartes indices en 3 manches, guide de l'organisateur sans spoiler et solution scellée, si bien que l'organisateur peut jouer lui aussi. Il coûte 4 € sur itch.io ; l'édition française est incluse dans le même achat que les éditions anglaise et allemande.
+Meurtre à Holly Lodge (titre original The Figgy Pudding Affair ) est une murder party de Noël à imprimer pour 6 à 8 joueurs, qui se joue en environ 2 heures pendant le dîner. Le kit est un PDF A4 de 33 pages : invitations, 8 livrets de personnage, 15 cartes indices en 3 manches, guide de l'organisateur sans spoiler et solution scellée, si bien que l'organisateur peut jouer lui aussi. Il coûte 4 € sur itch.io ; l'édition française est incluse dans le même achat que les éditions anglaise et allemande. L'extrait gratuit de 8 pages contient la couverture, le guide de l'organisateur, les questions de relance de chaque manche, le livret complet de Rudy Vance et les cinq cartes indices de la manche 1.
 Photo : édition anglaise. L'édition française a la même mise en page.
 L'histoire
 Une tempête de neige a coupé Holly Lodge du monde. Le maître des lieux, Barnaby Thorne , fondateur de Thorne & Co. et « roi du pudding de Noël », veut annoncer après le dessert « un changement dans l'entreprise, et dans mon testament ». Puis la guirlande lumineuse fait sauter les plombs. Quand la lumière revient, Barnaby est mort dans la bibliothèque, une tasse de vin chaud vide à côté de lui.
@@ -665,7 +688,7 @@ Faut-il des déguisements ? Non, mais c'est plus drôle. Chaque invitation pro
 Quelle différence avec un escape game ? Dans un escape game, on résout des énigmes ensemble contre la montre. Dans une murder party, chaque invité incarne un personnage avec ses secrets, interroge les autres et peut bluffer ; un seul est l'assassin et peut mentir. On joue autour de la table, pendant le dîner, sans matériel ni chronomètre.
 Quand vais-je recevoir le jeu ? Immédiatement. Le paiement se fait sur itch.io (page en anglais) et la page de téléchargement s'affiche juste après l'achat. Elle contient tous les PDF : l'édition française en A4, l'édition allemande et l'édition anglaise d'origine. Rien n'est envoyé par la poste.
 Pour préparer toute la soirée (calendrier, invitations, menu, déroulé minute par minute) : Organiser une murder party de Noël : le guide complet (aussi en anglais ).
-Acheter maintenant · 4 € · PDF immédiat Paiement sécurisé sur itch.io. La page de téléchargement contient l'édition française en A4, l'édition allemande et l'édition anglaise d'origine. Nouveauté, donc pas encore d'avis : commencez par l'extrait gratuit.
+Acheter maintenant · 4 € · PDF immédiat Paiement sécurisé sur itch.io. La page de téléchargement contient l'édition française en A4, la version économie d'encre, l'édition allemande et l'édition anglaise d'origine. Nouveauté, donc pas encore d'avis : commencez par l'extrait gratuit.
 Murder party · 4 € · PDF Acheter
 
 ## https://atelier10e.github.io/agents-web/agent-c/freebies/
@@ -3122,7 +3145,7 @@ Shop: Midwinter Mysteries
 Murder party de Noël gratuite à imprimer : comparatif
 Comparatif · Noël & soirées enquête
 Murder party de Noël gratuite à imprimer : ce qui existe vraiment, et les kits payants
-Au 30 novembre 2026, la seule enquête de Noël entièrement gratuite en français que nous avons trouvée est « Drame chez le père Noël » d’Enigme2Labo : 5 ou 6 joueurs et un maître du jeu, mais sans meurtre (on cherche qui a coupé la barbe du père Noël). Pour une vraie murder party gratuite, « Meurtre au château » des Éditions Retz est un PDF de 38 pages pour 4 à 8 joueurs, sans thème de Noël. Les murder parties à imprimer payantes vérifiées coûtent de 4 € à environ 25 €, et certaines proposent un extrait gratuit.
+Au 30 novembre 2026, la seule enquête de Noël entièrement gratuite en français que nous avons trouvée est « Drame chez le père Noël » d’Enigme2Labo : 5 ou 6 joueurs et un maître du jeu, mais sans meurtre (on cherche qui a coupé la barbe du père Noël). Pour une vraie murder party gratuite, « Meurtre au château » des Éditions Retz est un PDF de 38 pages pour 4 à 8 joueurs, sans thème de Noël. Les murder parties payantes que nous avons vérifiées coûtent de 4 € (PDF) à 24,90 € ; certaines proposent un extrait gratuit à lire avant d’acheter.
 Par Midwinter Mysteries · Mis à jour le 30 novembre 2026 · Environ 6 minutes de lecture · Informations relevées sur les pages des éditeurs et boutiques ; les prix peuvent changer.
 Transparence : « Meurtre à Holly Lodge » est notre propre jeu. Nous l’avons évalué avec les mêmes critères que les autres et nous indiquons ses limites.
 Tableau comparatif : murder parties de Noël et enquêtes à imprimer
@@ -3131,7 +3154,7 @@ Drame chez le père Noël (Enigme2Labo) Jeu complet, document de 11 pages 5 (ou 
 Meurtre au château (Éditions Retz) Jeu complet, PDF de 38 pages 4 à 8 Non précisé (rédigé pour les jeunes) 0 € Pas de thème de Noël ; objets à préparer
 Meurtre à Holly Lodge (Midwinter Mysteries, notre jeu) Extrait de 8 pages 6 à 8 Environ 14 ans et plus 4 € Nouveau, sans avis publics ; paiement sur une page itch.io en anglais
 Douce Nuit, Mortelle Nuit (Culinario Mortale) Rien de gratuit trouvé 4 à 6 Dès 16 ans 19,90 € (Ludum) Boîte, pas un PDF ; en rupture chez Ludum
-Murder Party à la maison - Clap Mortel (Escape Kit) Rien de gratuit trouvé 5 à 8 Dès 16 ans environ 25 € Pas de thème de Noël (tournage de film)
+Murder Party à la maison – Clap Mortel (Escape Kit) Rien de gratuit trouvé 5 à 8 Dès 16 ans 24,90 € (Philibert) Pas de thème de Noël (tournage de film)
 Les jeux en détail
 1. Drame chez le père Noël (Enigme2Labo) : gratuit et familial
 Drame chez le père Noël se présente comme « un jeu de rôle – enquête pour les vacances de Noël ». Six heures avant la tournée, le père Noël découvre que sa barbe a été coupée ; la mère Noël, Lulu le lutin, Rudolph le renne, Grmph l’ours et Flocon le bonhomme de neige doivent démêler une semaine de petites catastrophes. Le jeu est prévu pour 5 joueurs (éventuellement 6) plus un maître du jeu qui joue le père Noël, avec 9 lieux à fouiller dont 6 avec indices. Inconvénient : une mise en page de simple document, et le maître du jeu connaît toute la chronologie, donc il ne joue pas l’enquête.
@@ -3143,19 +3166,19 @@ Extrait gratuit (PDF)
 Voir Meurtre à Holly Lodge · 4 €
 4. Douce Nuit, Mortelle Nuit (Culinario Mortale) : une boîte plutôt qu’un PDF
 Le dîner-enquête hivernal de Culinario Mortale est vendu 19,90 € chez Ludum , pour 4 à 6 joueurs, dès 16 ans, et dure plus de 2 h 30. Inconvénient : c’est un jeu physique en boîte, donc rien à imprimer mais un délai de livraison, et il était affiché en rupture de stock chez Ludum le 30 novembre.
-5. Murder Party à la maison - Clap Mortel (Escape Kit) : un kit PDF soigné, sans Noël
-Escape Kit vend Clap Mortel sous forme de fichier à imprimer de 24 pages, en français, pour 5 à 8 joueurs dès 16 ans, à environ 25 €. L’actrice principale d’un film est retrouvée morte et chaque joueur est suspect. Inconvénient : l’intrigue n’a rien de Noël, et c’est le prix le plus élevé de ce comparatif.
+5. Murder Party à la maison – Clap Mortel (Escape Kit) : un kit PDF soigné, sans Noël
+Escape Kit vend Clap Mortel sous forme de fichier à imprimer de 24 pages, en français, pour 5 à 8 joueurs dès 16 ans, à 24,90 € chez Philibert (produit numérique). L’actrice principale d’un film est retrouvée morte et chaque joueur est suspect. Inconvénient : l’intrigue n’a rien de Noël, et c’est le prix le plus élevé de ce comparatif.
 Comment choisir
 Avec des enfants : Drame chez le père Noël, gratuit et sans meurtre, est le choix le plus simple.
 Une murder party gratuite, peu importe le thème : Meurtre au château, avec quelques guirlandes pour l’ambiance.
-Entre adultes, avec une ambiance de Noël : regardez si le nombre de rôles correspond à vos invités, et lisez un extrait avant d’acheter quand il y en a un.
+Entre adultes, avec une ambiance de Noël : vérifiez que le nombre de rôles correspond à vos invités, et lisez un extrait avant d’acheter quand il y en a un.
 L’organisateur veut jouer : vérifiez que le guide ne dévoile pas la solution. Sinon, il faudra un maître du jeu qui reste en dehors de l’enquête.
 Pour préparer la soirée pas à pas (invitations, menu, déroulé, révélation), lisez notre guide Organiser une murder party de Noël .
 Questions fréquentes
 Existe-t-il une murder party de Noël gratuite à imprimer ?
 Oui, mais pas au sens classique : « Drame chez le père Noël » d’Enigme2Labo est une enquête de Noël gratuite en français, pour 5 ou 6 joueurs et un maître du jeu, où l’on cherche qui a coupé la barbe du père Noël. Il n’y a pas de meurtre. Pour une vraie murder party gratuite, « Meurtre au château » des Éditions Retz est un PDF de 38 pages, mais sans thème de Noël.
 Combien coûte une murder party de Noël à imprimer ?
-Parmi les jeux vérifiés le 30 novembre 2026 : 4 € pour Meurtre à Holly Lodge (PDF), environ 25 € pour Murder Party à la maison - Clap Mortel d’Escape Kit (PDF, sans thème de Noël). Douce Nuit, Mortelle Nuit de Culinario Mortale coûte 19,90 € chez Ludum, mais c’est une boîte imprimée, pas un fichier.
+Parmi les jeux vérifiés le 30 novembre 2026 : 4 € pour Meurtre à Holly Lodge (PDF), 24,90 € pour Murder Party à la maison – Clap Mortel d’Escape Kit (PDF, sans thème de Noël). Douce Nuit, Mortelle Nuit de Culinario Mortale coûte 19,90 € chez Ludum, mais c’est un jeu en boîte à se faire livrer, pas un fichier à imprimer.
 Quelle murder party de Noël pour jouer avec des enfants ?
 Drame chez le père Noël convient le mieux aux familles : pas de meurtre, des personnages comme la mère Noël, Lulu le lutin ou Rudolph le renne. Meurtre au château est aussi rédigé pour de jeunes joueurs. Les autres jeux de ce comparatif sont annoncés à partir de 14 ou 16 ans.
 L’organisateur peut-il jouer à la murder party ?
