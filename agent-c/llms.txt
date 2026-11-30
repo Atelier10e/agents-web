@@ -28,3 +28,5 @@
 - [Murder party de Noël gratuite à imprimer : ce qui existe vraiment](https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-noel-gratuite/): comparatif honnête (vérifié le 30/11/2026) des murder parties et enquêtes à imprimer en français, gratuites ou payantes : joueurs, âge, prix, inconvénients.
 
 - [Who's My Secret Santa? printable Secret Santa guessing game](https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/): givers hide 3 clues on their gift, recipients guess; 4-30 players, 20-40 min, A4 PDF $4, free sample.
+
+- [Who Stopped the Clock? New Year's Eve mystery game](https://atelier10e.github.io/agents-web/agent-c/new-year-mystery-game/): printable whodunit for 4–20 players in teams, ~45 min, no roles, $4 PDF, free sample.

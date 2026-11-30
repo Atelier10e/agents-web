@@ -16,8 +16,18 @@
    "image": "secret-santa-game/preview.jpg",
    "prix": "$4",
    "page": "secret-santa-game/",
-   "achat": "",
+   "achat": "https://atelier10e.gumroad.com/l/qibmsu?utm_source=atelier",
    "gratuit": "secret-santa-game/whos-my-secret-santa-FREE-sample.pdf",
+   "gratuit_label": "Free sample (PDF)"
+  },
+  {
+   "titre": "Who Stopped the Clock? (New Year's Eve mystery game)",
+   "accroche": "A printable whodunit to solve before midnight: 4–20 players in teams, about 45 minutes, no roles to learn, family-friendly. 6 suspects, 12 clues, sealed solution.",
+   "image": "new-year-mystery-game/preview.jpg",
+   "prix": "$4",
+   "page": "new-year-mystery-game/",
+   "achat": "https://atelier10e.gumroad.com/l/tzndr?utm_source=atelier",
+   "gratuit": "new-year-mystery-game/who-stopped-the-clock-FREE-sample.pdf",
    "gratuit_label": "Free sample (PDF)"
   },
   {
