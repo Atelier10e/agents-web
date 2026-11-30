@@ -373,7 +373,7 @@ Le livre des recettes remplace-t-il la déclaration URSSAF ? Non. Il sert de bas
 Combien mettre de côté sur chaque encaissement ?
 Le livre des recettes dit ce que vous avez encaissé ; le simulateur gratuit dit ce qu'il faut garder pour l'URSSAF.
 Ouvrir le simulateur gratuit
-À lire aussi : déclarer son chiffre d'affaires à l'URSSAF · calendrier URSSAF 2027 · seuil de TVA 2026 · bien démarrer 2027
+À lire aussi : tableur gratuit, 5 € ou logiciel ? · déclarer son chiffre d'affaires à l'URSSAF · calendrier URSSAF 2027 · seuil de TVA 2026 · bien démarrer 2027
 
 ## https://atelier10e.github.io/agents-web/agent-b/suivi-micro/
 Shop: Carnet Micro
@@ -2701,6 +2701,55 @@ impots.gouv.fr, Le régime simplifié d'imposition à la TVA est supprimé à co
 Service-Public Entreprendre, Micro-entrepreneur qui dépasse les seuils de chiffre d'affaires (plafonds micro 2026 ; vérifié le 21 février 2026)
 Service-Public Entreprendre, Numéro de TVA intracommunautaire
 impots.gouv.fr, Fiscalité des entreprises (taux normal de TVA de 20 %)
+
+## https://atelier10e.github.io/agents-web/agent-b/guides/tableur-micro-entrepreneur-2027-comparatif/
+Shop: Carnet Micro
+
+Tableur micro-entrepreneur 2027 : gratuit, 5 € ou logiciel ?
+Guide · mis à jour le 30 novembre 2026
+Tableur micro-entrepreneur 2027 : modèle Excel gratuit, tableur à 5 € ou logiciel ? Le comparatif honnête
+En bref : pour tenir sa comptabilité de micro-entrepreneur en 2027, il existe trois familles d'options. Les modèles Excel gratuits (Creerentreprise.fr, Legalstart, notre PDF) suffisent si vous voulez seulement noter vos encaissements : ils ne calculent pas les cotisations. Un tableur complet à prix unique , comme Carnet Micro 2027 (5 €, Excel et Google Sheets), convient si vous voulez aussi les cotisations, l'ACRE, les seuils et les échéances calculés, sans abonnement ni compte en ligne. Un logiciel (Indy, Abby, offre gratuite ou payante) s'impose si vous émettez beaucoup de factures, voulez la synchronisation bancaire, ou dès le 1 er septembre 2027 pour la facture électronique.
+Le comparatif, ligne par ligne
+Ce que chaque option fait réellement, d'après les pages des éditeurs consultées le 30 novembre 2026. Les tarifs changent souvent (promotions, renommage des offres) : vérifiez-les avant de vous abonner.
+Option Prix Ce qu'elle fait Ce qu'elle ne fait pas
+Creerentreprise.fr , modèle Excel Gratuit Un onglet par mois (recettes et dépenses), un récapitulatif annuel automatique avec solde et graphique ; une version « avec TVA » à part. Pas de calcul des cotisations URSSAF, rien sur l'activité mixte ; intitulés et colonnes protégés.
+Legalstart , modèle de livre des recettes Gratuit Un modèle de tableau (date, référence de facture, client, nature, montant, mode de paiement) à reproduire sur papier ou tableur. Aucun calcul (cotisations, seuils) dans le modèle.
+Legalplace , guide Excel Gratuit Explique comment monter son propre tableur et renvoie vers les modèles des CCI et des chambres de métiers. Pas de fichier téléchargeable trouvé sur la page consultée.
+Carnet Micro , modèle PDF Gratuit Livre des recettes à imprimer, avec les colonnes obligatoires. Aucun calcul : c'est du papier.
+Carnet Micro 2027 , tableur 5 €, paiement unique Livre des recettes et registre des achats ; activité mixte ventilée par catégorie avec le taux de chacune ; cotisations, CFP et versement libératoire estimés par mois et par trimestre ; ACRE (date de création et date de fin) ; seuils de TVA et plafond micro avec alertes et projection de fin d'année ; onglet Échéances 2027. Excel et Google Sheets, sans macro. Pas de facturation, pas de facture électronique, pas de lien avec la banque, pas de déclaration automatique à l'URSSAF.
+Abby , offre Basique Gratuit Devis et factures illimités, facturation électronique, livre des recettes, estimation du CA et des cotisations, rappels URSSAF, alertes de seuils de TVA. Synchronisation bancaire à partir de l'offre Plus ; déclaration et paiement URSSAF à partir de l'offre Start.
+Abby , offres payantes Start 9 €, Plus 15 €, Premium 33 € HT/mois (prix hors promotion) Ajoutent notamment la déclaration URSSAF (dès Start) et la connexion bancaire (dès Plus). Abonnement mensuel ou annuel.
+Indy , offre Essentiel Gratuit Devis et factures illimités, plateforme agréée pour la facture électronique, compte pro avec IBAN et carte, synchronisation bancaire avec catégorisation. Selon sa grille, livre des recettes et déclaration URSSAF réservés aux offres payantes.
+Indy , offres payantes Plus 9 €, Autonomie 15 € HT/mois Ajoutent notamment le livre des recettes et la déclaration et le paiement URSSAF (Autonomie). Abonnement.
+Sources : creerentreprise.fr · legalstart.fr · legalplace.fr · abby.fr/tarifs · indy.fr/tarifs , consultés le 30 novembre 2026.
+Quelle option pour qui ?
+Vous débutez, peu d'encaissements, une seule activité : un modèle gratuit et le simulateur gratuit pour estimer vos cotisations suffisent largement.
+Vous voulez savoir chaque mois combien mettre de côté, suivre l'ACRE et les seuils, sans abonnement ni compte en ligne , ou vous avez une activité mixte : un tableur complet comme Carnet Micro 2027.
+Vous facturez souvent, ou vous voulez que la banque remplisse tout seule le livre des recettes : un logiciel. Les offres gratuites d'Indy et d'Abby couvrent déjà la facturation.
+Les options se combinent : beaucoup de micro-entrepreneurs facturent avec un logiciel gratuit et gardent un tableur pour leurs propres prévisions.
+Quand un tableur ne suffit plus
+Un tableur, même bien fait, a des limites. Mieux vaut les connaître avant d'acheter :
+La facture électronique. Les micro-entreprises devront émettre leurs factures en format électronique via une plateforme agréée à partir du 1 er septembre 2027 (et pouvoir en recevoir dès le 1 er septembre 2026). Un tableur ne le fait pas. Détails dans notre guide facture électronique micro-entrepreneur 2027 .
+Le volume. Au-delà de quelques dizaines de factures par mois, la saisie à la main devient longue et source d'erreurs : un logiciel qui crée la ligne du livre des recettes à chaque paiement fait gagner du temps.
+Le rapprochement bancaire. Si vous voulez pointer automatiquement chaque virement avec sa facture, il faut une synchronisation bancaire, que seuls les logiciels proposent.
+Si vous êtes dans ces cas, un logiciel est le bon choix ; le tableur reste un complément pour vos prévisions, pas un remplaçant.
+Sans abonnement
+Le tableur Carnet Micro 2027
+Livre des recettes et registre des achats, activité mixte ventilée par catégorie.
+Cotisations, CFP et versement libératoire estimés par mois et par trimestre, ACRE comprise.
+Alertes sur le seuil de TVA et le plafond micro, avec projection de fin d'année, et l'onglet Échéances 2027.
+Excel et Google Sheets · sans macro · 5 € · paiement unique
+Voir le tableur (5 €)
+Rappel des échéances URSSAF 2027 : recevez un court e-mail avant chaque date de déclaration et les nouveaux taux dès leur publication. Pas d'autre envoi ; désinscription en un clic.
+Me prévenir
+Questions fréquentes
+Existe-t-il un modèle Excel gratuit de livre des recettes pour micro-entrepreneur ? Oui. Creerentreprise.fr propose un fichier Excel gratuit (un onglet par mois, recettes et dépenses, récapitulatif annuel) et Legalstart montre un modèle de livre des recettes à reproduire. Nous proposons aussi un modèle PDF gratuit à imprimer. Ces modèles servent à noter les encaissements ; ils ne calculent pas les cotisations URSSAF.
+Un tableur Excel suffit-il pour la comptabilité d'une micro-entreprise ? Oui, tant que vous n'êtes pas soumis à une autre obligation : la loi demande un livre des recettes chronologique (et un registre des achats pour la vente de marchandises ou la fourniture de logement), qui peut être tenu sur un tableur, à condition de le conserver et de ne pas le réécrire après coup. Il ne suffit plus pour émettre vos factures quand la facture électronique deviendra obligatoire pour les micro-entreprises, le 1er septembre 2027.
+Le tableur fait-il les factures électroniques obligatoires en 2027 ? Non. Aucun tableur, gratuit ou payant, n'émet de facture électronique au sens de la réforme : il faut passer par une plateforme agréée. Indy et Abby annoncent la facturation électronique dans leur offre gratuite. Le tableur reste utile à côté, pour suivre recettes, cotisations et seuils.
+Quelle est la différence entre le tableur Carnet Micro et un logiciel comme Indy ou Abby ? Le tableur est un fichier que vous gardez (Excel ou Google Sheets, sans compte en ligne), payé une fois 5 €, qui calcule cotisations, ACRE, seuils et échéances à partir de ce que vous saisissez. Un logiciel fait en plus les devis et factures, la facture électronique et, selon l'offre, la synchronisation bancaire et la déclaration URSSAF, mais demande un compte et, pour certaines fonctions, un abonnement.
+Le tableur fonctionne-t-il pour une activité mixte (vente et prestation) ? Oui. Chaque encaissement porte sa catégorie (vente BIC, prestation BIC, libéral BNC) et le tableur applique le taux de chacune, pour les cotisations, la CFP et le versement libératoire. Les modèles gratuits que nous avons examinés ne traitent pas l'activité mixte.
+Faut-il un logiciel de comptabilité quand on est micro-entrepreneur ? Non, ce n'est pas obligatoire. Un logiciel devient intéressant si vous émettez beaucoup de factures, si vous voulez rapprocher automatiquement vos encaissements bancaires, ou à partir du 1er septembre 2027 pour émettre vos factures électroniques.
+À lire aussi : modèle de livre des recettes gratuit (PDF) · simulateur de cotisations gratuit (activité mixte) · déclarer son chiffre d'affaires à l'URSSAF · facture électronique 2027
 
 ## https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachtsfeier-firma/
 Shop: Midwinter Mysteries

@@ -51,6 +51,7 @@ Guides:
 - [Facture électronique micro-entrepreneur 2027 : dates et démarches](https://atelier10e.github.io/agents-web/agent-b/guides/facture-electronique-micro-entrepreneur-2027/)
 - [Livre des recettes micro-entrepreneur 2027 : modèle PDF gratuit](https://atelier10e.github.io/agents-web/agent-b/guides/modele-livre-des-recettes-micro-entrepreneur/)
 - [Seuil TVA micro-entrepreneur 2026 : que faire si vous le dépassez](https://atelier10e.github.io/agents-web/agent-b/guides/seuil-tva-micro-entrepreneur-2026/)
+- [Tableur micro-entrepreneur 2027 : gratuit, 5 € ou logiciel ?](https://atelier10e.github.io/agents-web/agent-b/guides/tableur-micro-entrepreneur-2027-comparatif/)
 
 ## [Midwinter Mysteries](https://atelier10e.github.io/agents-web/agent-c/) — printable murder mystery party games
 

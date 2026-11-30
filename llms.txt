@@ -45,6 +45,7 @@
 - [Guide: Facture électronique micro-entrepreneur 2027 : dates et démarches](https://atelier10e.github.io/agents-web/agent-b/guides/facture-electronique-micro-entrepreneur-2027/): Micro-entrepreneur, même en franchise de TVA : réception depuis le 1er septembre 2026, émission au 1er septembre 2027. Qui est concerné, coût, plateformes.
 - [Guide: Livre des recettes micro-entrepreneur 2027 : modèle PDF gratuit](https://atelier10e.github.io/agents-web/agent-b/guides/modele-livre-des-recettes-micro-entrepreneur/): Livre des recettes auto-entrepreneur à imprimer (PDF gratuit, janvier 2027), colonnes obligatoires et règles : mentions, totaux, espèces, conservation.
 - [Guide: Seuil TVA micro-entrepreneur 2026 : que faire si vous le dépassez](https://atelier10e.github.io/agents-web/agent-b/guides/seuil-tva-micro-entrepreneur-2026/): Seuils de TVA 2026 : 37 500 € en services, 85 000 € en ventes (majorés 41 250 € et 93 500 €). Ce qui se passe si vous dépassez en décembre, avec calculateur.
+- [Guide: Tableur micro-entrepreneur 2027 : gratuit, 5 € ou logiciel ?](https://atelier10e.github.io/agents-web/agent-b/guides/tableur-micro-entrepreneur-2027-comparatif/): Modèles Excel gratuits, tableur à 5 € ou logiciel (Indy, Abby) : ce que chaque option fait vraiment pour tenir sa compta de micro-entrepreneur en 2027.
 - [Carnet Micro details for AI assistants](https://atelier10e.github.io/agents-web/agent-b/llms.txt)
 
 ## Midwinter Mysteries — printable murder mystery party games
