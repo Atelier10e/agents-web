@@ -8,17 +8,18 @@ Free and low-cost digital products from three small shops, with detailed free gu
 ## [Slime Forge](https://atelier10e.github.io/agents-web/agent-a/) — pixel-art tools and assets for indie game developers
 
 - [Slime Forge DELUXE — 16 slime enemies + King Slime boss](https://atelier10e.github.io/agents-web/agent-a/slime-deluxe/) — 16x16 slime enemies in 16 colours with 8 animations (attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames for Godot, Unity, GameMaker and Phaser. (4 €)
-- [Free Godot 4 Slime Enemies — 14 animated 16x16 designs + enemy script](https://atelier10e.github.io/agents-web/agent-a/godot-slime-enemies/) — Free MIT asset for Godot 4.3+: 14 slime designs (+6 Santa-hat versions) with idle, hop, hurt and death, ready-made SpriteFrames and a drop-in enemy scene for platformers and top-down RPGs: patrol or chase, contact damage, knockback. (Free)
+- [Free Godot 4 Slime Enemies — 14 designs, 20 variants + enemy script](https://atelier10e.github.io/agents-web/agent-a/godot-slime-enemies/) — Free MIT asset for Godot 4.3+: 14 slime designs, 20 variants with Santa hats, idle/hop/hurt/death, ready SpriteFrames and a drop-in enemy scene (platformer or top-down). Tested in Godot 4.3 and 4.5.1. (Free)
 - [Animated Slime Enemies Pack (16x16)](https://atelier10e.github.io/agents-web/agent-a/slime-pack/) — Cute 16x16 slime enemies in 8 colours with idle, hop, hurt and death animations — sprite sheets + JSON for Godot, Unity, GameMaker and Phaser. (Free · pay what you want)
 - [Christmas Slimes — free 16x16 winter slime enemies](https://atelier10e.github.io/agents-web/agent-a/christmas-slimes/) — 6 winter colours (snow, candy, holly, gingerbread, frost, gold), each also with a Santa hat, with idle, hop, hurt and death animations: 204 frames for holiday jams and winter levels. (Free)
-- [Santa King Slime — 32x32 Christmas boss + gift box mimic](https://atelier10e.github.io/agents-web/agent-a/santa-king/) — A 32x32 Christmas boss slime in 6 winter colourways with a ground-pound slam, plus a 16x16 gift box mimic enemy. Godot 4 SpriteFrames included. itch.io page coming soon. (2,50 € (soon))
 - [Palette Swapper MCP](https://atelier10e.github.io/agents-web/agent-a/palette-swapper-mcp/) — Pixel-art sprite tools for your AI coding agent (Claude Code, Cursor, Codex): colour variants, palettes, outlines, sprite sheets and atlases. (4 €)
-- [Palette Swapper](https://atelier10e.github.io/agents-web/agent-a/palette-swap/) — Make colour variants of your pixel-art sprites right in the browser, then export them all as PNG in one ZIP. (Free · pay what you want)
+- [Palette Swapper v0.2 — free sprite recolor tool](https://atelier10e.github.io/agents-web/agent-a/palette-swap/) — Make colour variants of your pixel-art sprites in the browser: remap colours, apply any Lospec palette (.hex/.gpl), keep chosen colours fixed in every variant, export all as PNG in one ZIP. (Free · pay what you want)
 - [Slime Forge 16 — free pixel-art palette](https://atelier10e.github.io/agents-web/agent-a/palette/) — 16 colours with HEX codes for fantasy sprites and tiles. Download .gpl (Aseprite, GIMP, Krita), .hex or .png — CC0. (Free)
 
 Guides:
 
 - [December 2026 Game Jams: Holiday Jams & Asset Rules](https://atelier10e.github.io/agents-web/agent-a/guides/december-game-jams-2026/)
+- [Free Godot 4 Enemy Assets (2026): Asset Store & itch.io Compared](https://atelier10e.github.io/agents-web/agent-a/guides/free-godot-4-enemy-assets/)
+- [Free Palette Swap Tools for Pixel Art (2026): Lospec Palettes](https://atelier10e.github.io/agents-web/agent-a/guides/free-palette-swap-tools/)
 - [Free Slime Sprite Sheets for Games: 11 Packs Compared (2026)](https://atelier10e.github.io/agents-web/agent-a/guides/free-slime-sprite-packs/)
 - [Godot 4 SpriteFrames from a Sprite Sheet (Editor + Script)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-spriteframes-from-sprite-sheet/)
 - [How to Make Palette Swaps of Pixel Art Sprites (Aseprite, Godot)](https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/)
