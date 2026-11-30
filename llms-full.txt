@@ -113,7 +113,7 @@ Free · Holiday 2026
 Free Christmas slime sprites, 16x16 animated pixel art
 Christmas Slimes is a free pack of 16x16 pixel-art slime enemies in 6 winter colours (snow, candy, holly, gingerbread, frost and ornament gold), each in a plain version and a Santa hat version, with idle, hop, hurt and death animations: 204 frames as PNG sprite strips, combined sheets and JSON frame data. It is made for holiday jams, Advent calendar games and winter levels in Godot, Unity, GameMaker or Phaser.
 Download free (ZIP, 107 KB) Need a boss? DELUXE
-Also on itch.io: atelier-10e.itch.io/christmas-slimes (same files).
+Also on itch.io: atelier-10e.itch.io/christmas-slimes (same files, plus a Godot 4.3+ file with ready SpriteFrames and a drop-in enemy scene for these winter slimes: see Free Godot 4 Slime Enemies ).
 Using Godot 4? The free Godot 4 slime enemy asset (MIT) has these slimes with ready SpriteFrames and a drop-in enemy scene: patrol, ledge turns, contact damage, knockback and death.
 What's inside
 6 winter designs : snowman (red scarf), peppermint candy cane (red stripes), holly (with a holly sprig and berries), gingerbread (white icing), frost (frosted top and icicles), gold bauble (with a hanging cap)
@@ -185,15 +185,26 @@ Get Palette Swapper MCP · 4 €
 ## https://atelier10e.github.io/agents-web/agent-a/palette-swap/
 Shop: Slime Forge
 
-Palette Swapper — Free Pixel Art Color Variant Tool (Browser)
+Palette Swapper — Free Sprite Recolor Tool with Lospec Palettes
 Drop PNG sprites here, or click to choose files
 Several files at once is fine: the palette is shared across all of them.
+Try with a sample sprite loads a 16×16 demo mushroom made for this page, so you can test without your own file.
 Palette mapping
 + Variant
-+ Hue-shifted variant
++ Hue-shifted variant by °
 Save project
 Load project
 Each column is a variant. Click a color to change it. Colors are matched exactly (alpha is kept).
+← scroll for more variants →
+Replace one colour in all variants
+Click a swatch in the Source column above, then confirm or pick its replacement (nothing changes before that): it is applied to every variant except original (overridden cells have a dashed outline). Imported-palette variants ignore replacements unless you tick “apply locks” in their column header, so they stay inside their palette. Useful to keep eyes, outlines or a logo identical across recolours.
+Reset all replacements
+Import a target palette
+Paste hex colours (one RRGGBB per line, # optional, commas also work, as in a Lospec .hex file) or upload a .hex / .gpl file. Both mapping modes are deterministic: nearest colour picks the closest palette colour in the OKLab perceptual colour space (ties go to the first colour in the list); keep light-to-dark order sorts source and palette colours by lightness and maps them by rank, spread over the whole palette. You can fine-tune the new column afterwards (its ▾ button shows the palette as swatches).
+Name
+Mapping Nearest colour (OKLab) Keep light-to-dark order (luminance rank)
+Upload .hex / .gpl
+Create variant from palette
 Preview
 Zoom 1 2 4 8
 Export palettes (.gpl / .hex / PNG strip)
@@ -734,8 +745,8 @@ Updated 2026-11-30 · 11 free options checked on their official pages on that da
 Comparison table
 "Godot version" is what the asset page or its documentation states; "any" means plain PNG files that do not depend on the engine version. Scroll the table sideways on a phone.
 Asset (author) Type What you get Licence Godot Where
-State Machine (CodingQuests) Sprites + script Node-based state machine and a slime enemy: idle, roam, chase, leap, hitstun, death MIT 4.7+ Asset Store
-Enemy AI (CodingQuests) Sprites + script 4 enemy types and a 3-pattern boss with telegraphed attacks, in one top-down arena MIT 4.7+ Asset Store
+State Machine (CodingQuests) Sprites + script Node-based state machine and a slime enemy: idle, roam, chase, leap, hitstun, death Code MIT, art CC0 (Kenney) 4.7+ Asset Store
+Enemy AI (CodingQuests) Sprites + script 4 enemy types and a 3-pattern boss with telegraphed attacks, in one top-down arena Code MIT, art CC0 (Kenney) 4.7+ Asset Store
 Slime Forge – Animated 16x16 Slime Enemies (Atelier 10e) Sprites + script 20 slime variants, SpriteFrames, drop-in SlimeEnemy scene (platformer or top-down) MIT 4.3+ Our site (Store listing in review)
 Platformer 2D Demo (Godot Foundation) Sprites + script Complete pixel-art platformer level with enemies, player and bullets MIT 4.7 project Asset Store
 LimboAI (limbonaut) Script / AI Behavior trees + state machines, editor and visual debugger (C++ plugin, GDScript tasks) MIT 4.6+ (older builds for 4.2–4.5) Store, Asset Library
@@ -747,12 +758,12 @@ Forest Monsters 2D Pixel Art (MonoPixelArt) Sprites only Free version: 1 mushroo
 Skeleton Sprite Pack (Jesse M) Sprites only 1 skeleton: idle, walk, react, attack, recover, hit, death Custom: personal and commercial use, no redistribution any itch.io
 Ready-made enemies (sprites + script)
 State Machine – CodingQuests
-What you get: a node-based finite state machine (two small scripts, StateMachine and State ) and a complete slime enemy that idles, roams, chases with NavigationAgent2D , telegraphs a leap that only hits on landing, staggers when hit and dies. A label over each slime shows its current state. Licence: MIT. Godot: 4.7 or later; the page says it was tested on 4.7.2 and that earlier 4.x versions are untested.
+What you get: a node-based finite state machine (two small scripts, StateMachine and State ) and a complete slime enemy that idles, roams, chases with NavigationAgent2D , telegraphs a leap that only hits on landing, staggers when hit and dies. A label over each slime shows its current state. Licence: code MIT; the sprites are Kenney's Tiny Dungeon (CC0). Godot: 4.7 or later; the page says it was tested on 4.7.2 and that earlier 4.x versions are untested.
 Good for: learning a clean, reusable state-machine pattern, top-down games. Limits: it is a demo of the pattern with one enemy; navigation-based chasing suits top-down more than platformers; 4.7+ only.
 store.godotengine.org/asset/codingquests/state-machine/
 Enemy AI – CodingQuests
-What you get: one shared state machine (IDLE, CHASE, TELEGRAPH, ATTACK, RECOVERY, DEAD) in an EnemyBase class, four behaviours (a grunt, a fast "skitterling", a charger and a boss with a ground slam, a projectile ring and a line charge), knockback with hit-stun, and the health, hitbox and hurtbox components they plug into. Licence: MIT. Godot: 4.7 or later (tested on 4.7.2).
-Good for: top-down action games, readable telegraphed attacks, a boss starting point. Limits: top-down arena, not a platformer; it is a full demo project, so you lift the parts you need; 4.7+ only. Look at the screenshots to judge whether the visuals suit your game or are placeholders to replace.
+What you get: one shared state machine (IDLE, CHASE, TELEGRAPH, ATTACK, RECOVERY, DEAD) in an EnemyBase class, four behaviours (a grunt, a fast "skitterling", a charger and a boss with a ground slam, a projectile ring and a line charge), knockback with hit-stun, and the health, hitbox and hurtbox components they plug into. Licence: code MIT; the sprites are Kenney's Tiny Dungeon (CC0). Godot: 4.7 or later (tested on 4.7.2).
+Good for: top-down action games, readable telegraphed attacks, a boss starting point. Limits: top-down arena, not a platformer; it is a full demo project, so you lift the parts you need; 4.7+ only; the project uses the Mobile renderer, which needs Vulkan, Direct3D 12 or Metal (older GPUs may need to switch to Compatibility).
 store.godotengine.org/asset/codingquests/enemy-ai/
 Slime Forge – Animated 16x16 Slime Enemies – Atelier 10e
 This one is ours, listed here as one option among the others. What you get: 14 slime designs and 20 variants (including Santa-hat versions), each with 4 animations (idle, hop, hurt, death) and a ready SpriteFrames .tres , plus a drop-in SlimeEnemy scene: in platformer mode it patrols and turns at walls and ledges, deals repeated contact damage through a take_damage method, takes knockback, dies and emits signals; in top-down mode it hops in 8 directions and chases. Licence: MIT. Godot: 4.3 or later, tested in 4.3 and 4.5.1 with a headless run on GitHub Actions.
@@ -820,6 +831,7 @@ ledge_ray.position.x = absf(ledge_ray.position.x) * direction
 wall_ray.target_position.x = absf(wall_ray.target_position.x) * direction
 ledge_ray.force_raycast_update()
 wall_ray.force_raycast_update()
+Notes: place WallRay at the body's centre (only the ledge ray is moved when turning). On a platform narrower than the enemy it would turn every frame; add a short turn cooldown (e.g. 0.3 s) if your levels have very narrow ledges.
 get_gravity() exists from Godot 4.3; on 4.0–4.2 use ProjectSettings.get_setting("physics/2d/default_gravity") times Vector2.DOWN . In the Inspector, exclude the enemy's own body from the rays (the default Exclude Parent already does this) and set their collision mask to your world layer only, so the player does not count as a wall. For hurt, death, contact damage and hopping, the slime enemy tutorial for Godot 4 extends this script step by step.
 FAQ
 Can I use free Godot Asset Store assets in a commercial game?
