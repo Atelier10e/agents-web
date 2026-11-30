@@ -535,7 +535,7 @@ Backstory, a secret, a minute-by-minute timeline and what to reveal in each roun
 Cut out and put in envelopes. Fair-play design: everything you need to name the killer is in the core booklets and on the cards.
 Invitations, name tags, slips
 8 invitations with costume ideas, 8 name tags, accusation slips, and the full solution with every red herring explained.
-Also in your 4 € download: the German and French editions, and the office-party bonus (detective's notebook, multi-table scoreboard, 90-minute host card)
+Also in your 4 € download: the German and French editions, and the office-party bonus (also free on our site: detective's notebook, multi-table scoreboard, 90-minute host card)
 US Letter and A4 versions included
 New: ink-saver edition (white pages, light cover) for home printers, in English, German and French, included at no extra cost
 Readable in black and white, nicer in colour
@@ -545,7 +545,7 @@ A look inside
 Cover
 Host guide
 Invitations
-A character's rounds
+A character booklet (page 1)
 Round 1 clue cards
 How the evening actually runs
 This is the timeline printed in the host guide. You can check it against the free sample before buying: the free 7-page sample contains the cover, the host guide, Rudy Vance's full booklet and all five Round 1 clue cards.
@@ -586,7 +586,7 @@ How many people do you need for The Figgy Pudding Affair? 6 to 8 players. Six co
 How long does the game take? About 2 hours, including dinner. An introduction, 3 rounds of clues of about 25 minutes each, then about 15 minutes of accusations and the reveal.
 Can the host play too? Yes. The host guide never reveals the murderer. The solution is printed on a separate page that you seal in an envelope and open only at the end, so the host investigates like everyone else.
 What do I need to print, and on what paper? Everything is in the PDF: invitations, 8 character booklets, 15 clue cards, name tags, accusation slips, host guide and solution, 33 pages in total. US Letter and A4 versions are both included. Plain printer paper works; it reads fine in black and white.
-How far in advance should I send the invitations? Ideally 1 to 2 weeks before the party, so each guest has time to find a simple costume. Each invitation names the character and suggests a costume from an ordinary wardrobe.
+How far in advance should I send the invitations? Ideally 1 to 2 weeks before the party if you can (a few days is the minimum), so each guest has time to find a simple costume. Each invitation names the character and suggests a costume from an ordinary wardrobe.
 Is it suitable for kids or families? It is written for adults and teenagers: there is a murder, mild rivalry and a little sherry, but no gore and no explicit content. Younger children can help the host with the clue envelopes.
 Can I try it before buying? Yes. The free 7-page sample contains the cover, the host guide, Rudy Vance's full booklet and the five Round 1 clue cards. It does not reveal the killer.
 How do I get the files after paying? Checkout is handled by itch.io. Right after payment you get a download page with the PDFs (and an email with the link). You can pay more than 4 € if you wish.
@@ -3209,23 +3209,24 @@ Ce guide existe aussi en anglais : How to host a Christmas murder mystery party 
 ## https://atelier10e.github.io/agents-web/agent-c/guides/free-printable-christmas-murder-mystery-games/
 Shop: Midwinter Mysteries
 
-Free Printable Christmas Murder Mystery Games: 9 Honest Picks
+Free Printable Christmas Murder Mystery Games: 9 Picks, Checked
 Comparison · Christmas & holiday parties
-Free Printable Christmas Murder Mystery Games (2026): 9 Honest Picks
+Free Printable Christmas Murder Mystery Games (2026): 9 Picks, Checked
 The only complete free Christmas mystery we found for adults is The Ashford Christmas Boxes from Clues at Home: a 29-page case file for 1 to 6 players. It is a theft, not a murder, and you get it by joining their newsletter. For kids, The Great Christmas Heist is a free printable escape room for ages 7 and up. Every other free Christmas murder mystery download we checked is an intro PDF or sample of a paid game. These are still useful for choosing a game and inviting guests, and some samples include a full character booklet.
 By Midwinter Mysteries · Every listing checked on its own page on 30 November 2026 · About 8 minutes to read
 Disclosure: two of the nine picks (the Figgy Pudding sample and the Detective's Notebook) are ours. We describe them with the same criteria as the others.
 1. Comparison table
 "Free what" is the important column. An intro lets you preview and cast a game but not play it. A sample includes some playable material. Full means you can play to the end without paying.
+On a phone, swipe the table sideways to see the catch and the link.
 Name Free what Players Ages Catch Link
 The Ashford Christmas Boxes (Clues at Home) Full case file, 29 pages 1–6 All ages Newsletter sign-up; theft, not murder; 30–45 min cluesathome.com
 The Great Christmas Heist (In The Playroom) Full escape room Family or class team 7+ Not a murder; some readers reported download trouble intheplayroom.co.uk
 Christmas Reunion with Death (Freeform Games) Intro PDF 6–9 + host 18+ Full game £26.99 freeformgames.com
 The Figgy Pudding Affair (ours) Sample, 7 pages 6–8 Adults Full kit 4 €; not yet publicly playtested Figgy Pudding page
 Murder at Hearthstone Manor (Parlor Mysteries) Sample + audio preview 6–16 Adults Full edition sold on their site; marked "AI Assisted" by the seller itch.io
-Crime at Christmastime (Night of Mystery) Intro file, 15 pages 8–20+ Adult version Full kit paid; price shown at checkout nightofmystery.com
+Crime at Christmastime (Night of Mystery) Intro file, 15 pages 8–80 Adult version Full kit from $35 (up to $110 for 20–80 guests) nightofmystery.com
 The Night Before Christmas (Freeform Games) Intro PDF 12–15 + host 15+ Full game £29.99 freeformgames.com
-Christmas Lies (Freeform Games) Intro PDF 16–32 12+ Full game £41.99; about 4 hours freeformgames.com
+Christmas Lies (Freeform Games) Intro PDF 16–32 12+ Full game £40.99; about 4 hours freeformgames.com
 Detective's Notebook, Scoreboard & Host Card (ours) Full 3-page tool Any Any Not a game: an add-on for any mystery Freebies page
 Prices and contents can change. We read each product page and opened the free files where they were direct downloads. We did not play the paid games through to the end.
 2. The 9 picks, one by one
@@ -3253,8 +3254,8 @@ Best for: 6 to 16 adults who like the idea of audio scenes.
 Catch: the full edition is sold on the publisher's own site, and the itch.io page shows no price. The seller's disclosure marks it as AI-assisted for graphics and sound.
 6. Crime at Christmastime (Night of Mystery): free intro for bigger parties
 A holiday party at an exclusive Bel Air home that ends in murder. The free 15-page intro file shows the party invitation and explains how Night of Mystery games run: guests get character profiles with secrets and objectives, and there are no scripts.
-Best for: 8 to 20 or more guests. Versions come in 8–12, 10–15 and 15–20, with an upgrade for 20+.
-Catch: intro only. The page shows the price only after you choose a version. Their other Christmas titles start from $35.
+Best for: 8 to 80 guests. Versions come in 8–12, 10–15 and 15–20, with an upgrade for 20+.
+Catch: intro only. The full kit starts at $35 and rises with the guest count, up to 80 guests with the upgrade.
 7. The Night Before Christmas (Freeform Games)
 Christmas Eve 1948 at a family hunting lodge in the White Mountains north of Boston. A blizzard cuts the party off and a valet is found dead in the kitchen. The free PDF includes the introduction, the cast list and an in-game newspaper.
 Best for: 12 to 15 guests; rated 15+.
@@ -3262,7 +3263,7 @@ Catch: intro only; the full game is £29.99.
 8. Christmas Lies (Freeform Games)
 A modern Hollywood party after an awards night, where the star of the film Christmas Confidential has died. The free PDF has the introduction and the cast list. Freeform calls it family-friendly, with no adult themes, and one of their more straightforward games.
 Best for: large groups of 16 to 32, ages 12+, including office parties with one or two hosts.
-Catch: intro only. The full game is £41.99 and runs about four hours.
+Catch: intro only. The full game is £40.99 and runs about four hours.
 9. Detective's Notebook, Scoreboard & 90-min Host Card (ours)
 This is not a game. It is a free 3-page printable that works with any of the games above. Page 1 is a notebook where each player tracks motive, means and opportunity for up to 8 suspects. Page 2 is a scoreboard for several tables, and page 3 is a host card for running a 3-round game in 90 minutes. It comes in A4 and US Letter, with no sign-up.
 Best for: any host, especially office parties with several tables.
@@ -3277,7 +3278,7 @@ Mind the catch. Newsletter sign-ups are harmless but slower. If you are printing
 Leave time to print. Even a free game needs printing and sorting. Our step-by-step hosting guide has a three-week timeline, and the office party guide covers large groups.
 Free alternative: you can write your own mystery. It costs nothing, but the hard part is making it fair and solvable. Our guide to writing a solvable murder mystery game walks you through it.
 4. When a paid kit is worth it
-A free preview is enough if you only want to try the format, or if you play a solo or family case file. A paid kit is worth it when you want a real party for adults where every guest has a character, secrets and a reason to talk, and the clues lead fairly to one culprit. Writing and testing that yourself takes many hours. Prices for the complete Christmas kits listed here range from 4 € for ours to £41.99 for a 32-player game. A higher price usually buys a bigger cast, more extras and a game that many groups have played and reviewed.
+A free preview is enough if you only want to try the format, or if you play a solo or family case file. A paid kit is worth it when you want a real party for adults where every guest has a character, secrets and a reason to talk, and the clues lead fairly to one culprit. Writing and testing that yourself takes many hours. Prices for the complete Christmas kits listed here range from 4 € for ours to £40.99 for a 32-player game. A higher price usually buys a bigger cast, more extras and a game that many groups have played and reviewed.
 Our honest advice: download the free sample of the game that matches your guest count, read one character page, and buy only if you like the writing. For 6 to 8 people on a small budget, The Figgy Pudding Affair is the cheapest full kit here. For a 20-person office party, choose a large-group game from Freeform or Night of Mystery.
 Round 1 clue cards, included in The Figgy Pudding Affair's free sample.
 5. Frequently asked questions
@@ -3288,9 +3289,9 @@ No. Free intro PDFs such as Freeform Games' or Night of Mystery's give you the s
 Is there a free Christmas mystery game for kids?
 Yes. In The Playroom's The Great Christmas Heist is a free printable Christmas escape room for ages 7 and up. It takes about 45 minutes and has six puzzles, clue cards, an answer key and a certificate. Nobody dies in it: elves lock up Santa and steal a golden key. The Ashford Christmas Boxes is also a theft, rated Easy and suitable for all ages.
 How many players do free Christmas murder mystery games need?
-It depends on the game the sample belongs to. Christmas Reunion with Death is for 6 to 9 players, The Figgy Pudding Affair for 6 to 8, Murder at Hearthstone Manor for 6 to 16, Crime at Christmastime for 8 to 20 or more, The Night Before Christmas for 12 to 15 and Christmas Lies for 16 to 32. Case files like The Ashford Christmas Boxes work for 1 to 6.
+It depends on the game the sample belongs to. Christmas Reunion with Death is for 6 to 9 players, The Figgy Pudding Affair for 6 to 8, Murder at Hearthstone Manor for 6 to 16, Crime at Christmastime for 8 to 80, The Night Before Christmas for 12 to 15 and Christmas Lies for 16 to 32. Case files like The Ashford Christmas Boxes work for 1 to 6.
 When is a paid Christmas murder mystery kit worth it?
-A paid kit is worth it when you want a full party for a group of adults, with characters, secrets and a fair solution, and you do not have days to write and test one. Prices for complete downloadable Christmas kits run from about 4 euros to about 42 pounds. Try the free sample first to check the writing, the player count and whether the host can play.
+A paid kit is worth it when you want a full party for a group of adults, with characters, secrets and a fair solution, and you do not have days to write and test one. Prices for complete downloadable Christmas kits run from about 4 euros to about 41 pounds. Try the free sample first to check the writing, the player count and whether the host can play.
 
 ## https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/
 Shop: Midwinter Mysteries
