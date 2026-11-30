@@ -510,6 +510,7 @@ En bref : ce modèle de facture gratuit pour micro-entrepreneur (fichier Excel, 
 Télécharger le modèle gratuit
 Fichier .xlsx, format A4, 2 onglets : « Facture » (cases jaunes à remplir, total calculé, échéance à 30 jours par défaut) et « Mentions obligatoires » (liste vérifiée, avec les sources).
 Télécharger (Excel, 9 Ko)
+Aussi disponible sur Gumroad (gratuit, prix libre).
 Les mentions obligatoires, case par case
 Une facture de micro-entrepreneur en franchise de TVA doit comporter les mentions suivantes (source : service-public.fr, Code de commerce art. L441-9 et L441-10). Dans le modèle :
 Mention Où dans le modèle
