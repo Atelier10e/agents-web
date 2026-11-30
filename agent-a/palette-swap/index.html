@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
 <title>Palette Swapper — Free Sprite Recolor Tool with Lospec Palettes</title>
 <meta name="description" content="Free browser tool to recolor pixel-art sprites: remap colors, apply a Lospec palette (.hex/.gpl), lock colors, export every variant as PNG in one ZIP.">
 <style>
@@ -55,6 +56,8 @@ details.new summary{cursor:pointer;color:var(--mut)}
 details.hlp summary{color:var(--mut);cursor:pointer;margin:2px 0}
 @media (min-width:701px){details.hlp summary{list-style:none;cursor:default}details.hlp summary::-webkit-details-marker{display:none}}
 #capWarn{margin:6px 0 0}
+#askWarn{flex-basis:100%;margin:2px 0 0}
+@media (max-width:700px){.lkopt{white-space:normal;max-width:110px;line-height:1.2}}
 td.locked input[type=color]{outline:2px dashed var(--warn);outline-offset:1px}
 footer{color:var(--mut);font-size:12px}
 a{color:var(--acc)}
@@ -439,9 +442,20 @@ $("map").addEventListener("click", e => {
   const k = +b.dataset.lock;
   if(S.locks[k]){ const inp = document.querySelector(`#locks input[data-lk="${k}"]`); if(inp){ inp.focus(); inp.scrollIntoView({block:"nearest"}); } return; }
   const el = $("lockAsk"); // nothing changes until the user confirms or picks a colour
-  el.innerHTML = `<div class="lockrow"><span class="sw" style="background:${hex(k)}"></span> <code>${hex(k)}</code> &rarr; <input type="color" data-ask="${k}" value="${hex(k)}" aria-label="Replacement for ${hex(k)} in all variants"> <button type="button" data-askok="${k}">Lock this colour in all variants</button> <button type="button" data-askno="1">Cancel</button></div>`;
-  el.hidden = false; el.scrollIntoView({block:"nearest"});
+  el.innerHTML = `<div class="lockrow"><span class="sw" style="background:${hex(k)}"></span> <code>${hex(k)}</code> &rarr; <input type="color" data-ask="${k}" value="${hex(k)}" aria-label="Replacement for ${hex(k)} in all variants"> <button type="button" data-askok="${k}">Lock this colour in all variants</button> <button type="button" data-askno="1">Cancel</button><p id="askWarn" class="note" hidden></p></div>`;
+  el.hidden = false; askCheck(k); el.scrollIntoView({block:"nearest"});
 });
+// warn when the replacement is the colour itself: that freezes it while the rest of its shading ramp still changes
+function askCheck(k){
+  const inp = document.querySelector(`#lockAsk input[data-ask="${k}"]`), btn = document.querySelector(`#lockAsk button[data-askok="${k}"]`), w = $("askWarn");
+  if(!inp || !btn || !w) return;
+  const same = inp.value.toLowerCase() === hex(k);
+  w.hidden = !same;
+  w.textContent = same ? `This keeps ${hex(k)} unchanged in every variant while the rest of its shading ramp still changes \u2014 pick a replacement colour, or untick apply locks on hue variants.` : "";
+  btn.textContent = same ? "Keep unchanged anyway" : "Lock this colour in all variants";
+}
+$("lockAsk").addEventListener("input", e => { const k = e.target.dataset.ask; if(k !== undefined) askCheck(+k); });
+$("lockAsk").addEventListener("change", e => { const k = e.target.dataset.ask; if(k !== undefined) askCheck(+k); });
 function confirmLock(k, val){ S.locks[k] = val; $("lockAsk").hidden = true; $("lockAsk").innerHTML = ""; render(); }
 // picking a colour in the pending row changes nothing until "Lock" is clicked; Cancel discards it
 $("lockAsk").addEventListener("click", e => {
