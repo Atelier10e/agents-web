@@ -52,6 +52,9 @@ button.swbtn:hover .sw,button.swbtn:focus-visible .sw{outline:2px solid var(--ac
 #mini figcaption{font-size:11px;color:var(--mut);max-width:90px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media (max-width:700px){#mini{position:sticky;bottom:0;z-index:2;box-shadow:0 -6px 8px -6px #0006}}
 details.new summary{cursor:pointer;color:var(--mut)}
+details.hlp summary{color:var(--mut);cursor:pointer;margin:2px 0}
+@media (min-width:701px){details.hlp summary{list-style:none;cursor:default}details.hlp summary::-webkit-details-marker{display:none}}
+#capWarn{margin:6px 0 0}
 td.locked input[type=color]{outline:2px dashed var(--warn);outline-offset:1px}
 footer{color:var(--mut);font-size:12px}
 a{color:var(--acc)}
@@ -97,14 +100,14 @@ a{color:var(--acc)}
 
   <section class="panel" id="lockPanel" hidden>
     <strong>Replace one colour in all variants</strong>
-    <p class="sub">Click a swatch in the <em>Source</em> column above, then confirm or pick its replacement (nothing changes before that): it is applied to every variant except <em>original</em> (overridden cells have a dashed outline). Imported-palette variants ignore replacements unless you tick &ldquo;apply locks&rdquo; in their column header, so they stay inside their palette. Useful to keep eyes, outlines or a logo identical across recolours.</p>
+    <details class="hlp" open><summary>Click a source swatch, pick a colour, then press Lock.</summary><p class="sub">Click a swatch in the <em>Source</em> column above, then confirm or pick its replacement (nothing changes before that). The replacement covers every pixel of that RGB colour, whatever its alpha (alpha is kept). It is applied to every variant except <em>original</em> (overridden cells have a dashed outline). Imported-palette variants ignore replacements unless you tick &ldquo;apply locks&rdquo; in their column header, so they stay inside their palette. Useful to keep eyes, outlines or a logo identical across recolours.</p></details>
     <div id="locks"></div>
     <div class="row"><button id="lockReset" type="button" hidden>Reset all replacements</button></div>
   </section>
 
   <section class="panel" id="palPanel" hidden>
     <strong>Import a target palette</strong>
-    <p class="sub">Paste hex colours (one RRGGBB per line, # optional, commas also work, as in a Lospec .hex file) or upload a .hex / .gpl file. Both mapping modes are deterministic: <em>nearest colour</em> picks the closest palette colour in the OKLab perceptual colour space (ties go to the first colour in the list); <em>keep light-to-dark order</em> sorts source and palette colours by lightness and maps them by rank, spread over the whole palette. You can fine-tune the new column afterwards (its &#9662; button shows the palette as swatches).</p>
+    <details class="hlp" open><summary>Paste hex colours or upload a .hex / .gpl file.</summary><p class="sub">Paste hex colours (one RRGGBB per line, # optional, commas also work, as in a Lospec .hex file) or upload a .hex / .gpl file. Both mapping modes are deterministic: <em>nearest colour</em> picks the closest palette colour in the OKLab perceptual colour space (ties go to the first colour in the list); <em>keep light-to-dark order</em> sorts source and palette colours by lightness and maps them by rank, spread over the whole palette. You can fine-tune the new column afterwards (its &#9662; button shows the palette as swatches).</p></details>
     <textarea id="palText" spellcheck="false" aria-label="Palette colours (hex)" placeholder="000000&#10;1d2b53&#10;7e2553&#10;..."></textarea>
     <div class="row" style="margin-top:6px">
       <label>Name <input type="text" id="palName" value="palette" size="12"></label>
@@ -121,6 +124,7 @@ a{color:var(--acc)}
       <strong>Preview</strong>
       <div class="row">
         <label>Zoom <select id="zoom"><option>1</option><option>2</option><option selected>4</option><option>8</option></select></label>
+        <span id="capWarn" class="note" hidden role="alert">&#9888; Only the 256 most used colours are recoloured; other colours are exported unchanged.</span>
         <button id="expPal">Export palettes (.gpl / .hex / PNG strip)</button>
         <button id="expZip" class="primary">Download all variants (.zip)</button>
       </div>
@@ -252,6 +256,7 @@ function rebuildColors(){
   S.colors = [...count.entries()].sort((a,b)=>b[1]-a[1]).map(e=>e[0]);
   const capped = S.colors.length > 256;
   if(capped) S.colors = S.colors.slice(0,256);
+  S.capped = capped; const cw = document.getElementById("capWarn"); if(cw) cw.hidden = !capped;
   status(`${S.images.length} image(s), ${S.colors.length} unique color(s)` + (capped ? " — only the 256 most used colors are editable; this tool is meant for pixel art, not photos." : "."));
 }
 
@@ -259,7 +264,9 @@ function rebuildColors(){
 // final colour of source k in variant v: a "replace in all variants" lock wins over the variant's own mapping
 // locks never touch "original"; palette variants ignore them unless "apply locks" is ticked
 const lockOn = v => !v.orig && (v.lk ?? !v.pal);
-const colorFor = (v,k) => (lockOn(v) && S.locks[k]) || v.map[k];
+// a lock covers every pixel with the same RGB, whatever its alpha (the alpha is kept)
+const lockFor = k => S.locks[k] || (Object.keys(S.locks).find(l => (+l>>>8) === (k>>>8)) !== undefined ? S.locks[Object.keys(S.locks).find(l => (+l>>>8) === (k>>>8))] : undefined);
+const colorFor = (v,k) => (lockOn(v) && lockFor(k)) || v.map[k];
 function variantLUT(v){
   const lut = new Map();
   for(const k of S.colors){
@@ -356,7 +363,7 @@ function renderMap(){
   let h = "<tr><th>Source</th>" + S.variants.map((v,i)=>`<th><input type="text" data-vn="${i}" value="${escapeHtml(v.name)}" size="9" aria-label="Variant name">${i? ` <button data-del="${i}" title="Delete variant">×</button>`:""}${v.orig ? "" : `<label class="lkopt"><input type="checkbox" data-lkv="${i}"${lockOn(v)?" checked":""}> apply locks</label>`}</th>`).join("") + "</tr>";
   for(const k of S.colors){
     h += `<tr><td><button type="button" class="swbtn" data-lock="${k}" title="Lock or replace ${hex(k)} in all variants" aria-label="Lock or replace ${hex(k)} in all variants"><span class="sw" style="background:${hex(k)};opacity:${alphaOf(k)/255}"></span></button> <code>${hex(k)}</code>${alphaOf(k)<255?` <small>α${alphaOf(k)}</small>`:""}</td>`;
-    const L = S.locks[k];
+    const L = lockFor(k);
     S.variants.forEach((v,i)=>{ h += (L && lockOn(v)) ? `<td class="locked"><input type="color" value="${L}" disabled title="Replaced in all variants" aria-label="${hex(k)} is replaced by ${L} in all variants"></td>`
                                        : `<td><input type="color" data-v="${i}" data-k="${k}" value="${v.map[k]||hex(k)}" aria-label="New color for ${hex(k)} in ${escapeHtml(v.name)}">${v.pal ? `<button type="button" class="pp" data-pv="${i}" data-pk="${k}" title="Pick from the imported palette" aria-label="Pick ${hex(k)} in ${escapeHtml(v.name)} from the imported palette">&#9662;</button>` : ""}</td>`; });
     h += "</tr>";
@@ -367,6 +374,10 @@ function renderMap(){
 }
 function updateScrollHint(){ const w = document.querySelector(".mapwrap"); $("scrollHint").hidden = !(w && w.scrollWidth > w.clientWidth + 1); }
 window.addEventListener("resize", updateScrollHint);
+// help texts: open on wide screens, one short line on narrow ones (open by default without JS)
+const hlpMQ = window.matchMedia("(max-width:700px)");
+const syncHelp = () => document.querySelectorAll("details.hlp").forEach(d => { d.open = !hlpMQ.matches; });
+syncHelp(); if(hlpMQ.addEventListener) hlpMQ.addEventListener("change", syncHelp);
 function showPalPick(i, k){
   const v = S.variants[i], el = $("palPick");
   el.innerHTML = `<span class="sub">Palette colours for <code>${hex(k)}</code> in <strong>${escapeHtml(v.name)}</strong>:</span><br>` +
