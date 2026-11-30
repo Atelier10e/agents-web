@@ -9,8 +9,8 @@
       "achat": "https://atelier-10e.itch.io/slime-forge-deluxe-animated-slime-enemies-king-slime-boss-16x16?utm_source=atelier"
     },
     {
-      "titre": "Free Godot 4 Slime Enemies — 14 animated 16x16 designs + enemy script",
-      "accroche": "Free MIT asset for Godot 4.3+: 14 slime designs (+6 Santa-hat versions) with idle, hop, hurt and death, ready-made SpriteFrames and a drop-in enemy scene for platformers and top-down RPGs: patrol or chase, contact damage, knockback.",
+      "titre": "Free Godot 4 Slime Enemies — 14 designs, 20 variants + enemy script",
+      "accroche": "Free MIT asset for Godot 4.3+: 14 slime designs, 20 variants with Santa hats, idle/hop/hurt/death, ready SpriteFrames and a drop-in enemy scene (platformer or top-down). Tested in Godot 4.3 and 4.5.1.",
       "image": "godot-slime-enemies/cover.png",
       "prix": "Free",
       "page": "godot-slime-enemies/",
@@ -34,17 +34,9 @@
       "image": "christmas-slimes/cover_630x500.png",
       "prix": "Free",
       "page": "christmas-slimes/",
-      "achat": "",
+      "achat": "https://atelier-10e.itch.io/christmas-slimes?utm_source=atelier",
       "gratuit": "christmas-slimes/slime-forge-christmas-slimes-v1.0.zip",
       "gratuit_label": "Download free"
-    },
-    {
-      "titre": "Santa King Slime — 32x32 Christmas boss + gift box mimic",
-      "accroche": "A 32x32 Christmas boss slime in 6 winter colourways with a ground-pound slam, plus a 16x16 gift box mimic enemy. Godot 4 SpriteFrames included. itch.io page coming soon.",
-      "image": "santa-king/cover_630x500.png",
-      "prix": "2,50 € (soon)",
-      "page": "santa-king/",
-      "achat": ""
     },
     {
       "titre": "Palette Swapper MCP",
@@ -55,8 +47,8 @@
       "achat": "https://atelier-10e.itch.io/palette-swapper-mcp?utm_source=atelier"
     },
     {
-      "titre": "Palette Swapper",
-      "accroche": "Make colour variants of your pixel-art sprites right in the browser, then export them all as PNG in one ZIP.",
+      "titre": "Palette Swapper v0.2 — free sprite recolor tool",
+      "accroche": "Make colour variants of your pixel-art sprites in the browser: remap colours, apply any Lospec palette (.hex/.gpl), keep chosen colours fixed in every variant, export all as PNG in one ZIP.",
       "image": "palette-swapper-mcp/shot1_variants_sheet.png",
       "prix": "Free · pay what you want",
       "page": "palette-swap/",

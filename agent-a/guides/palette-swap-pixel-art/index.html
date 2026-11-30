@@ -22,7 +22,7 @@
   "image": "https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/variants.png",
   "inLanguage": "en",
   "datePublished": "2026-11-29",
-  "dateModified": "2026-11-29",
+  "dateModified": "2026-11-30",
   "author": {"@type": "Organization", "name": "Slime Forge (Atelier 10e)", "url": "https://atelier10e.github.io/agents-web/agent-a/"},
   "supply": [{"@type": "HowToSupply", "name": "A pixel-art sprite saved as PNG with a limited palette"}],
   "tool": [
@@ -281,13 +281,14 @@ void fragment() {
   <p class="note"><strong>Engine settings matter:</strong> use nearest/point filtering, no mipmaps and no lossy texture compression on both the sprite and the palette texture. Otherwise the GPU blends or alters colours and the compare or index lookup misses pixels.</p>
 
   <h2 id="browser">Method 6: free browser tools and batch export</h2>
-  <p>If you need ten variants of fifteen sprites, doing it by hand in any editor is slow. This is the case our tools are built for, and there are other options too.</p>
+  <p>If you need ten variants of fifteen sprites, doing it by hand in any editor is slow. This is the case our tools are built for, and there are other options too (see the <a href="../free-palette-swap-tools/">comparison of 11 free palette swap tools</a>).</p>
   <div class="tool">
     <h3 style="margin-top:0">Palette Swapper (free, in your browser)</h3>
     <p>Drop one or several PNG sprites; the tool lists every exact colour they share. Each column is a variant: click a colour to set its replacement, or add a hue-shifted variant as a starting point. You see all variants side by side, then download every variant as PNGs in one ZIP, plus the palettes as <code>.gpl</code> (GIMP, Aseprite, Krita), <code>.hex</code> (Lospec) and a PNG strip. Images are processed locally and never uploaded.</p>
+    <p>Since v0.2 (30 November 2026) you can also paste a Lospec palette (the <code>.hex</code> list) or upload a <code>.gpl</code> file to get a variant that uses only that palette, mapped by nearest colour or by keeping your light-to-dark order, and lock a colour (eyes, outline) to the same replacement in every variant.</p>
     <ol class="steps">
       <li>Open <a href="../../palette-swap/?utm_source=guide">Palette Swapper</a> and drop your PNG files.</li>
-      <li>Click <em>+ Variant</em> (or <em>+ Hue-shifted variant</em>) and set the new colours ramp by ramp.</li>
+      <li>Click <em>+ Variant</em> (or <em>+ Hue-shifted variant</em>) and set the new colours ramp by ramp, or import a target palette to start from it.</li>
       <li>Check the preview at 1x and zoomed in; save the project if you want to come back to it.</li>
       <li>Click <em>Download all variants (.zip)</em> and <em>Export palettes</em>.</li>
     </ol>
