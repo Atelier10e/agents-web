@@ -34,6 +34,7 @@ Guides:
 - [Livre des recettes micro-entrepreneur 2027 : modèle PDF gratuit](https://atelier10e.github.io/agents-web/agent-b/guides/modele-livre-des-recettes-micro-entrepreneur/) — Modèle à imprimer avec les colonnes obligatoires (date, client, nature, catégorie vente/prestation, facture, règlement, montant), registre des achats et récapitulatif du mois. Janvier 2027 en exemple, récapitulatif trimestriel et pages vierges réutilisables pour chaque mois, 13 pages A4. (Gratuit)
 - [Tableur micro-entrepreneur 2027 (Excel, Google Sheets)](https://atelier10e.github.io/agents-web/agent-b/suivi-micro/) — Livre des recettes qui calcule : somme à mettre de côté pour l'URSSAF chaque mois, activités mixtes ventilées par catégorie comme sur la déclaration, alerte seuil TVA et échéances 2027. (5 €)
 - [Simulateur gratuit URSSAF et TVA](https://atelier10e.github.io/agents-web/agent-b/simulateur/) — Entrez ce que vous avez encaissé : vous obtenez la somme à mettre de côté et votre position face au seuil de TVA. Sans inscription. (Gratuit)
+- [Calculateur de TJM micro-entrepreneur 2027 (Excel gratuit)](https://atelier10e.github.io/agents-web/agent-b/simulateur/) — Indiquez le revenu net visé, vos frais et vos congés : le fichier calcule le TJM et le taux horaire à facturer après cotisations URSSAF, CFP et versement libératoire, et vérifie le plafond micro et la franchise de TVA. (Gratuit)
 
 Guides:
 
