@@ -20,6 +20,7 @@
 - [Krimidinner zu Hause organisieren (Leitfaden)](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/): Anleitung für ein Weihnachts-Krimidinner zu Hause – Zeitplan, Rollen, Menü in 3 Akten, Ablauf, Checkliste, ehrlicher Vergleich der Optionen, FAQ.
 
 - [Krimidinner bei der Weihnachtsfeier in der Firma](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachtsfeier-firma/): Krimidinner für die Firmen-Weihnachtsfeier – Tische parallel, Ablauf für 60/90/120 Minuten, online und hybrid, Kostenvergleich (Stand 29.11.2026), Checkliste, FAQ.
+- [Krimidinner Weihnachten zum Ausdrucken: kostenlos?](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachten-kostenlos/): ehrlicher Vergleich (Stand 30.11.2026): was es an kostenlosen Krimidinnern und Leseproben wirklich gibt, Preise, Personenzahl, Alter und Haken.
 
 ## Français
 - [Murder party de Noël à imprimer](https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/): « Meurtre à Holly Lodge », édition française A4 de la murder party pour 6 à 8 joueurs, environ 2 heures, 4 €, extrait gratuit.
