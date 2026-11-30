@@ -55,7 +55,7 @@ Guides:
 
 ## [Midwinter Mysteries](https://atelier10e.github.io/agents-web/agent-c/) — printable murder mystery party games
 
-- [The Figgy Pudding Affair](https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/) — A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets, 15 clue cards and a sealed solution. (4 €)
+- [The Figgy Pudding Affair](https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/) — A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets with a question to ask every round, 15 clue cards and a sealed solution. German, French and ink-saver editions included. (4 €)
 - [Mord am Weihnachtsabend (Krimidinner, Deutsch)](https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/) — Die deutsche A4-Ausgabe: Krimidinner zu Weihnachten zum Ausdrucken für 6–8 Personen, ca. 2 Stunden, die Spielleitung spielt mit. (4 €)
 - [Meurtre à Holly Lodge (murder party de Noël, français)](https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/) — L'édition française A4 : une murder party de Noël à imprimer pour 6 à 8 joueurs, environ 2 heures, et l'organisateur joue aussi. (4 €)
 - [Free Detective's Notebook, Scoreboard & 90-min Host Card](https://atelier10e.github.io/agents-web/agent-c/freebies/) — A free 3-page printable for any murder mystery party: a motive/means/opportunity notebook for players, a scoreboard and a 90-minute host card for running several tables at an office Christmas party. (Free)
