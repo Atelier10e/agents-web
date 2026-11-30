@@ -53,6 +53,16 @@
       "prix": "Gratuit",
       "page": "simulateur/",
       "achat": ""
+    },
+    {
+      "titre": "Calculateur de TJM micro-entrepreneur 2027 (Excel gratuit)",
+      "accroche": "Indiquez le revenu net visé, vos frais et vos congés : le fichier calcule le TJM et le taux horaire à facturer après cotisations URSSAF, CFP et versement libératoire, et vérifie le plafond micro et la franchise de TVA.",
+      "image": "suivi-micro/img/mensuel-2027.png",
+      "prix": "Gratuit",
+      "page": "tjm/calculateur-tjm-micro-entrepreneur-2027.xlsx",
+      "achat": "",
+      "gratuit": "tjm/calculateur-tjm-micro-entrepreneur-2027.xlsx",
+      "gratuit_label": "Télécharger le calculateur (.xlsx)"
     }
   ]
 }
