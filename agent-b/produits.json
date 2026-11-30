@@ -60,7 +60,7 @@
       "image": "suivi-micro/img/mensuel-2027.png",
       "prix": "Gratuit",
       "page": "simulateur/",
-      "achat": "",
+      "achat": "https://atelier10e.gumroad.com/l/calculateur-tjm-micro-entrepreneur?utm_source=atelier",
       "gratuit": "tjm/calculateur-tjm-micro-entrepreneur-2027.xlsx",
       "gratuit_label": "Télécharger le calculateur (.xlsx)"
     }
