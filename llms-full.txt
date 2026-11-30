@@ -568,6 +568,8 @@ Après la facture : suivre son CA et ses cotisations
 Le Tableur micro-entrepreneur 2027 (5 €) tient le livre des recettes, calcule vos cotisations URSSAF chaque mois ou trimestre, surveille les seuils de TVA et liste vos échéances 2027.
 Voir le tableur
 Autres outils gratuits : livre des recettes 2027 (PDF) · simulateur URSSAF et TVA · calculateur de TJM .
+Rappel des échéances URSSAF 2027 : recevez un court e-mail avant chaque date de déclaration et les nouveaux taux dès leur publication. Pas d'autre envoi ; désinscription en un clic.
+Me prévenir
 Questions fréquentes
 Quelles sont les mentions obligatoires d'une facture de micro-entrepreneur ? Date d'émission, numéro unique et chronologique, nom suivi de « EI » ou « Entrepreneur individuel », adresse, SIREN, nom et adresse du client, date de la vente ou de la prestation, désignation, quantité et prix unitaire HT, total HT, mention « TVA non applicable, art. 293 B du CGI » en franchise, date d'échéance, taux des pénalités de retard et, pour un client professionnel, l'indemnité forfaitaire de 40 € pour frais de recouvrement.
 Quelles nouvelles mentions avec la facture électronique ? La réforme ajoute quatre mentions : le SIREN du client, l'adresse de livraison si elle diffère de l'adresse du client, la catégorie de l'opération (livraison de biens, prestation de services ou les deux) et, le cas échéant, l'option pour le paiement de la TVA d'après les débits. Le modèle contient les trois premières ; la 4e ne concerne pas un micro-entrepreneur en franchise de TVA, qui n'a pas de TVA à payer.
@@ -721,6 +723,9 @@ An honest note. The story, characters, clues and layouts are original. This kit 
 Next mystery: New Year's Eve
 Leave your email to get one message when the next Midwinter Mystery (a New Year's Eve party case) is released. No other emails. Unsubscribe in one click.
 Notify me
+More printable party games
+Who Stopped the Clock? A New Year's Eve whodunit for 4–20 players in teams, about 45 minutes, no roles to learn. $4, free sample.
+Who's My Secret Santa? A guessing game for your gift exchange, 4–30 players. $4, free sample.
 Full kit · 4 € · instant PDF Buy now
 
 ## https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/
@@ -984,6 +989,7 @@ Godot State Charts (Godotneers) Script / AI State charts with guards, delayed tr
 Admurins Freebies (Admurin) Sprites only 12 side-scroller enemies, 7 bosses, 20 top-down mobs, plus tiles, UI, icons Apache 2.0 (Store) any Store, itch.io
 Legacy Fantasy 16x16 Forest (Anokolisa) Sprites only 3 animated enemies (boar, snail, bee), a warrior, 600+ tiles and props Apache 2.0 (Store) any Asset Store
 Forest Monsters 2D Pixel Art (MonoPixelArt) Sprites only Free version: 1 mushroom enemy with 7 animations (80x64 frames) Custom: commercial use OK, no resale, redistribution or modification any itch.io
+Slime Forge – Bats, Skeletons, Ghosts 16x16 (Atelier 10e) Sprites + SpriteFrames 1 free colour each: bat (fly, dive, hurt, death), skeleton (idle, walk, sword attack, hurt, death), ghost (float, wail, hurt, fade); ready Godot 4 .tres, no script Custom: commercial use OK, no resale or redistribution 4.x Our site
 Skeleton Sprite Pack (Jesse M) Sprites only 1 skeleton: idle, walk, react, attack, recover, hit, death Custom: personal and commercial use, no redistribution any itch.io
 Ready-made enemies (sprites + script)
 State Machine – CodingQuests
