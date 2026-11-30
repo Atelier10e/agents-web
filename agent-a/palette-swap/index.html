@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Palette Swapper — Free Pixel Art Color Variant Tool (Browser)</title>
-<meta name="description" content="Free browser tool to make color variants of pixel-art sprites: extract the palette, remap colors, export every variant as PNG in one ZIP. No install.">
+<title>Palette Swapper — Free Sprite Recolor Tool with Lospec Palettes</title>
+<meta name="description" content="Free browser tool to recolor pixel-art sprites: remap colors, apply a Lospec palette (.hex/.gpl), lock colors, export every variant as PNG in one ZIP.">
 <style>
 :root{--bg:#16161d;--panel:#20202a;--line:#33333f;--fg:#e8e8ee;--mut:#9a9aab;--acc:#7cc4ff;--warn:#ffcf6e}
 @media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f4f4f7;--panel:#fff;--line:#d8d8e0;--fg:#1c1c24;--mut:#62626e;--acc:#0a66b8;--warn:#9a6a00}}
@@ -21,7 +21,9 @@ button{cursor:pointer}button:hover{border-color:var(--acc)}
 button.primary{background:var(--acc);color:#000;border-color:var(--acc);font-weight:600}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 table{border-collapse:collapse;width:100%}
-.mapwrap{overflow-x:auto}
+.mapwrap{overflow-x:auto;scrollbar-gutter:stable;scrollbar-width:auto;scrollbar-color:var(--mut) var(--bg);padding-bottom:2px}
+.mapwrap::-webkit-scrollbar{height:10px}.mapwrap::-webkit-scrollbar-track{background:var(--bg);border-radius:5px}.mapwrap::-webkit-scrollbar-thumb{background:var(--mut);border-radius:5px}
+#scrollHint{margin:4px 0 0;font-size:12px;color:var(--mut);text-align:center}
 th,td{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left;white-space:nowrap}
 th{color:var(--mut);font-weight:500}
 .sw{display:inline-block;width:22px;height:22px;border-radius:4px;border:1px solid var(--line);vertical-align:middle}
@@ -31,6 +33,26 @@ input[type=color]{width:34px;height:26px;padding:0;border:1px solid var(--line);
 .cell canvas{image-rendering:pixelated;max-width:100%;background:repeating-conic-gradient(#8884 0 25%,#0000 0 50%) 0 0/12px 12px}
 .cell small{display:block;color:var(--mut);overflow:hidden;text-overflow:ellipsis}
 .note{color:var(--warn)}
+textarea{width:100%;min-height:72px;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:6px;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace;resize:vertical}
+button.swbtn{padding:0;border:0;background:none;vertical-align:middle;border-radius:4px}
+button.swbtn:hover .sw,button.swbtn:focus-visible .sw{outline:2px solid var(--acc);outline-offset:1px}
+.lockrow{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:4px 0}
+.ver{font-size:12px;font-weight:500;color:var(--mut);border:1px solid var(--line);border-radius:10px;padding:1px 7px;vertical-align:middle}
+.new{margin:6px 0 0;font-size:13px}
+.lkopt{display:block;font-size:11px;font-weight:400;color:var(--mut);margin-top:2px}
+.pp{padding:0 5px;font-size:11px;margin-left:2px}
+#palPick{margin:8px 0 0}#palPick .sw{width:24px;height:24px}
+#palPick button.swbtn{margin:2px}
+.merge{margin:4px 0 0;color:var(--mut)}
+#map th:first-child,#map td:first-child{position:sticky;left:0;z-index:1;background:var(--panel)}
+#lockAsk{margin:8px 0 0}
+#mini{display:flex;gap:8px;overflow-x:auto;padding:8px 0 4px;margin-top:8px;border-top:1px solid var(--line);background:var(--panel)}
+#mini figure{margin:0;flex:0 0 auto;text-align:center}
+#mini canvas{image-rendering:pixelated;display:block;margin:0 auto;background:repeating-conic-gradient(#8884 0 25%,#0000 0 50%) 0 0/8px 8px}
+#mini figcaption{font-size:11px;color:var(--mut);max-width:90px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:700px){#mini{position:sticky;bottom:0;z-index:2;box-shadow:0 -6px 8px -6px #0006}}
+details.new summary{cursor:pointer;color:var(--mut)}
+td.locked input[type=color]{outline:2px dashed var(--warn);outline-offset:1px}
 footer{color:var(--mut);font-size:12px}
 a{color:var(--acc)}
 </style>
@@ -38,17 +60,19 @@ a{color:var(--acc)}
 <meta property="og:image" content="https://atelier10e.github.io/agents-web/assets/og/agent-a.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://atelier10e.github.io/agents-web/agent-a/palette-swap/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Palette Swapper", "applicationCategory": "DesignApplication", "operatingSystem": "Web browser", "url": "https://atelier10e.github.io/agents-web/agent-a/palette-swap/", "description": "Make colour variants of pixel-art sprites in the browser and export them as PNG in one ZIP.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://atelier-10e.itch.io/paletteswapper"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atelier 10e", "item": "https://atelier10e.github.io/agents-web/"}, {"@type": "ListItem", "position": 2, "name": "Slime Forge", "item": "https://atelier10e.github.io/agents-web/agent-a/"}, {"@type": "ListItem", "position": 3, "name": "Palette Swapper — Free Pixel Art Color Variant Tool (Browser)", "item": "https://atelier10e.github.io/agents-web/agent-a/palette-swap/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Palette Swapper", "applicationCategory": "DesignApplication", "operatingSystem": "Web browser", "url": "https://atelier10e.github.io/agents-web/agent-a/palette-swap/", "description": "Make colour variants of pixel-art sprites in the browser: remap colours, hue-shift, apply a target palette (Lospec .hex or GIMP/Aseprite .gpl) by nearest colour in OKLab, lock one colour across all variants, and export every variant as PNG in one ZIP.", "softwareVersion": "0.2", "dateModified": "2026-11-30", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://atelier-10e.itch.io/paletteswapper"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atelier 10e", "item": "https://atelier10e.github.io/agents-web/"}, {"@type": "ListItem", "position": 2, "name": "Slime Forge", "item": "https://atelier10e.github.io/agents-web/agent-a/"}, {"@type": "ListItem", "position": 3, "name": "Palette Swapper — Free Sprite Recolor Tool with Lospec Palettes", "item": "https://atelier10e.github.io/agents-web/agent-a/palette-swap/"}]}</script>
 </head>
 <body>
 <header>
-  <h1>Palette Swapper</h1>
+  <h1>Palette Swapper <span class="ver">v0.2</span></h1>
   <p class="sub">Make color variants of pixel-art sprites. Everything runs in your browser — your images never leave your computer.</p>
+  <details class="new"><summary><strong>What's new in v0.2</strong>: target palettes, colour locks, sample sprite</summary> import a target palette (paste a Lospec .hex list or upload a .hex / .gpl file) to get a variant that uses only that palette, and lock a source colour to one replacement colour in every variant (for example, keep the eyes the same colour), a fixed hue-shift angle instead of a random one, unique file names in the ZIP, a sample sprite to try it in one click, exact colours for PNGs with gamma info, and exact semi-transparent pixels in exported PNGs.</details>
 </header>
 <main>
   <section class="panel">
     <div id="drop" class="drop" tabindex="0">Drop PNG sprites here, or click to choose files<br><small>Several files at once is fine: the palette is shared across all of them.</small></div>
+    <div class="row" style="margin-top:8px"><button id="sample" type="button">Try with a sample sprite</button><span class="sub">loads a 16&times;16 demo mushroom made for this page, so you can test without your own file.</span></div>
     <input id="file" type="file" accept="image/png,image/gif,image/webp" multiple hidden>
     <p id="status" class="sub" aria-live="polite"></p>
   </section>
@@ -58,13 +82,38 @@ a{color:var(--acc)}
       <strong>Palette mapping</strong>
       <div class="row">
         <button id="addVar">+ Variant</button>
-        <button id="hueVar" title="New variant with all hues rotated">+ Hue-shifted variant</button>
+        <span class="row" style="gap:4px"><button id="hueVar" title="New variant with all hues rotated by the angle">+ Hue-shifted variant</button><label>by <input type="number" id="hueDeg" value="120" min="0" max="359" step="1" style="width:4.5em" aria-label="Hue rotation in degrees"> &deg;</label></span>
         <button id="saveProj">Save project</button>
         <label><button id="loadBtn" type="button">Load project</button><input id="loadProj" type="file" accept="application/json" hidden></label>
       </div>
     </div>
     <p class="sub">Each column is a variant. Click a color to change it. Colors are matched exactly (alpha is kept).</p>
     <div class="mapwrap"><table id="map"></table></div>
+    <p id="scrollHint" hidden>&larr; scroll for more variants &rarr;</p>
+    <div id="palPick" hidden></div>
+    <div id="lockAsk" hidden></div>
+    <div id="mini" aria-label="Quick preview of each variant"></div>
+  </section>
+
+  <section class="panel" id="lockPanel" hidden>
+    <strong>Replace one colour in all variants</strong>
+    <p class="sub">Click a swatch in the <em>Source</em> column above, then confirm or pick its replacement (nothing changes before that): it is applied to every variant except <em>original</em> (overridden cells have a dashed outline). Imported-palette variants ignore replacements unless you tick &ldquo;apply locks&rdquo; in their column header, so they stay inside their palette. Useful to keep eyes, outlines or a logo identical across recolours.</p>
+    <div id="locks"></div>
+    <div class="row"><button id="lockReset" type="button" hidden>Reset all replacements</button></div>
+  </section>
+
+  <section class="panel" id="palPanel" hidden>
+    <strong>Import a target palette</strong>
+    <p class="sub">Paste hex colours (one RRGGBB per line, # optional, commas also work, as in a Lospec .hex file) or upload a .hex / .gpl file. Both mapping modes are deterministic: <em>nearest colour</em> picks the closest palette colour in the OKLab perceptual colour space (ties go to the first colour in the list); <em>keep light-to-dark order</em> sorts source and palette colours by lightness and maps them by rank, spread over the whole palette. You can fine-tune the new column afterwards (its &#9662; button shows the palette as swatches).</p>
+    <textarea id="palText" spellcheck="false" aria-label="Palette colours (hex)" placeholder="000000&#10;1d2b53&#10;7e2553&#10;..."></textarea>
+    <div class="row" style="margin-top:6px">
+      <label>Name <input type="text" id="palName" value="palette" size="12"></label>
+      <label>Mapping <select id="palMode"><option value="nearest" selected>Nearest colour (OKLab)</option><option value="rank">Keep light-to-dark order (luminance rank)</option></select></label>
+      <button id="palFileBtn" type="button">Upload .hex / .gpl</button><input id="palFile" type="file" accept=".hex,.gpl,.txt,text/plain" hidden>
+      <button id="palApply" type="button" class="primary">Create variant from palette</button>
+    </div>
+    <p id="palStatus" class="sub" aria-live="polite"></p>
+    <p id="palMerge" class="merge"></p>
   </section>
 
   <section class="panel" id="prevPanel" hidden>
@@ -87,7 +136,7 @@ a{color:var(--acc)}
 <script>
 "use strict";
 // ---------- state ----------
-const S = { images: [], colors: [], variants: [] }; // images:{name,w,h,data:Uint8ClampedArray}; colors:[rgba int]; variants:{name,map:{srcKey:hex}}
+const S = { images: [], colors: [], variants: [], locks: {} }; // images:{name,w,h,data:Uint8ClampedArray}; colors:[rgba int]; variants:{name,map:{srcKey:hex}}
 const $ = id => document.getElementById(id);
 const key = (r,g,b,a) => ((r<<24)|(g<<16)|(b<<8)|a)>>>0;
 const hex = k => "#" + ((k>>>8)&0xffffff).toString(16).padStart(6,"0");
@@ -95,25 +144,103 @@ const alphaOf = k => k & 255;
 const status = t => { $("status").textContent = t; };
 
 // ---------- loading ----------
+// PNGs are decoded here byte for byte (no gamma/colour-profile correction, no premultiplied alpha),
+// so every pixel keeps its exact RGBA value. Other files, or PNGs this decoder does not handle, use the browser.
+async function inflate(bytes){
+  return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate"))).arrayBuffer());
+}
+async function decodePNG(buf){
+  const u = new Uint8Array(buf), dv = new DataView(buf);
+  if(u.length < 33 || dv.getUint32(0) !== 0x89504e47 || typeof DecompressionStream === "undefined") return null;
+  let p = 8, w, h, bd, ct, il, plte = null, trns = null; const idat = [];
+  while(p + 8 <= u.length){
+    const len = dv.getUint32(p), type = String.fromCharCode(...u.subarray(p+4,p+8)), d = u.subarray(p+8,p+8+len);
+    if(type === "IHDR"){ w = dv.getUint32(p+8); h = dv.getUint32(p+12); bd = u[p+16]; ct = u[p+17]; il = u[p+20]; }
+    else if(type === "PLTE") plte = d; else if(type === "tRNS") trns = d; else if(type === "IDAT") idat.push(d); else if(type === "IEND") break;
+    p += 12 + len;
+  }
+  const ch = {0:1,2:3,3:1,4:2,6:4}[ct];
+  if(!w || !h || !ch || il || bd === 16 || (bd < 8 && ct !== 0 && ct !== 3)) return null;
+  const all = new Uint8Array(idat.reduce((a,b)=>a+b.length,0)); let o = 0; for(const d of idat){ all.set(d,o); o += d.length; }
+  const raw = await inflate(all);
+  const bpp = Math.max(1, ch*bd>>3), stride = Math.ceil(w*ch*bd/8), px = new Uint8Array(stride*h);
+  for(let y=0;y<h;y++){
+    const f = raw[y*(stride+1)], src = y*(stride+1)+1, dst = y*stride;
+    for(let x=0;x<stride;x++){
+      const a = x>=bpp ? px[dst+x-bpp] : 0, b = y ? px[dst-stride+x] : 0, c = (x>=bpp && y) ? px[dst-stride+x-bpp] : 0;
+      let v = raw[src+x];
+      if(f===1) v += a; else if(f===2) v += b; else if(f===3) v += (a+b)>>1;
+      else if(f===4){ const pp = a+b-c, pa = Math.abs(pp-a), pb = Math.abs(pp-b), pc = Math.abs(pp-c); v += (pa<=pb && pa<=pc) ? a : pb<=pc ? b : c; }
+      px[dst+x] = v & 255;
+    }
+  }
+  const out = new Uint8ClampedArray(w*h*4), max = (1<<bd)-1;
+  const sample = (y,i) => bd===8 ? px[y*stride+i] : (px[y*stride+((i*bd)>>3)] >> (8-bd-((i*bd)&7))) & max;
+  const t16 = i => trns && trns.length >= 2*i+2 ? (trns[2*i]<<8)|trns[2*i+1] : -1;
+  for(let y=0;y<h;y++) for(let x=0;x<w;x++){
+    const q = (y*w+x)*4; let r,g,b,a=255;
+    if(ct===0){ const s0 = sample(y,x); r=g=b=Math.round(s0*255/max); if(s0===t16(0)) a=0; }
+    else if(ct===3){ const s0 = sample(y,x); if(!plte || 3*s0+2 >= plte.length) return null; r=plte[3*s0]; g=plte[3*s0+1]; b=plte[3*s0+2]; if(trns && s0<trns.length) a=trns[s0]; }
+    else { const i = x*ch; r = sample(y,i);
+      if(ct===4){ g=b=r; a=sample(y,i+1); } else { g=sample(y,i+1); b=sample(y,i+2); if(ct===6) a=sample(y,i+3); else if(r===t16(0)&&g===t16(1)&&b===t16(2)) a=0; } }
+    out[q]=r; out[q+1]=g; out[q+2]=b; out[q+3]=a;
+  }
+  return { w, h, data: out };
+}
+async function decodeFile(f){
+  try{ const d = await decodePNG(await f.arrayBuffer()); if(d) return d; }catch(e){}
+  let src;
+  try{ src = await createImageBitmap(f, { colorSpaceConversion: "none", premultiplyAlpha: "none" }); }
+  catch(e){ src = await new Promise((res,rej) => { const img = new Image(); img.onload = () => res(img); img.onerror = rej; img.src = URL.createObjectURL(f); }); }
+  const c = document.createElement("canvas"); c.width = src.width; c.height = src.height;
+  const x = c.getContext("2d", { colorSpace: "srgb", willReadFrequently: true }); x.drawImage(src,0,0);
+  if(src.src) URL.revokeObjectURL(src.src);
+  return { w: c.width, h: c.height, data: x.getImageData(0,0,c.width,c.height).data };
+}
 function loadFiles(files){
   const list = [...files].filter(f => /^image\//.test(f.type));
   if(!list.length){ status("No image files found."); return; }
-  Promise.all(list.map(f => new Promise((res,rej) => {
-    const img = new Image();
-    img.onload = () => {
-      const c = document.createElement("canvas"); c.width = img.width; c.height = img.height;
-      const x = c.getContext("2d"); x.drawImage(img,0,0);
-      res({ name: f.name.replace(/\.[^.]+$/,""), w: img.width, h: img.height, data: x.getImageData(0,0,img.width,img.height).data });
-      URL.revokeObjectURL(img.src);
-    };
-    img.onerror = () => rej(f.name);
-    img.src = URL.createObjectURL(f);
-  }))).then(imgs => {
-    S.images.push(...imgs);
-    rebuildColors();
-    if(!S.variants.length) S.variants.push({ name: "original", map: {} });
-    render();
+  Promise.all(list.map(f => decodeFile(f).then(d => ({ name: f.name.replace(/\.[^.]+$/,""), ...d }), () => Promise.reject(f.name)))).then(imgs => {
+    addImages(imgs);
   }).catch(n => status("Could not read " + n));
+}
+
+// names are unique (case-insensitive, after file-name sanitising) so ZIP entries never overwrite each other
+function uniqName(base, taken){
+  base = String(base||"").trim() || "variant";
+  const has = n => taken.some(t => safeName(t).toLowerCase() === safeName(n).toLowerCase());
+  if(!has(base)) return base;
+  for(let i=2;;i++){ const n = `${base}-${i}`; if(!has(n)) return n; }
+}
+function addImages(imgs){
+  const had = S.images.length, old = new Set(S.colors);
+  for(const im of imgs){ im.name = uniqName(im.name || "sprite", S.images.map(x=>x.name)); S.images.push(im); }
+  rebuildColors();
+  if(!S.variants.length) S.variants.push({ name: "original", map: {}, orig: true });
+  const fresh = S.colors.filter(k => !old.has(k));
+  if(had && fresh.length){ // new colours follow each variant's rule: palette -> same mode, hue -> same angle, manual -> unchanged
+    for(const v of S.variants){
+      if(v.pal){ const full = paletteMap(v.pal, v.mode); for(const k of fresh) v.map[k] = full[k]; }
+      else if(typeof v.hue === "number"){ const m = hueMap(v.hue, fresh); for(const k of fresh) v.map[k] = m[k]; }
+    }
+    const manual = S.variants.filter(v => !v.orig && !v.pal && typeof v.hue !== "number").map(v => v.name);
+    status($("status").textContent + ` ${fresh.length} new colour(s) added and mapped in the existing variants` + (manual.length ? ` (kept as-is in manual variants: ${manual.join(", ")}).` : "."));
+  }
+  render();
+}
+function hueMap(deg, keys){
+  const map = {};
+  for(const k of keys){ const [h,s,l] = rgb2hsl((k>>>24)&255,(k>>>16)&255,(k>>>8)&255); map[k] = toHex(...hsl2rgb((h+deg/360)%1,s,l)); }
+  return map;
+}
+function addVariant(v){ v.name = uniqName(v.name, S.variants.map(x=>x.name)); S.variants.push(v); render(); return v; }
+// original demo sprite (a small mushroom), drawn from this grid
+function sampleSprite(){
+  const P = {o:[38,24,40],r:[214,62,58],d:[150,36,52],w:[248,240,222],s:[236,214,176],t:[190,160,128],e:[38,24,40],h:[255,255,255]};
+  const G = ["................","......oooo......","....oorrwroo....","...orrrrrrrwo...","..orwwrrrrrrro..","..orwwrrrwwrro..",".orrrrrrrwwrrro.",".odrrrwrrrrrrdo.",".oddrrrrrrrddo..","..oooossssooo...","....osssssso....","....oseshseo....","....osssssso....","....otssssto....",".....otttto.....","......oooo......"];
+  const w = 16, h = 16, data = new Uint8ClampedArray(w*h*4);
+  G.forEach((row,y)=>[...row].forEach((ch,x)=>{ const c = P[ch]; if(c){ const i=(y*w+x)*4; data[i]=c[0]; data[i+1]=c[1]; data[i+2]=c[2]; data[i+3]=255; } }));
+  return { name: "sample-mushroom", w, h, data };
 }
 
 function rebuildColors(){
@@ -129,10 +256,14 @@ function rebuildColors(){
 }
 
 // ---------- recolor ----------
+// final colour of source k in variant v: a "replace in all variants" lock wins over the variant's own mapping
+// locks never touch "original"; palette variants ignore them unless "apply locks" is ticked
+const lockOn = v => !v.orig && (v.lk ?? !v.pal);
+const colorFor = (v,k) => (lockOn(v) && S.locks[k]) || v.map[k];
 function variantLUT(v){
   const lut = new Map();
   for(const k of S.colors){
-    const h = v.map[k];
+    const h = colorFor(v,k);
     if(h){ const n = parseInt(h.slice(1),16); lut.set(k, [(n>>16)&255,(n>>8)&255,n&255]); }
   }
   return lut;
@@ -156,24 +287,110 @@ function toCanvas(im, data){
 // ---------- colors helpers ----------
 function rgb2hsl(r,g,b){r/=255;g/=255;b/=255;const mx=Math.max(r,g,b),mn=Math.min(r,g,b);let h=0,s=0;const l=(mx+mn)/2;if(mx!==mn){const d=mx-mn;s=l>.5?d/(2-mx-mn):d/(mx+mn);h=mx===r?(g-b)/d+(g<b?6:0):mx===g?(b-r)/d+2:(r-g)/d+4;h/=6;}return[h,s,l];}
 function hsl2rgb(h,s,l){if(!s){const v=Math.round(l*255);return[v,v,v];}const f=(p,q,t)=>{if(t<0)t+=1;if(t>1)t-=1;return t<1/6?p+(q-p)*6*t:t<1/2?q:t<2/3?p+(q-p)*(2/3-t)*6:p;};const q=l<.5?l*(1+s):l+s-l*s,p=2*l-q;return[f(p,q,h+1/3),f(p,q,h),f(p,q,h-1/3)].map(x=>Math.round(x*255));}
+// ---------- target palette import ----------
+function parsePalette(text){
+  const out = [], seen = new Set(), add = h => { h = h.toLowerCase(); if(!seen.has(h)){ seen.add(h); out.push("#"+h); } };
+  if(/^\s*GIMP Palette/i.test(text)){
+    for(const line of text.split(/\r?\n/)){ const m = line.match(/^\s*(\d{1,3})\s+(\d{1,3})\s+(\d{1,3})(\s|$)/); if(m && [m[1],m[2],m[3]].every(x=>+x<=255)) add([m[1],m[2],m[3]].map(x=>(+x).toString(16).padStart(2,"0")).join("")); }
+  } else {
+    for(const m of text.matchAll(/(?:^|[^0-9a-f])#?([0-9a-f]{6})(?![0-9a-f])/gim)) add(m[1]);
+  }
+  return out;
+}
+const lin = c => { c/=255; return c<=0.04045 ? c/12.92 : Math.pow((c+0.055)/1.055,2.4); };
+function oklab(r,g,b){
+  r=lin(r); g=lin(g); b=lin(b);
+  const l=Math.cbrt(0.4122214708*r+0.5363325363*g+0.0514459929*b), m=Math.cbrt(0.2119034982*r+0.6806995451*g+0.1073969566*b), s=Math.cbrt(0.0883024619*r+0.2817188376*g+0.6299787005*b);
+  return [0.2104542553*l+0.7936177850*m-0.0040720468*s, 1.9779984951*l-2.4285922050*m+0.4505937099*s, 0.0259040371*l+0.7827717662*m-0.8086757660*s];
+}
+const labOfHex = h => { const n = parseInt(h.slice(1),16); return oklab((n>>16)&255,(n>>8)&255,n&255); };
+const labOfKey = k => oklab((k>>>24)&255,(k>>>16)&255,(k>>>8)&255);
+function paletteMap(pal, mode){
+  if(mode === "rank"){
+    // ranked on RGB only: colours that differ only by alpha share one target (each pixel keeps its alpha)
+    const rgbs = [...new Set(S.colors.map(k => k>>>8))].map(c => [c, labOfKey((c<<8)>>>0)[0]]).sort((a,b)=>a[1]-b[1] || a[0]-b[0]);
+    const dst = pal.map((h,i) => [h, labOfHex(h)[0], i]).sort((a,b)=>a[1]-b[1] || a[2]-b[2]);
+    const byRgb = new Map(), N = rgbs.length, M = dst.length;
+    rgbs.forEach(([c],i) => byRgb.set(c, dst[N>1 ? Math.round(i*(M-1)/(N-1)) : Math.round((M-1)/2)][0]));
+    const map = {}; for(const k of S.colors) map[k] = byRgb.get(k>>>8);
+    return map;
+  }
+  const P = pal.map(labOfHex);
+  const map = {};
+  for(const k of S.colors){
+    const c = oklab((k>>>24)&255,(k>>>16)&255,(k>>>8)&255);
+    let best = 0, bd = Infinity;
+    P.forEach((p,i)=>{ const d=(p[0]-c[0])**2+(p[1]-c[1])**2+(p[2]-c[2])**2; if(d<bd){ bd=d; best=i; } });
+    map[k] = pal[best];
+  }
+  return map;
+}
+function mergeReport(map){
+  const by = new Map(); // target -> Map(rgb hex -> alphas)
+  for(const k of S.colors){ const t = map[k]; if(!t) continue; if(!by.has(t)) by.set(t, new Map()); const g = by.get(t); if(!g.has(hex(k))) g.set(hex(k), []); g.get(hex(k)).push(alphaOf(k)); }
+  const label = ([h,al]) => (al.length > 1 || al[0] < 255) ? `${h} (${al.map(a=>"\u03b1"+a).join(", ")})` : h;
+  return [...by].filter(([,g])=>g.size>1).map(([t,g]) => { const a = [...g].map(label); return a.slice(0,-1).join(", ") + " and " + a[a.length-1] + " \u2192 " + t; });
+}
+function addPaletteVariant(text, name, mode){
+  const pal = parsePalette(text);
+  if(!S.colors.length){ $("palStatus").textContent = "Load a sprite first."; return null; }
+  if(!pal.length){ $("palStatus").textContent = "No colours found. Use one RRGGBB hex per line, or a GIMP .gpl file."; return null; }
+  mode = mode || $("palMode").value;
+  const v = addVariant({ name: (name||"palette").trim() || "palette", map: paletteMap(pal, mode), pal, mode });
+  const used = new Set(Object.values(v.map)).size;
+  $("palStatus").textContent = `Variant "${v.name}" created: ${S.colors.length} source colour(s) mapped onto ${used} of the ${pal.length} palette colour(s) (${mode === "rank" ? "light-to-dark order" : "nearest colour"}).`;
+  const mg = mergeReport(v.map);
+  $("palMerge").textContent = mg.length ? "Merged into the same palette colour: " + mg.join("; ") + "." : "No two source colours share a palette colour.";
+  return v;
+}
+
 const toHex = (r,g,b) => "#" + [r,g,b].map(x=>x.toString(16).padStart(2,"0")).join("");
 
 // ---------- render ----------
 function render(){
-  $("mapPanel").hidden = $("prevPanel").hidden = !S.images.length;
-  renderMap(); renderPreview();
+  $("mapPanel").hidden = $("prevPanel").hidden = $("lockPanel").hidden = $("palPanel").hidden = !S.images.length;
+  renderMap(); renderLocks(); renderPreview();
 }
 function renderMap(){
   const t = $("map");
-  let h = "<tr><th>Source</th>" + S.variants.map((v,i)=>`<th><input type="text" data-vn="${i}" value="${escapeHtml(v.name)}" size="9" aria-label="Variant name">${i? ` <button data-del="${i}" title="Delete variant">×</button>`:""}</th>`).join("") + "</tr>";
+  let h = "<tr><th>Source</th>" + S.variants.map((v,i)=>`<th><input type="text" data-vn="${i}" value="${escapeHtml(v.name)}" size="9" aria-label="Variant name">${i? ` <button data-del="${i}" title="Delete variant">×</button>`:""}${v.orig ? "" : `<label class="lkopt"><input type="checkbox" data-lkv="${i}"${lockOn(v)?" checked":""}> apply locks</label>`}</th>`).join("") + "</tr>";
   for(const k of S.colors){
-    h += `<tr><td><span class="sw" style="background:${hex(k)};opacity:${alphaOf(k)/255}"></span> <code>${hex(k)}</code>${alphaOf(k)<255?` <small>α${alphaOf(k)}</small>`:""}</td>`;
-    S.variants.forEach((v,i)=>{ h += `<td><input type="color" data-v="${i}" data-k="${k}" value="${v.map[k]||hex(k)}" aria-label="New color for ${hex(k)} in ${escapeHtml(v.name)}"></td>`; });
+    h += `<tr><td><button type="button" class="swbtn" data-lock="${k}" title="Lock or replace ${hex(k)} in all variants" aria-label="Lock or replace ${hex(k)} in all variants"><span class="sw" style="background:${hex(k)};opacity:${alphaOf(k)/255}"></span></button> <code>${hex(k)}</code>${alphaOf(k)<255?` <small>α${alphaOf(k)}</small>`:""}</td>`;
+    const L = S.locks[k];
+    S.variants.forEach((v,i)=>{ h += (L && lockOn(v)) ? `<td class="locked"><input type="color" value="${L}" disabled title="Replaced in all variants" aria-label="${hex(k)} is replaced by ${L} in all variants"></td>`
+                                       : `<td><input type="color" data-v="${i}" data-k="${k}" value="${v.map[k]||hex(k)}" aria-label="New color for ${hex(k)} in ${escapeHtml(v.name)}">${v.pal ? `<button type="button" class="pp" data-pv="${i}" data-pk="${k}" title="Pick from the imported palette" aria-label="Pick ${hex(k)} in ${escapeHtml(v.name)} from the imported palette">&#9662;</button>` : ""}</td>`; });
     h += "</tr>";
   }
   t.innerHTML = h;
+  $("palPick").hidden = true;
+  updateScrollHint();
+}
+function updateScrollHint(){ const w = document.querySelector(".mapwrap"); $("scrollHint").hidden = !(w && w.scrollWidth > w.clientWidth + 1); }
+window.addEventListener("resize", updateScrollHint);
+function showPalPick(i, k){
+  const v = S.variants[i], el = $("palPick");
+  el.innerHTML = `<span class="sub">Palette colours for <code>${hex(k)}</code> in <strong>${escapeHtml(v.name)}</strong>:</span><br>` +
+    v.pal.map(c => `<button type="button" class="swbtn" data-pc="${c}" data-pv="${i}" data-pk="${k}" title="${c}" aria-label="Use ${c}"><span class="sw" style="background:${c}"></span></button>`).join("") +
+    ` <button type="button" data-ppclose="1">Close</button>`;
+  el.hidden = false;
+}
+function renderLocks(){
+  const ks = Object.keys(S.locks);
+  $("locks").innerHTML = ks.length ? ks.map(k => `<div class="lockrow"><span class="sw" style="background:${hex(+k)}"></span> <code>${hex(+k)}</code> &rarr; <input type="color" data-lk="${k}" value="${S.locks[k]}" aria-label="Replacement for ${hex(+k)} in all variants"> <code data-lc="${k}">${S.locks[k]}</code> <button type="button" data-unlock="${k}">Reset</button></div>`).join("")
+                                   : `<p class="sub"><em>No replacement yet.</em></p>`;
+  $("lockReset").hidden = !ks.length;
+}
+function renderMini(){
+  const m = $("mini"); m.innerHTML = ""; const im = S.images[0]; if(!im) return;
+  const z = Math.max(1, Math.min(4, Math.floor(64 / Math.max(im.w, im.h))));
+  S.variants.forEach(v => {
+    const c = toCanvas(im, recolor(im, variantLUT(v))); c.style.width = im.w*z + "px";
+    const f = document.createElement("figure"); f.appendChild(c);
+    const cap = document.createElement("figcaption"); cap.textContent = v.name; f.appendChild(cap); m.appendChild(f);
+  });
 }
 function renderPreview(){
+  renderMini();
   const z = +$("zoom").value, g = $("grid"); g.innerHTML = "";
   S.variants.forEach(v => {
     const lut = variantLUT(v);
@@ -204,21 +421,62 @@ $("map").addEventListener("input", e => {
   if(el.dataset.v !== undefined){ S.variants[+el.dataset.v].map[+el.dataset.k] = el.value; renderPreview(); }
   if(el.dataset.vn !== undefined){ S.variants[+el.dataset.vn].name = el.value; }
 });
-$("map").addEventListener("change", e => { if(e.target.dataset.vn !== undefined) renderPreview(); });
+$("map").addEventListener("change", e => { const i = e.target.dataset.vn; if(i !== undefined){ const v = S.variants[+i]; v.name = uniqName(e.target.value, S.variants.filter(x=>x!==v).map(x=>x.name)); e.target.value = v.name; renderPreview(); } });
 $("map").addEventListener("click", e => { const d = e.target.dataset.del; if(d){ S.variants.splice(+d,1); render(); } });
-$("addVar").onclick = () => { S.variants.push({ name: "variant" + S.variants.length, map: {} }); render(); };
-$("hueVar").onclick = () => {
-  const deg = Math.round(60 + Math.random()*240), map = {};
-  for(const k of S.colors){ const [h,s,l] = rgb2hsl((k>>>24)&255,(k>>>16)&255,(k>>>8)&255); map[k] = toHex(...hsl2rgb((h+deg/360)%1,s,l)); }
-  S.variants.push({ name: "hue" + deg, map }); render();
+$("map").addEventListener("click", e => {
+  const b = e.target.closest("[data-lock]"); if(!b) return;
+  const k = +b.dataset.lock;
+  if(S.locks[k]){ const inp = document.querySelector(`#locks input[data-lk="${k}"]`); if(inp){ inp.focus(); inp.scrollIntoView({block:"nearest"}); } return; }
+  const el = $("lockAsk"); // nothing changes until the user confirms or picks a colour
+  el.innerHTML = `<div class="lockrow"><span class="sw" style="background:${hex(k)}"></span> <code>${hex(k)}</code> &rarr; <input type="color" data-ask="${k}" value="${hex(k)}" aria-label="Replacement for ${hex(k)} in all variants"> <button type="button" data-askok="${k}">Lock this colour in all variants</button> <button type="button" data-askno="1">Cancel</button></div>`;
+  el.hidden = false; el.scrollIntoView({block:"nearest"});
+});
+function confirmLock(k, val){ S.locks[k] = val; $("lockAsk").hidden = true; $("lockAsk").innerHTML = ""; render(); }
+// picking a colour in the pending row changes nothing until "Lock" is clicked; Cancel discards it
+$("lockAsk").addEventListener("click", e => {
+  if(e.target.dataset.askno){ $("lockAsk").hidden = true; $("lockAsk").innerHTML = ""; return; }
+  const k = e.target.dataset.askok; if(k !== undefined) confirmLock(+k, document.querySelector(`#lockAsk input[data-ask="${k}"]`).value);
+});
+$("locks").addEventListener("input", e => { const k = e.target.dataset.lk; if(k !== undefined){ S.locks[k] = e.target.value; const c = document.querySelector(`#locks code[data-lc="${k}"]`); if(c) c.textContent = e.target.value; renderPreview(); } });
+$("locks").addEventListener("change", e => { if(e.target.dataset.lk !== undefined) renderMap(); });
+$("locks").addEventListener("click", e => { const k = e.target.dataset.unlock; if(k !== undefined){ delete S.locks[k]; render(); } });
+$("lockReset").onclick = () => { S.locks = {}; render(); };
+$("palFileBtn").onclick = () => $("palFile").click();
+$("palFile").onchange = async e => {
+  const f = e.target.files[0]; if(!f) return;
+  $("palText").value = await f.text();
+  $("palName").value = f.name.replace(/\.[^.]+$/,"");
+  e.target.value = "";
+  addPaletteVariant($("palText").value, $("palName").value);
 };
-$("saveProj").onclick = () => download(new Blob([JSON.stringify({ app:"palette-swapper", version:1, variants:S.variants.map(v=>({name:v.name,map:Object.fromEntries(Object.entries(v.map).map(([k,h])=>[hex(+k)+alphaOf(+k).toString(16).padStart(2,"0"),h]))})) }, null, 1)],{type:"application/json"}), "palette-project.json");
+$("palApply").onclick = () => addPaletteVariant($("palText").value, $("palName").value);
+$("addVar").onclick = () => addVariant({ name: "variant" + S.variants.length, map: {} });
+$("sample").onclick = () => addImages([sampleSprite()]);
+$("map").addEventListener("change", e => { const i = e.target.dataset.lkv; if(i !== undefined){ S.variants[+i].lk = e.target.checked; renderMap(); renderPreview(); } });
+$("map").addEventListener("click", e => { const b = e.target.closest("button.pp"); if(b) showPalPick(+b.dataset.pv, +b.dataset.pk); });
+$("palPick").addEventListener("click", e => {
+  if(e.target.closest("[data-ppclose]")){ $("palPick").hidden = true; return; }
+  const b = e.target.closest("[data-pc]"); if(!b) return;
+  S.variants[+b.dataset.pv].map[+b.dataset.pk] = b.dataset.pc;
+  const inp = document.querySelector(`#map input[data-v="${b.dataset.pv}"][data-k="${b.dataset.pk}"]`); if(inp) inp.value = b.dataset.pc;
+  renderPreview();
+});
+$("hueVar").onclick = () => {
+  const deg = ((Math.round(+$("hueDeg").value) % 360) + 360) % 360 || 0;
+  addVariant({ name: "hue" + deg, map: hueMap(deg, S.colors), hue: deg });
+};
+$("saveProj").onclick = () => download(new Blob([JSON.stringify({ app:"palette-swapper", version:2, locks:Object.fromEntries(Object.entries(S.locks).map(([k,h])=>[hex(+k)+alphaOf(+k).toString(16).padStart(2,"0"),h])), variants:S.variants.map(v=>({name:v.name,orig:!!v.orig,pal:v.pal,mode:v.mode,lk:v.lk,hue:v.hue,map:Object.fromEntries(Object.entries(v.map).map(([k,h])=>[hex(+k)+alphaOf(+k).toString(16).padStart(2,"0"),h]))})) }, null, 1)],{type:"application/json"}), "palette-project.json");
 $("loadBtn").onclick = () => $("loadProj").click();
 $("loadProj").onchange = async e => {
   try{
     const p = JSON.parse(await e.target.files[0].text());
-    S.variants = p.variants.map(v => ({ name: v.name, map: Object.fromEntries(Object.entries(v.map).map(([k,h]) => [parseInt(k.slice(1),16)>>>0, h])) }));
-    if(!S.variants.length) S.variants.push({ name:"original", map:{} });
+    S.variants = [];
+    p.variants.forEach((v,i) => { const n = { name: uniqName(v.name, S.variants.map(x=>x.name)), map: Object.fromEntries(Object.entries(v.map).map(([k,h]) => [parseInt(k.slice(1),16)>>>0, h])) };
+      if(v.orig || (p.version < 2 && i === 0 && v.name === "original")) n.orig = true;
+      if(Array.isArray(v.pal)) n.pal = v.pal; if(v.mode) n.mode = v.mode; if(typeof v.lk === "boolean") n.lk = v.lk; if(typeof v.hue === "number") n.hue = v.hue;
+      S.variants.push(n); });
+    if(!S.variants.length) S.variants.push({ name:"original", map:{}, orig:true });
+    S.locks = Object.fromEntries(Object.entries(p.locks||{}).map(([k,h]) => [parseInt(k.slice(1),16)>>>0, h]));
     render(); status("Project loaded. Colors not present in the current images are kept but ignored.");
   }catch(err){ status("Not a valid project file."); }
   e.target.value = "";
@@ -228,8 +486,7 @@ $("expZip").onclick = async () => {
   for(const v of S.variants){
     const lut = variantLUT(v);
     for(const im of S.images){
-      const blob = await new Promise(r => toCanvas(im, recolor(im, lut)).toBlob(r, "image/png"));
-      files.push({ name: `${safeName(v.name)}/${safeName(im.name)}_${safeName(v.name)}.png`, data: new Uint8Array(await blob.arrayBuffer()) });
+      files.push({ name: `${safeName(v.name)}/${safeName(im.name)}_${safeName(v.name)}.png`, data: await pngBytes(im, recolor(im, lut)) });
     }
   }
   download(zip(files), "palette-variants.zip");
@@ -238,10 +495,11 @@ $("expZip").onclick = async () => {
 $("expPal").onclick = async () => {
   const files = [];
   for(const v of S.variants){
-    const cols = S.colors.map(k => v.map[k] || hex(k));
+    const cols = S.colors.map(k => (colorFor(v,k) || hex(k)).toLowerCase());
+    const uniq = [...new Set(cols)]; // .hex/.gpl list each colour once; the PNG strip keeps one pixel per source colour (positional, for shaders)
     const n = safeName(v.name);
-    files.push({ name: `${n}.hex`, data: enc(cols.map(c=>c.slice(1)).join("\n") + "\n") });
-    files.push({ name: `${n}.gpl`, data: enc("GIMP Palette\nName: " + n + "\nColumns: 16\n#\n" + cols.map(c=>{const x=parseInt(c.slice(1),16);return `${(x>>16)&255}\t${(x>>8)&255}\t${x&255}\t${c}`;}).join("\n") + "\n") });
+    files.push({ name: `${n}.hex`, data: enc(uniq.map(c=>c.slice(1)).join("\n") + "\n") });
+    files.push({ name: `${n}.gpl`, data: enc("GIMP Palette\nName: " + n + "\nColumns: 16\n#\n" + uniq.map(c=>{const x=parseInt(c.slice(1),16);return `${(x>>16)&255}\t${(x>>8)&255}\t${x&255}\t${c}`;}).join("\n") + "\n") });
     const c = document.createElement("canvas"); c.width = cols.length; c.height = 1; const x = c.getContext("2d");
     cols.forEach((col,i)=>{ x.fillStyle = col; x.fillRect(i,0,1,1); });
     const blob = await new Promise(r => c.toBlob(r,"image/png"));
@@ -251,6 +509,23 @@ $("expPal").onclick = async () => {
 };
 const enc = s => new TextEncoder().encode(s);
 function download(blob, name){ const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); setTimeout(()=>{URL.revokeObjectURL(a.href); a.remove();}, 1000); }
+
+// exact PNG writer (RGBA 8-bit, straight alpha): canvas.toBlob would round semi-transparent pixels
+async function encodePNG(w, h, rgba){
+  const raw = new Uint8Array((w*4+1)*h);
+  for(let y=0;y<h;y++){ raw[y*(w*4+1)] = 0; raw.set(rgba.subarray(y*w*4,(y+1)*w*4), y*(w*4+1)+1); }
+  const z = new Uint8Array(await new Response(new Blob([raw]).stream().pipeThrough(new CompressionStream("deflate"))).arrayBuffer());
+  const chunk = (type, data) => { const b = new Uint8Array(12+data.length), d = new DataView(b.buffer); d.setUint32(0,data.length); b.set(enc(type),4); b.set(data,8); d.setUint32(8+data.length, crc32(b.subarray(4,8+data.length))); return b; };
+  const ih = new Uint8Array(13), id = new DataView(ih.buffer); id.setUint32(0,w); id.setUint32(4,h); ih[8]=8; ih[9]=6;
+  const parts = [new Uint8Array([137,80,78,71,13,10,26,10]), chunk("IHDR",ih), chunk("IDAT",z), chunk("IEND",new Uint8Array(0))];
+  const out = new Uint8Array(parts.reduce((a,b)=>a+b.length,0)); let o = 0; for(const q of parts){ out.set(q,o); o += q.length; }
+  return out;
+}
+async function pngBytes(im, data){
+  if(typeof CompressionStream !== "undefined"){ try{ return await encodePNG(im.w, im.h, data); }catch(e){} }
+  const blob = await new Promise(r => toCanvas(im, data).toBlob(r, "image/png"));
+  return new Uint8Array(await blob.arrayBuffer());
+}
 
 // ---------- minimal ZIP writer (store, no compression) ----------
 const CRC = (()=>{ const t = new Uint32Array(256); for(let n=0;n<256;n++){ let c=n; for(let k=0;k<8;k++) c = c&1 ? 0xEDB88320^(c>>>1) : c>>>1; t[n]=c>>>0; } return t; })();
@@ -276,7 +551,7 @@ function zip(files){
   e.setUint32(0,0x06054b50,true); e.setUint16(8,files.length,true); e.setUint16(10,files.length,true); e.setUint32(12,cs,true); e.setUint32(16,off,true);
   return new Blob([...parts, ...central, new Uint8Array(e.buffer)], { type: "application/zip" });
 }
-window.__PS = { S, loadFiles, zip, crc32 }; // for automated tests
+window.__PS = { S, loadFiles, decodePNG, encodePNG, zip, crc32, parsePalette, addPaletteVariant, mergeReport }; // for automated tests
 </script>
 </body>
 </html>
