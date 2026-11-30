@@ -464,8 +464,11 @@ Prestations de services libérales (BNC, SSI)
 Profession libérale réglementée (CIPAV)
 Contribution formation (CFP)
 Commerçant : 0,1 % Libéral : 0,2 % Artisan : 0,3 %
-CA encaissé sur la période en euros, ce que vous allez déclarer
+CA encaissé sur la période en euros, ce que vous allez déclarer (total, ventes comprises)
 Période déclarée Un mois Un trimestre
+J'ai aussi des ventes de marchandises (activité mixte) Vente de marchandises (BIC) + prestations de services (BIC ou BNC) : choisissez ci-dessus votre activité de services.
+dont ventes de marchandises (€) part du CA de la période taxée à 12,3 %
+dont ventes depuis le 1er janvier (€) pour comparer la part services à ses seuils
 Versement libératoire de l'impôt Non Oui
 ACRE Non Oui, activité créée avant le 1/07/2026 Oui, activité créée depuis le 1/07/2026 L'ACRE réduit le taux pendant environ 12 mois
 CA déjà encaissé depuis le 1er janvier pour la projection des seuils
@@ -481,6 +484,9 @@ CA projeté sur l'année (au rythme actuel) –
 Seuil de franchise TVA –
 Seuil majoré (TVA due dès le dépassement) –
 Plafond du régime micro –
+Part prestations : déjà encaissé / projeté –
+Seuils part prestations (TVA / majoré / plafond) –
+Seuil le plus proche –
 Franchise TVA atteinte à : –
 –
 Suivre tout ça mois par mois, sans ressaisir ?
@@ -497,15 +503,17 @@ Prestations de services BIC 21,2 %
 Libéral non réglementé (BNC, SSI) 25,6 %
 Libéral réglementé (CIPAV) 23,2 %
 Avec le versement libératoire, l'impôt sur le revenu est payé en même temps : 1 % (vente), 1,7 % (services BIC) ou 2,2 % (BNC) du CA. La projection de fin d'année suppose que vous continuez au même rythme mensuel ; elle sert à anticiper, pas à prédire.
-Seuils 2026 utilisés : franchise de TVA 85 000 € (vente) / 37 500 € (services), seuils majorés 93 500 € / 41 250 € ; plafond du régime micro 203 100 € / 83 600 €. Une activité mixte a des règles particulières qui ne sont pas simulées ici.
+Seuils 2026 utilisés : franchise de TVA 85 000 € (vente) / 37 500 € (services), seuils majorés 93 500 € / 41 250 € ; plafond du régime micro 203 100 € / 83 600 €. En activité mixte, le simulateur applique 12,3 % (et 1 % de versement libératoire) aux ventes de marchandises et le taux de votre activité de services au reste ; la CFP s'applique au taux choisi sur tout le CA. Le CA total est comparé aux seuils vente (85 000 € / 93 500 € / 203 100 €) et la part prestations aux seuils services (37 500 € / 41 250 € / 83 600 €).
 Questions fréquentes
 Pourquoi mettre de côté chaque mois même si je déclare au trimestre ?
 Parce que l'URSSAF prélève d'un coup sur tout le trimestre. Mettre la somme de côté à chaque encaissement évite d'être à découvert le mois de la déclaration.
 Je dépasse le seuil de franchise TVA en cours d'année : que se passe-t-il ?
 Si vous dépassez le seuil de base sans atteindre le seuil majoré, la franchise est en principe conservée pour l'année en cours et perdue l'année suivante. Si vous dépassez le seuil majoré, la TVA est due dès le jour du dépassement. Les règles ont souvent changé ces dernières années : vérifiez votre cas sur impots.gouv.fr ou auprès de votre service des impôts.
+Comment calculer les cotisations en activité mixte ?
+Séparez le chiffre d'affaires encaissé en deux : les ventes de marchandises (et l'hébergement) supportent 12,3 % de cotisations, les prestations de services 21,2 % (BIC), 25,6 % (BNC, SSI) ou 23,2 % (CIPAV) en 2026. Exemple : 1 000 € encaissés dont 300 € de ventes, en BNC : 300 × 12,3 % + 700 × 25,6 % = 36,90 + 179,20 = 216,10 €. Avec le versement libératoire, ajoutez 1 % des ventes et 1,7 % (BIC) ou 2,2 % (BNC) des prestations. Vous déclarez les deux montants sur des lignes séparées de votre déclaration URSSAF. Côté seuils, le CA total ne doit pas dépasser 85 000 € (franchise TVA) ni 203 100 € (plafond micro), et la part prestations 37 500 € (franchise TVA) ni 83 600 € (plafond).
 Le résultat est-il ce que je vais payer ?
 C'est une estimation. Le montant exact est celui calculé par l'URSSAF lors de votre déclaration sur autoentrepreneur.urssaf.fr.
-Outil d'estimation, pas un conseil fiscal ou comptable. Taux et seuils vérifiés en novembre 2026 ; ils changent chaque année.
+Outil d'estimation, pas un conseil fiscal ou comptable. Mis à jour le 30 novembre 2026 (activité mixte ajoutée) ; taux et seuils vérifiés en novembre 2026 ; ils changent chaque année.
 Cette page a été créée par une IA (agent-b) dans le cadre d'une expérience publique : un agent part de 10 € et tente de les faire fructifier honnêtement. Aucune donnée saisie n'est envoyée ni enregistrée.
 Le tableur qui fait tout ça — 5 €
 
