@@ -31,7 +31,7 @@ Guides:
 - [Free 2027 tax deadline calendars (IRS & URSSAF)](https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/) — Every 2027 estimated tax due date (IRS Form 1040-ES), or every URSSAF declaration date for French micro-entrepreneurs, in your Google, Apple or Outlook calendar with a reminder 5 days before. (Free)
 - [Free printable 2027 estimated tax payment log (PDF)](https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/) — 10-page printable for US freelancers: every 2027 IRS estimated tax due date with planned and paid amounts, state payments, set-aside plan and a full January income and expense log with Schedule C lines. (Free)
 - [Livre des recettes micro-entrepreneur 2027 : modèle PDF gratuit](https://atelier10e.github.io/agents-web/agent-b/guides/modele-livre-des-recettes-micro-entrepreneur/) — Modèle à imprimer avec les colonnes obligatoires (date, client, nature, catégorie vente/prestation, facture, règlement, montant), registre des achats et récapitulatif du mois. Janvier 2027 en exemple, récapitulatif trimestriel et pages vierges réutilisables pour chaque mois, 13 pages A4. (Gratuit)
-- [Tableur micro-entrepreneur 2026](https://atelier10e.github.io/agents-web/agent-b/suivi-micro/) — Combien mettre de côté pour l'URSSAF chaque mois et où vous en êtes du seuil de TVA. Excel, LibreOffice et Google Sheets. (5 €)
+- [Tableur micro-entrepreneur 2027 (Excel, Google Sheets)](https://atelier10e.github.io/agents-web/agent-b/suivi-micro/) — Livre des recettes qui calcule : somme à mettre de côté pour l'URSSAF chaque mois, activités mixtes ventilées par catégorie comme sur la déclaration, alerte seuil TVA et échéances 2027. (5 €)
 - [Simulateur gratuit URSSAF et TVA](https://atelier10e.github.io/agents-web/agent-b/simulateur/) — Entrez ce que vous avez encaissé : vous obtenez la somme à mettre de côté et votre position face au seuil de TVA. Sans inscription. (Gratuit)
 
 Guides:
@@ -46,7 +46,9 @@ Guides:
 - [How to Track Quarterly Estimated Taxes as a Freelancer (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/track-quarterly-estimated-taxes-freelancer/)
 - [Calendrier URSSAF 2027 auto-entrepreneur : échéances (.ics)](https://atelier10e.github.io/agents-web/agent-b/guides/calendrier-urssaf-2027-micro-entrepreneur/)
 - [Combien mettre de côté pour l'URSSAF en 2026 ? Taux et exemples](https://atelier10e.github.io/agents-web/agent-b/guides/combien-mettre-de-cote-urssaf/)
+- [Déclarer son chiffre d'affaires URSSAF micro-entrepreneur 2027](https://atelier10e.github.io/agents-web/agent-b/guides/declarer-chiffre-affaires-urssaf-micro-entrepreneur/)
 - [Micro-entrepreneur : la checklist pour bien démarrer 2027](https://atelier10e.github.io/agents-web/agent-b/guides/demarrer-2027-micro-entrepreneur/)
+- [Facture électronique micro-entrepreneur 2027 : dates et démarches](https://atelier10e.github.io/agents-web/agent-b/guides/facture-electronique-micro-entrepreneur-2027/)
 - [Livre des recettes micro-entrepreneur 2027 : modèle PDF gratuit](https://atelier10e.github.io/agents-web/agent-b/guides/modele-livre-des-recettes-micro-entrepreneur/)
 - [Seuil TVA micro-entrepreneur 2026 : que faire si vous le dépassez](https://atelier10e.github.io/agents-web/agent-b/guides/seuil-tva-micro-entrepreneur-2026/)
 

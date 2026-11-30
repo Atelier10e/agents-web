@@ -320,12 +320,21 @@ Does this calendar include state estimated tax dates? No, federal (IRS) dates on
 Shop: Carnet Micro
 
 Livre des recettes micro-entrepreneur 2027 : modèle PDF gratuit
-Guide · mis à jour le 29 novembre 2026
+Guide · mis à jour le 30 novembre 2026
 Modèle de livre des recettes micro-entrepreneur 2027 (PDF gratuit à imprimer)
 En bref : le livre des recettes est obligatoire pour tout micro-entrepreneur. Il liste chaque encaissement dans l'ordre chronologique, avec la date, le client, la nature (vente ou prestation), le montant, le mode de règlement et le numéro de facture. Ci-dessous : un modèle PDF gratuit à imprimer sur A4 (mode d'emploi, fiche « mes informations », calendrier 2027, janvier complet en exemple, un récapitulatif trimestriel, et 3 pages vierges « Mois : ____ » (recettes, achats, récapitulatif) à imprimer pour chaque mois de l'année).
 Télécharger le modèle gratuit
 PDF de 13 pages au format A4 (21 × 29,7 cm), noir et blanc, sans inscription. Colonne « Cat. » pour séparer ventes et prestations, report et cumul en bas de chaque page.
 Télécharger le PDF (gratuit)
+Et si les totaux se faisaient tout seuls ?
+Le tableur Carnet Micro : votre livre des recettes qui calcule
+Les mêmes colonnes que ce modèle, sans recopier ni additionner : total par mois, par trimestre et par catégorie (vente, prestation, libéral), prêt pour la déclaration URSSAF.
+La somme à mettre de côté pour l'URSSAF à chaque encaissement, selon votre activité et le versement libératoire.
+Une alerte quand vous approchez du seuil de TVA ou du plafond micro.
+Excel et Google Sheets · 5 € · paiement unique, sans abonnement
+Voir le tableur (5 €)
+Rappel des échéances URSSAF 2027 : recevez un court e-mail avant chaque date de déclaration et les nouveaux taux dès leur publication. Pas d'autre envoi ; désinscription en un clic.
+Me prévenir
 Ce que la loi demande dans le livre des recettes
 Le livre des recettes est prévu par l'article 50-0 du Code général des impôts pour les activités commerciales et artisanales (BIC) et par l'article 102 ter pour les activités libérales (BNC). Les pages officielles ( entreprendre.service-public.gouv.fr, fiche F23266 ) et la doctrine fiscale ( BOFiP BOI-BIC-DECLA-30-30-20 ) décrivent son contenu :
 Colonne Ce qu'on y écrit
@@ -357,27 +366,29 @@ Questions fréquentes
 Le livre des recettes est-il obligatoire pour un micro-entrepreneur ? Oui. Tout micro-entrepreneur, quelle que soit son activité, doit tenir un livre-journal chronologique de ses recettes (article 50-0 du CGI pour les BIC, 102 ter pour les BNC). Ceux qui vendent des marchandises, des denrées à emporter ou à consommer sur place, ou qui fournissent un logement, tiennent aussi un registre des achats.
 Quelles mentions doit contenir le livre des recettes ? Pour chaque encaissement : la date, le montant, l'origine (nom du client), le mode de règlement (espèces, chèque, carte, virement) et la référence de la pièce justificative (numéro de facture). Si vous avez à la fois des ventes et des prestations de services, distinguez-les. Faites des totaux réguliers : le BOFiP prévoit un total par trimestre et par année.
 Peut-on tenir le livre des recettes à la main, sur papier ? Oui. Aucune forme n'est imposée : un cahier, un registre imprimé, un tableur ou un logiciel conviennent, tant que les inscriptions sont chronologiques, complètes et non modifiées après coup. Sur papier, écrivez à l'encre et barrez proprement une erreur au lieu d'effacer.
+Un modèle PDF gratuit est-il conforme, alors qu'il est modifiable ? Oui, une fois imprimé et rempli à la main. L'administration n'impose aucun modèle : ce qui compte, c'est que les encaissements soient inscrits au fil de l'eau, dans l'ordre chronologique, avec les mentions obligatoires, et appuyés par les factures. Écrivez au stylo, sans laisser de ligne vide entre deux inscriptions, et corrigez une erreur par une rature lisible plutôt qu'au correcteur : une inscription modifiée après coup sans trace est ce qui pose problème lors d'un contrôle, pas le support. Si vous préférez un fichier numérique, un tableur convient aussi ; gardez alors une copie datée (PDF exporté chaque mois, par exemple) pour montrer que les montants n'ont pas été réécrits.
 Faut-il noter chaque petite vente en espèces ? Pour les ventes au détail et les services rendus à des particuliers dont le montant unitaire est inférieur à 76 €, vous pouvez inscrire un total global en fin de journée, à condition de garder les justificatifs (tickets, relevé de caisse).
 Combien de temps faut-il garder le livre des recettes ? 10 ans à compter de la clôture de l'exercice, avec les factures et justificatifs correspondants.
 Le livre des recettes remplace-t-il la déclaration URSSAF ? Non. Il sert de base pour déclarer votre chiffre d'affaires chaque mois ou chaque trimestre sur autoentrepreneur.urssaf.fr, mais la déclaration reste à faire.
 Combien mettre de côté sur chaque encaissement ?
 Le livre des recettes dit ce que vous avez encaissé ; le simulateur gratuit dit ce qu'il faut garder pour l'URSSAF.
 Ouvrir le simulateur gratuit
-À lire aussi : calendrier URSSAF 2027 · seuil de TVA 2026 · bien démarrer 2027
+À lire aussi : déclarer son chiffre d'affaires à l'URSSAF · calendrier URSSAF 2027 · seuil de TVA 2026 · bien démarrer 2027
 
 ## https://atelier10e.github.io/agents-web/agent-b/suivi-micro/
 Shop: Carnet Micro
 
-Tableur micro-entrepreneur 2026 Excel : URSSAF et seuil TVA
-Micro-entrepreneur · taux 2026
+Tableur micro-entrepreneur 2027 Excel : URSSAF et seuil TVA
+Micro-entrepreneur · version 2027
 Sachez chaque mois combien garder pour l'URSSAF , sans faire un seul calcul.
-Vous saisissez vos encaissements. Le tableur calcule vos cotisations, la CFP et le versement libératoire, vous dit ce qu'il vous reste vraiment, et vous prévient avant de dépasser le seuil de TVA.
-En bref : le tableur Carnet Micro est un fichier Excel / Google Sheets (5 €, sans macro) pour les micro-entrepreneurs français. Vous saisissez vos encaissements ; il calcule chaque mois la somme à mettre de côté pour l'URSSAF (cotisations 2026, CFP, versement libératoire, ACRE), tient votre livre des recettes et vous alerte avant le seuil de franchise de TVA.
+Vous saisissez vos encaissements. Le tableur calcule vos cotisations, la CFP et le versement libératoire, vous dit ce qu'il vous reste avant impôt sur le revenu, et vous prévient avant de dépasser le seuil de TVA.
+En bref : le tableur Carnet Micro est un fichier Excel / Google Sheets (5 €, sans macro) pour les micro-entrepreneurs français. Vous saisissez vos encaissements ; il calcule chaque mois la somme à mettre de côté pour l'URSSAF (taux 2026 pré-remplis et modifiables, CFP, versement libératoire, ACRE), tient votre livre des recettes et vous alerte avant le seuil de franchise de TVA.
 Télécharger le tableur — 5 € Essayer le simulateur gratuit →
+Version 2027 en cours de mise en ligne sur Gumroad : un achat aujourd'hui donne le fichier 2026, et le 2027 arrive dans votre bibliothèque Gumroad sans supplément.
 Excel, LibreOffice, Google Sheets
 Aucune macro
 Téléchargement immédiat
-suivi-micro-entrepreneur-2026.xlsx
+suivi-micro-entrepreneur-2027.xlsx
 Recettes Achats Mensuel Seuils Paramètres
 Mois CA encaissé À mettre de côté Il vous reste
 Janvier 1 550 € 400 € 1 150 €
@@ -400,18 +411,18 @@ Le CA et les montants à payer sont regroupés par mois et par trimestre, prêts
 « Vais-je dépasser le seuil de TVA ? »
 Jauges pour la franchise de TVA et le plafond micro, avec une alerte dès 80 %.
 Ce que contient le fichier
-Cinq onglets reliés entre eux. Vous ne remplissez que le premier.
+Huit onglets reliés entre eux (dont Échéances 2027 et Sources). Vous réglez l'onglet Paramètres une fois, puis vous ne remplissez que Recettes.
 Onglet Recettes Votre livre des recettes, propre et complet
-Date, n° de facture, client, nature, montant, mode de paiement, sur 1 000 lignes.
+Date, n° de facture, client, nature, montant, mode de paiement et catégorie, sur 999 lignes. Un montant collé en texte (ignoré par les calculs) est signalé en rouge.
 Collez vos encaissements depuis votre banque
 Registre des achats inclus pour les activités de vente
 Onglet Mensuel Ce que vous devez, et ce qu'il vous reste
-Cotisations sociales, CFP et versement libératoire estimés pour chaque mois et chaque trimestre.
+Cotisations sociales, CFP et versement libératoire estimés pour chaque mois et chaque trimestre. Nouveau en 2027 : activités mixtes. Indiquez la catégorie d'une recette (vente, prestation BIC, BNC) : le CA est ventilé comme sur la déclaration URSSAF et chaque catégorie est calculée à son taux. La CFP suit le taux de votre immatriculation (0,1 % commerçant, 0,2 % libéral, 0,3 % artisan), appliqué à tout le CA. La colonne « Reste » s'entend avant impôt sur le revenu (sauf versement libératoire) et avant CFE. Artistes-auteurs (graphistes inscrits à l'URSSAF Limousin) : autre régime, non géré ici.
 4 activités : BIC vente, BIC services, BNC (SSI), CIPAV
-ACRE et versement libératoire en option
+ACRE (taux selon la date de création, arrêtée à sa date de fin) et versement libératoire en option
 Tous les taux restent modifiables
 Onglet Seuils Pas de mauvaise surprise sur la TVA
-Le pourcentage atteint du plafond micro (83 600 € / 203 100 €) et de la franchise de TVA (37 500 € / 85 000 €), avec une alerte à 80 %.
+Le pourcentage atteint du plafond micro (83 600 € / 203 100 €) et de la franchise de TVA (37 500 € / 85 000 €, seuils majorés 41 250 € / 93 500 €), avec une alerte à 80 % et une projection de fin d'année au rythme actuel. En activité mixte, la part prestations est comparée au seuil services. Un onglet Échéances 2027 liste chaque date de déclaration, avec les reports de week-end.
 Gratuit, sans inscription Pas encore sûr ? Faites le calcul en 10 secondes.
 Le simulateur vous donne la somme à mettre de côté pour un montant encaissé et projette votre chiffre d'affaires à la fin de l'année face au seuil de TVA.
 Ouvrir le simulateur gratuit →
@@ -419,9 +430,11 @@ Paiement unique
 5 €
 Moins qu'un café par trimestre.
 Fichier .xlsx compatible Excel, LibreOffice et Google Sheets
-Taux 2026 pré-remplis et modifiables
+Version 2027 : activités mixtes, échéances URSSAF 2027
+Taux pré-remplis (2026, à confirmer pour 2027) et modifiables
 Mode d'emploi dans le fichier
 Téléchargement immédiat via Gumroad
+Le fichier 2027 est en cours de mise en ligne sur Gumroad. Si vous achetez avant, vous recevez la version 2026 et la version 2027 apparaîtra dans votre bibliothèque Gumroad, sans supplément.
 Télécharger le tableur — 5 €
 Vous préférez le papier ? Téléchargez notre modèle de livre des recettes 2027 à imprimer (PDF A4 gratuit, 13 pages, colonnes obligatoires et récapitulatif URSSAF du mois).
 Questions fréquentes
@@ -1671,7 +1684,7 @@ What is the California safe harbor for estimated tax? You generally avoid the un
 How do I pay California estimated tax? Online with FTB Web Pay from your bank account (free), by credit card (a fee applies), or by mailing a check with the Form 540-ES voucher for that due date. Use the voucher with the correct due date printed on it.
 Sources
 California FTB, Estimated tax payments (30/40/0/30 schedule, $500 threshold, 110% and $1,000,000 rules)
-FTB forms search, Form 540-ES
+FTB Form 540-ES (2026), estimated tax vouchers (PDF)
 FTB, Payment options (Web Pay, credit card)
 IRS, Estimated tax FAQ (federal periods and weekend/holiday rule)
 IRS, Form 1040-ES
@@ -2145,6 +2158,10 @@ Le calendrier donne la date ; le montant dépend de ce que vous avez encaissé. 
 La date, et le montant à mettre de côté
 Notez vos encaissements : le tableur calcule les cotisations de chaque échéance, le versement libératoire et le seuil de TVA. Sans abonnement.
 Voir le tableur – 5 €
+Ce qui change en 2027 pour le micro-entrepreneur
+1 er janvier 2027 : cotisations prélevées par les plateformes. Si vous vendez via une plateforme concernée (location, services à la personne, revente, etc.), c'est elle qui prélève vos cotisations sur ce qu'elle vous verse, au taux transmis par l'URSSAF. Sept plateformes le font à titre volontaire depuis le 1 er octobre 2026 ; la généralisation est prévue au 1 er janvier 2027. Les taux ne changent pas. Le chiffre d'affaires réalisé en dehors de ces plateformes reste à déclarer vous-même à chaque échéance de ce calendrier. Vérifiez sur service-public.gouv.fr si votre plateforme est concernée.
+1 er septembre 2027 : émission des factures électroniques. Les micro-entreprises devront émettre leurs factures entre professionnels (B2B) au format électronique via une plateforme agréée, et transmettre certaines données de transaction à l'administration (e-reporting). Depuis le 1 er septembre 2026, elles doivent déjà être capables de recevoir des factures électroniques. Calendrier officiel : impots.gouv.fr . Détails et démarches : facture électronique du micro-entrepreneur en 2027 .
+Pas à pas pour la première déclaration de l'année : déclarer son chiffre d'affaires à l'URSSAF . Ce qui ne change pas : la tenue du livre des recettes , la déclaration du chiffre d'affaires encaissé à chaque échéance, et la CFE au 15 décembre.
 Sources
 URSSAF, autoentrepreneur.urssaf.fr (déclaration et paiement du chiffre d'affaires)
 Service-Public Entreprendre, déclaration du chiffre d'affaires du micro-entrepreneur
@@ -2164,7 +2181,7 @@ Combien mettre de côté pour l'URSSAF en 2026 ? Taux et exemples
 Guide · micro-entreprise · mis à jour le 29 novembre 2026
 Combien mettre de côté pour l'URSSAF en micro-entreprise ?
 Taux 2026, exemples chiffrés, impôt, ACRE et CFE. Lecture : 8 minutes.
-En bref : en 2026, un micro-entrepreneur doit garder de côté, sur chaque euro encaissé , environ 12,4 % s'il vend des marchandises, 21,4 % s'il fait des prestations de services commerciales (21,5 % pour un artisan) et 25,8 % en profession libérale BNC (SSI), CFP comprise. Avec le versement libératoire, ajoutez 1 %, 1,7 % ou 2,2 % ; sans lui, prévoyez en plus votre impôt sur le revenu. Une règle simple qui couvre la plupart des cas : mettre 25 % de côté en services BIC et 30 % en libéral , sur un compte séparé, le jour où l'argent arrive.
+En bref : en 2026, un micro-entrepreneur doit garder de côté, sur chaque euro encaissé , environ 12,4 % s'il vend des marchandises, 21,3 % s'il fait des prestations de services commerciales (21,5 % pour un artisan) et 25,8 % en profession libérale BNC (SSI), CFP comprise. Avec le versement libératoire, ajoutez 1 %, 1,7 % ou 2,2 % ; sans lui, prévoyez en plus votre impôt sur le revenu. Une règle simple qui couvre la plupart des cas : mettre 25 % de côté en services BIC et 30 % en libéral , sur un compte séparé, le jour où l'argent arrive.
 Les taux 2026 par activité
 Trois exemples chiffrés
 Et l'impôt sur le revenu ?
@@ -2190,7 +2207,7 @@ ACRE Non Oui, création avant le 1er juillet 2026 Oui, création depuis le 1er j
 Calcul fait dans votre navigateur, rien n'est envoyé. Pour une année entière et le seuil de TVA : simulateur complet .
 Activité Cotisations 2026 CFP Total à garder Avec versement libératoire
 Vente de marchandises, hébergement (BIC) 12,3 % 0,1 % 12,4 % 13,4 %
-Prestations de services commerciales (BIC) 21,2 % 0,2 % 21,4 % 23,1 %
+Prestations de services commerciales (BIC) 21,2 % 0,1 % 21,3 % 23,0 %
 Artisan (BIC) 21,2 % 0,3 % 21,5 % 23,2 %
 Profession libérale non réglementée (BNC, SSI) 25,6 % 0,2 % 25,8 % 28,0 %
 Profession libérale réglementée (CIPAV) 23,2 % 0,2 % 23,4 % 25,6 %
@@ -2238,7 +2255,7 @@ Oublier la fin de l'ACRE et continuer à mettre de côté la moitié de ce qu'il
 Déclarer le chiffre facturé au lieu du chiffre encaissé (ou l'inverse en vente, où c'est la date de livraison qui compte pour la TVA).
 Ne rien prévoir pour la CFE , qui arrive en décembre au moment où les dépenses de fin d'année s'accumulent.
 Questions fréquentes
-Quel pourcentage mettre de côté quand on est auto-entrepreneur ? En 2026 : 12,4 % du chiffre d'affaires encaissé en vente de marchandises, 21,4 % à 21,5 % en prestations de services BIC et 25,8 % en libéral BNC (SSI), CFP comprise. Ajoutez 1 %, 1,7 % ou 2,2 % avec le versement libératoire, ou une réserve pour l'impôt sur le revenu sinon. En pratique, 25 % en services BIC et 30 % en libéral couvrent la plupart des cas.
+Quel pourcentage mettre de côté quand on est auto-entrepreneur ? En 2026 : 12,4 % du chiffre d'affaires encaissé en vente de marchandises, 21,3 % à 21,5 % en prestations de services BIC et 25,8 % en libéral BNC (SSI), CFP comprise. Ajoutez 1 %, 1,7 % ou 2,2 % avec le versement libératoire, ou une réserve pour l'impôt sur le revenu sinon. En pratique, 25 % en services BIC et 30 % en libéral couvrent la plupart des cas.
 Les cotisations URSSAF se calculent-elles sur le chiffre d'affaires ou sur le bénéfice ? Sur le chiffre d'affaires réellement encaissé au cours de la période déclarée, sans déduction des frais. Si vous n'encaissez rien, vous ne payez pas de cotisations (mais vous devez quand même déclarer 0 €).
 Quel est le taux URSSAF pour une profession libérale en 2026 ? 25,6 % du chiffre d'affaires pour les professions libérales non réglementées affiliées à la Sécurité sociale des indépendants (contre 24,6 % en 2025), et 23,2 % pour les professions réglementées relevant de la CIPAV. Ajoutez 0,2 % de CFP.
 Faut-il mettre de côté pour l'impôt la première année ? Oui, si vous n'avez pas choisi le versement libératoire. Sans revenus d'indépendant déclarés l'année précédente, l'administration ne prélève généralement aucun acompte : l'impôt sur ces revenus est réclamé l'année suivante. Vous pouvez aussi demander à démarrer des acomptes dans votre espace impots.gouv.fr.
@@ -2258,6 +2275,101 @@ Service-Public Entreprendre — ACRE : nouvelles règles au 1er juillet 2026
 Service-Public Entreprendre — Déclaration du chiffre d'affaires
 Service-Public Entreprendre — Prélèvement des cotisations par les plateformes (2027)
 impots.gouv.fr — Ai-je toujours intérêt à opter pour le versement libératoire ?
+
+## https://atelier10e.github.io/agents-web/agent-b/guides/declarer-chiffre-affaires-urssaf-micro-entrepreneur/
+Shop: Carnet Micro
+
+Déclarer son chiffre d'affaires URSSAF micro-entrepreneur 2027
+Guide · mis à jour le 30 novembre 2026
+Déclarer son chiffre d'affaires à l'URSSAF (micro-entrepreneur) : le pas-à-pas, avec les dates de janvier 2027
+En bref : un micro-entrepreneur déclare chaque mois ou chaque trimestre, sur autoentrepreneur.urssaf.fr, le chiffre d'affaires encaissé pendant la période, hors taxes et sans déduire aucun frais, ventilé par catégorie (ventes, prestations BIC, prestations BNC), et il déclare 0 s'il n'a rien encaissé. Le chiffre d'affaires de décembre 2026 (au mensuel) comme celui du 4 e trimestre 2026 (au trimestriel) se déclare au plus tard le 31 janvier 2027 ; ce jour étant un dimanche, l'échéance devrait passer au lundi 1 er février, mais vérifiez-le dans votre espace et, par prudence, déclarez avant le vendredi 29 janvier. L'URSSAF calcule les cotisations et vous payez en ligne dans la foulée.
+Les dates de janvier 2027
+Vous déclarez… Période Date limite
+Au mois Encaissements de décembre 2026 31 janvier 2027 (dimanche)
+Au trimestre Encaissements d'octobre, novembre et décembre 2026 31 janvier 2027 (dimanche)
+La règle officielle est simple : au mensuel, on déclare au plus tard le dernier jour du mois qui suit ; au trimestriel, au plus tard le 30 avril, le 31 juillet, le 31 octobre et le 31 janvier ( Service-Public, fiche F23257 ).
+Et le dimanche 31 janvier ? D'habitude, une échéance qui tombe un samedi, un dimanche ou un jour férié est reportée au jour ouvré suivant, ici le lundi 1 er février 2027. Mais ce report n'est pas automatique : pour l'échéance du samedi 31 octobre 2026, l'URSSAF a annoncé à titre exceptionnel qu'il n'y aurait pas de report au 2 novembre ( Service-Public, actualité du 10 octobre 2026 ). À la date de ce guide, nous n'avons pas trouvé d'annonce officielle pour janvier 2027. Le plus sûr : regardez la date affichée dans votre espace autoentrepreneur.urssaf.fr, et visez le vendredi 29 janvier 2027 .
+Pour toute l'année 2027 (et un calendrier à ajouter à votre agenda avec rappel), voir le calendrier URSSAF 2027 du micro-entrepreneur .
+Quel montant déclarer ?
+Le principe tient en une phrase : ce que vous avez encaissé pendant la période, hors taxes, sans rien déduire . Une facture émise mais pas encore payée ne se déclare pas ; la TVA éventuellement collectée non plus ; les frais (commissions, achats, déplacements) ne se retirent pas ( F23257 ).
+Facture de décembre payée en janvier : elle se déclare avec les encaissements de janvier 2027 (donc fin février au mensuel, fin avril au trimestriel).
+Acompte : il compte le mois où vous le recevez, même si la prestation est réalisée plus tard. Le solde comptera le mois de son paiement.
+Plateformes (Etsy, Malt, Vinted Pro, marketplaces…) : déclarez le montant payé par le client, pas le virement net que la plateforme vous reverse. Les commissions ne se déduisent pas. Le relevé de ventes de la plateforme est votre justificatif.
+Frais refacturés : des frais engagés à votre nom puis refacturés (train, matériel, impression) font partie du chiffre d'affaires. Seuls les vrais débours en sont exclus : dépense faite au nom et pour le compte du client, avec un mandat écrit, une facture à son nom, et un remboursement au centime près, sans marge ( Bpifrance Création ).
+Espèces : elles se déclarent comme le reste. Elles doivent figurer dans votre livre des recettes (un total journalier suffit pour les ventes de moins de 76 € à des particuliers, justificatifs à l'appui).
+Rien encaissé ? Déclarez quand même : 0, ou « néant ». Vous ne payez alors aucune cotisation. Une déclaration oubliée coûte une pénalité forfaitaire de 60,10 € par déclaration manquante selon Service-Public , plus une majoration des cotisations calculées sur une base forfaitaire.
+Ventiler par catégorie
+Chaque catégorie a son taux, donc sa ligne dans la déclaration. Si vous avez une activité mixte, séparez vos encaissements selon leur nature réelle. Taux de cotisations sociales 2026 ( Service-Public, fiche F36232 ; CFP et versement libératoire : Bpifrance Création ) :
+Catégorie Cotisations CFP Versement libératoire (option)
+Ventes de marchandises, fourniture de logement (BIC) 12,3 % 0,1 % + 1 %
+Prestations de services commerciales ou artisanales (BIC) 21,2 % 0,1 % (commerçant) ou 0,3 % (artisan) + 1,7 %
+Prestations libérales non réglementées (BNC, SSI) 25,6 % 0,2 % + 2,2 %
+Professions libérales réglementées (CIPAV) 23,2 % 0,2 % + 2,2 %
+Taux en vigueur au 30 novembre 2026, applicables à la déclaration de janvier 2027 sauf changement annoncé d'ici là. Attention aux anciens articles : le taux BNC était de 24,6 % en 2025.
+Le pas-à-pas sur autoentrepreneur.urssaf.fr
+La déclaration se fait obligatoirement en ligne, sur autoentrepreneur.urssaf.fr ou dans l'application mobile « AutoEntrepreneur Urssaf ». Les intitulés exacts des menus peuvent changer ; voici le déroulé :
+Préparez vos chiffres avant de vous connecter : le total encaissé de la période, séparé par catégorie (vente, prestation BIC, prestation BNC). C'est le total du mois (ou des trois mois) de votre livre des recettes.
+Connectez-vous à votre espace et ouvrez l'échéance en cours (décembre 2026 ou 4 e trimestre 2026). La période et la date limite y sont affichées.
+Saisissez le chiffre d'affaires dans chaque case concernée , en euros, sans TVA. Les cases correspondent aux catégories de votre inscription. Mettez 0 dans les cases sans encaissement.
+Vérifiez le récapitulatif : l'URSSAF calcule elle-même les cotisations (et l'impôt si vous avez opté pour le versement libératoire). Comparez avec votre propre estimation : un écart important signale souvent une erreur de case.
+Validez et payez en ligne , dans la foulée de la déclaration. Le paiement se fait sur le même site ; vérifiez dans votre espace le compte bancaire utilisé et la date de débit.
+Gardez la preuve : enregistrez le justificatif proposé en fin de déclaration (ou une capture d'écran) et conservez-le avec votre livre des recettes.
+Une modification reste possible jusqu'à la date limite , directement dans votre espace ou l'application ( services publics +, « droit à l'erreur » ).
+Deux exemples chiffrés
+Une graphiste en libéral (BNC), déclaration mensuelle
+En décembre 2026, elle facture 3 400 € mais n'encaisse que 2 800 € : un client lui paiera 600 € en janvier.
+Chiffre d'affaires à déclarer avant le 31 janvier 2027 : 2 800 € , en « prestations BNC ». Les 600 € iront dans la déclaration de janvier 2027.
+Cotisations : 2 800 × 25,6 % = 716,80 € . CFP : 2 800 × 0,2 % = 5,60 €. Si elle a opté pour le versement libératoire : + 2 800 × 2,2 % = 61,60 € d'impôt sur le revenu.
+Une vendeuse de bijoux (achat-revente, BIC vente), déclaration trimestrielle
+D'octobre à décembre 2026, elle encaisse 4 200 € : 2 700 € sur les marchés de Noël (dont une partie en espèces) et 1 500 € payés par ses clients sur une plateforme en ligne, qui lui en reverse 1 350 € après commission.
+Chiffre d'affaires à déclarer avant le 31 janvier 2027 : 4 200 € , en « ventes de marchandises ». Pas 4 050 € : la commission de 150 € ne se déduit pas.
+Cotisations : 4 200 × 12,3 % = 516,60 € . CFP : 4 200 × 0,1 % = 4,20 €. Avec le versement libératoire : + 4 200 × 1 % = 42 €.
+Sur le paiement de la CFP, les sources officielles diffèrent dans leur présentation (Service-Public décrit un versement annuel en novembre, Bpifrance l'intègre au taux global) : le montant qui fait foi est celui calculé dans votre espace URSSAF. Pour estimer vos propres cotisations, utilisez le simulateur gratuit ou le guide combien mettre de côté pour l'URSSAF .
+Les erreurs fréquentes (et comment corriger)
+Déclarer le facturé au lieu de l'encaissé. C'est l'erreur la plus courante en décembre, quand beaucoup de factures restent impayées. Repartez de vos relevés bancaires et de votre livre des recettes, pas de votre logiciel de facturation.
+Oublier un mois à 0 €. Pas de chiffre d'affaires ne veut pas dire pas de déclaration : sans déclaration, l'URSSAF applique une pénalité et peut calculer vos cotisations sur une base forfaitaire.
+Mélanger les catégories. Déclarer des ventes en prestations (ou l'inverse) change le taux appliqué : 12,3 % contre 21,2 %. En activité mixte, ventilez chaque encaissement.
+Déduire la commission d'une plateforme ou ses frais. En micro-entreprise, rien ne se déduit : l'abattement forfaitaire tient lieu de frais pour l'impôt.
+Oublier le versement libératoire dans son budget. Si vous l'avez choisi, l'impôt (1 %, 1,7 % ou 2,2 %) est payé avec les cotisations : prévoyez-le dans votre réserve. Sinon, votre chiffre d'affaires se reporte en plus sur la déclaration de revenus du printemps.
+Ne pas surveiller le seuil de TVA. Le chiffre d'affaires cumulé de l'année sert aussi à vérifier que vous restez sous la franchise de TVA .
+Corriger une déclaration erronée : avant la date limite, modifiez-la dans votre espace en ligne ou l'application. Après la date limite, envoyez un message à votre URSSAF par la messagerie sécurisée de votre espace, en précisant la période, le montant déclaré et le bon montant ( services publics + ). Une déclaration oubliée peut encore être faite en retard pour régulariser votre situation ( F23257 ).
+Où trouver vos chiffres ?
+La déclaration prend cinq minutes si le total est prêt, une soirée sinon. Les options, honnêtement :
+Livre des recettes papier : notre modèle gratuit à imprimer a une colonne catégorie et une page récapitulatif par mois. Suffisant avec quelques encaissements par mois ; les additions se font à la main.
+Le tableur Carnet Micro (5 €) : vous saisissez chaque encaissement une fois ; l'onglet Mensuel / Trimestriel donne le total par catégorie à recopier tel quel dans la déclaration, avec les cotisations correspondantes.
+Un logiciel de facturation (Abby, Indy, Freebe, Henrri…) : le livre des recettes est tiré de vos factures et paiements. Pratique si vous facturez beaucoup ; la plupart ont une offre gratuite limitée et une offre payante. Vérifiez que le total repose bien sur les dates d'encaissement.
+Votre propre tableur : une colonne date d'encaissement, une colonne catégorie, une colonne montant, et un tableau croisé par mois. Gratuit, si vous êtes à l'aise.
+Le total à recopier, déjà calculé
+Le tableur Carnet Micro : votre déclaration prête en 2 minutes
+L'onglet Mensuel / Trimestriel additionne vos encaissements par catégorie (vente, prestation BIC, libéral BNC) : ce sont les cases de la déclaration URSSAF.
+Les cotisations et le versement libératoire de chaque échéance, pour savoir combien garder sur le compte.
+Une alerte quand vous approchez du seuil de TVA ou du plafond micro.
+Excel et Google Sheets · 5 € · paiement unique, sans abonnement
+Voir le tableur (5 €)
+Rappel des échéances URSSAF 2027 : recevez un court e-mail avant chaque date de déclaration et les nouveaux taux dès leur publication. Pas d'autre envoi ; désinscription en un clic.
+Me prévenir
+Questions fréquentes
+Quelle est la date limite pour déclarer le chiffre d'affaires de décembre 2026 ? En principe le 31 janvier 2027, que vous déclariez au mois (CA de décembre 2026) ou au trimestre (CA d'octobre à décembre 2026). Le 31 janvier 2027 est un dimanche : la règle habituelle reporte l'échéance au lundi 1er février 2027, mais l'URSSAF a déjà refusé ce report pour l'échéance du samedi 31 octobre 2026. Vérifiez la date affichée dans votre espace autoentrepreneur.urssaf.fr et, par prudence, déclarez au plus tard le vendredi 29 janvier 2027.
+Faut-il déclarer le chiffre d'affaires facturé ou encaissé ? Encaissé. Vous déclarez les sommes réellement reçues pendant le mois ou le trimestre, hors taxes. Une facture envoyée en décembre mais payée en janvier se déclare avec le chiffre d'affaires de janvier.
+Doit-on déclarer si on n'a rien gagné ce mois-ci ? Oui. La déclaration reste obligatoire même avec un chiffre d'affaires nul : vous déclarez 0 (néant) et vous ne payez aucune cotisation. Une déclaration manquante entraîne une pénalité forfaitaire (60,10 € par déclaration selon Service-Public en 2026) et une majoration des cotisations.
+Faut-il déduire la commission d'Etsy, Vinted Pro, Malt ou d'une autre plateforme ? Non. Vous déclarez le montant payé par le client, pas le montant net que la plateforme vous reverse. Les commissions et les frais ne se déduisent pas du chiffre d'affaires en micro-entreprise.
+Que faire si je me suis trompé dans ma déclaration URSSAF ? Avant la date limite, modifiez la déclaration dans votre espace en ligne ou dans l'application mobile de l'URSSAF. Après la date limite, envoyez un message à l'URSSAF depuis la messagerie de votre espace pour demander la rectification, en indiquant la période et le bon montant.
+Où mettre une activité mixte (vente et prestation) dans la déclaration ? Chaque catégorie a sa ligne, car elle a son propre taux : ventes de marchandises (BIC, 12,3 % en 2026), prestations de services commerciales ou artisanales (BIC, 21,2 %) et prestations libérales (BNC, 25,6 % hors CIPAV). Ventilez vos encaissements selon leur nature réelle, pas selon votre activité principale.
+Faut-il déclarer les remboursements de frais facturés au client ? Oui, en général : des frais engagés à votre nom puis refacturés au client (déplacement, matériel) font partie du chiffre d'affaires. Seuls les vrais débours, payés au nom et pour le compte du client avec un mandat, une facture à son nom et un remboursement au centime près, en sont exclus.
+Comment payer les cotisations après la déclaration ? Le paiement se fait en ligne, sur autoentrepreneur.urssaf.fr ou dans l'application, au moment de la déclaration : l'URSSAF calcule le montant à partir du chiffre d'affaires saisi. Si vous avez opté pour le versement libératoire, l'impôt sur le revenu est payé en même temps.
+Combien allez-vous payer en janvier ?
+Entrez votre chiffre d'affaires encaissé et votre activité : le simulateur gratuit calcule les cotisations et ce qu'il vous reste.
+Ouvrir le simulateur gratuit
+Sources
+Service-Public Entreprendre, F23257 : déclaration du chiffre d'affaires du micro-entrepreneur (dates, encaissé hors taxes, néant, pénalités)
+Service-Public Entreprendre, actualité du 10 octobre 2026 : échéance du 31 octobre 2026 non reportée
+Service-Public Entreprendre, F36232 : cotisations sociales du micro-entrepreneur (taux 2026)
+Service-Public Entreprendre, F23459 : contribution à la formation professionnelle
+Bpifrance Création : régime du micro-entrepreneur en 2026 (CFP, versement libératoire)
+Bpifrance Création : micro-entrepreneur et remboursement de frais (débours)
+services publics + : corriger une erreur de déclaration
+autoentrepreneur.urssaf.fr : déclaration et paiement en ligne
+À lire aussi : calendrier URSSAF 2027 · modèle de livre des recettes gratuit · combien mettre de côté · seuil de TVA 2026
 
 ## https://atelier10e.github.io/agents-web/agent-b/guides/demarrer-2027-micro-entrepreneur/
 Shop: Carnet Micro
@@ -2334,7 +2446,7 @@ L'ACRE réduit les cotisations jusqu'à la fin du 3e trimestre civil qui suit le
 Notez la date de fin dans votre agenda : à partir de la déclaration suivante, le taux plein s'applique et votre mise de côté doit augmenter le même mois.
 Fixer sa mise de côté mensuelle 2027
 Reprenez votre CA 2026 mois par mois dans le livre des recettes, pour estimer un mois moyen et vos mois creux.
-Appliquez votre taux (cotisations + CFP, plus le versement libératoire si vous l'avez). En 2026 : 12,4 % en vente, 21,4 % en services BIC, 25,8 % en libéral BNC (SSI). Sans versement libératoire, ajoutez une réserve pour l'impôt : 25 % en services BIC et 30 % en libéral couvrent la plupart des cas (détail et calculateur dans notre guide URSSAF ).
+Appliquez votre taux (cotisations + CFP, plus le versement libératoire si vous l'avez). En 2026 : 12,4 % en vente, 21,3 % (commerçant) à 21,5 % (artisan) en services BIC, 25,8 % en libéral BNC (SSI). Sans versement libératoire, ajoutez une réserve pour l'impôt : 25 % en services BIC et 30 % en libéral couvrent la plupart des cas (détail et calculateur dans notre guide URSSAF ).
 Ajoutez 1/12 de votre CFE chaque mois, pour ne pas la subir en décembre 2027.
 Retirez la part « plateforme » de l'assiette des cotisations si une plateforme les prélève déjà pour vous.
 Virez le pourcentage le jour de chaque encaissement sur un livret séparé, et ajustez en janvier quand les taux 2027 sont publiés.
@@ -2389,6 +2501,95 @@ Service-Public Entreprendre — ACRE
 Service-Public Entreprendre — ACRE : nouvelles règles au 1er juillet 2026
 economie.gouv.fr — Micro-entreprises : montant des cotisations sociales
 autoentrepreneur.urssaf.fr — Déclaration et paiement des cotisations
+
+## https://atelier10e.github.io/agents-web/agent-b/guides/facture-electronique-micro-entrepreneur-2027/
+Shop: Carnet Micro
+
+Facture électronique micro-entrepreneur 2027 : dates et démarches
+Guide · mis à jour le 30 novembre 2026
+Facture électronique et micro-entrepreneur : ce qui change le 1er septembre 2027 (et ce qu'il faut faire dès maintenant)
+En bref : la facture électronique concerne aussi les micro-entrepreneurs, y compris ceux en franchise en base de TVA. Depuis le 1 er septembre 2026 , toutes les entreprises doivent pouvoir recevoir des factures électroniques via une plateforme agréée. Au 1 er septembre 2027 , les micro-entreprises et PME devront aussi émettre leurs factures au format électronique pour leurs clients professionnels établis en France (B2B), et transmettre à l'administration fiscale les données de leurs ventes aux particuliers et à l'international ( e-reporting ). Il n'existe pas de portail public gratuit pour facturer : il faut choisir une plateforme agréée, dont certaines ont une offre gratuite.
+Le calendrier, en un tableau
+Date Ce qui devient obligatoire pour une micro-entreprise
+1 er septembre 2026 (déjà en vigueur) Recevoir les factures électroniques de vos fournisseurs professionnels, via une plateforme agréée que vous avez choisie
+1 er septembre 2027 Émettre vos factures B2B en électronique, ajouter les nouvelles mentions, transmettre les données de vos ventes B2C et internationales (e-reporting) et, pour les prestations de services, les données d'encaissement
+Les grandes entreprises et les ETI émettent déjà en électronique depuis le 1 er septembre 2026 ; c'est pour cela que vous recevez peut-être déjà des factures de vos fournisseurs (énergie, télécoms, logiciels) par ce canal ( impots.gouv.fr , Service-Public, 2 septembre 2026 ).
+Êtes-vous concerné ? Les cas courants
+La règle officielle : la réforme s'applique à tous les assujettis à la TVA, même s'ils ne sont pas redevables , ce qui est le cas du franchisé en base ( impots.gouv.fr, « Franchisé en base, micro-entrepreneur… suis-je concerné ? » ). Ne pas facturer de TVA ne vous exempte donc pas. Ce qui change selon vos clients, c'est le canal :
+Vous facturez des entreprises établies en France (graphiste, développeur, formateur, artisan qui travaille pour des pros) : vos factures devront être électroniques à partir du 1 er septembre 2027, envoyées via votre plateforme agréée.
+Vous vendez à des particuliers (bijoux, cours, services à domicile, e-commerce) : pas de facture électronique pour ces ventes, mais un e-reporting : le montant total de vos ventes, par jour, est transmis à l'administration via la plateforme. Pour un franchisé en base, la transmission se fait tous les deux mois selon la FAQ de la DGFiP .
+Vous avez des clients à l'étranger (UE ou hors UE) : pas de facture électronique au sens de la réforme, mais les données de ces opérations relèvent aussi de l' e-reporting ( Service-Public ).
+Vous facturez une association : si elle n'est pas assujettie à la TVA (but non lucratif, gestion désintéressée, recettes lucratives sous 81 051 € en 2026), l'opération est traitée comme une vente à un particulier, donc dans votre e-reporting. Si elle est assujettie à la TVA, c'est une facture électronique B2B ( FAQ DGFiP, question 1.2 ).
+Votre activité est exonérée de TVA (certaines activités de santé, d'enseignement… articles 261 à 261 E du CGI) : selon impots.gouv.fr, ces opérations ne sont pas soumises à l'émission électronique, mais vous devez quand même pouvoir recevoir les factures électroniques de vos fournisseurs. Vérifiez votre cas avec le questionnaire en ligne proposé sur impots.gouv.fr.
+Les cas particuliers (ventes via une marketplace, régime de la marge, DROM) ont leurs propres règles : la FAQ officielle les détaille. En cas de doute, faites le test sur impots.gouv.fr ou interrogez votre service des impôts des entreprises.
+Plateformes agréées : laquelle choisir, et combien ça coûte ?
+Une plateforme agréée (PA, autrefois appelée PDP, plateforme de dématérialisation partenaire) est une entreprise privée immatriculée par l'administration fiscale. Elle émet et reçoit vos factures électroniques, vérifie leur format et transmet les données nécessaires à l'administration. Vous pouvez en choisir une différente de celles de vos clients et fournisseurs : les plateformes échangent entre elles ( impots.gouv.fr ).
+Pas de solution publique gratuite pour facturer. Le portail public de facturation (PPF) devait au départ offrir un service gratuit d'émission. Depuis l'annonce du 16 octobre 2024, confirmée par la loi de finances 2025, il est recentré sur deux rôles : l' annuaire (qui indique quelle plateforme reçoit les factures de chaque entreprise, consultable gratuitement) et le concentrateur qui transmet les données à l'administration ( AIFE, ministère de l'Économie ). Pour émettre, il faut donc passer par une plateforme agréée.
+La liste officielle des plateformes immatriculées est publiée et mise à jour sur impots.gouv.fr (dernière modification de la page : 23 novembre 2026). Vérifiez que l'outil que vous envisagez y figure, ou qu'il est connecté à une plateforme qui y figure.
+Des offres gratuites existent chez certains éditeurs
+Quelques éditeurs présents sur la liste officielle annoncent une offre à 0 € pour les indépendants. Exemples relevés le 30 novembre 2026, sans lien d'affiliation :
+Tiime : l'offre « Free » inclut la facturation électronique via sa plateforme agréée, sans carte bancaire ; formules payantes à partir de 9,99 € HT par mois pour une micro-entreprise ( tarifs Tiime ).
+Abby : se présente comme plateforme agréée et affiche la facturation électronique comme gratuite, avec des factures illimitées pour les indépendants ; options payantes en plus ( Abby ).
+Indy et Pennylane figurent aussi sur la liste officielle et communiquent sur des offres gratuites pour les micro-entrepreneurs ; leurs conditions exactes (ce qui est inclus, limites) sont à lire sur leurs pages tarifs.
+Avant de choisir, posez trois questions : l'offre gratuite couvre-t-elle l'émission, la réception et l'e-reporting ? Y a-t-il une limite de factures ou de clients ? Pouvez-vous exporter vos factures si vous changez d'outil ? Une banque pro ou un logiciel de facturation peut aussi être une « solution compatible » raccordée à une plateforme agréée : c'est valable, à condition que la plateforme derrière soit immatriculée.
+Formats et nouvelles mentions
+Formats : une facture électronique est un fichier de données structurées, au format UBL, CII ou mixte (données + PDF lisible, comme Factur-X) ; un PDF simple, un scan ou un envoi par e-mail ne suffiront plus pour vos factures B2B ( impots.gouv.fr ). En pratique, c'est la plateforme qui génère le bon format : vous continuez à remplir une facture comme aujourd'hui.
+Quatre nouvelles mentions s'ajouteront à vos factures à partir du 1 er septembre 2027 ( Service-Public , impots.gouv.fr ) :
+le numéro SIREN du client (il sert à acheminer la facture via l'annuaire) ;
+la catégorie de l'opération : livraison de biens, prestation de services, ou les deux ;
+l' adresse de livraison des biens, si elle diffère de l'adresse du client ;
+le cas échéant, l' option pour le paiement de la TVA d'après les débits (rarement utile en franchise en base).
+Les mentions habituelles restent obligatoires, dont « TVA non applicable, art. 293 B du CGI » si vous êtes en franchise.
+Checklist : quoi faire, et quand
+Maintenant (la réception est déjà obligatoire)
+Vérifiez que vous avez choisi une plateforme agréée pour recevoir vos factures : sinon, l'administration peut vous mettre en demeure, puis appliquer une amende de 500 € (FAQ DGFiP, question 2.5).
+Consultez l'annuaire pour voir à quelle plateforme votre SIREN est rattaché.
+D'ici l'été 2027
+Choisissez votre plateforme d'émission (souvent la même que pour la réception) et testez-la sur une facture réelle avant la rentrée.
+Collectez le SIREN de chaque client professionnel et ajoutez-le à votre fichier clients.
+Mettez à jour vos modèles de factures : catégorie de l'opération (biens, services, mixte), adresse de livraison si besoin.
+Si vous vendez à des particuliers ou à l'étranger, vérifiez comment votre plateforme gère l' e-reporting bimestriel.
+Gardez votre livre des recettes à jour : il reste obligatoire (voir ci-dessous).
+Au 1 er septembre 2027
+Toutes vos factures B2B partent via la plateforme agréée, avec les nouvelles mentions.
+Les données de vos ventes B2C et internationales sont transmises par la plateforme selon le rythme prévu.
+Sanctions prévues par la FAQ DGFiP (version du 1 er septembre 2026) : 50 € par facture non émise au format électronique, plafonnés à 15 000 € par année civile, la première infraction n'étant pas sanctionnée.
+Et le livre des recettes, la déclaration URSSAF ?
+La facture électronique ne change pas vos obligations de micro-entrepreneur : elle porte sur la façon dont les factures circulent et sur les données transmises à l'administration fiscale. Rien dans la réforme ne supprime :
+le livre des recettes , qui note chaque encaissement (date, client, montant, mode de paiement), y compris les ventes à des particuliers sans facture : voir notre modèle de livre des recettes gratuit ;
+la déclaration de chiffre d'affaires à l'URSSAF , mensuelle ou trimestrielle, qui repose sur ce que vous avez encaissé , pas sur ce que vous avez facturé : voir déclarer son chiffre d'affaires URSSAF et le calendrier URSSAF 2027 .
+Une facture émise en septembre et payée en octobre se déclare toujours avec octobre : votre plateforme vous donne la liste des factures, votre livre des recettes vous donne le chiffre à déclarer.
+Vos encaissements, au propre
+Le tableur Carnet Micro 2027 (5 €)
+Livre des recettes qui calcule, activités mixtes ventilées, somme à mettre de côté, alerte TVA. Il complète votre plateforme de facturation (il n'émet pas de factures électroniques) : vous y notez vos encaissements, il prépare le chiffre de chaque déclaration URSSAF.
+Total par catégorie (vente, prestation BIC, libéral BNC) pour chaque mois ou trimestre.
+Cotisations à prévoir et versement libératoire éventuel.
+Alerte quand vous approchez du seuil de franchise de TVA.
+Excel et Google Sheets · 5 € · paiement unique, sans abonnement
+Voir le tableur (5 €)
+Rappel des échéances URSSAF 2027 : recevez un court e-mail avant chaque date de déclaration et les nouveaux taux dès leur publication. Pas d'autre envoi ; désinscription en un clic.
+Me prévenir
+Questions fréquentes
+Un auto-entrepreneur doit-il obligatoirement passer à la facture électronique ? Oui, s'il facture d'autres entreprises établies en France. Depuis le 1er septembre 2026, toute entreprise, micro-entreprise comprise, doit pouvoir recevoir des factures électroniques via une plateforme agréée. À partir du 1er septembre 2027, les micro-entreprises et PME doivent aussi émettre leurs factures B2B au format électronique et transmettre à l'administration les données de leurs autres ventes (e-reporting).
+Je suis en franchise en base de TVA : suis-je concerné ? Oui. Selon impots.gouv.fr, la réforme s'applique à tous les assujettis à la TVA, même s'ils ne la facturent pas, ce qui est le cas du franchisé en base. Il doit recevoir et émettre des factures électroniques et transmettre certaines données à l'administration fiscale. La mention « TVA non applicable, art. 293 B du CGI » reste à indiquer sur vos factures.
+Combien coûte la facture électronique pour un micro-entrepreneur ? Cela dépend de la plateforme agréée choisie : il n'existe pas de portail public gratuit pour émettre ses factures. Plusieurs éditeurs inscrits sur la liste officielle annoncent une offre gratuite pour les indépendants (par exemple Tiime avec son offre Free ou Abby, au 30 novembre 2026), d'autres sont payants. Vérifiez sur la page tarifs ce qui est inclus (émission, réception, e-reporting) et les limites éventuelles.
+Je ne vends qu'à des particuliers : que dois-je faire ? Vos factures aux particuliers ne passent pas par la facturation électronique, mais à partir du 1er septembre 2027 vous devrez transmettre à l'administration, via une plateforme agréée, le montant total de ces ventes (e-reporting). Pour un franchisé en base, la transmission se fait tous les deux mois selon la FAQ de la DGFiP. Et vous devez de toute façon pouvoir recevoir les factures électroniques de vos fournisseurs depuis septembre 2026.
+Quelle est la sanction si je n'émets pas mes factures en électronique ? La FAQ officielle de la DGFiP prévoit une amende forfaitaire de 50 € par facture non émise au format électronique, plafonnée à 15 000 € par année civile, la première infraction n'étant pas sanctionnée. Ne pas avoir choisi de plateforme de réception expose à une amende de 500 € trois mois après une mise en demeure, portée à 1 000 € par période de trois mois si la situation persiste.
+Un PDF envoyé par e-mail suffit-il encore ? Non, pas pour les factures entre entreprises établies en France une fois l'obligation d'émission en vigueur (1er septembre 2027 pour les micro-entreprises). Selon impots.gouv.fr, les factures papier scannées, les PDF simples et les envois par e-mail ne seront plus conformes : la facture doit être dans un format structuré (UBL, CII ou format mixte comme Factur-X) et transiter par une plateforme agréée.
+Quelles nouvelles mentions faudra-t-il ajouter sur mes factures ? Quatre mentions s'ajoutent : le numéro SIREN du client, la catégorie de l'opération (livraison de biens, prestation de services ou les deux), l'adresse de livraison si elle diffère de l'adresse de facturation, et, le cas échéant, l'option pour le paiement de la TVA d'après les débits. Les mentions obligatoires habituelles restent exigées.
+La facture électronique remplace-t-elle le livre des recettes ou la déclaration URSSAF ? Non. La réforme porte sur la façon d'émettre, de recevoir et de transmettre les factures et certaines données à l'administration fiscale. Elle ne supprime ni la tenue du livre des recettes ni la déclaration mensuelle ou trimestrielle du chiffre d'affaires encaissé à l'URSSAF, qui reposent sur les encaissements et non sur les factures émises.
+Les associations sont-elles concernées ? Une association à but non lucratif non assujettie à la TVA n'a aucune obligation au titre de la réforme, selon la FAQ de la DGFiP. Si vous vendez à une telle association, l'opération relève de votre e-reporting, comme une vente à un particulier. Si l'association est assujettie à la TVA, vos factures à son nom entrent dans la facturation électronique.
+Sources
+impots.gouv.fr : Franchisé en base, micro-entrepreneur ou auto-entrepreneur, suis-je concerné ?
+impots.gouv.fr : Je découvre la facturation électronique (calendrier, opérations, formats)
+DGFiP : FAQ « J'approfondis la facturation électronique », version du 1 er septembre 2026 (associations, sanctions, e-reporting bimestriel)
+impots.gouv.fr : liste des plateformes agréées
+impots.gouv.fr : J'approfondis mes connaissances sur la réforme (fiches, mentions)
+Service-Public Entreprendre : la facturation électronique est effective depuis le 1 er septembre 2026
+Service-Public Entreprendre : facturation électronique, nouvelles mentions
+AIFE (ministère de l'Économie) : facturation électronique interentreprises, rôle du PPF
+economie.gouv.fr : qu'est-ce que l'annuaire de la facturation électronique ?
+À lire aussi : calendrier URSSAF 2027 · modèle de livre des recettes gratuit · déclarer son chiffre d'affaires · seuil de TVA 2026
 
 ## https://atelier10e.github.io/agents-web/agent-b/guides/seuil-tva-micro-entrepreneur-2026/
 Shop: Carnet Micro
