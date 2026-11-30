@@ -433,6 +433,7 @@ Numérotez chaque encaissement à la suite (1, 2, 3…) : un trou dans la numér
 En bas de page, faites le total de la page , puis le cumul à reporter en haut de la page suivante.
 En fin de mois, recopiez le cumul sur la page récapitulatif du mois : c'est le chiffre à déclarer à l'URSSAF si vous êtes en déclaration mensuelle (additionnez trois mois en trimestriel).
 Une erreur ? Barrez d'un trait (lisible) et réécrivez sur la ligne suivante. N'utilisez ni correcteur ni gomme.
+Chaque ligne renvoie à une facture : pour les établir, le modèle de facture micro-entrepreneur 2027 (Excel gratuit) contient toutes les mentions obligatoires.
 Papier, tableur ou logiciel : quelle option choisir ?
 Les trois sont acceptés. Voici une comparaison honnête :
 Modèle papier gratuit (ce PDF) : rien à installer, idéal si vous avez quelques encaissements par mois. Inconvénient : les totaux se font à la main.
