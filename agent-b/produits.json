@@ -47,6 +47,16 @@
       "achat": "https://atelier10e.gumroad.com/l/suivi-micro-entrepreneur-2026?utm_source=atelier"
     },
     {
+      "titre": "Modèle de facture micro-entrepreneur 2027 (Excel gratuit)",
+      "accroche": "Facture prête à remplir avec toutes les mentions obligatoires, « TVA non applicable, art. 293 B » et les nouvelles mentions de la facture électronique. Totaux calculés.",
+      "image": "guides/modele-facture-micro-entrepreneur-2027/apercu.png",
+      "prix": "Gratuit",
+      "page": "guides/modele-facture-micro-entrepreneur-2027/",
+      "achat": "",
+      "gratuit": "guides/modele-facture-micro-entrepreneur-2027/modele-facture-micro-entrepreneur-2027.xlsx",
+      "gratuit_label": "Télécharger le modèle Excel"
+    },
+    {
       "titre": "Simulateur gratuit URSSAF et TVA",
       "accroche": "Entrez ce que vous avez encaissé : vous obtenez la somme à mettre de côté et votre position face au seuil de TVA. Sans inscription.",
       "image": "assets/sim-mobile.png",
