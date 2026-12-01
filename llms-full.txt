@@ -1037,6 +1037,7 @@ In Sprite Frames , choose New SpriteFrames , then Add frames from sprite sheet .
 Set the grid to 16x16 (or count columns/rows), select one row, name the animation (idle, walk…), set its FPS and loop.
 In Project Settings, set Default Texture Filter to Nearest so pixels stay sharp.
 More detail: SpriteFrames from a sprite sheet in Godot 4 .
+Need the whole roster? The Dungeon Enemies bundle (6 € on itch.io, 13 € separately) has 16 slimes + a 32x32 King Slime boss, bats, skeletons and ghosts in 8 colours each, with Godot 4 SpriteFrames for every colour.
 FAQ
 Where can I get a free 16x16 skeleton enemy sprite sheet?
 On itch.io: ThePixelGame's "Skeleton 16x16 Platformer Character Sprite Sheet" and "Fantasy RPG 16x16 Skeleton Animations" are free with commercial use, and the Slime Forge skeleton has a free red version with a Godot 4 SpriteFrames file. On OpenGameArt, "Monsters: Slime, Skeleton and Goblin" is 16x16 under CC-BY 4.0 (credit required).
@@ -1517,6 +1518,7 @@ Frames bleed from the next cell : the sheet has padding; account for it in Separ
 Everything is blurry : see Nearest filtering above.
 Want it already done?
 The free Animated Slime Enemies Pack (16x16, 8 colours) and Slime Forge DELUXE (16 colours + 32x32 King Slime boss, 4 €) ship a ready-made SpriteFrames .tres for every colour and an example scene, generated this way. For the enemy logic (patrol, hop, hurt flash, death), follow How to make a slime enemy in Godot 4 ; to compare other free packs, see Free slime sprite sheets: 11 packs compared .
+Need the whole roster? The Dungeon Enemies bundle (6 € on itch.io, 13 € separately) has 16 slimes + a 32x32 King Slime boss, bats, skeletons and ghosts in 8 colours each, with Godot 4 SpriteFrames for every colour.
 FAQ
 Where is the 'Add frames from sprite sheet' button in Godot 4? Select the AnimatedSprite2D, click its Sprite Frames property and choose New SpriteFrames, then click the SpriteFrames resource to open the SpriteFrames panel at the bottom. The grid icon in that panel's toolbar is 'Add frames from a Sprite Sheet'.
 Why are my pixel-art sprites blurry in Godot 4? Godot filters textures linearly by default. Set Project Settings > Rendering > Textures > Canvas Textures > Default Texture Filter to Nearest, or set the node's Texture > Filter to Nearest.
