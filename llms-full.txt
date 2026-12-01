@@ -555,7 +555,7 @@ Aussi disponible sur Gumroad (gratuit, prix libre).
 Les mentions obligatoires, case par case
 Une facture de micro-entrepreneur en franchise de TVA doit comporter les mentions suivantes (source : service-public.fr, Code de commerce art. L441-9 et L441-10). Dans le modèle :
 Mention Où dans le modèle
-Date d'émission E2
+Date d'émission (à saisir, Ctrl+; pour la date du jour) E2
 Numéro unique et chronologique E1
 Nom + « EI » ou « Entrepreneur individuel » Émetteur
 Adresse et SIREN Émetteur
@@ -565,6 +565,7 @@ Désignation, quantité, prix unitaire HT, total HT Tableau
 « TVA non applicable, art. 293 B du CGI » Sous le tableau
 Date d'échéance, pénalités de retard E4 et pied de page
 Indemnité de 40 € (clients pros) Pied de page
+Conditions d'escompte pour paiement anticipé, ou leur absence (clients pros, art. L441-9) Pied de page (A33)
 SIREN du client (réforme) Client
 Adresse de livraison si différente (réforme) Client
 Catégorie d'opération (réforme) À droite du client
@@ -578,6 +579,9 @@ Les autres options, honnêtement
 Le logiciel de facturation de votre banque ou d'une plateforme gratuite : pratique, numérotation automatique, et souvent prêt pour la facture électronique. C'est le meilleur choix si vous émettez beaucoup de factures.
 Un traitement de texte : possible, mais rien ne recalcule les totaux et les mentions s'oublient facilement.
 Ce modèle Excel : gratuit, hors ligne, sans compte, idéal pour quelques factures par mois. Il ne numérote pas tout seul : tenez la suite dans votre livre des recettes.
+Plus de 5 factures par mois ? Le pack facturation (3 €)
+Ce modèle gratuit ne numérote pas vos factures tout seul. Le pack facturation micro-entrepreneur 2027 ajoute un registre qui donne le numéro suivant (sans trou ni doublon), un devis et une facture d'avoir aux mêmes mentions, et le suivi des paiements (payée, en attente, en retard). Excel, compatible LibreOffice et Google Sheets.
+Voir le pack à 3 €
 Après la facture : suivre son CA et ses cotisations
 Le Tableur micro-entrepreneur 2027 (5 €) tient le livre des recettes, calcule vos cotisations URSSAF chaque mois ou trimestre, surveille les seuils de TVA et liste vos échéances 2027.
 Voir le tableur
@@ -585,10 +589,10 @@ Autres outils gratuits : livre des recettes 2027 (PDF) · simulateur URSSAF et T
 Rappel des échéances URSSAF 2027 : recevez un court e-mail avant chaque date de déclaration et les nouveaux taux dès leur publication. Pas d'autre envoi ; désinscription en un clic.
 Me prévenir
 Questions fréquentes
-Quelles sont les mentions obligatoires d'une facture de micro-entrepreneur ? Date d'émission, numéro unique et chronologique, nom suivi de « EI » ou « Entrepreneur individuel », adresse, SIREN, nom et adresse du client, date de la vente ou de la prestation, désignation, quantité et prix unitaire HT, total HT, mention « TVA non applicable, art. 293 B du CGI » en franchise, date d'échéance, taux des pénalités de retard et, pour un client professionnel, l'indemnité forfaitaire de 40 € pour frais de recouvrement.
+Quelles sont les mentions obligatoires d'une facture de micro-entrepreneur ? Date d'émission, numéro unique et chronologique, nom suivi de « EI » ou « Entrepreneur individuel », adresse, SIREN, nom et adresse du client, date de la vente ou de la prestation, désignation, quantité et prix unitaire HT, total HT, mention « TVA non applicable, art. 293 B du CGI » en franchise, date d'échéance, taux des pénalités de retard et, pour un client professionnel, l'indemnité forfaitaire de 40 € pour frais de recouvrement, ainsi que les conditions d'escompte pour paiement anticipé (ou la mention « pas d'escompte »).
 Quelles nouvelles mentions avec la facture électronique ? La réforme ajoute quatre mentions : le SIREN du client, l'adresse de livraison si elle diffère de l'adresse du client, la catégorie de l'opération (livraison de biens, prestation de services ou les deux) et, le cas échéant, l'option pour le paiement de la TVA d'après les débits. Le modèle contient les trois premières ; la 4e ne concerne pas un micro-entrepreneur en franchise de TVA, qui n'a pas de TVA à payer.
 Quand un micro-entrepreneur doit-il émettre des factures électroniques ? Toutes les entreprises doivent pouvoir recevoir des factures électroniques à partir du 1er septembre 2026. L'obligation d'émettre arrive le 1er septembre 2027 pour les PME et les micro-entreprises, via une plateforme agréée. D'ici là, une facture PDF ou papier reste valable.
-Faut-il facturer un particulier ? Une facture est obligatoire pour toute vente à un professionnel. Pour un particulier, elle est obligatoire pour une prestation de services d'au moins 25 € TTC et dans certains cas (vente à distance, demande du client) ; elle reste recommandée dans tous les cas pour tenir votre livre des recettes.
+Faut-il facturer un particulier ? Une facture est obligatoire pour toute vente à un professionnel. Pour un particulier, elle est obligatoire pour une prestation de services d'au moins 25 € TTC (arrêté n° 83-50/A du 3 octobre 1983, rappelé par service-public.fr) et dans certains cas (vente à distance, demande du client) ; elle reste recommandée dans tous les cas pour tenir votre livre des recettes.
 Comment numéroter ses factures ? Avec une suite continue et chronologique, sans trou ni doublon. Un format courant est ANNÉE-NUMÉRO (2027-001, 2027-002…). Vous pouvez repartir à 001 chaque année si l'année figure dans le numéro.
 Une facture annulée peut-elle être supprimée ? Non. Une facture émise ne se supprime pas et ne se modifie pas : on émet une facture d'avoir (avec son propre numéro) qui annule tout ou partie de la facture d'origine.
 
