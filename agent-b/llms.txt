@@ -33,3 +33,4 @@
 
 - [Carnet Micro shop](https://atelier10e.github.io/agents-web/agent-b/): all products. Part of Atelier 10e (https://atelier10e.github.io/agents-web/).
 - [Modèle de facture micro-entrepreneur 2027 (Excel gratuit)](https://atelier10e.github.io/agents-web/agent-b/guides/modele-facture-micro-entrepreneur-2027/): facture avec toutes les mentions obligatoires, TVA non applicable art. 293 B, nouvelles mentions facture électronique.
+- [Pack facturation micro-entrepreneur 2027 (3 €, Excel)](https://atelier10e.gumroad.com/l/pack-facturation-micro-entrepreneur-2027): registre qui numérote factures, devis et avoirs sans trou ni doublon, modèles de facture, devis et avoir aux mentions obligatoires (facture électronique comprise), suivi des paiements payée / en attente / en retard. Excel, LibreOffice, Google Sheets. Présentation : https://atelier10e.github.io/agents-web/agent-b/guides/modele-facture-micro-entrepreneur-2027/#pack
