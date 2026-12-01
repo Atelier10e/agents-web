@@ -1,6 +1,16 @@
 {
   "produits": [
     {
+      "titre": "Who's My Secret Santa? (printable guessing game)",
+      "accroche": "A detective game for your gift exchange: givers hide three true clues on their gift, recipients unmask them. 4–30 players, 20–40 minutes, office or family, remote-friendly.",
+      "image": "secret-santa-game/preview.jpg",
+      "prix": "$4",
+      "page": "secret-santa-game/",
+      "achat": "https://atelier10e.gumroad.com/l/qibmsu?utm_source=atelier",
+      "gratuit": "secret-santa-game/whos-my-secret-santa-FREE-sample.pdf",
+      "gratuit_label": "Free sample (PDF)"
+    },
+    {
       "titre": "The Figgy Pudding Affair",
       "accroche": "A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets with a question to ask every round, 15 clue cards and a sealed solution. German, French and ink-saver editions included.",
       "image": "assets/hero-pages.jpg",
@@ -17,16 +27,6 @@
       "prix": "$9",
       "page": "index.html#bundle",
       "achat": "https://atelier10e.gumroad.com/l/vlyhvl?utm_source=atelier"
-    },
-    {
-      "titre": "Who's My Secret Santa? (printable guessing game)",
-      "accroche": "A detective game for your gift exchange: givers hide three true clues on their gift, recipients unmask them. 4–30 players, 20–40 minutes, office or family, remote-friendly.",
-      "image": "secret-santa-game/preview.jpg",
-      "prix": "$4",
-      "page": "secret-santa-game/",
-      "achat": "https://atelier10e.gumroad.com/l/qibmsu?utm_source=atelier",
-      "gratuit": "secret-santa-game/whos-my-secret-santa-FREE-sample.pdf",
-      "gratuit_label": "Free sample (PDF)"
     },
     {
       "titre": "Who Stopped the Clock? (New Year's Eve mystery game)",
