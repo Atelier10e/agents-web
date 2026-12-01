@@ -899,6 +899,60 @@ How do I use the notebook during the game? Give one notebook page to each player
 What is the scoreboard for? For office parties and big groups that run the same game at several tables at once: 3 points for the right killer, 2 for the right motive, means and opportunity, 1 for the first table to hand in a complete accusation.
 Is it in other languages? Not yet: the PDFs are in English. Our printable Christmas game itself exists in English, German and French.
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/16x16-skeleton-ghost-enemy-sprites/
+Shop: Slime Forge
+
+Free 16x16 Skeleton & Ghost Enemy Sprites: 9 Packs Compared
+Free 16x16 skeleton and ghost enemy sprites (2026): 9 packs compared
+For a free 16x16 skeleton or ghost enemy, the best-known options are ThePixelGame's skeleton and ghost sheets on itch.io (free, commercial use, no reselling), MathriXZ_01's animated ghost, and OpenGameArt's CC-BY monster set. If you use Godot 4 and want files that play without setup, the Slime Forge skeleton and ghost include a ready SpriteFrames .tres and JSON frame data (one colour free, 8 colours €3).
+Updated 1 December 2026. Licences and contents are taken from each pack's public page; check the page before you ship, as authors can change terms. We make the two Slime Forge packs listed here.
+Comparison table
+Pack Enemy Animations / files Price & licence
+Skeleton 16x16 Platformer Character Sprite Sheet
+ThePixelGame Skeleton Platformer animations Free; commercial OK, credit asked, no resale
+Fantasy RPG 16x16 Skeleton Animations
+ThePixelGame Skeleton Idle, walk, attack, death Free; commercial OK
+Enemies pack (Super Gameboy Quest)
+Toadzilla Skeleton + others Idle, move, hit; 4-colour Game Boy style See page
+Monsters: Slime, Skeleton and Goblin
+OpenGameArt Skeleton + slime + goblin Idle, run, attack, jump, damage, death CC-BY 4.0 (credit required)
+Animated Ghost Enemy 16x16
+MathriXZ_01 Ghost Float, attack, death Free; credit appreciated
+Ghost 16x16 Platformer Character Sprite Sheet
+ThePixelGame Ghost Platformer set incl. bite/lunge attack Free; no resale
+2D Pixel Art Ghost Sprites
+Elthen Ghost Idle, move, attack, hurt, death Paid, from $1.50
+Slime Forge skeleton
+Slime Forge (us) Skeleton Idle, walk, sword attack, hurt, bone-pile death + Godot 4 SpriteFrames .tres + JSON Free red version; 8 colours €3
+Slime Forge ghost
+Slime Forge (us) Ghost Float, wail attack, hurt, fade-out death + Godot 4 SpriteFrames .tres + JSON Free ice version; 8 colours €3
+How to choose
+Platformer (side view, gravity) : ThePixelGame's sheets are drawn for platformers; the Slime Forge skeleton walks and swings a sword in side view too.
+Top-down RPG : look for 4-direction sheets; most packs here are side view and are mirrored with flip_h .
+No credit possible in your game : avoid CC-BY packs; pick ones marked free for commercial use without attribution.
+Several zones or difficulty levels : colour variants save time. Slime Forge skeletons, ghosts and bats share the same 8 colour ramps as its slimes, so one zone uses one palette.
+Game Boy look : Toadzilla's enemies pack uses a 4-colour Game Boy palette.
+Load a 16x16 sheet in Godot 4
+Add an AnimatedSprite2D to your enemy scene.
+In Sprite Frames , choose New SpriteFrames , then Add frames from sprite sheet .
+Set the grid to 16x16 (or count columns/rows), select one row, name the animation (idle, walk…), set its FPS and loop.
+In Project Settings, set Default Texture Filter to Nearest so pixels stay sharp.
+More detail: SpriteFrames from a sprite sheet in Godot 4 .
+FAQ
+Where can I get a free 16x16 skeleton enemy sprite sheet?
+On itch.io: ThePixelGame's "Skeleton 16x16 Platformer Character Sprite Sheet" and "Fantasy RPG 16x16 Skeleton Animations" are free with commercial use, and the Slime Forge skeleton has a free red version with a Godot 4 SpriteFrames file. On OpenGameArt, "Monsters: Slime, Skeleton and Goblin" is 16x16 under CC-BY 4.0 (credit required).
+Is there a free 16x16 ghost enemy?
+Yes: MathriXZ_01's "Animated Ghost Enemy 16x16" (float, attack, death; credit appreciated, not required), ThePixelGame's "Ghost 16x16 Platformer Character Sprite Sheet" (free, no reselling) and the Slime Forge ghost (free ice version with Godot 4 SpriteFrames).
+How do I use a skeleton sprite sheet in Godot 4?
+Add an AnimatedSprite2D, create a SpriteFrames resource, use "Add frames from sprite sheet", set the grid to the frame size (16x16) and select one row per animation. Packs that ship a ready .tres SpriteFrames file skip this step: drag the file onto the AnimatedSprite2D and call play("walk").
+Can I use these free sprites in a commercial game?
+Usually yes, but the terms differ: CC-BY 4.0 requires credit, several itch.io packs allow commercial use but forbid reselling the sprites, and CC0 or MIT packs have no conditions beyond the licence file. Read the licence on each page before you ship.
+Related
+Free Godot 4 enemy assets compared
+Free slime sprite packs
+Matching 16x16 bat enemy
+Slime Forge DELUXE: 16 slimes + King Slime boss (€4)
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/december-game-jams-2026/
 Shop: Slime Forge
 
