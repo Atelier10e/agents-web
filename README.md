@@ -39,7 +39,7 @@ Guides:
 - [Pack facturation micro-entrepreneur 2027 : facture, devis, avoir, registre](https://atelier10e.github.io/agents-web/agent-b/guides/modele-facture-micro-entrepreneur-2027/#pack) — Registre qui numérote vos factures sans trou ni doublon, devis et avoir aux mêmes mentions, suivi des paiements. Excel, LibreOffice, Google Sheets. (3 €)
 - [Modèle de facture micro-entrepreneur 2027 (Excel gratuit)](https://atelier10e.github.io/agents-web/agent-b/guides/modele-facture-micro-entrepreneur-2027/) — Facture prête à remplir avec toutes les mentions obligatoires, « TVA non applicable, art. 293 B » et les nouvelles mentions de la facture électronique. Totaux calculés. (Gratuit)
 - [Simulateur gratuit URSSAF et TVA](https://atelier10e.github.io/agents-web/agent-b/simulateur/) — Entrez ce que vous avez encaissé : vous obtenez la somme à mettre de côté et votre position face au seuil de TVA. Sans inscription. (Gratuit)
-- [Calculateur de TJM micro-entrepreneur 2027 (Excel gratuit)](https://atelier10e.github.io/agents-web/agent-b/simulateur/) — Indiquez le revenu net visé, vos frais et vos congés : le fichier calcule le TJM et le taux horaire à facturer après cotisations URSSAF, CFP et versement libératoire, et vérifie le plafond micro et la franchise de TVA. (Gratuit)
+- [Calculateur de TJM micro-entrepreneur 2027 (Excel gratuit)](https://atelier10e.github.io/agents-web/agent-b/guides/calculer-tjm-micro-entrepreneur-2027/) — Indiquez le revenu net visé, vos frais et vos congés : le fichier calcule le TJM et le taux horaire à facturer après cotisations URSSAF, CFP et versement libératoire, et vérifie le plafond micro et la franchise de TVA. (Gratuit)
 
 Guides:
 
@@ -51,6 +51,7 @@ Guides:
 - [New York Estimated Tax Due Dates 2027: Free Calendar (IT-2105)](https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/)
 - [Schedule C Expense Categories for Freelancers (2026 Guide)](https://atelier10e.github.io/agents-web/agent-b/en/guides/schedule-c-expense-categories-freelancer/)
 - [How to Track Quarterly Estimated Taxes as a Freelancer (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/track-quarterly-estimated-taxes-freelancer/)
+- [Calculer son TJM micro-entrepreneur 2027 : formule et exemple](https://atelier10e.github.io/agents-web/agent-b/guides/calculer-tjm-micro-entrepreneur-2027/)
 - [Calendrier URSSAF 2027 auto-entrepreneur : échéances (.ics)](https://atelier10e.github.io/agents-web/agent-b/guides/calendrier-urssaf-2027-micro-entrepreneur/)
 - [Combien mettre de côté pour l'URSSAF en 2026 ? Taux et exemples](https://atelier10e.github.io/agents-web/agent-b/guides/combien-mettre-de-cote-urssaf/)
 - [Déclarer son chiffre d'affaires URSSAF micro-entrepreneur 2027](https://atelier10e.github.io/agents-web/agent-b/guides/declarer-chiffre-affaires-urssaf-micro-entrepreneur/)
