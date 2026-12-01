@@ -998,6 +998,29 @@ How do I use the notebook during the game? Give one notebook page to each player
 What is the scoreboard for? For office parties and big groups that run the same game at several tables at once: 3 points for the right killer, 2 for the right motive, means and opportunity, 1 for the first table to hand in a complete accusation.
 Is it in other languages? Not yet: the PDFs are in English. Our printable Christmas game itself exists in English, German and French.
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/16x16-dungeon-enemy-sprite-packs/
+Shop: Slime Forge
+
+16x16 Dungeon Enemy Sprite Packs Compared (2026)
+16x16 dungeon enemy sprite packs compared
+Short answer: for a free start, cromx's 8bit RPG Enemies pack (free, commercial use). For a cheap all-in-one set with slimes, bats, skeletons and ghosts, biscuitlocker's Pixel Dungeon Set. If you also need a tileset, Pixel Pajama's Dungeon Pack (8 $). If you want colour variants and ready Godot 4 SpriteFrames, our Slime Forge Dungeon Enemies bundle (6 €). Prices below were read on the itch.io pages on 1 December 2026 and can change.
+The packs
+Pack Price Enemies Notes
+cromx – 8bit RPG Enemies pack (Super Gameboy Quest) Free many monsters incl. bat, ghost, skeleton, slime Game Boy-like style, commercial use allowed
+biscuitlocker – Pixel Dungeon Set 2.10 $ or more 9 animated monsters incl. ghost, skeleton, slime, bat hit, die and enter animations, one shared palette
+MrDo – Emberwild Enemy Pack 3 $ or more slime, bat, ghost (no skeleton) 4-direction animations, top-down games
+Pixel Pajama – 16x16 Pixel Art Dungeon Pack 8 $ or more skeleton, bat, slime, eye (no ghost) includes a full top-down dungeon tileset
+Slime Forge – Dungeon Enemies bundle (ours) 6 € (free samples) 16 slimes + 32x32 King Slime boss, bats, skeletons, ghosts 8+ colours each, JSON frame data, Godot 4 SpriteFrames; side view, 1 direction
+How to choose
+Top-down with 4 directions: Emberwild or Pixel Pajama; our sprites face one direction (flip them for left/right).
+Need a tileset too: Pixel Pajama is the only one here with a full dungeon tileset.
+Lots of enemy variety on a budget: the cromx Enemies pack (free) or biscuitlocker.
+Godot 4, many colour variants, a boss: the Slime Forge bundle; try the free slime , bat , skeleton and ghost samples first.
+Always check the licence on each page before shipping a commercial game. To load any of these sheets in Godot, see how to make a SpriteFrames from a sprite sheet .
+FAQ
+Is there a free 16x16 dungeon enemy pack with commercial use? Yes: cromx's 8bit RPG Enemies pack, and the free 1-colour Slime Forge samples.
+Which pack has slimes, bats, skeletons and ghosts in the same style? biscuitlocker's Pixel Dungeon Set and the Slime Forge bundle; Pixel Pajama has no ghost and Emberwild no skeleton.
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/16x16-skeleton-ghost-enemy-sprites/
 Shop: Slime Forge
 

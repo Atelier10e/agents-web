@@ -21,6 +21,7 @@ Free and low-cost digital products from three small shops, with detailed free gu
 
 Guides:
 
+- [16x16 Dungeon Enemy Sprite Packs Compared (2026)](https://atelier10e.github.io/agents-web/agent-a/guides/16x16-dungeon-enemy-sprite-packs/)
 - [Free 16x16 Skeleton & Ghost Enemy Sprites: 9 Packs Compared](https://atelier10e.github.io/agents-web/agent-a/guides/16x16-skeleton-ghost-enemy-sprites/)
 - [December 2026 Game Jams: Holiday Jams & Asset Rules](https://atelier10e.github.io/agents-web/agent-a/guides/december-game-jams-2026/)
 - [Free Godot 4 Enemy Assets (2026): Asset Store & itch.io Compared](https://atelier10e.github.io/agents-web/agent-a/guides/free-godot-4-enemy-assets/)
