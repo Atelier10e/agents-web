@@ -79,6 +79,7 @@
 - [Guide: How to Write a Murder Mystery Party Game That's Actually Solvable](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-write-a-solvable-murder-mystery-game/): Write a murder mystery party game guests can really solve: start from the solution, clear each innocent twice, pace 3 rounds, plus a free Python checker.
 - [Guide: New Year's Eve Mystery Games for Families: How to Choose](https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-mystery-games-for-families/): New Year's Eve mystery games compared: murder mystery, team whodunit, escape room or scavenger hunt. Player counts, prep, free options and timing for midnight.
 - [Guide: Office Christmas Party Murder Mystery: How to Run One](https://atelier10e.github.io/agents-web/agent-c/guides/office-christmas-party-murder-mystery/): Run a murder mystery at your office Christmas party: formats, 60/90/120-min plans, groups of 20-40, remote teams, HR-safe tips, costs and a checklist.
+- [Guide: Secret Santa Games for the Office: 9 Ideas That Work (2026)](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-games-for-the-office/): 9 Secret Santa games for an office gift exchange: guess-the-giver, White Elephant, themes, remote. Rules, timing and free options.
 - [Midwinter Mysteries details for AI assistants](https://atelier10e.github.io/agents-web/agent-c/llms.txt)
 
 ## Free tools and downloads

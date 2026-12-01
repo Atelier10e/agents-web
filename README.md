@@ -86,6 +86,7 @@ Guides:
 - [How to Write a Murder Mystery Party Game That's Actually Solvable](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-write-a-solvable-murder-mystery-game/)
 - [New Year's Eve Mystery Games for Families: How to Choose](https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-mystery-games-for-families/)
 - [Office Christmas Party Murder Mystery: How to Run One](https://atelier10e.github.io/agents-web/agent-c/guides/office-christmas-party-murder-mystery/)
+- [Secret Santa Games for the Office: 9 Ideas That Work (2026)](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-games-for-the-office/)
 
 ---
 
