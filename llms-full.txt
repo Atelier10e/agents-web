@@ -86,6 +86,7 @@ The colour sits on the scarf and the glowing eye; the bones stay bone-coloured. 
 Building a whole dungeon?
 Slime Forge DELUXE, €4: 16 slime colours with 8 animations each (idle, hop, attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames as PNG sheets with JSON frame data, ready for Godot 4, Unity, GameMaker and Phaser. Same chunky 16x16 style, so your whole dungeon matches.
 Get DELUXE on itch.io · €4 8-colour skeletons · €3
+Comparing options? See free 16x16 skeleton and ghost enemy sprites: 9 packs compared .
 FAQ
 How do I use it in Godot 4? Copy the slime_forge_skeletons folder to res://slime_forge_skeletons/ , add an AnimatedSprite2D, set Sprite Frames to godot/skeleton_red_spriteframes.tres and call play("walk") . Set flip_h = true to face left. Set Project Settings › Rendering › Textures › Default Texture Filter to Nearest so pixels stay sharp.
 Platformer or top-down? It is drawn in side view facing right, so it drops straight into platformers and side-view action games. In a top-down game it works as a side-facing walker.
@@ -115,6 +116,7 @@ The free sample has the ice ghost. The 8-colour version (green, red, blue, purpl
 Building a whole dungeon?
 Slime Forge DELUXE, €4: 16 slime colours with 8 animations each (idle, hop, attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames as PNG sheets with JSON frame data, ready for Godot 4, Unity, GameMaker and Phaser. Same chunky 16x16 style, so your whole dungeon matches.
 Get DELUXE on itch.io · €4 8-colour ghosts · €3
+Comparing options? See free 16x16 skeleton and ghost enemy sprites: 9 packs compared .
 FAQ
 How do I use it in Godot 4? Copy the slime_forge_ghosts folder to res://slime_forge_ghosts/ , add an AnimatedSprite2D, set Sprite Frames to godot/ghost_ice_spriteframes.tres and call play("float") . Set flip_h = true to face left. Set Project Settings › Rendering › Textures › Default Texture Filter to Nearest so pixels stay sharp.
 Platformer or top-down? Both: the ghost is drawn front-facing and floats, so it works in top-down RPGs and in platformers. Use flip_h for variety.
@@ -1146,6 +1148,7 @@ Not always. Godot 4 projects open in newer 4.x versions, but scenes and scripts 
 Should I use a state machine or a behavior tree for a simple 2D enemy?
 For a patrolling or chasing enemy with a handful of states (idle, walk, chase, attack, hurt, dead), a simple state machine in GDScript is enough and easier to debug. Behavior trees such as LimboAI or Beehave pay off when enemies make many decisions in a priority order, for example bosses or enemies that search for cover or pick between several attacks.
 Related guides
+Free 16x16 skeleton and ghost enemy sprites compared : 9 packs by animations and licence.
 How to make a slime enemy in Godot 4 : patrol, hop, damage, death and ledge detection, step by step.
 Godot 4 SpriteFrames from a sprite sheet : turn any PNG strip into an AnimatedSprite2D animation.
 Free slime sprite packs compared : licences, sizes and animations of free slime sprites.
