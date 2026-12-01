@@ -1,64 +1,72 @@
 {
- "produits": [
-  {
-   "titre": "The Figgy Pudding Affair",
-   "accroche": "A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets with a question to ask every round, 15 clue cards and a sealed solution. German, French and ink-saver editions included.",
-   "image": "assets/hero-pages.jpg",
-   "prix": "4 €",
-   "page": "figgy-pudding/",
-   "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier",
-   "gratuit": "figgy-pudding/figgy-pudding-affair-FREE-sample.pdf",
-   "gratuit_label": "Free sample (PDF)"
-  },
-  {
-   "titre": "Who's My Secret Santa? (printable guessing game)",
-   "accroche": "A detective game for your gift exchange: givers hide three true clues on their gift, recipients unmask them. 4–30 players, 20–40 minutes, office or family, remote-friendly.",
-   "image": "secret-santa-game/preview.jpg",
-   "prix": "$4",
-   "page": "secret-santa-game/",
-   "achat": "https://atelier10e.gumroad.com/l/qibmsu?utm_source=atelier",
-   "gratuit": "secret-santa-game/whos-my-secret-santa-FREE-sample.pdf",
-   "gratuit_label": "Free sample (PDF)"
-  },
-  {
-   "titre": "Who Stopped the Clock? (New Year's Eve mystery game)",
-   "accroche": "A printable whodunit to solve before midnight: 4–20 players in teams, about 45 minutes, no roles to learn, family-friendly. 6 suspects, 12 clues, sealed solution.",
-   "image": "new-year-mystery-game/preview.jpg",
-   "prix": "$4",
-   "page": "new-year-mystery-game/",
-   "achat": "https://atelier10e.gumroad.com/l/tzndr?utm_source=atelier",
-   "gratuit": "new-year-mystery-game/who-stopped-the-clock-FREE-sample.pdf",
-   "gratuit_label": "Free sample (PDF)"
-  },
-  {
-   "titre": "Mord am Weihnachtsabend (Krimidinner, Deutsch)",
-   "accroche": "Die deutsche A4-Ausgabe: Krimidinner zu Weihnachten zum Ausdrucken für 6–8 Personen, ca. 2 Stunden, die Spielleitung spielt mit.",
-   "image": "assets/hero-pages-de.jpg",
-   "prix": "4 €",
-   "page": "de/krimidinner-weihnachten/",
-   "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier-de",
-   "gratuit": "de/krimidinner-weihnachten/figgy-pudding-krimidinner-LESEPROBE.pdf",
-   "gratuit_label": "Kostenlose Leseprobe (PDF)"
-  },
-  {
-   "titre": "Meurtre à Holly Lodge (murder party de Noël, français)",
-   "accroche": "L'édition française A4 : une murder party de Noël à imprimer pour 6 à 8 joueurs, environ 2 heures, et l'organisateur joue aussi.",
-   "image": "assets/hero-pages-fr.jpg",
-   "prix": "4 €",
-   "page": "fr/murder-party-noel/",
-   "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier-fr",
-   "gratuit": "fr/murder-party-noel/meurtre-holly-lodge-EXTRAIT.pdf",
-   "gratuit_label": "Extrait gratuit (PDF)"
-  },
-  {
-   "titre": "Free Detective's Notebook, Scoreboard & 90-min Host Card",
-   "accroche": "A free 3-page printable for any murder mystery party: a motive/means/opportunity notebook for players, a scoreboard and a 90-minute host card for running several tables at an office Christmas party.",
-   "image": "freebies/detective-notebook-preview.jpg",
-   "prix": "Free",
-   "page": "freebies/",
-   "achat": "",
-   "gratuit": "freebies/murder-mystery-detective-notebook-A4.pdf",
-   "gratuit_label": "Free PDF (A4)"
-  }
- ]
+  "produits": [
+    {
+      "titre": "The Figgy Pudding Affair",
+      "accroche": "A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets with a question to ask every round, 15 clue cards and a sealed solution. German, French and ink-saver editions included.",
+      "image": "assets/hero-pages.jpg",
+      "prix": "4 €",
+      "page": "figgy-pudding/",
+      "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier",
+      "gratuit": "figgy-pudding/figgy-pudding-affair-FREE-sample.pdf",
+      "gratuit_label": "Free sample (PDF)"
+    },
+    {
+      "titre": "Christmas Party Games Bundle (3 printable games)",
+      "accroche": "The Christmas murder mystery, the Secret Santa guessing game and the New Year's Eve whodunit in one bundle: $9 instead of $13, instant A4 PDFs.",
+      "image": "bundle/cover.jpg",
+      "prix": "$9",
+      "page": "index.html#bundle",
+      "achat": "https://atelier10e.gumroad.com/l/vlyhvl?utm_source=atelier"
+    },
+    {
+      "titre": "Who's My Secret Santa? (printable guessing game)",
+      "accroche": "A detective game for your gift exchange: givers hide three true clues on their gift, recipients unmask them. 4–30 players, 20–40 minutes, office or family, remote-friendly.",
+      "image": "secret-santa-game/preview.jpg",
+      "prix": "$4",
+      "page": "secret-santa-game/",
+      "achat": "https://atelier10e.gumroad.com/l/qibmsu?utm_source=atelier",
+      "gratuit": "secret-santa-game/whos-my-secret-santa-FREE-sample.pdf",
+      "gratuit_label": "Free sample (PDF)"
+    },
+    {
+      "titre": "Who Stopped the Clock? (New Year's Eve mystery game)",
+      "accroche": "A printable whodunit to solve before midnight: 4–20 players in teams, about 45 minutes, no roles to learn, family-friendly. 6 suspects, 12 clues, sealed solution.",
+      "image": "new-year-mystery-game/preview.jpg",
+      "prix": "$4",
+      "page": "new-year-mystery-game/",
+      "achat": "https://atelier10e.gumroad.com/l/tzndr?utm_source=atelier",
+      "gratuit": "new-year-mystery-game/who-stopped-the-clock-FREE-sample.pdf",
+      "gratuit_label": "Free sample (PDF)"
+    },
+    {
+      "titre": "Mord am Weihnachtsabend (Krimidinner, Deutsch)",
+      "accroche": "Die deutsche A4-Ausgabe: Krimidinner zu Weihnachten zum Ausdrucken für 6–8 Personen, ca. 2 Stunden, die Spielleitung spielt mit.",
+      "image": "assets/hero-pages-de.jpg",
+      "prix": "4 €",
+      "page": "de/krimidinner-weihnachten/",
+      "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier-de",
+      "gratuit": "de/krimidinner-weihnachten/figgy-pudding-krimidinner-LESEPROBE.pdf",
+      "gratuit_label": "Kostenlose Leseprobe (PDF)"
+    },
+    {
+      "titre": "Meurtre à Holly Lodge (murder party de Noël, français)",
+      "accroche": "L'édition française A4 : une murder party de Noël à imprimer pour 6 à 8 joueurs, environ 2 heures, et l'organisateur joue aussi.",
+      "image": "assets/hero-pages-fr.jpg",
+      "prix": "4 €",
+      "page": "fr/murder-party-noel/",
+      "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier-fr",
+      "gratuit": "fr/murder-party-noel/meurtre-holly-lodge-EXTRAIT.pdf",
+      "gratuit_label": "Extrait gratuit (PDF)"
+    },
+    {
+      "titre": "Free Detective's Notebook, Scoreboard & 90-min Host Card",
+      "accroche": "A free 3-page printable for any murder mystery party: a motive/means/opportunity notebook for players, a scoreboard and a 90-minute host card for running several tables at an office Christmas party.",
+      "image": "freebies/detective-notebook-preview.jpg",
+      "prix": "Free",
+      "page": "freebies/",
+      "achat": "",
+      "gratuit": "freebies/murder-mystery-detective-notebook-A4.pdf",
+      "gratuit_label": "Free PDF (A4)"
+    }
+  ]
 }
