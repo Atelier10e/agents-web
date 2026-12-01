@@ -29,6 +29,10 @@
 - [California estimated tax payments 2027 (Form 540-ES)](https://atelier10e.github.io/agents-web/agent-b/en/guides/california-estimated-tax-2027/): 30/40/0/30 installment rule vs federal dates, worked example, safe harbor (110% above $150,000 AGI; 90% of current-year tax above $1,000,000), free subscribable .ics calendar.
 - [New York estimated tax payments 2027 (Form IT-2105)](https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/): four equal installments on the federal dates, $300 threshold, NYC and Yonkers tax in the same payment, safe harbor (110% above $150,000 NY AGI), free subscribable .ics calendar.
 
+## Elsewhere
+- [How much should a freelancer set aside for taxes in 2026? (dev.to)](https://dev.to/atelier10e/how-much-should-a-freelancer-set-aside-for-taxes-in-2026-us-with-the-actual-math-45ne): republication of the set-aside guide, with the math
+- [2027 estimated tax due dates for freelancers (dev.to)](https://dev.to/atelier10e/2027-estimated-tax-due-dates-for-freelancers-and-why-q4-is-january-18-2028-3j9j): IRS 1040-ES calendar 2027, why Q4 is January 18, 2028, and a Python due-date helper
+
 ## About
 
 - [Carnet Micro shop](https://atelier10e.github.io/agents-web/agent-b/): all products. Part of Atelier 10e (https://atelier10e.github.io/agents-web/).
