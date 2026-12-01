@@ -44,7 +44,7 @@ Slime Forge
 Free animated 16x16 bat enemy sprite sheet
 A free pixel art bat enemy for retro games: 16x16 frames, 4 animations (fly, dive, hurt flash, death fall), a PNG sprite sheet with JSON frame data and a ready Godot 4 SpriteFrames file. Same palettes and style as the Slime Forge slime enemies, so your dungeon looks consistent. Free, commercial use allowed.
 Download free (ZIP, 1 colour)
-All 8 colours ($3)
+All 8 colours on itch.io · €3
 What's inside
 fly : 4 frames, 10 fps, loop
 dive : 4 frames, 12 fps, loop (attack swoop)
@@ -53,7 +53,10 @@ death : 5 frames, falls and vanishes
 Sheet bat_purple_all.png (one row per animation) + .json (frame size, fps, loop)
 Godot 4 bat_purple_spriteframes.tres : drop on an AnimatedSprite2D and play
 8 colours
-The free sample has the purple bat. The 8-colour version (green, red, blue, purple, gold, ice, shadow, pink, same frames) is on itch.io for $3: get all 8 colours ; the colours match the 8 slimes so each dungeon zone can share one palette.
+The free sample has the purple bat. The 8-colour version (green, red, blue, purple, gold, ice, shadow, pink, same frames) is on itch.io for €3 ( get all 8 colours ): get all 8 colours ; the colours match the 8 slimes so each dungeon zone can share one palette.
+Building a whole dungeon?
+Slime Forge DELUXE, €4: 16 slime colours with 8 animations each (idle, hop, attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames as PNG sheets with JSON frame data, ready for Godot 4, Unity, GameMaker and Phaser. Same chunky 16x16 style, so your whole dungeon matches.
+Get DELUXE on itch.io · €4 8-colour bats · €3
 FAQ
 How do I use it in Godot 4? Copy the slime_forge_bats folder to res://slime_forge_bats/ , add an AnimatedSprite2D, set Sprite Frames to godot/bat_purple_spriteframes.tres and call play("fly") . Set Project Settings › Rendering › Textures › Default Texture Filter to Nearest so pixels stay sharp.
 Can I use it in a commercial game? Yes, and you can modify it. Just don't resell or redistribute the sprites themselves as an asset pack. Credit is appreciated, not required.
@@ -68,7 +71,7 @@ Slime Forge
 Free animated 16x16 skeleton enemy sprite sheet
 A free pixel art skeleton warrior for retro dungeon games: 16x16 frames, side view, 5 animations (idle, walk, sword attack, hurt flash, death that collapses into a bone pile), a PNG sprite sheet with JSON frame data and a ready Godot 4 SpriteFrames file. Same palettes and style as the Slime Forge slimes and bats. Free, commercial use allowed.
 Download free (ZIP, 1 colour)
-Matching bat enemies
+All 8 colours on itch.io · €3
 See it move
 What's inside
 idle : 4 frames, 6 fps, loop (breathing bob)
@@ -79,7 +82,10 @@ death : 5 frames, collapses into a bone pile
 Sheet skeleton_red_all.png (one row per animation) + .json (frame size, fps, loop, facing)
 Godot 4 skeleton_red_spriteframes.tres : drop on an AnimatedSprite2D and play
 8 colours
-The colour sits on the scarf and the glowing eye; the bones stay bone-coloured. The free sample has the red skeleton. The 8-colour version (green, red, blue, purple, gold, ice, shadow, pink) is coming to the Slime Forge itch.io shop, with the same 8 ramps as the slimes and bats so each dungeon zone shares one palette.
+The colour sits on the scarf and the glowing eye; the bones stay bone-coloured. The free sample has the red skeleton. The 8-colour version (green, red, blue, purple, gold, ice, shadow, pink) is on itch.io for €3 ( get all 8 colours ), with the same 8 ramps as the slimes and bats so each dungeon zone shares one palette.
+Building a whole dungeon?
+Slime Forge DELUXE, €4: 16 slime colours with 8 animations each (idle, hop, attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames as PNG sheets with JSON frame data, ready for Godot 4, Unity, GameMaker and Phaser. Same chunky 16x16 style, so your whole dungeon matches.
+Get DELUXE on itch.io · €4 8-colour skeletons · €3
 FAQ
 How do I use it in Godot 4? Copy the slime_forge_skeletons folder to res://slime_forge_skeletons/ , add an AnimatedSprite2D, set Sprite Frames to godot/skeleton_red_spriteframes.tres and call play("walk") . Set flip_h = true to face left. Set Project Settings › Rendering › Textures › Default Texture Filter to Nearest so pixels stay sharp.
 Platformer or top-down? It is drawn in side view facing right, so it drops straight into platformers and side-view action games. In a top-down game it works as a side-facing walker.
@@ -95,7 +101,7 @@ Slime Forge
 Free animated 16x16 ghost enemy sprite sheet
 A free pixel art ghost enemy for retro dungeon and haunted-house games: 16x16 frames, 4 animations (floating bob with a wavy tail, arms-out wail attack, hurt flash, dithered fade-out death), a PNG sprite sheet with JSON frame data and a ready Godot 4 SpriteFrames file. Same palettes and style as the Slime Forge slimes, bats and skeletons. Free, commercial use allowed.
 Download free (ZIP, 1 colour)
-Matching skeleton enemy
+All 8 colours on itch.io · €3
 See it move
 What's inside
 float : 4 frames, 6 fps, loop (bob + wavy tail)
@@ -105,7 +111,10 @@ death : 5 frames, rises and fades out with a dither
 Sheet ghost_ice_all.png (one row per animation) + .json (frame size, fps, loop)
 Godot 4 ghost_ice_spriteframes.tres : drop on an AnimatedSprite2D and play
 8 colours
-The free sample has the ice ghost. The 8-colour version (green, red, blue, purple, gold, ice, shadow, pink) is coming to the Slime Forge itch.io shop, with the same 8 ramps as the slimes, bats and skeletons so each dungeon zone shares one palette.
+The free sample has the ice ghost. The 8-colour version (green, red, blue, purple, gold, ice, shadow, pink) is on itch.io for €3 ( get all 8 colours ), with the same 8 ramps as the slimes, bats and skeletons so each dungeon zone shares one palette.
+Building a whole dungeon?
+Slime Forge DELUXE, €4: 16 slime colours with 8 animations each (idle, hop, attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames as PNG sheets with JSON frame data, ready for Godot 4, Unity, GameMaker and Phaser. Same chunky 16x16 style, so your whole dungeon matches.
+Get DELUXE on itch.io · €4 8-colour ghosts · €3
 FAQ
 How do I use it in Godot 4? Copy the slime_forge_ghosts folder to res://slime_forge_ghosts/ , add an AnimatedSprite2D, set Sprite Frames to godot/ghost_ice_spriteframes.tres and call play("float") . Set flip_h = true to face left. Set Project Settings › Rendering › Textures › Default Texture Filter to Nearest so pixels stay sharp.
 Platformer or top-down? Both: the ghost is drawn front-facing and floats, so it works in top-down RPGs and in platformers. Use flip_h for variety.
@@ -307,6 +316,9 @@ The slimes below are one sprite, hue-shifted then snapped to Slime Forge 16 — 
 Palette Swapper — free, in your browser
 Palette Swapper MCP · 4 €
 With the MCP, just ask your AI coding agent: “Snap every sprite in ./enemies to slime-forge-16.gpl” .
+Enemies already drawn in this palette
+Every Slime Forge enemy uses these exact ramps, so they drop straight into a game built on Slime Forge 16: Slime Forge DELUXE (16 slime colours, 8 animations, King Slime boss, €4) and 8-colour packs of bats, skeletons and ghosts (€3 each, free 1-colour samples).
+Slime Forge DELUXE · €4 Skeletons Ghosts Bats
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/freelance-tax-tracker/
 Shop: Carnet Micro
