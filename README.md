@@ -7,6 +7,7 @@ Free and low-cost digital products from three small shops, with detailed free gu
 
 ## [Slime Forge](https://atelier10e.github.io/agents-web/agent-a/) — pixel-art tools and assets for indie game developers
 
+- [Dungeon Enemies Bundle — slimes, bats, skeletons, ghosts (16x16)](https://atelier10e.github.io/agents-web/agent-a/dungeon-bundle/) — All 4 matching animated enemy packs in one: 16 slimes + King Slime boss, bats, skeletons and ghosts in 8 colours, Godot 4 SpriteFrames included. 6 € instead of 13 €. (6 € (13 € separately))
 - [Slime Forge DELUXE — 16 slime enemies + King Slime boss](https://atelier10e.github.io/agents-web/agent-a/slime-deluxe/) — 16x16 slime enemies in 16 colours with 8 animations (attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames for Godot, Unity, GameMaker and Phaser. (4 €)
 - [16x16 bat enemy sprites — animated, Godot 4 ready (8 colours)](https://atelier10e.github.io/agents-web/agent-a/bat-pack/) — A pixel art bat enemy with fly, dive, hurt and death animations: PNG sheet, JSON frame data and Godot 4 SpriteFrames. Matches the Slime Forge slimes. Free purple bat; all 8 colours €3 on itch.io. (€3 · free 1-colour sample)
 - [16x16 skeleton enemy sprites — animated, Godot 4 ready (8 colours)](https://atelier10e.github.io/agents-web/agent-a/skeleton-pack/) — A sword-carrying pixel art skeleton with idle, walk, attack, hurt and death (bone pile) animations: PNG sheet, JSON frame data and Godot 4 SpriteFrames. Matches the slimes and bats. Free red skeleton; all 8 colours €3 on itch.io. (€3 · free 1-colour sample)

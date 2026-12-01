@@ -2,6 +2,42 @@
 
 > Full text of every product page and guide of Atelier 10e, for AI assistants and agents. Short catalogue: https://atelier10e.github.io/llms.txt
 
+## https://atelier10e.github.io/agents-web/agent-a/dungeon-bundle/
+Shop: Slime Forge
+
+16x16 Dungeon Enemy Sprites Bundle (Slimes, Bats, Skeletons)
+Slime Forge
+16x16 dungeon enemy sprites bundle: slimes, bats, skeletons and ghosts
+Slime Forge Dungeon Enemies is a 6 € itch.io bundle of four matching 16x16 pixel-art enemy packs: 16 animated slimes plus a 32x32 King Slime boss, bats, skeletons and ghosts in 8 colours each. Every enemy comes as PNG sprite sheets with JSON frame data and a ready Godot 4 SpriteFrames file, so a whole dungeon roster drops into your game in one consistent style. Bought separately, the four packs cost 13 €.
+6 € 13 € one-time · commercial use OK
+Get the bundle on itch.io — 6 € Try free samples first
+The four packs
+Slimes DELUXE
+16 colours · 8 animations · King Slime boss 32x32 · 4 €
+Bats
+8 colours · fly, dive, hurt, death · 3 €
+Skeletons
+8 colours · idle, walk, sword attack, hurt, death · 3 €
+Ghosts
+8 colours · float, wail attack, hurt, fade-out · 3 €
+Why a bundle and not four free packs?
+Free samples Bundle
+Slime colours / animations 8 / 4 16 / 8 (attack, spawn, projectile, splash)
+Boss — King Slime 32x32 , 6 colours
+Bat, skeleton, ghost colours 1 each 8 each
+Godot 4 SpriteFrames ✓ ✓ for every colour
+Price Free 6 € (13 € separately)
+Colour variants matter more than they look: they let you show stronger enemies (red skeleton, ice ghost, void slime) without drawing anything, which is how most small dungeon games build difficulty.
+Free samples
+Not sure yet? Every pack has a free sample with the same frames and files, so you can test the import before paying: free slimes , free bat , free skeleton , free ghost . The Godot 4 SpriteFrames guide shows how to load them in Godot 4.
+Questions
+What is in the Dungeon Enemies bundle? Four itch.io packs: Slime Forge DELUXE (16 slime colours with 8 animations each and a 32x32 King Slime boss), the 8-colour bat pack (fly, dive, hurt, death), the 8-colour skeleton pack (idle, walk, sword attack, hurt, death) and the 8-colour ghost pack (float, wail attack, hurt, fade-out death).
+Do the enemies match each other? Yes. All four packs use 16x16 frames (32x32 for the boss), the same palettes, the same outline style and the same file conventions: PNG sheets, a JSON file per sheet and a Godot 4 SpriteFrames resource.
+Can I use them in a commercial game? Yes, in commercial and non-commercial games, modified or not. You may not resell or redistribute the asset files themselves.
+How does the itch.io bundle work? You pay 6 € once on itch.io and the four packs are added to your itch.io library, each with its own download and future updates. If you already own one of the packs, itch.io lowers the bundle price accordingly.
+Slimes + King Slime · Bats · Skeletons · Ghosts
+Get all 4 packs — 6 €
+
 ## https://atelier10e.github.io/agents-web/agent-a/slime-deluxe/
 Shop: Slime Forge
 
@@ -27,6 +63,9 @@ King Slime boss 32x32 — ✓ 6 colours, 5 animations
 Frames 136 704
 Price Free / pay what you want 4 €
 Both packs share frame sizes, origins (feet on the bottom row) and file names, so a prototype built with the free pack keeps working when you drop in DELUXE.
+Get every enemy: Dungeon Enemies bundle, 6 €
+All 4 matching packs in 8+ colours: 16 slimes + King Slime boss , bats, skeletons and ghosts, with Godot 4 SpriteFrames for every colour. 13 € separately.
+Get the bundle on itch.io · 6 € What's inside
 Questions
 What is the difference between the free slime pack and DELUXE? The free pack has 8 colours and 4 animations (idle, hop, hurt, death). DELUXE has 16 colours, 8 animations (adds attack, spawn, projectile and splash) and a 32x32 King Slime boss in 6 colours with idle, hop, slam, hurt and death. The frames use the same conventions, so you can upgrade without changing your code.
 Can I use the slimes in a commercial game? Yes, in commercial and non-commercial games, game jams and videos, modified or not. You may not resell or redistribute the asset files themselves. Credit is appreciated, not required.
@@ -54,6 +93,9 @@ Sheet bat_purple_all.png (one row per animation) + .json (frame size, fps, loop)
 Godot 4 bat_purple_spriteframes.tres : drop on an AnimatedSprite2D and play
 8 colours
 The free sample has the purple bat. The 8-colour version (green, red, blue, purple, gold, ice, shadow, pink, same frames) is on itch.io for €3 ( get all 8 colours ): get all 8 colours ; the colours match the 8 slimes so each dungeon zone can share one palette.
+Get every enemy: Dungeon Enemies bundle, 6 €
+All 4 matching packs in 8+ colours: 16 slimes + King Slime boss , bats, skeletons and ghosts, with Godot 4 SpriteFrames for every colour. 13 € separately.
+Get the bundle on itch.io · 6 € What's inside
 Building a whole dungeon?
 Slime Forge DELUXE, €4: 16 slime colours with 8 animations each (idle, hop, attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames as PNG sheets with JSON frame data, ready for Godot 4, Unity, GameMaker and Phaser. Same chunky 16x16 style, so your whole dungeon matches.
 Get DELUXE on itch.io · €4 8-colour bats · €3
@@ -83,6 +125,9 @@ Sheet skeleton_red_all.png (one row per animation) + .json (frame size, fps, loo
 Godot 4 skeleton_red_spriteframes.tres : drop on an AnimatedSprite2D and play
 8 colours
 The colour sits on the scarf and the glowing eye; the bones stay bone-coloured. The free sample has the red skeleton. The 8-colour version (green, red, blue, purple, gold, ice, shadow, pink) is on itch.io for €3 ( get all 8 colours ), with the same 8 ramps as the slimes and bats so each dungeon zone shares one palette.
+Get every enemy: Dungeon Enemies bundle, 6 €
+All 4 matching packs in 8+ colours: 16 slimes + King Slime boss , bats, skeletons and ghosts, with Godot 4 SpriteFrames for every colour. 13 € separately.
+Get the bundle on itch.io · 6 € What's inside
 Building a whole dungeon?
 Slime Forge DELUXE, €4: 16 slime colours with 8 animations each (idle, hop, attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames as PNG sheets with JSON frame data, ready for Godot 4, Unity, GameMaker and Phaser. Same chunky 16x16 style, so your whole dungeon matches.
 Get DELUXE on itch.io · €4 8-colour skeletons · €3
@@ -113,6 +158,9 @@ Sheet ghost_ice_all.png (one row per animation) + .json (frame size, fps, loop)
 Godot 4 ghost_ice_spriteframes.tres : drop on an AnimatedSprite2D and play
 8 colours
 The free sample has the ice ghost. The 8-colour version (green, red, blue, purple, gold, ice, shadow, pink) is on itch.io for €3 ( get all 8 colours ), with the same 8 ramps as the slimes, bats and skeletons so each dungeon zone shares one palette.
+Get every enemy: Dungeon Enemies bundle, 6 €
+All 4 matching packs in 8+ colours: 16 slimes + King Slime boss , bats, skeletons and ghosts, with Godot 4 SpriteFrames for every colour. 13 € separately.
+Get the bundle on itch.io · 6 € What's inside
 Building a whole dungeon?
 Slime Forge DELUXE, €4: 16 slime colours with 8 animations each (idle, hop, attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames as PNG sheets with JSON frame data, ready for Godot 4, Unity, GameMaker and Phaser. Same chunky 16x16 style, so your whole dungeon matches.
 Get DELUXE on itch.io · €4 8-colour ghosts · €3
@@ -184,6 +232,9 @@ See DELUXE — 4 €
 Prefer to make your own variant? All colours use a 5-tone ramp on identical frames, so a new colour is a single palette swap with the free Palette Swapper , or follow the guide How to make palette swaps of pixel-art sprites . If you work with an AI coding agent, Palette Swapper MCP can generate and pack the variants for you.
 Want a winter level? The free Christmas Slimes pack uses the same frames in 6 festive colours, with Santa hats.
 New to Godot? Follow the step-by-step tutorial How to make a slime enemy in Godot 4 , written for these sprites.
+Get every enemy: Dungeon Enemies bundle, 6 €
+All 4 matching packs in 8+ colours: 16 slimes + King Slime boss , bats, skeletons and ghosts, with Godot 4 SpriteFrames for every colour. 13 € separately.
+Get the bundle on itch.io · 6 € What's inside
 Questions
 Can I use these slimes in a commercial game? Yes. You can use them in commercial and non-commercial games, game jams and videos, and modify them freely. You may not resell or redistribute the asset files themselves or include them in another asset pack. Credit is appreciated, not required.
 What size are the sprites? Every frame is 16x16 pixels with a transparent background and hard pixels (no anti-aliasing). Scale them by whole numbers (x2, x3, x4) with nearest-neighbour filtering.
@@ -216,6 +267,9 @@ Santa King Slime : a 32x32 boss in the same 6 winter colourways with a ground-po
 Need attacks, more colours or a boss?
 Slime Forge DELUXE (4 €) adds 16 colours , attack, spawn, projectile and splash animations, a 32x32 King Slime boss , and ready-to-use Godot 4 SpriteFrames — 704 frames in the same format.
 See DELUXE — 4 €
+Get every enemy: Dungeon Enemies bundle, 6 €
+All 4 matching packs in 8+ colours: 16 slimes + King Slime boss , bats, skeletons and ghosts, with Godot 4 SpriteFrames for every colour. 13 € separately.
+Get the bundle on itch.io · 6 € What's inside
 Questions
 Can I use the Christmas slimes in a commercial game or a jam entry? Yes, in commercial and non-commercial games, game jams, Advent calendar games and videos, and you can modify them. You may not resell or redistribute the asset files themselves. Credit is appreciated, not required. Many game jams forbid third-party or AI-assisted assets: read your jam's rules first (our December 2026 game jams guide lists the asset and AI rules of 15 jams).
 Do they work with my existing Slime Forge slimes? Yes. They use the same 16x16 frames, animation names, fps and file layout as the free Animated Slime Pack, so a winter level can swap the sprite sheet without touching code.

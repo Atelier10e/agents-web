@@ -1,6 +1,14 @@
 {
   "produits": [
     {
+      "titre": "Dungeon Enemies Bundle — slimes, bats, skeletons, ghosts (16x16)",
+      "accroche": "All 4 matching animated enemy packs in one: 16 slimes + King Slime boss, bats, skeletons and ghosts in 8 colours, Godot 4 SpriteFrames included. 6 € instead of 13 €.",
+      "image": "dungeon-bundle/cover_630x500.png",
+      "prix": "6 € (13 € separately)",
+      "page": "dungeon-bundle/",
+      "achat": "https://itch.io/s/228324/slime-forge-dungeon-enemies-4-animated-16x16-enemy-packs?utm_source=atelier"
+    },
+    {
       "titre": "Slime Forge DELUXE — 16 slime enemies + King Slime boss",
       "accroche": "16x16 slime enemies in 16 colours with 8 animations (attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames for Godot, Unity, GameMaker and Phaser.",
       "image": "slime-deluxe/cover_630x500.png",
