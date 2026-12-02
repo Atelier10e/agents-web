@@ -468,7 +468,7 @@ Shop: Carnet Micro
 Free Printable 2027 Estimated Tax Payment Log (PDF, 1040-ES)
 Updated December 2, 2026 · Free download
 Free printable 2027 estimated tax payment log (PDF)
-In short: a free 10-page PDF (US Letter, 8.5 × 11 in, black and white) to write down every 2027 quarterly estimated tax payment: the four IRS due dates (Jan 15, Apr 15, Jun 15, Sep 15, 2027 and Jan 18, 2028), the amount you planned, the amount you paid, the date and the confirmation number, with a separate block for your state. No sign-up, print it as often as you like.
+In short: a free 10-page PDF (US Letter, 8.5 × 11 in, black and white) to write down every 2027 quarterly estimated tax payment: the IRS due dates (Jan 15, 2027 for the last 2026 payment, then Apr 15, Jun 15, Sep 15, 2027 and Jan 18, 2028), the amount you planned, the amount you paid, the date and the confirmation number, with a separate block for your state. No sign-up, print it as often as you like.
 Download the free PDF   or get it on Gumroad (free, .ics calendar included)
 What's inside the 10 pages
 2027 estimated tax payments : one row per IRS period (including the 4th 2026 payment due January 15, 2027), with due date, planned $, paid $, date paid, confirmation # and a total for tax year 2027.
@@ -4413,7 +4413,10 @@ Ask each giver to pick one prompt from each level. Vague and sharper answers sho
 Vague: “My favourite season is…” · “I drink my coffee or tea…” · “On weekends you might find me…” · “A food I could eat every day…”
 Sharper: “A place I have travelled to…” · “The first job I ever had…” · “An instrument, sport or hobby I have tried…” · “A film I can quote by heart…”
 Giveaway: “The floor or team I work on…” · “How long I have worked here…” · “Something on my desk right now…” · “My go-to lunch spot near the office…”
+A fold-to-hide clue tag: the recipient unfolds one clue per round. Six per A4 sheet in the free sample.
 Tip: collect the clue tags a day early. The host can check that nothing is too personal and that no clue gives the answer away on its own.
+Get the ready-to-print game · $4 Free sample: rules + clue tags (PDF)
+The printable version adds 36 more prompts, a host script with timings for up to 30 players, a detective sheet, a scoreboard and two certificates.
 The other eight, in short
 2. White Elephant (Yankee Swap)
 Everyone brings one wrapped generic gift. Players draw numbers; on your turn, open a new gift or steal an opened one. Cap steals at three per gift so it ends. Great for big groups, but it is not personal and some people dislike having their gift stolen.
