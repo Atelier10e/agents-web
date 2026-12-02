@@ -16,6 +16,7 @@
 ## Guides
 
 - [How to budget on an irregular income as a freelancer](https://atelier10e.github.io/agents-web/agent-b/en/guides/budget-irregular-income-freelancer/): 4-step buffer-account method, worked 12-month example, honest alternatives (YNAB, two accounts).
+- [Budget avec revenus irréguliers (micro-entrepreneur)](https://atelier10e.github.io/agents-web/agent-b/guides/budget-revenus-irreguliers-micro-entrepreneur/): méthode du matelas en 4 étapes, exemple 12 mois, modèle Excel gratuit 2027.
 - [Combien mettre de côté pour l'URSSAF en micro-entreprise (2026)](https://atelier10e.github.io/agents-web/agent-b/guides/combien-mettre-de-cote-urssaf/): rates by activity, worked examples, versement libératoire, ACRE, CFE and a month-by-month method.
 - [Micro-entrepreneur : la checklist pour bien démarrer 2027](https://atelier10e.github.io/agents-web/agent-b/guides/demarrer-2027-micro-entrepreneur/): closing 2026 (receipts book), December/Q4 URSSAF declaration due January 31, 2027, VAT thresholds, CFE on December 15, platform collection of contributions from January 1, 2027, versement libératoire, ACRE and a printable 2027 calendar.
 - [Seuil TVA micro-entrepreneur 2026 : que faire si vous le dépassez](https://atelier10e.github.io/agents-web/agent-b/guides/seuil-tva-micro-entrepreneur-2026/): 2026 VAT franchise thresholds (37,500 / 41,250 € services, 85,000 / 93,500 € sales), what happens when you exceed them in December, end of the simplified VAT regime on January 1, 2027 (quarterly CA3), calculator and official sources.

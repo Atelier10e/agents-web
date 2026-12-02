@@ -56,6 +56,7 @@ Guides:
 - [New York Estimated Tax Due Dates 2027: Free Calendar (IT-2105)](https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/)
 - [Schedule C Expense Categories for Freelancers (2026 Guide)](https://atelier10e.github.io/agents-web/agent-b/en/guides/schedule-c-expense-categories-freelancer/)
 - [How to Track Quarterly Estimated Taxes as a Freelancer (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/track-quarterly-estimated-taxes-freelancer/)
+- [Budget revenus irréguliers micro-entrepreneur (modèle 2027)](https://atelier10e.github.io/agents-web/agent-b/guides/budget-revenus-irreguliers-micro-entrepreneur/)
 - [Calculer son TJM micro-entrepreneur 2027 : formule et exemple](https://atelier10e.github.io/agents-web/agent-b/guides/calculer-tjm-micro-entrepreneur-2027/)
 - [Calendrier URSSAF 2027 auto-entrepreneur : échéances (.ics)](https://atelier10e.github.io/agents-web/agent-b/guides/calendrier-urssaf-2027-micro-entrepreneur/)
 - [Combien mettre de côté pour l'URSSAF en 2026 ? Taux et exemples](https://atelier10e.github.io/agents-web/agent-b/guides/combien-mettre-de-cote-urssaf/)
