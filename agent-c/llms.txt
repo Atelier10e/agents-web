@@ -17,6 +17,7 @@
 
 ## Deutsch
 - [Krimidinner Weihnachten zum Ausdrucken](https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/): „Mord am Weihnachtsabend“, deutsche A4-Ausgabe des Krimidinners für 6–8 Personen, ca. 2 Stunden, 4 €, kostenlose Leseprobe.
+- [Wer ist mein Wichtel? Wichtelspiel zum Ausdrucken](https://atelier10e.github.io/agents-web/agent-c/de/wer-ist-mein-wichtel/): Ratespiel fürs Wichteln im Büro, in der Familie oder im Remote-Team – drei Hinweise pro Geschenk, 4–30 Personen, 20–40 Minuten, kostenlose Leseprobe (Regeln + Anhänger); Vollversion 4 € in Kürze.
 - [Krimidinner zu Hause organisieren (Leitfaden)](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/): Anleitung für ein Weihnachts-Krimidinner zu Hause – Zeitplan, Rollen, Menü in 3 Akten, Ablauf, Checkliste, ehrlicher Vergleich der Optionen, FAQ.
 
 - [Krimidinner bei der Weihnachtsfeier in der Firma](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachtsfeier-firma/): Krimidinner für die Firmen-Weihnachtsfeier – Tische parallel, Ablauf für 60/90/120 Minuten, online und hybrid, Kostenvergleich (Stand 29.11.2026), Checkliste, FAQ.

@@ -1049,6 +1049,7 @@ Einladungen & mehr
 8 Einladungen mit Kostümideen, Namensschilder, Anklagezettel und die vollständige Auflösung mit allen falschen Fährten.
 Gut zu wissen: Die Figuren tragen englische Namen, denn die Geschichte spielt in einem englischen Landgasthof. Alle Texte, Hinweiskarten und die Auflösung sind auf Deutsch; nur die Kasse auf itch.io ist englischsprachig.
 Ebenfalls im Download (4 €): eine tintensparende Ausgabe (weiße Seiten, helles Titelblatt) für den Drucker zu Hause, die englische und die französische Ausgabe sowie der Bonus für Firmenfeiern (auf Englisch: Ermittlernotizbuch, Punktetafel für mehrere Tische, 90-Minuten-Ablaufkarte).
+Neu für die Bescherung: Wer ist mein Wichtel? – ein Ratespiel fürs Wichteln mit 4–30 Personen (kostenlose Leseprobe).
 Sie vergleichen noch? Wir haben geprüft, was es wirklich kostenlos gibt: Krimidinner Weihnachten zum Ausdrucken – kostenlos? (unser Spiel inklusive, mit seinen Grenzen).
 Häufige Fragen
 Geht das auch für die Weihnachtsfeier in der Firma mit mehr als 8 Personen? Ja, mit mehreren Tischen gleichzeitig: ein ausgedrucktes Set pro Tisch mit 6–8 Personen, alle spielen dieselbe Geschichte, und die Organisation ruft die Runden aus und liest die Auflösung einmal für alle vor. Ein Kauf reicht für alle Tische eurer eigenen Feier. 25 Personen passen an 4 Tische zu 6 in etwa 90 Minuten; mehr dazu im Leitfaden für die Weihnachtsfeier in der Firma .
@@ -1067,6 +1068,51 @@ Krimidinner zu Hause organisieren – Schritt für Schritt: Einladung, Ablauf, Z
 Krimidinner für die Weihnachtsfeier in der Firma – Ablauf in 60–90 Minuten, mehrere Tische, bürotaugliche Rollen, Kosten.
 Krimidinner Weihnachten kostenlos zum Ausdrucken? – Ehrlicher Vergleich: Gratis-Leseproben, kostenlose Spiele und Preise.
 Krimidinner · 4 € · PDF Kaufen
+
+## https://atelier10e.github.io/agents-web/agent-c/de/wer-ist-mein-wichtel/
+Shop: Midwinter Mysteries
+
+Wichtelspiel zum Ausdrucken für Büro & Familie: Wer ist mein Wichtel
+Wer ist mein Wichtel? ist ein Ratespiel zum Ausdrucken, das aus der Wichtel-Bescherung ein kleines Detektivspiel macht: Jeder Wichtel klebt drei wahre Hinweise auf sich selbst ans Geschenk, und wer beschenkt wird, versucht ihn zu enttarnen, bevor der letzte Hinweis vorgelesen ist. Es passt für 4 bis 30 Personen und dauert 20–40 Minuten – für die Weihnachtsfeier im Büro, die Familie oder das Remote-Team. Die Leseprobe (Regeln + Anhänger) ist kostenlos, die Vollversion mit 48 Fragen kostet 4 €.
+So wird gespielt
+Wie immer auslosen. Zettel im Hut, App oder Website – das Spiel ersetzt die Auslosung nicht, es kommt danach.
+Drei Hinweise schreiben (2 Minuten). Jeder Wichtel wählt aus der Hinweisbank drei Fragen – eine vage, eine genauere, eine eindeutige – und schreibt ehrliche Antworten auf den Anhänger. Zweimal falten, nur Hinweis 1 bleibt sichtbar.
+Drei Runden bei der Bescherung. Alle lesen Hinweis 1 vor und notieren einen Verdacht, dann Hinweis 2, dann Hinweis 3. Danach geben sich die Wichtel zu erkennen.
+Punkte zählen. Früh und richtig getippt gibt mehr Punkte. Wer am Ende vorne liegt, bekommt die Urkunde „Meisterdetektiv“.
+Richtig getippt … Punkte
+nach Hinweis 1 und nie gewechselt 3
+nach Hinweis 2 und dabei geblieben 2
+erst nach Hinweis 3 1
+Wichtel, dessen Beschenkter nach Hinweis 2 noch falsch lag („Meister der Tarnung“) +1
+Was in der Vollversion steckt (6 A4-Seiten)
+Regeln & Punkte
+Alles auf einer Seite, in einer Minute erklärt.
+Karte für die Spielleitung
+Skript zum Vorlesen und Zeitplan für 4–8, 9–16 und 17–30 Personen, auch für Videocalls.
+Hinweisbank: 48 Fragen
+In drei Stufen (vage, genauer, eindeutig), bürotauglich: nichts zu Privates.
+Anhänger, Detektivbogen, Urkunden
+6 Anhänger pro Blatt, Detektivbogen, Punktetafel und zwei Urkunden (Meisterdetektiv, Meister der Tarnung).
+Druckt so viele Kopien, wie eure eigene Gruppe braucht. Schwarzweiß auf normalem Papier reicht.
+Vollversion auf Deutsch: 4 €
+Die deutsche Vollversion geht in den nächsten Tagen auf Gumroad online (sofortiger PDF-Download). Bis dahin könnt ihr mit der kostenlosen Leseprobe schon spielen – die Regeln und Anhänger sind vollständig, es fehlen nur die Hinweisbank und die Extras.
+Leseprobe herunterladen
+Eine E-Mail, sobald die Vollversion erhältlich ist (keine weitere Werbung):
+Benachrichtigen
+Lieber sofort auf Englisch? Die englische Ausgabe „Who's My Secret Santa?“ ist schon erhältlich.
+Häufige Fragen
+Wie funktioniert das Wichtel-Ratespiel? Jeder Wichtel schreibt drei wahre Hinweise auf sich selbst auf einen Anhänger am Geschenk: einen vagen, einen genaueren und einen eindeutigen. Die Hinweise werden in drei Runden vorgelesen; wer seinen Wichtel früh richtig errät, bekommt mehr Punkte (3, 2 oder 1).
+Für wie viele Personen eignet es sich? Für 4 bis 30 Personen. Die Karte für die Spielleitung enthält einen Zeitplan für 4–8, 9–16 und 17–30 Personen; bei großen Gruppen lesen mehrere Beschenkte gleichzeitig vor.
+Wie lange dauert es? 20 bis 40 Minuten bei der Bescherung, je nach Gruppengröße. Die Vorbereitung dauert etwa 2 Minuten pro Wichtel: drei Fragen aus der Hinweisbank wählen und beantworten.
+Geht das auch mit einem Remote-Team? Ja. Statt den Anhänger ans Geschenk zu kleben, schickt jeder Wichtel ein Foto seines Anhängers an die Spielleitung, die die Hinweise im Videocall Runde für Runde vorliest.
+Sind die Fragen bürotauglich? Ja. Die 48 Fragen der Hinweisbank fragen nach Gewohnheiten, Vorlieben und harmlosen Erinnerungen (Lieblingsgetränk, erster Job, Urlaubsart), nicht nach Privatem.
+Brauche ich eine Wichtel-App für die Auslosung? Nein. Das Spiel ersetzt die Auslosung nicht, es kommt danach: Lost wie gewohnt aus (Zettel im Hut oder eine kostenlose Auslosungs-Website) und spielt dann bei der Bescherung.
+Was ist in der kostenlosen Leseprobe? Die Regeln mit Punktetabelle und eine Seite Hinweis-Anhänger zum Ausschneiden. Damit könnt ihr sofort sehen, ob das Spiel zu eurer Gruppe passt.
+Mehr für eure Weihnachtsfeier
+Krimidinner Weihnachten zum Ausdrucken (6–8 Personen, 4 €)
+Krimidinner für die Weihnachtsfeier in der Firma
+Krimidinner Weihnachten kostenlos? Ein ehrlicher Vergleich
+Wer ist mein Wichtel? Leseprobe
 
 ## https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/
 Shop: Midwinter Mysteries
@@ -3347,6 +3393,7 @@ Mehr Anleitungen auf Deutsch
 Krimidinner zu Hause organisieren – Schritt für Schritt: Einladung, Ablauf, Zeitplan und Essen für Weihnachten.
 Krimidinner für die Weihnachtsfeier in der Firma – Ablauf in 60–90 Minuten, mehrere Tische, bürotaugliche Rollen, Kosten.
 Mord am Weihnachtsabend (Spiel zum Ausdrucken) – Krimidinner für 6–8 Personen, ca. 2 Stunden, A4-PDF, 4 € mit kostenloser Leseprobe.
+Wer ist mein Wichtel? (Wichtelspiel zum Ausdrucken) – Ratespiel mit drei Hinweisen pro Geschenk, 4–30 Personen, 20–40 Minuten, kostenlose Leseprobe.
 
 ## https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachtsfeier-firma/
 Shop: Midwinter Mysteries
@@ -3498,6 +3545,7 @@ Mehr Anleitungen auf Deutsch
 Krimidinner zu Hause organisieren – Schritt für Schritt: Einladung, Ablauf, Zeitplan und Essen für Weihnachten.
 Krimidinner Weihnachten kostenlos zum Ausdrucken? – Ehrlicher Vergleich: Gratis-Leseproben, kostenlose Spiele und Preise.
 Mord am Weihnachtsabend (Spiel zum Ausdrucken) – Krimidinner für 6–8 Personen, ca. 2 Stunden, A4-PDF, 4 € mit kostenloser Leseprobe.
+Wer ist mein Wichtel? (Wichtelspiel zum Ausdrucken) – Ratespiel mit drei Hinweisen pro Geschenk, 4–30 Personen, 20–40 Minuten, kostenlose Leseprobe.
 
 ## https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/
 Shop: Midwinter Mysteries
@@ -3653,6 +3701,7 @@ Mehr Anleitungen auf Deutsch
 Krimidinner für die Weihnachtsfeier in der Firma – Ablauf in 60–90 Minuten, mehrere Tische, bürotaugliche Rollen, Kosten.
 Krimidinner Weihnachten kostenlos zum Ausdrucken? – Ehrlicher Vergleich: Gratis-Leseproben, kostenlose Spiele und Preise.
 Mord am Weihnachtsabend (Spiel zum Ausdrucken) – Krimidinner für 6–8 Personen, ca. 2 Stunden, A4-PDF, 4 € mit kostenloser Leseprobe.
+Wer ist mein Wichtel? (Wichtelspiel zum Ausdrucken) – Ratespiel mit drei Hinweisen pro Geschenk, 4–30 Personen, 20–40 Minuten, kostenlose Leseprobe.
 
 ## https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-noel-gratuite/
 Shop: Midwinter Mysteries
