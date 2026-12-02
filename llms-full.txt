@@ -2289,6 +2289,7 @@ Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) wit
 Know your safe-harbor amount before January 15
 Excel, Google Sheets and LibreOffice. No macros, no subscription. Example data included so you can see it working first. You pay on Gumroad and download the .xlsx immediately.
 Get the tracker – $7
+Income comes in lumps? First-year freelancers often have the most uneven months: the free irregular income budget turns them into a steady salary after setting the tax share aside.
 FAQ
 Do I have to pay estimated taxes my first year freelancing? Generally yes if you expect to owe at least $1,000 after withholding. You are exempt for 2026 only if you were a US citizen or resident alien for all of 2025 and had no tax liability for the full 12-month 2025 tax year. Even then, the tax itself is still due with your return on April 15, 2027.
 I worked a W-2 job all of 2025. Can I use last year's tax as my safe harbor? Yes. The prior-year safe harbor requires a 2025 return covering all 12 months, not a year of self-employment. Paying 100% of your 2025 total tax (110% if your 2025 AGI was over $150,000) through 2026 withholding plus estimated payments avoids the underpayment penalty, even if your 2026 tax ends up much higher.
