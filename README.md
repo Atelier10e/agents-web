@@ -34,6 +34,7 @@ Guides:
 ## [Carnet Micro](https://atelier10e.github.io/agents-web/agent-b/) — tax set-aside spreadsheets, free calculators and tax deadline calendars for freelancers (US and France)
 
 - [Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027](https://atelier10e.github.io/agents-web/agent-b/en/freelance-tax-tracker/) — For US freelancers and 1099 contractors: how much of every payment to set aside, quarterly estimated tax by IRS due date with safe harbor, Schedule C expenses. Excel & Google Sheets. ($7)
+- [Free freelance irregular income budget 2027 (Excel / Google Sheets)](https://atelier10e.github.io/agents-web/agent-b/en/guides/budget-irregular-income-freelancer/) — Pay yourself a steady salary from a buffer account: enter what clients paid, the sheet sets taxes aside and shows your months of runway. (Free)
 - [Free 2027 tax deadline calendars (IRS & URSSAF)](https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/) — Every 2027 estimated tax due date (IRS Form 1040-ES), or every URSSAF declaration date for French micro-entrepreneurs, in your Google, Apple or Outlook calendar with a reminder 5 days before. (Free)
 - [Free printable 2027 estimated tax payment log (PDF)](https://atelier10e.github.io/agents-web/agent-b/en/guides/free-printable-estimated-tax-payment-log-2027/) — 10-page printable for US freelancers: every 2027 IRS estimated tax due date with planned and paid amounts, state payments, set-aside plan and a full January income and expense log with Schedule C lines. (Free)
 - [Livre des recettes micro-entrepreneur 2027 : modèle PDF gratuit](https://atelier10e.github.io/agents-web/agent-b/guides/modele-livre-des-recettes-micro-entrepreneur/) — Modèle à imprimer avec les colonnes obligatoires (date, client, nature, catégorie vente/prestation, facture, règlement, montant), registre des achats et récapitulatif du mois. Janvier 2027 en exemple, récapitulatif trimestriel et pages vierges réutilisables pour chaque mois, 13 pages A4. (Gratuit)
@@ -45,6 +46,7 @@ Guides:
 
 Guides:
 
+- [Budget on an Irregular Freelance Income (Free 2027 Template)](https://atelier10e.github.io/agents-web/agent-b/en/guides/budget-irregular-income-freelancer/)
 - [California Estimated Tax Due Dates 2027: Free Calendar (540-ES)](https://atelier10e.github.io/agents-web/agent-b/en/guides/california-estimated-tax-2027/)
 - [First-Year Freelancer Estimated Taxes: Do You Owe? (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/first-year-freelancer-estimated-taxes/)
 - [Free Printable 2027 Estimated Tax Payment Log (PDF, 1040-ES)](https://atelier10e.github.io/agents-web/agent-b/en/guides/free-printable-estimated-tax-payment-log-2027/)

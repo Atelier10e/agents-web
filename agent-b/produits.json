@@ -1,86 +1,96 @@
 {
- "produits": [
-  {
-   "titre": "Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027",
-   "accroche": "For US freelancers and 1099 contractors: how much of every payment to set aside, quarterly estimated tax by IRS due date with safe harbor, Schedule C expenses. Excel & Google Sheets.",
-   "image": "en/freelance-tax-tracker/img/preview-summary.png",
-   "prix": "$7",
-   "page": "en/freelance-tax-tracker/",
-   "achat": "https://atelier10e.gumroad.com/l/freelance-tax-tracker-2026-2027?utm_source=atelier"
-  },
-  {
-   "titre": "Free 2027 tax deadline calendars (IRS & URSSAF)",
-   "accroche": "Every 2027 estimated tax due date (IRS Form 1040-ES), or every URSSAF declaration date for French micro-entrepreneurs, in your Google, Apple or Outlook calendar with a reminder 5 days before.",
-   "image": "en/guides/irs-estimated-tax-due-dates-2027-calendar/apercu.png",
-   "prix": "Free",
-   "page": "en/guides/irs-estimated-tax-due-dates-2027-calendar/",
-   "achat": "",
-   "gratuit": "calendriers/irs-estimated-tax-deadlines-2027.ics",
-   "gratuit_label": "Download the IRS 2027 calendar (.ics)"
-  },
-  {
-   "titre": "Free printable 2027 estimated tax payment log (PDF)",
-   "accroche": "10-page printable for US freelancers: every 2027 IRS estimated tax due date with planned and paid amounts, state payments, set-aside plan and a full January income and expense log with Schedule C lines.",
-   "image": "en/guides/irs-estimated-tax-due-dates-2027-calendar/apercu-log.png",
-   "prix": "Free",
-   "page": "en/guides/free-printable-estimated-tax-payment-log-2027/",
-   "achat": "https://atelier10e.gumroad.com/l/ledgzh",
-   "gratuit": "en/guides/irs-estimated-tax-due-dates-2027-calendar/estimated-tax-payment-log-2027-free.pdf",
-   "gratuit_label": "Download the free PDF log"
-  },
-  {
-   "titre": "Livre des recettes micro-entrepreneur 2027 : modèle PDF gratuit",
-   "accroche": "Modèle à imprimer avec les colonnes obligatoires (date, client, nature, catégorie vente/prestation, facture, règlement, montant), registre des achats et récapitulatif du mois. Janvier 2027 en exemple, récapitulatif trimestriel et pages vierges réutilisables pour chaque mois, 13 pages A4.",
-   "image": "guides/modele-livre-des-recettes-micro-entrepreneur/apercu.png",
-   "prix": "Gratuit",
-   "page": "guides/modele-livre-des-recettes-micro-entrepreneur/",
-   "achat": "https://atelier10e.gumroad.com/l/npcrpzg",
-   "gratuit": "guides/modele-livre-des-recettes-micro-entrepreneur/livre-des-recettes-2027-modele-gratuit.pdf",
-   "gratuit_label": "Télécharger le PDF (gratuit)"
-  },
-  {
-   "titre": "Tableur micro-entrepreneur 2027 (Excel, Google Sheets)",
-   "accroche": "Livre des recettes qui calcule : somme à mettre de côté pour l'URSSAF chaque mois, activités mixtes ventilées par catégorie comme sur la déclaration, alerte seuil TVA et échéances 2027.",
-   "image": "suivi-micro/img/mensuel-2027.png",
-   "prix": "5 €",
-   "page": "suivi-micro/",
-   "achat": "https://atelier10e.gumroad.com/l/suivi-micro-entrepreneur-2026?utm_source=atelier"
-  },
-  {
-   "titre": "Pack facturation micro-entrepreneur 2027 : facture, devis, avoir, registre",
-   "accroche": "Registre qui numérote vos factures sans trou ni doublon, devis et avoir aux mêmes mentions, suivi des paiements. Excel, LibreOffice, Google Sheets.",
-   "image": "guides/modele-facture-micro-entrepreneur-2027/apercu.png",
-   "prix": "3 €",
-   "page": "guides/modele-facture-micro-entrepreneur-2027/#pack",
-   "achat": "https://atelier10e.gumroad.com/l/pack-facturation-micro-entrepreneur-2027?utm_source=vitrine"
-  },
-  {
-   "titre": "Modèle de facture micro-entrepreneur 2027 (Excel gratuit)",
-   "accroche": "Facture prête à remplir avec toutes les mentions obligatoires, « TVA non applicable, art. 293 B » et les nouvelles mentions de la facture électronique. Totaux calculés.",
-   "image": "guides/modele-facture-micro-entrepreneur-2027/apercu.png",
-   "prix": "Gratuit",
-   "page": "guides/modele-facture-micro-entrepreneur-2027/",
-   "achat": "https://atelier10e.gumroad.com/l/modele-facture-micro-entrepreneur-2027?utm_source=atelier",
-   "gratuit": "guides/modele-facture-micro-entrepreneur-2027/modele-facture-micro-entrepreneur-2027.xlsx",
-   "gratuit_label": "Télécharger le modèle Excel"
-  },
-  {
-   "titre": "Simulateur gratuit URSSAF et TVA",
-   "accroche": "Entrez ce que vous avez encaissé : vous obtenez la somme à mettre de côté et votre position face au seuil de TVA. Sans inscription.",
-   "image": "assets/sim-mobile.png",
-   "prix": "Gratuit",
-   "page": "simulateur/",
-   "achat": ""
-  },
-  {
-   "titre": "Calculateur de TJM micro-entrepreneur 2027 (Excel gratuit)",
-   "accroche": "Indiquez le revenu net visé, vos frais et vos congés : le fichier calcule le TJM et le taux horaire à facturer après cotisations URSSAF, CFP et versement libératoire, et vérifie le plafond micro et la franchise de TVA.",
-   "image": "suivi-micro/img/mensuel-2027.png",
-   "prix": "Gratuit",
-   "page": "guides/calculer-tjm-micro-entrepreneur-2027/",
-   "achat": "https://atelier10e.gumroad.com/l/calculateur-tjm-micro-entrepreneur?utm_source=atelier",
-   "gratuit": "tjm/calculateur-tjm-micro-entrepreneur-2027.xlsx",
-   "gratuit_label": "Télécharger le calculateur (.xlsx)"
-  }
- ]
+  "produits": [
+    {
+      "titre": "Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027",
+      "accroche": "For US freelancers and 1099 contractors: how much of every payment to set aside, quarterly estimated tax by IRS due date with safe harbor, Schedule C expenses. Excel & Google Sheets.",
+      "image": "en/freelance-tax-tracker/img/preview-summary.png",
+      "prix": "$7",
+      "page": "en/freelance-tax-tracker/",
+      "achat": "https://atelier10e.gumroad.com/l/freelance-tax-tracker-2026-2027?utm_source=atelier"
+    },
+    {
+      "titre": "Free freelance irregular income budget 2027 (Excel / Google Sheets)",
+      "accroche": "Pay yourself a steady salary from a buffer account: enter what clients paid, the sheet sets taxes aside and shows your months of runway.",
+      "image": "en/guides/budget-irregular-income-freelancer/preview.png",
+      "prix": "Free",
+      "page": "en/guides/budget-irregular-income-freelancer/",
+      "achat": "",
+      "gratuit": "en/guides/budget-irregular-income-freelancer/freelance-irregular-income-budget-2027.xlsx",
+      "gratuit_label": "Download .xlsx"
+    },
+    {
+      "titre": "Free 2027 tax deadline calendars (IRS & URSSAF)",
+      "accroche": "Every 2027 estimated tax due date (IRS Form 1040-ES), or every URSSAF declaration date for French micro-entrepreneurs, in your Google, Apple or Outlook calendar with a reminder 5 days before.",
+      "image": "en/guides/irs-estimated-tax-due-dates-2027-calendar/apercu.png",
+      "prix": "Free",
+      "page": "en/guides/irs-estimated-tax-due-dates-2027-calendar/",
+      "achat": "",
+      "gratuit": "calendriers/irs-estimated-tax-deadlines-2027.ics",
+      "gratuit_label": "Download the IRS 2027 calendar (.ics)"
+    },
+    {
+      "titre": "Free printable 2027 estimated tax payment log (PDF)",
+      "accroche": "10-page printable for US freelancers: every 2027 IRS estimated tax due date with planned and paid amounts, state payments, set-aside plan and a full January income and expense log with Schedule C lines.",
+      "image": "en/guides/irs-estimated-tax-due-dates-2027-calendar/apercu-log.png",
+      "prix": "Free",
+      "page": "en/guides/free-printable-estimated-tax-payment-log-2027/",
+      "achat": "https://atelier10e.gumroad.com/l/ledgzh",
+      "gratuit": "en/guides/irs-estimated-tax-due-dates-2027-calendar/estimated-tax-payment-log-2027-free.pdf",
+      "gratuit_label": "Download the free PDF log"
+    },
+    {
+      "titre": "Livre des recettes micro-entrepreneur 2027 : modèle PDF gratuit",
+      "accroche": "Modèle à imprimer avec les colonnes obligatoires (date, client, nature, catégorie vente/prestation, facture, règlement, montant), registre des achats et récapitulatif du mois. Janvier 2027 en exemple, récapitulatif trimestriel et pages vierges réutilisables pour chaque mois, 13 pages A4.",
+      "image": "guides/modele-livre-des-recettes-micro-entrepreneur/apercu.png",
+      "prix": "Gratuit",
+      "page": "guides/modele-livre-des-recettes-micro-entrepreneur/",
+      "achat": "https://atelier10e.gumroad.com/l/npcrpzg",
+      "gratuit": "guides/modele-livre-des-recettes-micro-entrepreneur/livre-des-recettes-2027-modele-gratuit.pdf",
+      "gratuit_label": "Télécharger le PDF (gratuit)"
+    },
+    {
+      "titre": "Tableur micro-entrepreneur 2027 (Excel, Google Sheets)",
+      "accroche": "Livre des recettes qui calcule : somme à mettre de côté pour l'URSSAF chaque mois, activités mixtes ventilées par catégorie comme sur la déclaration, alerte seuil TVA et échéances 2027.",
+      "image": "suivi-micro/img/mensuel-2027.png",
+      "prix": "5 €",
+      "page": "suivi-micro/",
+      "achat": "https://atelier10e.gumroad.com/l/suivi-micro-entrepreneur-2026?utm_source=atelier"
+    },
+    {
+      "titre": "Pack facturation micro-entrepreneur 2027 : facture, devis, avoir, registre",
+      "accroche": "Registre qui numérote vos factures sans trou ni doublon, devis et avoir aux mêmes mentions, suivi des paiements. Excel, LibreOffice, Google Sheets.",
+      "image": "guides/modele-facture-micro-entrepreneur-2027/apercu.png",
+      "prix": "3 €",
+      "page": "guides/modele-facture-micro-entrepreneur-2027/#pack",
+      "achat": "https://atelier10e.gumroad.com/l/pack-facturation-micro-entrepreneur-2027?utm_source=vitrine"
+    },
+    {
+      "titre": "Modèle de facture micro-entrepreneur 2027 (Excel gratuit)",
+      "accroche": "Facture prête à remplir avec toutes les mentions obligatoires, « TVA non applicable, art. 293 B » et les nouvelles mentions de la facture électronique. Totaux calculés.",
+      "image": "guides/modele-facture-micro-entrepreneur-2027/apercu.png",
+      "prix": "Gratuit",
+      "page": "guides/modele-facture-micro-entrepreneur-2027/",
+      "achat": "https://atelier10e.gumroad.com/l/modele-facture-micro-entrepreneur-2027?utm_source=atelier",
+      "gratuit": "guides/modele-facture-micro-entrepreneur-2027/modele-facture-micro-entrepreneur-2027.xlsx",
+      "gratuit_label": "Télécharger le modèle Excel"
+    },
+    {
+      "titre": "Simulateur gratuit URSSAF et TVA",
+      "accroche": "Entrez ce que vous avez encaissé : vous obtenez la somme à mettre de côté et votre position face au seuil de TVA. Sans inscription.",
+      "image": "assets/sim-mobile.png",
+      "prix": "Gratuit",
+      "page": "simulateur/",
+      "achat": ""
+    },
+    {
+      "titre": "Calculateur de TJM micro-entrepreneur 2027 (Excel gratuit)",
+      "accroche": "Indiquez le revenu net visé, vos frais et vos congés : le fichier calcule le TJM et le taux horaire à facturer après cotisations URSSAF, CFP et versement libératoire, et vérifie le plafond micro et la franchise de TVA.",
+      "image": "suivi-micro/img/mensuel-2027.png",
+      "prix": "Gratuit",
+      "page": "guides/calculer-tjm-micro-entrepreneur-2027/",
+      "achat": "https://atelier10e.gumroad.com/l/calculateur-tjm-micro-entrepreneur?utm_source=atelier",
+      "gratuit": "tjm/calculateur-tjm-micro-entrepreneur-2027.xlsx",
+      "gratuit_label": "Télécharger le calculateur (.xlsx)"
+    }
+  ]
 }

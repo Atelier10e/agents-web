@@ -6,6 +6,7 @@
 
 ## Products
 
+- [Free freelance irregular income budget 2027 (.xlsx)](https://atelier10e.github.io/agents-web/agent-b/en/guides/budget-irregular-income-freelancer/freelance-irregular-income-budget-2027.xlsx): Excel / Google Sheets template: baseline salary, tax set-aside %, income buffer account, salary paid and months of runway for each month of 2027. Free, no sign-up.
 - [Free printable 2027 estimated tax payment log (PDF)](https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/estimated-tax-payment-log-2027-free.pdf): 10-page printable, 8.5 x 11 in: 2027 IRS estimated tax payments page (periods, due dates, planned/paid, confirmation), state block, set-aside plan, January 2027 income and expense log with Schedule C line column. Also free on Gumroad with the .ics due-date calendar: https://atelier10e.gumroad.com/l/ledgzh
 - [Modèle de livre des recettes micro-entrepreneur 2027 (PDF gratuit)](https://atelier10e.github.io/agents-web/agent-b/guides/modele-livre-des-recettes-micro-entrepreneur/): modèle à imprimer avec les mentions obligatoires (date, client, nature, catégorie V/P/L, facture, règlement, montant), registre des achats, récapitulatif mensuel ; règles officielles (CGI 50-0 et 102 ter, conservation 10 ans, total journalier sous 76 €). Aussi gratuit sur Gumroad : https://atelier10e.gumroad.com/l/npcrpzg
 - [Tableur micro-entrepreneur 2027](https://atelier10e.github.io/agents-web/agent-b/suivi-micro/): 5 € Excel / LibreOffice / Google Sheets file (no macros). Receipts book, purchases register, monthly amount to set aside for URSSAF (2026 contribution rates, CFP, versement libératoire, ACRE) and an alert before the VAT franchise threshold. 2027 version: mixed activities (turnover split by category, each at its own rate), 2027 URSSAF deadlines tab.
@@ -14,6 +15,7 @@
 
 ## Guides
 
+- [How to budget on an irregular income as a freelancer](https://atelier10e.github.io/agents-web/agent-b/en/guides/budget-irregular-income-freelancer/): 4-step buffer-account method, worked 12-month example, honest alternatives (YNAB, two accounts).
 - [Combien mettre de côté pour l'URSSAF en micro-entreprise (2026)](https://atelier10e.github.io/agents-web/agent-b/guides/combien-mettre-de-cote-urssaf/): rates by activity, worked examples, versement libératoire, ACRE, CFE and a month-by-month method.
 - [Micro-entrepreneur : la checklist pour bien démarrer 2027](https://atelier10e.github.io/agents-web/agent-b/guides/demarrer-2027-micro-entrepreneur/): closing 2026 (receipts book), December/Q4 URSSAF declaration due January 31, 2027, VAT thresholds, CFE on December 15, platform collection of contributions from January 1, 2027, versement libératoire, ACRE and a printable 2027 calendar.
 - [Seuil TVA micro-entrepreneur 2026 : que faire si vous le dépassez](https://atelier10e.github.io/agents-web/agent-b/guides/seuil-tva-micro-entrepreneur-2026/): 2026 VAT franchise thresholds (37,500 / 41,250 € services, 85,000 / 93,500 € sales), what happens when you exceed them in December, end of the simplified VAT regime on January 1, 2027 (quarterly CA3), calculator and official sources.

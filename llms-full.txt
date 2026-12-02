@@ -270,6 +270,13 @@ See DELUXE — 4 €
 Get every enemy: Dungeon Enemies bundle, 6 €
 All 4 matching packs in 8+ colours: 16 slimes + King Slime boss , bats, skeletons and ghosts, with Godot 4 SpriteFrames for every colour. 13 € separately.
 Get the bundle on itch.io · 6 € What's inside
+Other Christmas and winter enemy sprites (honest comparison)
+Free Christmas-themed 16x16 slime enemies are rare: most free slime packs are plain colours you would recolour yourself. Options we found on itch.io on 2 December 2026 (check each page for current price and licence):
+Slime 16x16 platformer sprite sheet (ThePixelGame): free plain slime, easy to recolour, no Christmas version.
+Christmas Special 16x16 Asset Pack (Tolee Mi): paid holiday tiles and props, no slime enemies.
+RPG Christmas Battler Pack (franuka): festive battler sprites for turn-based RPGs, larger than 16x16.
+Seasonal Room: Xmas Squad (rogarca): Christmas boss-battle pack, listed at 9.99 USD minimum.
+Christmas Slimes (this page) : free, 16x16, 6 winter designs with Santa hats, 4 animations, JSON and the same layout as our other slime packs.
 Questions
 Can I use the Christmas slimes in a commercial game or a jam entry? Yes, in commercial and non-commercial games, game jams, Advent calendar games and videos, and you can modify them. You may not resell or redistribute the asset files themselves. Credit is appreciated, not required. Many game jams forbid third-party or AI-assisted assets: read your jam's rules first (our December 2026 game jams guide lists the asset and AI rules of 15 jams).
 Do they work with my existing Slime Forge slimes? Yes. They use the same 16x16 frames, animation names, fps and file layout as the free Animated Slime Pack, so a winter level can swap the sprite sheet without touching code.
@@ -414,6 +421,53 @@ Does it work in Google Sheets? Yes. Upload the .xlsx to Google Drive and open it
 Which tax numbers does it use? 2026 and 2027 federal brackets and standard deductions from IRS Rev. Proc. 2025-32 and 2026-35, the Social Security wage base ($184,500 in 2026, $192,300 in 2027), 15.3% self-employment tax with the half-SE deduction, and a simplified 20% QBI deduction. All rates sit on one Settings tab and can be edited.
 Is this tax advice? No. It is an estimating and organizing tool. It does not cover credits, itemized deductions, the 0.9% Additional Medicare Tax or QBI phase-outs, and state tax is a flat rate you enter. Check irs.gov or a tax professional for your final numbers.
 Get the tracker — $7
+
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/budget-irregular-income-freelancer/
+Shop: Carnet Micro
+
+Budget on an Irregular Freelance Income (Free 2027 Template)
+How to budget on an irregular income as a freelancer
+Updated December 2, 2026 · free 2027 spreadsheet · 6 min read
+Short answer: pay yourself a fixed monthly salary equal to your bare-minimum expenses, and route every client payment into a separate buffer account first, after moving 25–30% to a tax savings account. Lean months draw on the buffer; good months refill it. Our free Freelance Irregular Income Budget 2027 (.xlsx, Excel and Google Sheets) does the math for all 12 months and shows your months of runway.
+Download the free spreadsheet (.xlsx) No email, no sign-up.
+The method in 4 steps
+Find your baseline. Add up the expenses you cannot skip: housing, utilities, groceries, health insurance, transport, minimum debt payments, essential business tools. That total is your baseline salary .
+Take taxes off the top. When a client pays, move your tax share (often 25–30% in the US, covering federal income tax, the 15.3% self-employment tax and state tax) to a separate savings account. It is not your money.
+Send the rest to a buffer account. Your business checking account, or a dedicated savings account, receives what is left.
+Pay yourself the same salary every month from the buffer to your personal account. When the buffer exceeds your target (3–6 months of salary), raise the salary, invest or pay down debt.
+This is the same idea behind the "income smoothing" or "pay yourself a salary" advice found in most freelance finance books and in apps such as YNAB ("age your money"). The spreadsheet is a free, private way to apply it without a subscription.
+Worked example: a $3,130 salary with uneven income
+Baseline expenses of $3,130 a month, 28% set aside for taxes, $2,000 already in the buffer on January 1. First six months:
+Month Client payments Taxes set aside Into buffer Buffer before salary Salary paid Buffer at end
+Jan 2027 $6,500 $1,820 $4,680 $6,680 $3,130 $3,550
+Feb 2027 $1,200 $336 $864 $4,414 $3,130 $1,284
+Mar 2027 $0 $0 $0 $1,284 $1,284 $0
+Apr 2027 $5,200 $1,456 $3,744 $3,744 $3,130 $614
+May 2027 $3,100 $868 $2,232 $2,846 $2,846 $0
+Jun 2027 $4,800 $1,344 $3,456 $3,456 $3,130 $326
+Over the year, this freelancer earns $40,700 but takes home only $29,304 after the tax set-aside, less than 12 × $3,130 = $37,560. The sheet flags 5 months where the full salary could not be paid. The honest conclusion: with this income, the baseline must come down to about $2,440 a month (the after-tax average), or prices must go up. Seeing that in January is better than discovering it in August.
+What is in the free spreadsheet
+1. Baseline : 8 expense lines, tax set-aside rate, buffer target in months, starting buffer.
+2. Monthly : January to December 2027. Enter what clients actually paid; it calculates taxes set aside, buffer balance, salary paid, months of runway and the number of short months.
+Full version : a link to the tax tracker if you want the quarterly IRS amounts too.
+Formats: .xlsx for Excel 2016+, LibreOffice, Numbers, and Google Sheets (File > Import). Demo numbers are pre-filled: replace them with yours. Not tax or financial advice.
+Next step: turn the tax share into IRS payments. The 28% you set aside is due in four quarterly estimated payments (April 15, June 15, September 15 and January 15). The Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker ($7) calculates each payment from your real income and logs what you paid. Prefer paper? The free printable payment log does the logging part.
+Alternatives, free and paid
+Two bank accounts and a calendar reminder : free, works if your income is fairly steady.
+YNAB : excellent envelope budgeting app, paid subscription after the trial; best if you want bank sync.
+A spreadsheet like this one : free, offline, no bank connection; you enter payments by hand once a month.
+FAQ
+How do you budget with an irregular income as a freelancer?
+Add up your bare-minimum monthly expenses, pay yourself that amount as a fixed salary, and send every client payment into a separate buffer account first (after moving your tax share to a tax savings account). The salary comes out of the buffer each month, so lean months are covered by good ones.
+How big should a freelancer's income buffer be?
+A common target is 3 to 6 months of your baseline salary. Start with one month, then grow it. If your income swings a lot or comes from one or two clients, aim for the higher end.
+How much of each freelance payment should I set aside for taxes?
+US freelancers commonly set aside 25 to 30 percent of each payment for federal income tax, the 15.3 percent self-employment tax and state tax. Your real rate depends on your income, deductions and state; estimate it with a calculator or a tax professional.
+What if my buffer runs out?
+That is a signal that your salary is set too high for your average income. Lower the salary to your 12-month average income after taxes, cut a variable expense, or raise prices. The spreadsheet counts the months where the full salary could not be paid.
+Is the spreadsheet free?
+Yes. Download the .xlsx directly from this page with no email needed. It opens in Excel, LibreOffice and Google Sheets (File > Import).
+Related: How much to set aside for taxes · 2027 estimated tax due dates · First-year freelancer taxes
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/
 Shop: Carnet Micro
