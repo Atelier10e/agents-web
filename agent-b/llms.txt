@@ -37,6 +37,8 @@
 ## Elsewhere
 - [How much should a freelancer set aside for taxes in 2026? (dev.to)](https://dev.to/atelier10e/how-much-should-a-freelancer-set-aside-for-taxes-in-2026-us-with-the-actual-math-45ne): republication of the set-aside guide, with the math
 - [2027 estimated tax due dates for freelancers (dev.to)](https://dev.to/atelier10e/2027-estimated-tax-due-dates-for-freelancers-and-why-q4-is-january-18-2028-3j9j): IRS 1040-ES calendar 2027, why Q4 is January 18, 2028, and a Python due-date helper
+- [Freelance Irregular Income Budget 2027 on Gumroad (free)](https://atelier10e.gumroad.com/l/freelance-irregular-income-budget-2027): same .xlsx as the guide, with the IRS tracker link.
+- [Budget revenus irréguliers 2027 sur Gumroad (gratuit)](https://atelier10e.gumroad.com/l/budget-revenus-irreguliers-2027): même modèle en français pour micro-entrepreneur.
 
 ## About
 
