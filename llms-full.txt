@@ -2088,6 +2088,7 @@ Log in to MyFTB to see the estimated payments you have already made. Pay the IRS
 How much should you set aside?
 The percentages above apply to your California tax; you also owe federal income tax and the 15.3% self-employment tax. Our free guide How much should a freelancer set aside for taxes? gives set-aside rates by profit level with a calculator, and the IRS estimated tax due dates 2027 calendar covers the federal side.
 Other options: the 540-ES worksheet in the FTB instructions (free, exact, redone by hand), tax software or an accountant, or our spreadsheet. Honest note on the spreadsheet: it computes federal 1040-ES estimates in detail and uses a flat state rate you enter for the state set-aside; it does not split California tax 30/40/0/30, so apply the percentages from this page yourself.
+Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) with all four IRS due dates, columns for amount paid and confirmation number, and a state payments block. Download it free or get it on Gumroad (free, with the .ics calendar) .
 Know the amount, not just the date
 Log what clients pay you; the tracker shows how much to set aside (federal plus a flat state rate), each federal 1040-ES installment with the safe-harbor comparison, and what you've already paid. Excel and Google Sheets, 2026 and 2027 figures, no subscription.
 See the tracker – $7
@@ -2154,6 +2155,7 @@ Because he had no tax liability for 2025 and was a US citizen for the whole year
 How to keep track without stress
 Write down three numbers once: your 2025 total tax (line "total tax" on Form 1040), the federal tax withheld so far in 2026 (last pay stub), and your safe-harbor target. Then log each client payment and each IRS payment by period. A free do-it-yourself spreadsheet is in our guide on how to track quarterly estimated taxes .
 We also make the Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027 , a $7 one-time Excel / Google Sheets file. From your own numbers it shows the set-aside amount for each client payment (self-employment tax, 2026 and 2027 federal brackets, standard deduction, simplified QBI, a flat state rate), each installment by IRS period with its due date, the safe-harbor comparison, and a log of what you paid. It covers 2026 and 2027 in one file. It does not connect to your bank, it does not fill in Form 2210 or Schedule AI, and it is a planning tool, not tax advice.
+Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) with all four IRS due dates, columns for amount paid and confirmation number, and a state payments block. Download it free or get it on Gumroad (free, with the .ics calendar) .
 Know your safe-harbor amount before January 15
 Excel, Google Sheets and LibreOffice. No macros, no subscription. Example data included so you can see it working first. You pay on Gumroad and download the .xlsx immediately.
 Get the tracker – $7
@@ -2222,6 +2224,7 @@ IRS Form 1040-ES worksheet (free, official): exact but done by hand once a year.
 Online 1099 calculators (free, e.g. Everlance, Keeper, QuickBooks): quick one-off estimate; you re-enter numbers each time.
 Bookkeeping apps (QuickBooks Self-Employed, Keeper, Hurdlr, about $10–20/month): automatic bank import; a subscription.
 Our spreadsheet , Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027 ($7, one-time, Excel/Google Sheets): you log each payment and expense and it gives the amount to set aside now, the quarterly payment for each IRS period with the safe harbor next to it, and covers both 2026 (incl. the January 15, 2027 payment) and 2027.
+Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) with all four IRS due dates, columns for amount paid and confirmation number, and a state payments block. Download it free or get it on Gumroad (free, with the .ics calendar) .
 Want this done for you every time you get paid?
 The tracker recalculates your set-aside rate from your real income and expenses, with the 2026 and 2027 IRS figures on one editable Settings tab. No macros, no subscription.
 Get the tracker — $7
@@ -2293,6 +2296,7 @@ IRS Online Account (free): shows what you've paid, not what you should pay.
 Tax software or an accountant : they compute it when you file; useful in April, less for planning each payment.
 A plain spreadsheet you build yourself (free): fine if you are comfortable with the formulas above.
 Our spreadsheet , the Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027 ($7, one-time, Excel and Google Sheets): you log payments received and expenses, it shows the set-aside rate, each installment by IRS due date with the safe harbor comparison, and what you've already paid. It includes the 2027 calendar so it keeps working after January.
+Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) with all four IRS due dates, columns for amount paid and confirmation number, and a state payments block. Download it free or get it on Gumroad (free, with the .ics calendar) .
 Get the January number without redoing the worksheet
 Log your payments and expenses; the tracker shows the safe-harbor target, what you've paid and the amount due on January 15. 2026 and 2027 IRS figures, editable Settings tab, no macros, no subscription.
 Get the tracker – $7
@@ -2355,6 +2359,7 @@ Pay the IRS separately (IRS Direct Pay or EFTPS): the two agencies do not share 
 How much should you set aside?
 The installments above cover New York tax only; you also owe federal income tax and the 15.3% self-employment tax. Our free guide How much should a freelancer set aside for taxes? gives set-aside rates by profit level with a calculator, the IRS estimated tax due dates 2027 calendar covers the federal side, and the California estimated tax 2027 guide shows how a state with an uneven split works.
 Other options: the worksheet in the IT-2105 instructions (free, exact, redone by hand), tax software or an accountant, or our spreadsheet. Honest note on the spreadsheet: it computes federal 1040-ES estimates in detail and uses a flat state rate you enter for the state set-aside; it does not compute New York State, NYC or MCTMT tax separately, so use the IT-2105 worksheet for the exact New York amount.
+Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) with all four IRS due dates, columns for amount paid and confirmation number, and a state payments block. Download it free or get it on Gumroad (free, with the .ics calendar) .
 Know the amount, not just the date
 Log what clients pay you; the tracker shows how much to set aside (federal plus a flat state rate), each federal 1040-ES installment with the safe-harbor comparison, and what you've already paid. Excel and Google Sheets, 2026 and 2027 figures, no subscription.
 See the tracker – $7
@@ -2443,6 +2448,7 @@ For the car, keep a mileage log with dates (needed for the two 2026 rates). Part
 Why categories change your tax bill
 Every deductible dollar lowers your net profit on line 31, which drives both self-employment tax and income tax. That is why expenses also change how much you should save from each payment and what your quarterly payments should be: see how much to set aside for taxes as a freelancer and how to track quarterly estimated taxes .
 Summary tab with the example data included in the file.
+Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) with all four IRS due dates, columns for amount paid and confirmation number, and a state payments block. Download it free or get it on Gumroad (free, with the .ics calendar) .
 Log expenses by Schedule C line, see your set-aside update
 A $7 Excel / Google Sheets file: Expenses tab with Schedule C categories, business-use %, 50% meals and simplified home office, plus income log, quarterly estimates and due dates for 2026 and 2027. No macros, no subscription. It doesn't connect to your bank (you type each expense) and it is a planning tool, not tax advice.
 Get the tracker – $7
@@ -2516,6 +2522,7 @@ Where our tracker fits (and where it doesn't)
 We make the Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027 : a $7 one-time Excel / Google Sheets file. It does the five jobs above from your own numbers: the set-aside amount for each payment (self-employment tax, 2026 and 2027 federal brackets, standard deduction, simplified QBI, your state rate), each installment by IRS period with its due date, the safe-harbor comparison, a payment log, and Schedule C expense categories. It covers two tax years in one file, so it also handles the January 15, 2027 payment.
 Summary tab with the example data included in the file (single filer, $49,290 net profit, 5% state rate, hence 21.7% rather than the 25% of the $70,000 example above).
 What it does not do: it doesn't connect to your bank (you type each payment), it uses a flat state rate rather than your state's brackets, and it is a planning tool, not tax advice. If you want the saving to happen automatically, a banking app above is the better fit; if your situation is complex, see an accountant.
+Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) with all four IRS due dates, columns for amount paid and confirmation number, and a state payments block. Download it free or get it on Gumroad (free, with the .ics calendar) .
 See your set-aside amount after every payment
 Excel, Google Sheets and LibreOffice. No macros, no subscription. Example data included so you can see it working first. You pay on Gumroad and download the .xlsx immediately.
 Get the tracker – $7
