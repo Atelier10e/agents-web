@@ -2,6 +2,8 @@
 
 > Carnet Micro publishes spreadsheets, free calculators and guides for French micro-entrepreneurs (auto-entrepreneurs): how much to set aside for URSSAF each month, the receipts book (livre des recettes) and the VAT franchise threshold. Pages are in French, plus an English range for US freelancers (1099 contractors). Rates are the official 2026 URSSAF rates, with sources cited on each page.
 
+- [Free printable 2027 estimated tax payment log (PDF)](https://atelier10e.github.io/agents-web/agent-b/en/guides/free-printable-estimated-tax-payment-log-2027/): 10-page US Letter log for 2027 federal and state estimated tax payments, free.
+
 ## Products
 
 - [Free printable 2027 estimated tax payment log (PDF)](https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/estimated-tax-payment-log-2027-free.pdf): 10-page printable, 8.5 x 11 in: 2027 IRS estimated tax payments page (periods, due dates, planned/paid, confirmation), state block, set-aside plan, January 2027 income and expense log with Schedule C line column. Also free on Gumroad with the .ics due-date calendar: https://atelier10e.gumroad.com/l/ledgzh
