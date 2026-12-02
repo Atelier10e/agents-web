@@ -1009,7 +1009,7 @@ Shop: Slime Forge
 Short answer: for a free start, cromx's 8bit RPG Enemies pack (free, commercial use). For a cheap all-in-one set with slimes, bats, skeletons and ghosts, biscuitlocker's Pixel Dungeon Set. If you also need a tileset, Pixel Pajama's Dungeon Pack (8 $). If you want colour variants and ready Godot 4 SpriteFrames, our Slime Forge Dungeon Enemies bundle (6 €). Prices below were read on the itch.io pages on 1 December 2026 and can change.
 The packs
 Pack Price Enemies Notes
-cromx – 8bit RPG Enemies pack (Super Gameboy Quest) Free many monsters incl. bat, ghost, skeleton, slime Game Boy-like style, commercial use allowed
+cromx – 8bit RPG Enemies pack (Super Gameboy Quest) Free bat, flying skull, ghost, goblin, rat, skeleton, slime, spider, plus 32x32 slime and 48x48 Slime King boss Game Boy-like style; idle, move and hit animations; commercial use allowed (checked 2 Dec 2026)
 biscuitlocker – Pixel Dungeon Set 2.10 $ or more 9 animated monsters incl. ghost, skeleton, slime, bat hit, die and enter animations, one shared palette
 MrDo – Emberwild Enemy Pack 3 $ or more slime, bat, ghost (no skeleton) 4-direction animations, top-down games
 Pixel Pajama – 16x16 Pixel Art Dungeon Pack 8 $ or more skeleton, bat, slime, eye (no ghost) includes a full top-down dungeon tileset
