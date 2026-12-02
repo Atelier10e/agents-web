@@ -2349,6 +2349,7 @@ Every time a client pays, move your set-aside rate (from the calculator) into it
 Log income and expenses as they happen, so your rate is based on real profit, not a guess.
 Before each due date, compare what the year so far implies with the safe harbor amount and pay the right one.
 Recalculate your rate each quarter: a big month can push you into the 22% or 24% bracket.
+Uneven months? Once the tax share is set aside, pay yourself a steady salary with the free irregular income budget (buffer-account method) .
 Tools: free options and a spreadsheet
 IRS Form 1040-ES worksheet (free, official): exact but done by hand once a year. irs.gov
 Online 1099 calculators (free, e.g. Everlance, Keeper, QuickBooks): quick one-off estimate; you re-enter numbers each time.
@@ -2789,6 +2790,7 @@ Ouvrez un compte épargne séparé (livret gratuit chez votre banque). C'est la 
 Notez le paiement dans votre livre des recettes (obligatoire) : date, client, montant, mode de paiement, numéro de facture.
 Déclarez sur autoentrepreneur.urssaf.fr à votre échéance, même si votre chiffre d'affaires est nul : chaque mois au plus tard le dernier jour du mois suivant, ou chaque trimestre au 31 janvier, 30 avril, 31 juillet et 31 octobre. Le prélèvement part du compte courant : faites l'opération inverse depuis votre livret.
 Une fois par trimestre , comparez votre total encaissé au seuil de TVA et ajustez votre réserve d'impôt.
+Revenus irréguliers ? Pour vous verser un salaire fixe malgré les mois creux, utilisez la méthode du matelas et son modèle Excel gratuit 2027 .
 Outils : gratuits et payants
 Vous n'avez pas besoin d'acheter quoi que ce soit pour appliquer cette méthode. Voici les options honnêtes, de la plus simple à la plus complète :
 Outil Prix Pour qui
