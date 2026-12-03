@@ -2541,6 +2541,7 @@ If you expect to owe $1,000 or more, pay quarterly with IRS Direct Pay or your I
 Option Cost Good for
 Platform reports + a notes file Free One game, a few sales a year
 Printable payment log (PDF) Free Recording quarterly payments
+Irregular income budget (Excel / Google Sheets) Free Turning lumpy launch-month payouts into a steady monthly salary
 Accounting apps (QuickBooks Self-Employed, Wave) Free to ~$20/month Bank-feed categorizing, invoices
 Carnet Micro tax tracker (Excel / Google Sheets) $7 once Logging each payout, set-aside per payment, quarterly totals, no subscription
 Log each itch.io or Steam payout and see what to set aside
