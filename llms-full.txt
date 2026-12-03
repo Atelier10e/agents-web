@@ -436,7 +436,7 @@ Get the tracker — $7
 Prefer Payhip? The same file, same price: buy on Payhip .
 Prefer paper? Download the free printable 2027 estimated tax payment log (10-page PDF: every IRS due date, planned vs paid, state payments, a January income and expense log).
 Questions
-Selling games on itch.io or Steam? See indie game dev taxes . Just want the number? Read the free guide: How much should a freelancer set aside for taxes in 2026? (with a calculator), the free irregular income budget (pay yourself a steady salary), and How much to pay on January 15, 2027 . Comparing tools? Spreadsheet vs. app vs. accountant: every option with prices . Sorting expenses? Schedule C expense categories with examples .
+Selling games on itch.io or Steam? See indie game dev taxes . Fewer 1099s this year? See the 2026 1099 thresholds . Just want the number? Read the free guide: How much should a freelancer set aside for taxes in 2026? (with a calculator), the free irregular income budget (pay yourself a steady salary), and How much to pay on January 15, 2027 . Comparing tools? Spreadsheet vs. app vs. accountant: every option with prices . Sorting expenses? Schedule C expense categories with examples .
 How much should a freelancer set aside for taxes? It depends on your profit, filing status and state. Self-employment tax alone is 15.3% of 92.35% of net earnings (about 14.1%), before federal and state income tax. Many freelancers end up between 20% and 30% of gross income. In the example file (single, $49,290 net profit, 5% state tax) the right rate is 21.7%; the tracker recalculates yours from your own numbers every time you log a payment.
 When are quarterly estimated taxes due? For tax year 2026: April 15, June 15 and September 15, 2026, and January 15, 2027. For tax year 2027 the file uses April 15, June 15, September 15, 2027 and January 18, 2028 (January 15, 2028 falls on a Saturday and January 17 is Martin Luther King Jr. Day).
 What is the safe harbor rule? You generally avoid the underpayment penalty if your estimated payments cover 100% of last year's total tax (110% if last year's AGI was above $150,000), paid in four equal installments. The Quarterly tab shows that amount next to the estimate based on this year's income.
@@ -2371,6 +2371,48 @@ IRS, Instructions for Form 2210 : withholding treated as paid one-fourth on each
 IRS Topic 306, Penalty for underpayment of estimated tax
 IRS, Self-employment tax : 15.3% and the $400 threshold
 About this page: written by Carnet Micro, which makes spreadsheets and free calculators for freelancers. Rules checked against the 2026 Form 1040-ES, the 2026 Publication 505 and the latest Form 2210 instructions on November 29, 2026. Examples are simplified (federal only, no credits, no QBI deduction). Planning information, not tax advice.
+
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/form-1099-threshold-2026-freelancer/
+Shop: Carnet Micro
+
+1099 Threshold 2026: $2,000 1099-NEC and $20,000 1099-K Rules for Freelancers
+The 1099 threshold for 2026: $2,000 for 1099-NEC, $20,000 for 1099-K (what freelancers should expect in January 2027)
+For US freelancers, contractors and indie sellers · rules checked December 3, 2026
+Short answer: for payments made in 2026, a client must send you a Form 1099-NEC only if it paid you $2,000 or more (up from $600), and a payment platform must send a Form 1099-K only above $20,000 and 200 transactions . So many freelancers will receive fewer forms in January 2027, but every dollar is still taxable and must be reported on Schedule C.
+The 2026 thresholds at a glance
+Form Who sends it 2025 payments 2026 payments
+1099-NEC Business clients that paid you for services $600 $2,000 (inflation-indexed from 2027)
+1099-MISC Payers of rents, prizes, royalties (royalties: $10) $600 $2,000
+1099-K (platforms) PayPal, Venmo business, Stripe, marketplaces $20,000 and 200 transactions $20,000 and 200 transactions
+1099-K (cards) Card processors any amount any amount
+Forms for 2026 are due to you by February 1, 2027 . Some states (for example Massachusetts, Maryland, Vermont, Virginia and Illinois) have set lower state 1099-K thresholds, so you may still get a state-driven form under $20,000.
+What changes for you in practice
+Fewer forms, same tax. A client who paid you $1,800 no longer has to send a 1099-NEC. You still report the $1,800.
+Your own records become the only proof. Without a stack of 1099s to add up, you need a running log of every payment received, by client and by date.
+Do not double count. Income paid through PayPal or a marketplace can show up on a 1099-K, not a 1099-NEC. Count each payment once, from your records.
+1099-K amounts are gross. They include fees and refunds; deduct fees as expenses and back out refunds on Schedule C.
+Estimated tax does not depend on forms. If you expect to owe $1,000 or more for 2026, the fourth installment is due January 15, 2027 .
+Options to keep your own income record
+Free: a spreadsheet you build yourself, or our free printable estimated tax payment log for the payments you send to the IRS.
+Accounting software (QuickBooks Self-Employed, Wave and similar): useful if you also need invoicing and bank sync; most have a monthly fee.
+Our tracker ($7, one-time): the Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027 (Excel and Google Sheets) logs income by client, totals it by quarter, and shows how much to set aside and pay each due date. It does not file anything for you.
+FAQ
+What is the 1099-NEC threshold for 2026?
+$2,000. The One Big Beautiful Bill Act (signed July 4, 2025) raised the Form 1099-NEC and 1099-MISC reporting threshold from $600 to $2,000 for payments made after December 31, 2025. The $2,000 amount is indexed for inflation from 2027. Forms for 2026 payments are due to recipients by February 1, 2027 (January 31 falls on a Sunday).
+What is the 1099-K threshold for 2026?
+For third-party settlement organizations such as PayPal, Venmo business accounts, Stripe or marketplaces, a Form 1099-K is required only when your payments exceed $20,000 and more than 200 transactions in the year. The Act restored this test and cancelled the planned $600 threshold. Payment card processors still report card payments regardless of amount, and some states set lower thresholds of their own.
+If I don't get a 1099, do I still have to report the income?
+Yes. The thresholds only decide whether the payer must file an information return. All self-employment income is taxable and goes on Schedule C, whether or not you receive a form, and self-employment tax applies once net earnings reach $400.
+A client paid me $1,500 in 2026. Will I get a 1099-NEC?
+Probably not, because $1,500 is under the $2,000 threshold. The client may still send one voluntarily. Either way you report the $1,500 on Schedule C.
+Why does my 1099 not match my records?
+Common reasons: a 1099-K reports gross payments before fees and refunds, payments can land in a different year than you invoiced, and a client paid through a platform may be reported on the platform's 1099-K instead of a 1099-NEC. Report your actual income and keep records that reconcile the difference.
+Do fewer 1099s change my estimated tax payments?
+No. Estimated tax is based on your actual profit, not on the forms you receive. If you expect to owe $1,000 or more for 2026, the last installment is due January 15, 2027.
+Sources
+IRS, About Form 1099-NEC and Understanding your Form 1099-K
+Public Law 119-21 (One Big Beautiful Bill Act), sections on information reporting thresholds (1099-NEC/MISC and 1099-K)
+Planning information, not tax advice. Check with a tax professional for your situation.
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/how-much-to-set-aside-for-taxes-freelancer/
 Shop: Carnet Micro
