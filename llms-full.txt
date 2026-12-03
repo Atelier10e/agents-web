@@ -50,6 +50,8 @@ Buy Santa King on itch.io — 2.50 €
 Get the free Christmas Slimes now
 All 6 kings and the gift box mimic
 In motion
+In a Christmas level
+Mock-up at true scale (32x32 boss next to 16x16 enemies, shown at 4x). The snowy background and tiles are only for the preview and are not included.
 What's inside
 Santa King Slime, 32x32 , 6 colourways with festive details (scarf, candy-cane bands, holly sprig, icing and gumdrops, frosted top, bauble band)
 5 animations : idle (4 frames, 6 fps, loop), hop (6, 10 fps, loop), slam (8, 10 fps: 2-frame wind-up, apex hold, impact with dust clouds on both sides — hit on frame 5), hurt (2, 8 fps), death (6, 8 fps — the hat stays behind)
