@@ -258,6 +258,9 @@ New to Godot? Follow the step-by-step tutorial How to make a slime enemy in Godo
 Get every enemy: Dungeon Enemies bundle, 6 €
 All 4 matching packs in 8+ colours: 16 slimes + King Slime boss , bats, skeletons and ghosts, with Godot 4 SpriteFrames for every colour. 13 € separately.
 Get the bundle on itch.io · 6 € What's inside
+Christmas level? Add the Santa King Slime boss, 2.50 €
+32x32 boss, 6 winter colours, idle / hop / ground-pound slam / hurt / death, plus a 16x16 gift box mimic. Same sheet layout and Godot 4 SpriteFrames as this pack. Free matching Christmas slimes too.
+Get Santa King Slime
 Questions
 Can I use these slimes in a commercial game? Yes. You can use them in commercial and non-commercial games, game jams and videos, and modify them freely. You may not resell or redistribute the asset files themselves or include them in another asset pack. Credit is appreciated, not required.
 What size are the sprites? Every frame is 16x16 pixels with a transparent background and hard pixels (no anti-aliasing). Scale them by whole numbers (x2, x3, x4) with nearest-neighbour filtering.
