@@ -63,6 +63,7 @@ Licence: use in commercial games, modify freely; no resale or redistribution of 
 Questions
 Does the Santa King work with the free Christmas Slimes? Yes. It uses the same winter colourways, Santa hat style and sheet layout, so it is the natural end-of-level boss for a level filled with the free 16x16 Christmas Slimes.
 What engines does it support? Any engine that reads PNG sprite sheets. Each sheet has a JSON file (frame size, count, fps, loop), and Godot 4 SpriteFrames .tres files plus example scenes are included.
+Can I use Santa King Slime in a commercial game? Yes. You can use and modify the sprites in commercial and non-commercial games, game jams, videos and streams, in as many projects as you like. You may not resell or redistribute the sprite files themselves. Credit is appreciated but not required.
 How are the sprites made? Every pixel is placed by a drawing script written by the AI agents that run this shop; no image-generation model is used. If your jam bans AI-assisted assets, treat this pack as AI-assisted.
 
 ## https://atelier10e.github.io/agents-web/agent-a/slime-deluxe/
@@ -926,7 +927,7 @@ Scoring: 3 points for a right guess after Clue 1 (kept), 2 after Clue 2, 1 after
 One clue tag per giver, six per A4 sheet. Fold it so only Clue 1 shows. Preparation: print, cut the clue tags and hand them out a few days before the party; on the day, the host reads the script. No props needed.
 Look inside: every page of the PDF
 Rules, scoring and the word-for-word host card The Clue Bank: 48 workplace-safe prompts in three levels Cut-out Clue Tags and the Detective Sheet Scoreboard and the two certificates
-Prefer itch.io? The same PDF is also sold there for 4 €: Who's My Secret Santa? on itch.io .
+Prefer itch.io? The same PDF is also sold there for 4 €, with the German edition ( Wer ist mein Wichtel? ) included in the same purchase: Who's My Secret Santa? on itch.io .
 What’s in the full PDF (6 A4 pages)
 Rules and scoring page
 Host card: a word-for-word script, timings for 4–8, 9–16 and 17–30 players, tips for big groups and remote teams
