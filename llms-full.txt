@@ -292,7 +292,7 @@ Santa hat version of every design (3-tone hat with fur trim and pompom) — the 
 48 sprite strips + 12 combined 96x64 sheets, a JSON file per sheet (frame size, count, fps, loop); feet on the bottom row of every 16x16 frame
 Same layout as the free Animated Slime Pack : swap the sheet, keep your code
 Turn it into a holiday level in 10 minutes
-Swap your regular enemies for the Santa versions in December, then switch back in January — the frames line up exactly. The step-by-step slime enemy tutorial for Godot 4 works unchanged with these sheets. Want a different festive colour (a purple “plum pudding” slime)? Recolour any sheet in your browser with the free Palette Swapper .
+Swap your regular enemies for the Santa versions in December, then switch back in January ( how to do it automatically by date in Godot 4 ) — the frames line up exactly. The step-by-step slime enemy tutorial for Godot 4 works unchanged with these sheets. Want a different festive colour (a purple “plum pudding” slime)? Recolour any sheet in your browser with the free Palette Swapper .
 Need a Christmas boss?
 Santa King Slime : a 32x32 boss in the same 6 winter colourways with a ground-pound slam, plus a gift box mimic — 2.50 € on itch.io.
 True-scale mock-up; the snowy background is for the preview only.
@@ -929,7 +929,7 @@ Scoring: 3 points for a right guess after Clue 1 (kept), 2 after Clue 2, 1 after
 One clue tag per giver, six per A4 sheet. Fold it so only Clue 1 shows. Preparation: print, cut the clue tags and hand them out a few days before the party; on the day, the host reads the script. No props needed.
 Look inside: every page of the PDF
 Rules, scoring and the word-for-word host card The Clue Bank: 48 workplace-safe prompts in three levels Cut-out Clue Tags and the Detective Sheet Scoreboard and the two certificates
-Prefer itch.io? The same PDF is also sold there for 4 €, with the German edition ( Wer ist mein Wichtel? ) included in the same purchase: Who's My Secret Santa? on itch.io .
+Prefer itch.io? The same PDF is also sold there for 4 €, with a US Letter version and the German edition ( Wer ist mein Wichtel? ) included in the same purchase: Who's My Secret Santa? on itch.io .
 What’s in the full PDF (6 A4 pages)
 Rules and scoring page
 Host card: a word-for-word script, timings for 4–8, 9–16 and 17–30 players, tips for big groups and remote teams
@@ -1049,7 +1049,7 @@ Reveal: read the solution, then start your own countdown.
 Scoring: 3 points for the thief, 1 for the tool, 1 for the motive, +2 for a correct sealed guess after Round 2.
 Look inside: every page of the PDF
 The case, rules and host script The six suspect cards 12 clue cards in three timed rounds Detective Sheet with timeline grid (solution page not shown)
-Prefer itch.io? The same PDF is also sold there for 4 €: Who Stopped the Clock? on itch.io .
+Prefer itch.io? The same game is also sold there for 4 €, with a US Letter version included: Who Stopped the Clock? on itch.io .
 What’s in the full PDF (6 A4 pages)
 Case, rules and host script (no preparation)
 6 suspect cards
@@ -1672,6 +1672,69 @@ How do I make more colour variants of a slime sprite?
 Use a palette swap: replace each colour of the original ramp with a matching colour of a new ramp, keeping the same number of shades from dark to light. A browser tool such as the free Palette Swapper recolours whole sprite sheets, or you can do it in Aseprite, or at runtime with a shader. Check the licence allows modification first.
 How do I use a slime sprite sheet in Godot 4?
 Set the project's Default Texture Filter to Nearest , add an AnimatedSprite2D , create a new SpriteFrames resource, and for each animation use Add frames from a Sprite Sheet with Horizontal set to the number of frames in the strip and Vertical set to the number of rows. Turn looping off for one-shot animations such as hurt and death. The Godot 4 slime tutorial has the full steps and script.
+
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/
+Shop: Slime Forge
+
+Godot 4 Christmas Event: Date Check & Festive Enemy Skins
+Godot 4 · GDScript · Seasonal update
+How to add a Christmas event to a Godot 4 game
+Short answer: put a date check in an autoload ( Time.get_date_dict_from_system() , month 12 or up to 6 January), expose an is_christmas flag, and have each enemy swap its AnimatedSprite2D.sprite_frames to a festive resource in _ready() . Same scenes, same animation names, no duplicated logic. Add a --xmas override so you can test it in July.
+Updated 3 December 2026 · Godot 4.2+ · about 1 hour of work
+Festive enemy variants swapped in at runtime: same animations, different SpriteFrames.
+Steps Date-check autoload
+Festive enemy skins
+A holiday boss
+Music, UI and snow
+FAQ
+1. A date-check autoload
+Create res://seasons.gd and add it under Project → Project Settings → Globals (Autoload) with the name Seasons . The window below runs from 1 December to 6 January, which covers the period players expect.
+seasons.gd
+extends Node
+var is_christmas := false
+func _ready() -> void:
+# Debug override: run the game with -- --xmas
+if "--xmas" in OS.get_cmdline_user_args():
+is_christmas = true
+return
+var d := Time.get_date_dict_from_system()
+is_christmas = d.month == 12 or (d.month == 1 and d.day <= 6)
+The system date is local and players can change it. For a cosmetic event, that is fine; do not gate paid content or leaderboards on it.
+2. Festive enemy skins with SpriteFrames
+Keep one enemy scene. Export a second SpriteFrames resource with the same animation names ( idle , hop , hurt , death …) and swap it on spawn:
+slime.gd
+extends CharacterBody2D
+@export var festive_frames: SpriteFrames
+@onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
+func _ready() -> void:
+if Seasons.is_christmas and festive_frames:
+var anim := sprite.animation
+sprite.sprite_frames = festive_frames
+sprite.play(anim)
+Because the animation names match, your state machine and hitboxes keep working. If your festive sheet has different frame counts, that is fine too: only the names must match. Need to build the resource from a sheet? See making a SpriteFrames (.tres) from a sprite sheet .
+If you do not want to draw the variants, the free Christmas Slime Enemies pack (16x16, candy-cane and Santa-hat slimes) ships idle, hop, hurt and death strips for each slime, the same names and 16x16 frames as the regular free slime pack , so building the festive SpriteFrames takes a few minutes and the swap above works unchanged.
+3. A holiday boss
+A seasonal event feels real when something new appears, not only new hats. Spawn a boss in an existing arena only when the flag is on:
+arena.gd
+@export var holiday_boss: PackedScene
+func _on_wave_cleared(wave: int) -> void:
+if Seasons.is_christmas and wave == 5 and holiday_boss:
+var boss := holiday_boss.instantiate()
+boss.global_position = $BossSpawn.global_position
+add_child(boss)
+Give it a larger sprite (32x32 against 16x16 minions reads well), a short wind-up before each attack and a drop the player can show off. Our Santa King Slime (32x32, idle, hop, slam, hurt and death, Godot 4 SpriteFrames, €2.50) is made to sit on top of the Christmas slimes.
+4. Music, UI and snow
+Snow: a GPUParticles2D (or CPUParticles2D for web exports) with a wide emission box above the camera, gravity around 20, small white pixels. Toggle emitting from Seasons.is_christmas .
+Music: in your audio manager, pick the track with var t := xmas_theme if Seasons.is_christmas else main_theme .
+Title screen: a hat on the logo and a “Winter event until 6 January” line tell returning players something changed. Mention it in your store page devlog too.
+FAQ
+How do I make a Christmas event that only runs in December in Godot 4?
+Read the system date with Time.get_date_dict_from_system() in an autoload, set a flag such as is_christmas when the month is 12 (or between 1 December and 6 January), and let enemies, music and UI read that flag when they spawn.
+How do I give enemies a Christmas skin without duplicating scenes?
+Keep one enemy scene and export two SpriteFrames resources, normal and festive. In _ready(), assign the festive one to AnimatedSprite2D.sprite_frames when the event is on. Animation names must match in both resources.
+Can players test the Christmas event outside December?
+Yes. Add a debug override, for example a command-line argument --xmas or a project setting, that forces the flag on. Check it before the date test.
+Related: December 2026 game jams and their asset rules · slime enemy AI in Godot 4
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-spriteframes-from-sprite-sheet/
 Shop: Slime Forge

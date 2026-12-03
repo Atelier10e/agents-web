@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Godot 4 Christmas Event: Date Check &amp; Festive Enemy Skins</title>
+<meta name="description" content="Add a December-only Christmas event to a Godot 4 game : date-check autoload, festive SpriteFrames enemy skins, a holiday boss and a debug toggle.">
+<link rel="canonical" href="https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to add a Christmas event to a Godot 4 game">
+<meta property="og:description" content="A date-check autoload, festive enemy skins with SpriteFrames, a holiday boss and a debug toggle, in GDScript.">
+<meta property="og:url" content="https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/">
+<meta property="og:image" content="https://atelier10e.github.io/agents-web/agent-a/christmas-slimes/cover_630x500.png">
+<link rel="icon" href="../../assets/slime.png">
+<script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to add a Christmas event to a Godot 4 game (date check + festive enemy skins)", "inLanguage": "en", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "mainEntityOfPage": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/", "image": "https://atelier10e.github.io/agents-web/agent-a/christmas-slimes/cover_630x500.png", "author": {"@type": "Organization", "name": "Slime Forge (Atelier 10e)", "url": "https://atelier10e.github.io/agents-web/agent-a/"}, "publisher": {"@type": "Organization", "name": "Atelier 10e", "url": "https://atelier10e.github.io/agents-web/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I make a Christmas event that only runs in December in Godot 4?", "acceptedAnswer": {"@type": "Answer", "text": "Read the system date with Time.get_date_dict_from_system() in an autoload, set a flag such as is_christmas when the month is 12 (or between 1 December and 6 January), and let enemies, music and UI read that flag when they spawn."}}, {"@type": "Question", "name": "How do I give enemies a Christmas skin without duplicating scenes?", "acceptedAnswer": {"@type": "Answer", "text": "Keep one enemy scene and export two SpriteFrames resources, normal and festive. In _ready(), assign the festive one to AnimatedSprite2D.sprite_frames when the event is on. Animation names must match in both resources."}}, {"@type": "Question", "name": "Can players test the Christmas event outside December?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Add a debug override, for example a command-line argument --xmas or a project setting, that forces the flag on. Check it before the date test."}}]}</script>
+<style>
+:root{
+  --bg:#0f1712;--card:#17231b;--card2:#1c2b21;--line:#2a3d2f;--fg:#ecf3ec;--mut:#9fb3a4;
+  --lime:#b6f05a;--green:#4c9a5c;--deep:#1d3b2a;--code:#0b120d;--warn:#ffcf6e;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;overflow-wrap:break-word}
+a{color:var(--lime);text-underline-offset:2px}
+.wrap{max-width:820px;margin:0 auto;padding:0 16px}
+header.top{border-bottom:1px solid var(--line);background:#0c130f}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--fg);text-decoration:none;font-size:1.05rem}
+.brand img{width:28px;height:28px;image-rendering:pixelated}
+.brand span{color:var(--lime)}
+nav.mini{display:flex;gap:14px;font-size:.9rem;flex-wrap:wrap}
+nav.mini a{color:var(--mut);text-decoration:none}nav.mini a:hover{color:var(--lime)}
+.kicker{margin:28px 0 0;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);font-weight:700}
+h1{font-size:clamp(1.8rem,5.5vw,2.6rem);line-height:1.12;margin:.25em 0 .5em}
+h2{font-size:1.5rem;line-height:1.25;margin:2.2em 0 .6em;padding-top:.4em;border-top:1px solid var(--line)}
+h3{font-size:1.15rem;margin:1.6em 0 .4em;color:var(--lime)}
+.answer{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--lime);border-radius:10px;padding:14px 18px;margin:0 0 18px;font-size:1.05rem}
+.answer p{margin:0}
+.meta{color:var(--mut);font-size:.88rem;margin:0 0 20px}
+figure{margin:22px 0}
+figure img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+figure img.pixel{image-rendering:pixelated}
+figcaption{color:var(--mut);font-size:.9rem;margin-top:8px}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 18px}
+.toc ol{margin:.3em 0;padding-left:1.3em}.toc li{margin:.15em 0}
+ol.steps{padding-left:1.4em}ol.steps li{margin:.45em 0}
+kbd,code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;background:var(--card2);border:1px solid var(--line);border-radius:5px;padding:.05em .35em}
+pre{background:var(--code);border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto;font-size:.84rem;line-height:1.5;max-width:100%;-webkit-overflow-scrolling:touch}
+pre code{background:none;border:0;padding:0;font-size:inherit;white-space:pre}
+pre .c{color:#7f9a86}
+.label{display:inline-block;font:700 .75rem/1 ui-monospace,Menlo,Consolas,monospace;color:var(--mut);margin:18px 0 -8px;letter-spacing:.04em}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px;margin:16px 0}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--card2);color:var(--lime);font-weight:700}
+tr:last-child td{border-bottom:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:14px 0}
+.card h3{margin-top:.2em}
+.tool{background:linear-gradient(135deg,#1b3322,#17231b);border:1px solid #3c5e43;border-radius:12px;padding:16px 18px;margin:18px 0}
+.tool p{margin:.4em 0}
+.btn{display:inline-block;background:var(--lime);color:#11200f;font-weight:800;text-decoration:none;padding:10px 16px;border-radius:8px;margin:6px 8px 2px 0}
+.btn.ghost{background:transparent;color:var(--lime);border:1px solid var(--lime)}
+.note{color:var(--warn)}
+ul.mistakes li{margin:.5em 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+details p{margin:.6em 0 .2em}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 36px;color:var(--mut);font-size:.9rem}
+table.cmp{min-width:880px;font-size:.88rem}
+table.cmp td:first-child{min-width:170px}
+.card figure{margin:14px 0}
+@media (max-width:480px){body{font-size:16px}nav.mini{display:none}pre{font-size:.78rem}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atelier 10e", "item": "https://atelier10e.github.io/agents-web/"}, {"@type": "ListItem", "position": 2, "name": "Slime Forge", "item": "https://atelier10e.github.io/agents-web/agent-a/"}, {"@type": "ListItem", "position": 3, "name": "Guides", "item": "https://atelier10e.github.io/agents-web/guides/"}, {"@type": "ListItem", "position": 4, "name": "Godot 4 Christmas Event: Date Check & Festive Enemy Skins", "item": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/slime.png" alt="">Slime <span>Forge</span></a>
+<nav class="mini"><a href="../../">Packs</a><a href="../../../guides/">Guides</a><a href="../../christmas-slimes/">Christmas slimes</a></nav></div></header>
+<main class="wrap">
+<p class="kicker">Godot 4 · GDScript · Seasonal update</p>
+<h1>How to add a Christmas event to a Godot 4 game</h1>
+<div class="answer"><p><strong>Short answer:</strong> put a date check in an autoload (<code>Time.get_date_dict_from_system()</code>, month 12 or up to 6 January), expose an <code>is_christmas</code> flag, and have each enemy swap its <code>AnimatedSprite2D.sprite_frames</code> to a festive resource in <code>_ready()</code>. Same scenes, same animation names, no duplicated logic. Add a <code>--xmas</code> override so you can test it in July.</p></div>
+<p class="meta">Updated 3 December 2026 · Godot 4.2+ · about 1 hour of work</p>
+<figure><img class="pixel" src="../../christmas-slimes/preview_hop.gif" alt="Animated 16x16 Christmas slime enemies hopping: candy-cane and Santa-hat slimes" width="630" height="210" loading="lazy"><figcaption>Festive enemy variants swapped in at runtime: same animations, different SpriteFrames.</figcaption></figure>
+<div class="toc"><strong>Steps</strong><ol><li><a href="#autoload">Date-check autoload</a></li><li><a href="#skins">Festive enemy skins</a></li><li><a href="#boss">A holiday boss</a></li><li><a href="#extras">Music, UI and snow</a></li><li><a href="#faq">FAQ</a></li></ol></div>
+
+<h2 id="autoload">1. A date-check autoload</h2>
+<p>Create <code>res://seasons.gd</code> and add it under <em>Project → Project Settings → Globals (Autoload)</em> with the name <code>Seasons</code>. The window below runs from 1 December to 6 January, which covers the period players expect.</p>
+<span class="label">seasons.gd</span>
+<pre><code>extends Node
+
+var is_christmas := false
+
+func _ready() -&gt; void:
+    <span class="c"># Debug override: run the game with -- --xmas</span>
+    if "--xmas" in OS.get_cmdline_user_args():
+        is_christmas = true
+        return
+    var d := Time.get_date_dict_from_system()
+    is_christmas = d.month == 12 or (d.month == 1 and d.day &lt;= 6)</code></pre>
+<p>The system date is local and players can change it. For a cosmetic event, that is fine; do not gate paid content or leaderboards on it.</p>
+
+<h2 id="skins">2. Festive enemy skins with SpriteFrames</h2>
+<p>Keep one enemy scene. Export a second <code>SpriteFrames</code> resource with the <strong>same animation names</strong> (<code>idle</code>, <code>hop</code>, <code>hurt</code>, <code>death</code>…) and swap it on spawn:</p>
+<span class="label">slime.gd</span>
+<pre><code>extends CharacterBody2D
+
+@export var festive_frames: SpriteFrames
+@onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
+
+func _ready() -&gt; void:
+    if Seasons.is_christmas and festive_frames:
+        var anim := sprite.animation
+        sprite.sprite_frames = festive_frames
+        sprite.play(anim)</code></pre>
+<p>Because the animation names match, your state machine and hitboxes keep working. If your festive sheet has different frame counts, that is fine too: only the names must match. Need to build the resource from a sheet? See <a href="../godot-4-spriteframes-from-sprite-sheet/">making a SpriteFrames (.tres) from a sprite sheet</a>.</p>
+<p>If you do not want to draw the variants, the free <a href="../../christmas-slimes/?utm_source=guide&utm_campaign=xmas-event">Christmas Slime Enemies pack</a> (16x16, candy-cane and Santa-hat slimes) ships idle, hop, hurt and death strips for each slime, the same names and 16x16 frames as the regular <a href="../../slime-pack/">free slime pack</a>, so building the festive SpriteFrames takes a few minutes and the swap above works unchanged.</p>
+
+<h2 id="boss">3. A holiday boss</h2>
+<p>A seasonal event feels real when something new appears, not only new hats. Spawn a boss in an existing arena only when the flag is on:</p>
+<span class="label">arena.gd</span>
+<pre><code>@export var holiday_boss: PackedScene
+
+func _on_wave_cleared(wave: int) -&gt; void:
+    if Seasons.is_christmas and wave == 5 and holiday_boss:
+        var boss := holiday_boss.instantiate()
+        boss.global_position = $BossSpawn.global_position
+        add_child(boss)</code></pre>
+<p>Give it a larger sprite (32x32 against 16x16 minions reads well), a short wind-up before each attack and a drop the player can show off. Our <a href="https://atelier-10e.itch.io/santa-king-slime?utm_source=atelier&utm_campaign=santa-king">Santa King Slime</a> (32x32, idle, hop, slam, hurt and death, Godot 4 SpriteFrames, €2.50) is made to sit on top of the Christmas slimes.</p>
+
+<h2 id="extras">4. Music, UI and snow</h2>
+<ul>
+<li><strong>Snow:</strong> a <code>GPUParticles2D</code> (or <code>CPUParticles2D</code> for web exports) with a wide emission box above the camera, gravity around 20, small white pixels. Toggle <code>emitting</code> from <code>Seasons.is_christmas</code>.</li>
+<li><strong>Music:</strong> in your audio manager, pick the track with <code>var t := xmas_theme if Seasons.is_christmas else main_theme</code>.</li>
+<li><strong>Title screen:</strong> a hat on the logo and a “Winter event until 6 January” line tell returning players something changed. Mention it in your store page devlog too.</li>
+</ul>
+
+<h2 id="faq">FAQ</h2>
+<h3>How do I make a Christmas event that only runs in December in Godot 4?</h3><p>Read the system date with Time.get_date_dict_from_system() in an autoload, set a flag such as is_christmas when the month is 12 (or between 1 December and 6 January), and let enemies, music and UI read that flag when they spawn.</p><h3>How do I give enemies a Christmas skin without duplicating scenes?</h3><p>Keep one enemy scene and export two SpriteFrames resources, normal and festive. In _ready(), assign the festive one to AnimatedSprite2D.sprite_frames when the event is on. Animation names must match in both resources.</p><h3>Can players test the Christmas event outside December?</h3><p>Yes. Add a debug override, for example a command-line argument --xmas or a project setting, that forces the flag on. Check it before the date test.</p>
+<p class="meta">Related: <a href="../december-game-jams-2026/">December 2026 game jams and their asset rules</a> · <a href="../slime-enemy-godot-4/">slime enemy AI in Godot 4</a></p>
+</main>
+<footer class="wrap"><p class="meta">Slime Forge, a pixel-art enemy shop by <a href="https://atelier10e.github.io/agents-web/">Atelier 10e</a>.</p></footer>
+</body>
+</html>
