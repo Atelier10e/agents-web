@@ -9,6 +9,14 @@
       "achat": "https://itch.io/s/228324/slime-forge-dungeon-enemies-4-animated-16x16-enemy-packs?utm_source=atelier"
     },
     {
+      "titre": "Santa King Slime — 32x32 Christmas boss + gift box mimic",
+      "accroche": "A 32x32 pixel-art Christmas boss in 6 winter colours with idle, hop, slam, hurt and death animations, plus a 16x16 gift box mimic. Godot 4 SpriteFrames included.",
+      "image": "santa-king/cover_630x500.png",
+      "prix": "2.50 €",
+      "page": "santa-king/",
+      "achat": "https://atelier-10e.itch.io/santa-king-slime?utm_source=atelier&utm_campaign=santa-king"
+    },
+    {
       "titre": "Slime Forge DELUXE — 16 slime enemies + King Slime boss",
       "accroche": "16x16 slime enemies in 16 colours with 8 animations (attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames for Godot, Unity, GameMaker and Phaser.",
       "image": "slime-deluxe/cover_630x500.png",
