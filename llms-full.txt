@@ -282,7 +282,7 @@ Slime Forge
 Free · Holiday 2026
 Free Christmas slime sprites, 16x16 animated pixel art
 Christmas Slimes is a free pack of 16x16 pixel-art slime enemies in 6 winter colours (snow, candy, holly, gingerbread, frost and ornament gold), each in a plain version and a Santa hat version, with idle, hop, hurt and death animations: 204 frames as PNG sprite strips, combined sheets and JSON frame data. It is made for holiday jams, Advent calendar games and winter levels in Godot, Unity, GameMaker or Phaser.
-Download free (ZIP, 107 KB) Need a boss? Santa King — 2.50 €
+Download free (ZIP, 108 KB) Need a boss? Santa King — 2.50 €
 Also on itch.io: atelier-10e.itch.io/christmas-slimes (same files, plus a Godot 4.3+ file with ready SpriteFrames and a drop-in enemy scene for these winter slimes: see Free Godot 4 Slime Enemies ).
 Using Godot 4? The free Godot 4 slime enemy asset (MIT) has these slimes with ready SpriteFrames and a drop-in enemy scene: patrol, ledge turns, contact damage, knockback and death.
 What's inside
@@ -294,7 +294,9 @@ Same layout as the free Animated Slime Pack : swap the sheet, keep your code
 Turn it into a holiday level in 10 minutes
 Swap your regular enemies for the Santa versions in December, then switch back in January — the frames line up exactly. The step-by-step slime enemy tutorial for Godot 4 works unchanged with these sheets. Want a different festive colour (a purple “plum pudding” slime)? Recolour any sheet in your browser with the free Palette Swapper .
 Need a Christmas boss?
-Santa King Slime : a 32x32 boss in the same 6 winter colourways with a ground-pound slam, plus a gift box mimic — coming to itch.io for 2.50 €.
+Santa King Slime : a 32x32 boss in the same 6 winter colourways with a ground-pound slam, plus a gift box mimic — 2.50 € on itch.io.
+True-scale mock-up; the snowy background is for the preview only.
+Get Santa King Slime · 2.50 €
 Need attacks, more colours or a boss?
 Slime Forge DELUXE (4 €) adds 16 colours , attack, spawn, projectile and splash animations, a 32x32 King Slime boss , and ready-to-use Godot 4 SpriteFrames — 704 frames in the same format.
 See DELUXE — 4 €
