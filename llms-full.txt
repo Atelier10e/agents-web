@@ -20,6 +20,8 @@ Skeletons
 8 colours · idle, walk, sword attack, hurt, death · 3 €
 Ghosts
 8 colours · float, wail attack, hurt, fade-out · 3 €
+In a dungeon level
+All four packs together, at true scale (16x16 enemies, 32x32 King Slime, shown at 4x). The dungeon walls, torches and floor are only for the preview and are not included.
 Why a bundle and not four free packs?
 Free samples Bundle
 Slime colours / animations 8 / 4 16 / 8 (attack, spawn, projectile, splash)
