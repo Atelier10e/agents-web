@@ -417,13 +417,14 @@ Slime Forge DELUXE · €4 Skeletons Ghosts Bats
 Shop: Carnet Micro
 
 Freelance Tax Tracker 2026–2027: Quarterly Estimated Tax Sheet
-US freelancers · 1099 · tax years 2026 & 2027
+US freelancers · 1099 · indie devs · tax years 2026 & 2027
 Know exactly how much to set aside for taxes from every client payment.
 In short: a $7 Excel / Google Sheets tracker for US freelancers, 1099 contractors and sole proprietors. Log a payment and it shows what to move to your tax savings, based on self-employment tax, 2026–2027 federal brackets, the standard deduction, QBI and your state rate. It also computes each quarterly estimated payment with its IRS due date and the safe-harbor amount.
 Get the tracker — $7 See every tab →
 Excel, Google Sheets, LibreOffice
 No macros, no subscription
 Next due date: Jan 15, 2027
+Not ready to buy? Start free with the printable 2027 estimated tax payment log (PDF) and the IRS due dates calendar.
 Six tabs. You only type in the yellow cells.
 Example data included so you can see it working before you clear it.
 Income — every payment, the amount to set aside now, and its IRS period.
