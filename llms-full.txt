@@ -436,7 +436,7 @@ Get the tracker — $7
 Prefer Payhip? The same file, same price: buy on Payhip .
 Prefer paper? Download the free printable 2027 estimated tax payment log (10-page PDF: every IRS due date, planned vs paid, state payments, a January income and expense log).
 Questions
-Just want the number? Read the free guide: How much should a freelancer set aside for taxes in 2026? (with a calculator), the free irregular income budget (pay yourself a steady salary), and How much to pay on January 15, 2027 . Comparing tools? Spreadsheet vs. app vs. accountant: every option with prices . Sorting expenses? Schedule C expense categories with examples .
+Selling games on itch.io or Steam? See indie game dev taxes . Just want the number? Read the free guide: How much should a freelancer set aside for taxes in 2026? (with a calculator), the free irregular income budget (pay yourself a steady salary), and How much to pay on January 15, 2027 . Comparing tools? Spreadsheet vs. app vs. accountant: every option with prices . Sorting expenses? Schedule C expense categories with examples .
 How much should a freelancer set aside for taxes? It depends on your profit, filing status and state. Self-employment tax alone is 15.3% of 92.35% of net earnings (about 14.1%), before federal and state income tax. Many freelancers end up between 20% and 30% of gross income. In the example file (single, $49,290 net profit, 5% state tax) the right rate is 21.7%; the tracker recalculates yours from your own numbers every time you log a payment.
 When are quarterly estimated taxes due? For tax year 2026: April 15, June 15 and September 15, 2026, and January 15, 2027. For tax year 2027 the file uses April 15, June 15, September 15, 2027 and January 18, 2028 (January 15, 2028 falls on a Saturday and January 17 is Martin Luther King Jr. Day).
 What is the safe harbor rule? You generally avoid the underpayment penalty if your estimated payments cover 100% of last year's total tax (110% if last year's AGI was above $150,000), paid in four equal installments. The Quarterly tab shows that amount next to the estimate based on this year's income.
@@ -2440,6 +2440,56 @@ IRS Rev. Proc. 2025-32 (2026 brackets, standard deduction)
 IRS Topic 554, Self-employment tax
 SSA, contribution and benefit base
 IRS Form 1040-ES and Publication 505
+
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/indie-game-developer-taxes-itch-steam/
+Shop: Carnet Micro
+
+Indie Game Dev Taxes: itch.io & Steam Income (US, 2026-2027)
+Updated December 3, 2026 · US federal rules · Planning information, not tax advice
+Indie game dev taxes: how to handle itch.io and Steam income (US)
+Short answer: money from itch.io, Steam or asset stores is self-employment income. Report your gross sales on Schedule C, deduct the platform's cut, payment fees, tools and assets, then pay self-employment tax (15.3% on 92.35% of profit) plus income tax. A safe rule of thumb is to move 25–30% of every payout to a separate account the day it lands, and to pay quarterly estimates once you expect to owe $1,000 or more.
+1. Your payout is not your income figure
+Platforms pay you after they keep their share. itch.io lets creators pick the revenue share (the default is 10%) and payment processors take their own fee; Steam keeps 30% by default (25% after $10M and 20% after $50M of revenue per game). The cleanest way to keep your books consistent with any Form 1099 the platform sends:
+Example (one year, itch.io + Steam) Amount
+Gross sales shown in platform reports $4,000
+Platform revenue share and payment fees −$1,050
+Engine/tool subscriptions, asset packs, music licenses −$450
+Steam Direct fee, hardware used for the business −$300
+Net profit (Schedule C line 31) $2,200
+Download your annual sales report from each platform (itch.io: Dashboard → Earnings; Steam: Steamworks financial reports) and keep it with your records. Income is taxable even if you never receive a 1099.
+2. What indie developers can usually deduct
+Platform cuts and payment fees (if you report gross sales).
+Software and tools : engine subscriptions, Aseprite, audio tools, version control hosting.
+Assets you buy : sprite packs, fonts, sound effects, music licenses.
+Store fees : the $100 Steam Direct fee per game (a refunded fee is income or reduces the expense).
+Contractors : artists, composers, testers you pay (a 1099-NEC may be required at $2,000+ per person starting with 2026 payments).
+Hardware : computer, test devices, controllers, in proportion to business use.
+Home office , game jam travel and event fees when they are ordinary and necessary for the business.
+Hobby or business? If you make games without a real profit motive, the income is still taxable, but you cannot deduct expenses against it. Keeping clear records, a separate account and a pricing plan are the usual signs of a business.
+3. How much to set aside from each payout
+Gross sales this year ($)
+Platform cut + fees (%)
+Other business expenses ($)
+Your marginal income tax rate (%) 0 10 12 22 24 32
+Estimated federal tax on this income
+$0
+Approximation: self-employment tax = 15.3% × 92.35% of net profit; half of it is deducted before income tax. It ignores the standard deduction, state tax and the QBI deduction, so it leans cautious for small amounts.
+4. Estimated tax due dates
+If you expect to owe $1,000 or more, pay quarterly with IRS Direct Pay or your IRS Online Account. The fourth 2026 payment is due January 15, 2027 ; 2027 payments are due April 15, June 15 and September 15, 2027, then January 2028. Free calendar file: 2027 IRS due dates (.ics) . In your first profitable year, see first-year estimated taxes and the safe harbor .
+5. Tools to keep track (free and paid)
+Option Cost Good for
+Platform reports + a notes file Free One game, a few sales a year
+Printable payment log (PDF) Free Recording quarterly payments
+Accounting apps (QuickBooks Self-Employed, Wave) Free to ~$20/month Bank-feed categorizing, invoices
+Carnet Micro tax tracker (Excel / Google Sheets) $7 once Logging each payout, set-aside per payment, quarterly totals, no subscription
+Log each itch.io or Steam payout and see what to set aside
+One row per payout: the spreadsheet computes the set-aside, quarterly estimated tax and Schedule C totals for 2026–2027. One-time $7, Excel and Google Sheets.
+Get the tracker ($7)
+FAQ
+Do I have to pay taxes on itch.io or Steam sales? Yes. Sales are taxable whether or not you receive a 1099. With a profit motive, report them on Schedule C and pay self-employment tax plus income tax.
+Do I report gross sales or the payout I received? Report gross sales (matching any 1099) and deduct the platform's share and fees as an expense. Profit is the same; the numbers stay consistent with what the IRS receives.
+Is the Steam Direct fee deductible? Yes, as a business expense. If Valve returns it after $1,000 in adjusted gross revenue, count the refund as income or net it against the expense.
+Do I need to collect sales tax or VAT on my game? On itch.io (when itch.io collects payments) and Steam, the platform acts as the seller or marketplace facilitator and handles sales tax and VAT for those sales. Selling directly from your own site is different.
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/january-15-estimated-tax-payment/
 Shop: Carnet Micro
