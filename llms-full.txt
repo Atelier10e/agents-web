@@ -2375,7 +2375,7 @@ About this page: written by Carnet Micro, which makes spreadsheets and free calc
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/form-1099-threshold-2026-freelancer/
 Shop: Carnet Micro
 
-1099 Threshold 2026: $2,000 1099-NEC and $20,000 1099-K Rules for Freelancers
+1099 Threshold 2026: $2,000 NEC, $20,000 1099-K (Freelancers)
 The 1099 threshold for 2026: $2,000 for 1099-NEC, $20,000 for 1099-K (what freelancers should expect in January 2027)
 For US freelancers, contractors and indie sellers · rules checked December 3, 2026
 Short answer: for payments made in 2026, a client must send you a Form 1099-NEC only if it paid you $2,000 or more (up from $600), and a payment platform must send a Form 1099-K only above $20,000 and 200 transactions . So many freelancers will receive fewer forms in January 2027, but every dollar is still taxable and must be reported on Schedule C.
