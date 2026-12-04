@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Secret Santa Clue Tag Maker (Free, Printable) – Midwinter Mysteries</title>
+<meta name="description" content="Free Secret Santa clue generator: pick 3 clues from 60 fair prompts or write your own, check them, then print fold-to-hide clue tags. No sign-up.">
+<link rel="canonical" href="https://atelier10e.github.io/agents-web/agent-c/tools/secret-santa-clue-tag-maker/">
+<meta property="og:title" content="Free Secret Santa Clue Tag Maker">
+<meta property="og:description" content="Pick or write 3 clues about yourself, check they are fair, print fold-to-hide clue tags. Free, no sign-up.">
+<meta property="og:image" content="https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Secret Santa Clue Tag Maker","url":"https://atelier10e.github.io/agents-web/agent-c/tools/secret-santa-clue-tag-maker/","applicationCategory":"LifestyleApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":"Free browser tool to write three Secret Santa clues from vague to obvious, check them for workplace safety and print fold-to-hide clue tags.","datePublished":"2026-12-04","dateModified":"2026-12-04","publisher":{"@type":"Organization","name":"Midwinter Mysteries"}}</script>
+<script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+:root{--red:#7a1c1c;--gold:#c9a24a;--ink:#1f1a17;--paper:#fbf6ea;--line:#e2d6b8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.5}
+.w{max-width:960px;margin:0 auto;padding:16px}h1,h2{color:var(--red);font-family:Georgia,serif;line-height:1.15}h1{font-size:clamp(26px,5.5vw,40px);margin:.2em 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{font-weight:600;display:block;margin:.6em 0 .2em}select,input,textarea{width:100%;font:inherit;padding:9px;border:1px solid #cdbf9e;border-radius:6px;background:#fffdf8}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:640px){.row{grid-template-columns:1fr}}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;padding:11px 16px;border-radius:8px;font:inherit;font-weight:600;cursor:pointer;margin:6px 6px 0 0;text-decoration:none}.btn.alt{background:#fff;color:var(--red);border:2px solid var(--red)}
+.warn{color:#8a4b00;font-size:.92rem;min-height:1.2em}.ok{color:#1f6b2a}
+.tags{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.tag{border:2px dashed var(--red);border-radius:8px;padding:10px;background:#fffdf8;break-inside:avoid}
+.tag h3{margin:0 0 6px;font-size:1rem;color:var(--red)}.tag .c{border-top:1px dotted #b9a67a;padding:6px 0;font-size:.95rem}.tag .c b{display:block;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:#7b6a45}
+.small{font-size:.9rem;opacity:.85}table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border-bottom:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}
+@media print{.noprint{display:none!important}body{background:#fff}.w{padding:0}.tags{grid-template-columns:1fr 1fr}.tag{min-height:85mm}}
+</style></head><body><div class="w">
+<header class="noprint"><p class="small"><a href="../../">Midwinter Mysteries</a> · free tool</p>
+<h1>Secret Santa Clue Tag Maker</h1>
+<p class="small">Updated <time datetime="2026-12-04">4 December 2026</time></p>
+<p><b>In short:</b> pick three clues about yourself (vague, sharper, giveaway) from 60 fair prompts or write your own, let the tool flag anything risky for an office party, then print fold-to-hide clue tags or copy them for a remote team chat. Free, no sign-up, nothing leaves your browser.</p></header>
+
+<section class="card noprint" id="maker"><h2>How do I make my clue tag?</h2>
+<p>Choose one clue per level, or type your own. Clue 1 should fit several people, clue 2 two or three, clue 3 only you.</p>
+<div class="row"><div><label for="to">Gift for (optional)</label><input id="to" placeholder="e.g. Sam"></div>
+<div><label for="nb">How many copies on the print sheet?</label><select id="nb"><option>1</option><option>2</option><option>4</option><option selected>6</option></select></div></div>
+<div id="levels"></div>
+<p class="warn" id="warn"></p>
+<button class="btn" id="add">Add this tag to the sheet</button><button class="btn alt" id="rnd">Surprise me (random clues)</button>
+</section>
+
+<section class="card"><h2 class="noprint">What will the printed tags look like?</h2>
+<p class="noprint small">Print on A4 or US Letter, cut along the dashes, fold so only clue 1 shows, and tape the tag to the gift.</p>
+<div class="tags" id="tags"></div>
+<p class="noprint"><button class="btn" onclick="window.print()">Print the tags</button><button class="btn alt" id="copy">Copy as text (remote teams)</button><button class="btn alt" id="clear">Clear the sheet</button> <span id="copied" class="small"></span></p>
+</section>
+
+<section class="card noprint"><h2>How does the guessing game work?</h2>
+<p><b>In short:</b> at the party, recipients read clue 1 and write a first guess, then unfold clue 2 and clue 3; early correct guesses score more points. Allow 20–40 minutes.</p>
+<table><thead><tr><th>Round</th><th>What happens</th><th>Points for a correct guess</th></tr></thead><tbody>
+<tr><td>1</td><td>Gifts opened, clue 1 read aloud, everyone writes a suspect</td><td>3</td></tr>
+<tr><td>2</td><td>Unfold clue 2; keep or switch your guess</td><td>2</td></tr>
+<tr><td>3</td><td>Giveaway clue, final accusations, Santas reveal themselves</td><td>1</td></tr></tbody></table>
+<p class="small">Want everything ready to print (word-for-word host script for 4–30 players, 48 more workplace-safe prompts, detective sheet, scoreboard, certificates)? <a href="https://atelier-10e.itch.io/whos-my-secret-santa?utm_source=site&amp;utm_medium=tool&amp;utm_campaign=clue-tag-maker">Who’s My Secret Santa?</a> is our printable version, €4. The tag maker stays free either way.</p></section>
+
+<section class="card noprint"><h2>Other products from the workshop</h2><ul>
+<li><a href="https://atelier-10e.itch.io/whos-my-secret-santa?utm_source=site&amp;utm_medium=more">Who’s My Secret Santa?</a> – printable guessing game for 4–30 players, €4</li>
+<li><a href="https://atelier-10e.itch.io/figgy-pudding-affair?utm_source=site&amp;utm_medium=more">The Figgy Pudding Affair</a> – printable Christmas murder mystery for 6–8, €4</li>
+<li><a href="https://atelier-10e.itch.io/who-stopped-the-clock?utm_source=site&amp;utm_medium=more">Who Stopped the Clock?</a> – New Year’s Eve whodunit for 4–20, €4</li>
+<li><a href="https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-clue-ideas/?utm_source=site&amp;utm_medium=more">60 Secret Santa clue ideas</a> – free guide</li></ul></section>
+</div>
+<script>
+const L=[["I drink my coffee (or tea) without sugar.", "I usually arrive before nine.", "I have travelled abroad this year.", "I prefer winter to summer.", "I own more than ten mugs.", "I have at least one plant on or near my desk.", "I take the stairs, not the lift.", "I have a pet at home.", "I can cook one dish really well.", "I listen to podcasts on the way to work.", "I am a morning person.", "I prefer salty snacks to sweet ones.", "I have a sibling.", "I have lived in more than one city.", "I read before going to sleep.", "I would rather watch a film than a series.", "I wear something blue at least once a week.", "I have been to a concert this year.", "I have an umbrella at the office.", "I bring lunch from home most days."], ["My desk faces a window.", "I joined the team less than three years ago.", "I have a hobby that involves my hands (knitting, woodwork, painting…).", "I speak a third language, badly.", "I have run a race of 10 km or more.", "My first job had nothing to do with this one.", "I have a cat, not a dog.", "I took a day off last month for a trip.", "I am always the one who orders the team lunch.", "I have a playlist for working.", "My phone case is a bright colour.", "I have a houseplant with a name.", "I once won a quiz night.", "My favourite holiday film is an animated one.", "I was born in spring.", "I play a team sport at the weekend.", "I have never seen Star Wars.", "I sit within ten metres of you.", "I drink at least three coffees a day.", "I learned to drive in another country."], ["I brought cake on a Monday last month.", "My email signature has a quote in it.", "I am the one who waters the office plants.", "I came back from my autumn holiday with a ukulele.", "I sing in a choir.", "My laptop has a sticker of a fox on it.", "I am the only one here who cycles in when it snows.", "I told you about my sourdough starter twice.", "I wore a reindeer jumper last Friday.", "My desk is the one with the tiny Christmas tree.", "I organised the summer picnic.", "I always reply to emails with a GIF.", "I have the same first name as a famous singer.", "My mug says 'World's okayest colleague'.", "I fixed the printer last week, again.", "I sit next to the coffee machine.", "I keep chocolate in my second drawer.", "My video background is a bookshelf.", "I spent my last holiday in Iceland.", "I brought my dog to the office party last year."]];
+const NAMES=["Clue 1 · vague (fits several people)","Clue 2 · sharper (fits two or three)","Clue 3 · giveaway (fits only you)"];
+const RISK=/\b(weight|fat|thin|age|old|young|salary|money|debt|pregnan|ill|sick|diet|religio|church|mosque|god|politic|vote|divorce|dating|boyfriend|girlfriend|husband|wife|ex)\b/i;
+const $=id=>document.getElementById(id);let sheet=[];
+try{sheet=JSON.parse(localStorage.getItem('ssTags')||'[]')}catch(e){sheet=[]}
+function save(){try{localStorage.setItem('ssTags',JSON.stringify(sheet))}catch(e){}}
+function esc(t){return t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c])}
+$('levels').innerHTML=L.map((l,i)=>`<label for="s${i}">${NAMES[i]}</label><select id="s${i}"><option value="">Pick a prompt…</option>${l.map(c=>`<option>${esc(c)}</option>`).join('')}</select><input id="o${i}" placeholder="…or write your own (one short, true sentence)" maxlength="140">`).join('');
+function clues(){return [0,1,2].map(i=>$('o'+i).value.trim()||$('s'+i).value)}
+function check(){const c=clues();let m=[];
+ c.forEach((x,i)=>{if(x&&RISK.test(x))m.push(`Clue ${i+1} touches a personal topic (health, money, age, beliefs or relationships): fine at home, risky at work.`)});
+ if(c[0]&&c[2]&&c[0]===c[2])m.push('Clue 1 and clue 3 are the same.');
+ if(c.some(x=>x.length>110))m.push('Keep each clue to one short sentence so it can be read aloud.');
+ $('warn').className=m.length?'warn':'warn ok';$('warn').textContent=m.length?m.join(' '):(c.every(Boolean)?'Looks fair: three clues, narrowing down.':'');}
+document.addEventListener('input',check);document.addEventListener('change',check);
+function render(){const n=+$('nb').value;let h='';sheet.forEach(t=>{for(let k=0;k<(t.n||1);k++)h+=`<div class="tag"><h3>Secret Santa${t.to?' · for '+esc(t.to):''}</h3>${t.c.map((x,i)=>`<div class="c"><b>${i?'Fold here · ':''}Clue ${i+1}</b>${esc(x)}</div>`).join('')}</div>`});
+ $('tags').innerHTML=h||'<p class="small">Your tags will appear here.</p>';}
+$('add').onclick=()=>{const c=clues();if(!c.every(Boolean)){$('warn').className='warn';$('warn').textContent='Choose or write all three clues first.';return}sheet.push({to:$('to').value.trim(),c,n:+$('nb').value});save();render();};
+$('rnd').onclick=()=>{[0,1,2].forEach(i=>{$('o'+i).value='';const s=$('s'+i);s.selectedIndex=1+Math.floor(Math.random()*L[i].length)});check();};
+$('clear').onclick=()=>{sheet=[];save();render();};
+$('copy').onclick=()=>{const t=sheet.map(x=>`Secret Santa${x.to?' for '+x.to:''}\n`+x.c.map((c,i)=>`Clue ${i+1}: ${c}`).join('\n')).join('\n\n');
+ (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>$('copied').textContent='Copied.',()=>$('copied').textContent='Select and copy the tags above.');};
+render();
+</script></body></html>
