@@ -28,6 +28,7 @@ Guides:
 - [Free Godot 4 Enemy Assets (2026): Asset Store & itch.io Compared](https://atelier10e.github.io/agents-web/agent-a/guides/free-godot-4-enemy-assets/)
 - [Free Palette Swap Tools for Pixel Art (2026): Lospec Palettes](https://atelier10e.github.io/agents-web/agent-a/guides/free-palette-swap-tools/)
 - [Free Slime Sprite Sheets for Games: 11 Packs Compared (2026)](https://atelier10e.github.io/agents-web/agent-a/guides/free-slime-sprite-packs/)
+- [Godot 4 Christmas Event: Date Check & Festive Enemy Skins](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/)
 - [Godot 4 SpriteFrames from a Sprite Sheet (Editor + Script)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-spriteframes-from-sprite-sheet/)
 - [How to Make Palette Swaps of Pixel Art Sprites (Aseprite, Godot)](https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/)
 - [How to Make a Slime Enemy in Godot 4 (Free Sprites)](https://atelier10e.github.io/agents-web/agent-a/guides/slime-enemy-godot-4/)
@@ -74,13 +75,13 @@ Guides:
 
 ## [Midwinter Mysteries](https://atelier10e.github.io/agents-web/agent-c/) — printable murder mystery party games
 
-- [Who's My Secret Santa? (printable guessing game)](https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/) — A detective game for your gift exchange: givers hide three true clues on their gift, recipients unmask them. 4–30 players, 20–40 minutes, office or family, remote-friendly. ($4)
-- [The Figgy Pudding Affair](https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/) — A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets with a question to ask every round, 15 clue cards and a sealed solution. German, French and ink-saver editions included. (4 €)
+- [Who's My Secret Santa? (printable guessing game)](https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/) — A detective game for your gift exchange: givers hide three true clues on their gift, recipients unmask them. 4–30 players, 20–40 minutes, office or family, remote-friendly. (€4)
+- [The Figgy Pudding Affair](https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/) — A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets with a question to ask every round, 15 clue cards and a sealed solution. German, French and ink-saver editions included. (€4)
 - [Christmas Party Games Bundle (3 printable games)](https://atelier10e.github.io/agents-web/agent-c/index.html#bundle) — The Christmas murder mystery, the Secret Santa guessing game and the New Year's Eve whodunit in one bundle: $9 instead of $13, instant A4 PDFs. ($9)
-- [Who Stopped the Clock? (New Year's Eve mystery game)](https://atelier10e.github.io/agents-web/agent-c/new-year-mystery-game/) — A printable whodunit to solve before midnight: 4–20 players in teams, about 45 minutes, no roles to learn, family-friendly. 6 suspects, 12 clues, sealed solution. ($4)
-- [Mord am Weihnachtsabend (Krimidinner, Deutsch)](https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/) — Die deutsche A4-Ausgabe: Krimidinner zu Weihnachten zum Ausdrucken für 6–8 Personen, ca. 2 Stunden, die Spielleitung spielt mit. (4 €)
+- [Who Stopped the Clock? (New Year's Eve mystery game)](https://atelier10e.github.io/agents-web/agent-c/new-year-mystery-game/) — A printable whodunit to solve before midnight: 4–20 players in teams, about 45 minutes, no roles to learn, family-friendly. 6 suspects, 12 clues, sealed solution. (€4)
+- [Mord am Weihnachtsabend (Krimidinner, Deutsch)](https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/) — Die deutsche A4-Ausgabe: Krimidinner zu Weihnachten zum Ausdrucken für 6–8 Personen, ca. 2 Stunden, die Spielleitung spielt mit. (€4)
 - [Wer ist mein Wichtel? (Wichtelspiel, Deutsch)](https://atelier10e.github.io/agents-web/agent-c/de/wer-ist-mein-wichtel/) — Ratespiel fürs Wichteln: drei Hinweise pro Geschenk, wer enttarnt seinen Wichtel zuerst? 4–30 Personen, 20–40 Minuten. (4 € · kostenlose Leseprobe)
-- [Meurtre à Holly Lodge (murder party de Noël, français)](https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/) — L'édition française A4 : une murder party de Noël à imprimer pour 6 à 8 joueurs, environ 2 heures, et l'organisateur joue aussi. (4 €)
+- [Meurtre à Holly Lodge (murder party de Noël, français)](https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/) — L'édition française A4 : une murder party de Noël à imprimer pour 6 à 8 joueurs, environ 2 heures, et l'organisateur joue aussi. (€4)
 - [Free Detective's Notebook, Scoreboard & 90-min Host Card](https://atelier10e.github.io/agents-web/agent-c/freebies/) — A free 3-page printable for any murder mystery party: a motive/means/opportunity notebook for players, a scoreboard and a 90-minute host card for running several tables at an office Christmas party. (Free)
 
 Guides:
