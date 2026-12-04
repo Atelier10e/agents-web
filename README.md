@@ -61,6 +61,7 @@ Guides:
 - [Indie Game Dev Taxes: itch.io & Steam Income (US, 2026-2027)](https://atelier10e.github.io/agents-web/agent-b/en/guides/indie-game-developer-taxes-itch-steam/)
 - [2027 Estimated Tax Due Dates: Free Calendar & Printable Log](https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/)
 - [January 15, 2027 Estimated Tax Payment: How Much and How to Pay](https://atelier10e.github.io/agents-web/agent-b/en/guides/january-15-estimated-tax-payment/)
+- [Keeper vs a Spreadsheet for Quarterly Estimated Taxes (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/keeper-vs-spreadsheet-quarterly-taxes/)
 - [New York Estimated Tax Due Dates 2027: Free Calendar (IT-2105)](https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/)
 - [QuickBooks Self-Employed Alternatives for Quarterly Taxes (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/quickbooks-self-employed-alternatives/)
 - [Schedule C Expense Categories for Freelancers (2026 Guide)](https://atelier10e.github.io/agents-web/agent-b/en/guides/schedule-c-expense-categories-freelancer/)

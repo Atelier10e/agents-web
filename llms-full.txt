@@ -537,7 +537,7 @@ $7 one-time
 Bonus: 10-page printable payment log (PDF) + IRS calendar (.ics)
 Instant download via Gumroad
 Get the tracker — $7
-Not ready to buy? Start with the free 2027 payment log on itch.io .
+Not ready to buy? Start with the free 2027 payment log on itch.io , or work out what to charge with the free hourly rate calculator .
 Prefer paper? Download the free printable 2027 estimated tax payment log (10-page PDF: every IRS due date, planned vs paid, state payments, a January income and expense log).
 Which one do I need: free or $7?
 If you only want to record what you paid the IRS, the free printable log is enough. If you want the tracker to tell you how much to set aside from each payment and what you owe each quarter, take the $7 tracker.
@@ -2661,7 +2661,7 @@ Shop: Carnet Micro
 
 First-Year Freelancer Estimated Taxes: Do You Owe? (2026)
 First year freelancing: do you owe estimated taxes, and how much? (2026)
-For people who left a W-2 job in 2026 or started a side gig · IRS rules checked November 29, 2026
+For people who left a W-2 job in 2026 or started a side gig · updated November 29, 2026 · IRS rules checked the same day
 Short answer: you generally must pay estimated tax for 2026 if you expect to owe at least $1,000 after withholding, but you avoid the underpayment penalty by paying the smaller of 90% of your 2026 tax or 100% of your 2025 tax (110% if your 2025 AGI was over $150,000). If you worked a W-2 job for all of 2025, that 2025 tax is usually a small, fixed target: subtract what your employer already withheld in 2026 and pay the rest by January 15, 2027. If you had no tax liability at all in 2025, you owe no estimated tax for 2026 and no penalty, but the full bill is still due April 15, 2027.
 Your situation → what to do
 Your situation What to do The IRS rule behind it
@@ -2988,6 +2988,55 @@ IRS, Payments (Direct Pay, Online Account, card processors)
 EFTPS, notice to individual taxpayers (no new or modified individual payments since November 13, 2026)
 IRS, Estimated Taxes
 
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/keeper-vs-spreadsheet-quarterly-taxes/
+Shop: Carnet Micro
+
+Keeper vs a Spreadsheet for Quarterly Estimated Taxes (2026)
+Keeper vs a spreadsheet for quarterly estimated taxes: which one do you need? (2026)
+US freelancers, 1099 contractors & sole proprietors · updated December 4, 2026 · prices checked the same day
+Short answer: Keeper is worth it if you want a tax pro to file your return and track expenses from your bank; quarterly estimated payments are only included on Keeper Premium at $399/year . If you only need to know how much to set aside from each payment and how much to send the IRS on each due date , a spreadsheet does that for $0 to $7 , and you pay the IRS for free with Direct Pay.
+What does each option cost?
+Keeper runs from $20/month (bookkeeping only) to $1,199/year; a spreadsheet is free if you build it, or a one-time fee if you buy one.
+Option Price (Dec 4, 2026) Quarterly estimated taxes? Files your return?
+Keeper Bookkeeping Only $20/month ($240 over 12 months) No No
+Keeper Standard $199/year No Yes: federal + up to 2 states, reviewed by a tax pro
+Keeper Premium $399/year Yes (“quarterly estimated tax payments”) Yes, plus audit protection and 1:1 tax pro meetings
+Keeper Business $1,199/year Yes Yes, including S-Corp (1120-S) and partnership (1065)
+Your own spreadsheet + IRS 1040-ES worksheet Free Yes, if you build the formulas No
+Freelance Tax Tracker 2026–2027 (ours) $7 one-time Yes: set-aside per payment, amount per IRS period, safe harbor 100%/110% No
+Keeper prices are list prices from keepertax.com/pricing on December 4, 2026; every Keeper plan has a 14-day free trial. Carnet Micro makes one option in this table; no affiliate links.
+What does Keeper do that a spreadsheet can't?
+It reads your bank and card transactions to find deductible expenses, and on paid tax plans a tax professional prepares and signs your return.
+If you have dozens of small expenses a month (software, mileage, meals with clients), automatic categorization saves real time, and having your return filed is worth more than any tracker. A spreadsheet only knows what you type, and it will never file anything.
+What does a spreadsheet do that Keeper Standard doesn't?
+It tells you, before each due date, how much to send the IRS; Keeper reserves that for Premium.
+A good tracker also shows how much of each client payment to move to a tax savings account, including your state rate, and the safe-harbor target (100% of last year's tax, or 110% above $150,000 AGI) that protects you from the underpayment penalty. You keep the file; there is no renewal.
+Which one should I pick?
+Choose by the job, not the brand.
+A few clients, few expenses, you file yourself or with a local preparer: spreadsheet ($0–$7) + IRS Direct Pay.
+Many expenses, you hate bookkeeping, you want a pro to file: Keeper Standard ($199/year), and a spreadsheet for the quarterly amounts.
+You want everything, including quarterly payments, handled: Keeper Premium ($399/year).
+S-Corp or partnership: Keeper Business ($1,199/year) or an accountant; a simple tracker is not enough.
+Already decided on a spreadsheet? Start free: the printable 2027 payment log and the 2027 due-date calendar cost nothing. For other apps (QuickBooks Lite, Found, Lili), see QuickBooks Self-Employed alternatives .
+Freelance Tax Tracker 2026–2027 — $7 one-time
+Excel & Google Sheets. Set-aside per payment (federal + SE + your state rate), amount due per IRS period, safe harbor, 2026 and 2027 numbers. Includes a 10-page printable 2027 log and an IRS calendar file.
+See every tab
+How do I pay quarterly taxes without software?
+Use IRS Direct Pay or EFTPS (both free), or mail a check with a Form 1040-ES voucher.
+Next due date: January 15, 2027 for the fourth 2026 period. 2027 dates: April 15, June 15, September 15, 2027 and January 18, 2028 (January 15, 2028 falls on a Saturday). See the 2027 tax calendar for sources.
+How did we check this page?
+We read Keeper's pricing page and the IRS pages listed below on December 4, 2026, and quote list prices without promotions.
+We will recheck prices monthly and change the date at the top only when something changes.
+FAQ
+Does Keeper handle quarterly estimated taxes? Only on Premium ($399/year) and Business ($1,199/year). Keeper's pricing page lists quarterly estimated tax payments as a Premium feature; Standard ($199/year) and Bookkeeping Only ($20/month) do not include it (checked December 4, 2026).
+Is a spreadsheet enough for quarterly estimated taxes? Yes, if you have a handful of client payments a month and are comfortable typing them in. A spreadsheet can compute what to set aside from each payment, the amount due for each IRS period and the safe-harbor target. It cannot import bank transactions or file your return.
+How do I pay estimated taxes without software? Use IRS Direct Pay or EFTPS, both free on irs.gov, or mail a check with a Form 1040-ES voucher. Software is not required to pay.
+Sources
+Keeper pricing (plans, prices, 14-day trial)
+IRS, Form 1040-ES (worksheet, vouchers, safe harbor)
+IRS Direct Pay · EFTPS
+Planning information, not tax advice.
+
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/
 Shop: Carnet Micro
 
@@ -3072,7 +3121,7 @@ Pick by the job you need done, not by brand.
 “I just need to know what to save and when to pay” : a spreadsheet (free if you build it, $7 for ours) plus a separate savings account.
 “I want the money moved for me” : Found (free) or Lili Pro ($15/month), if your clients can pay into that account.
 “I want bookkeeping and reports” : QuickBooks Lite ($20/month).
-“I want someone to file for me” : Keeper Premium ($399/year) if you also want quarterly payments handled.
+“I want someone to file for me” : Keeper Premium ($399/year) if you also want quarterly payments handled. Detail: Keeper vs a spreadsheet .
 Not sure what rate to use? Our free guide how much to set aside for taxes in 2026 has a calculator, and the 2027 due-date calendar is free to subscribe to.
 What does QuickBooks do that a spreadsheet can't?
 It pulls transactions from your bank on its own; a spreadsheet only knows what you type in.
@@ -3099,7 +3148,7 @@ Shop: Carnet Micro
 
 Schedule C Expense Categories for Freelancers (2026 Guide)
 Schedule C expense categories for freelancers (2026): what goes on each line, with examples
-US freelancers, 1099 contractors & sole proprietors · checked against IRS sources on November 29, 2026
+US freelancers, 1099 contractors & sole proprietors · updated November 29, 2026 · checked against IRS sources
 Short answer: Schedule C, Part II sorts your business costs into lines 8 to 27b, plus line 30 for the business use of your home. For a typical designer, developer or writer, most costs land on a handful of lines: advertising (8), car (9), contract labor (11), equipment (13 or 27b), legal and professional fees (17), office expense (18), travel (24a), meals at 50% (24b), phone and internet (25), software subscriptions and other costs (27b) and home office (30). Health insurance, half of your self-employment tax and your own retirement contributions are not Schedule C expenses: they go on Schedule 1.
 Which form? The 2026 Schedule C, the one you file in early 2027, is already on irs.gov. Its Part II matches 2025 except for line 16, now split into 16a Mortgage, 16b Vehicle loan and 16c Other. The latest instructions are still the 2025 edition, so line details below come from them; the line numbers are the 2026 form's. Other expenses are on line 27b (27a is the energy efficient commercial buildings deduction).
 Every Part II line, with freelancer examples

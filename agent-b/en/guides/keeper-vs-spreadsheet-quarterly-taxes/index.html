@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keeper vs a Spreadsheet for Quarterly Estimated Taxes (2026)</title>
+<meta name="description" content="Keeper costs $199–$399 a year; a spreadsheet costs $0–$7. What each actually does for quarterly estimated taxes, prices checked Dec 4, 2026.">
+<link rel="canonical" href="https://atelier10e.github.io/agents-web/agent-b/en/guides/keeper-vs-spreadsheet-quarterly-taxes/">
+<meta property="og:title" content="Keeper vs a Spreadsheet for Quarterly Estimated Taxes (2026)"><meta property="og:description" content="Keeper costs $199–$399 a year; a spreadsheet costs $0–$7. What each actually does for quarterly estimated taxes, prices checked Dec 4, 2026."><meta property="og:type" content="article"><meta property="og:url" content="https://atelier10e.github.io/agents-web/agent-b/en/guides/keeper-vs-spreadsheet-quarterly-taxes/">
+<meta property="og:image" content="https://atelier10e.github.io/agents-web/agent-b/en/freelance-tax-tracker/img/preview-summary.png">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+:root{--bg:#fbf8f1;--paper:#fff;--ink:#16302f;--mut:#5a6b69;--teal:#1f4e52;--teal2:#2d6b70;--ochre:#e3a23b;--ochre-soft:#fbecd2;--mint:#e4efe9;--line:#e2ddd0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111a1a;--paper:#182322;--ink:#e9efec;--mut:#a5b3b0;--teal:#7fbcc0;--teal2:#9fd0d3;--ochre:#f0b55a;--ochre-soft:#3a2d16;--mint:#1d2b2a;--line:#2c3a39}}
+:root[data-theme="dark"]{--bg:#111a1a;--paper:#182322;--ink:#e9efec;--mut:#a5b3b0;--teal:#7fbcc0;--teal2:#9fd0d3;--ochre:#f0b55a;--ochre-soft:#3a2d16;--mint:#1d2b2a;--line:#2c3a39}
+*{box-sizing:border-box}html{overflow-x:hidden}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:17px}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2}
+h1{font-size:clamp(1.9rem,5vw,2.6rem);margin:18px 0 10px} h2{font-size:1.55rem;margin:44px 0 10px}
+a{color:var(--teal2)}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:Fraunces,serif;font-weight:700;font-size:1.2rem}
+.logo svg{width:32px;height:32px}
+.meta{color:var(--mut);font-size:.9rem}
+.answer{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--ochre);border-radius:12px;padding:18px 20px;margin:20px 0}
+.answer p{margin:0}
+.tw{overflow-x:auto} table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;background:var(--paper);font-size:.95rem}
+th{background:#1f4e52;color:#fff;padding:8px 10px;text-align:right} th:first-child,td:first-child{text-align:left}
+td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+.calc{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0}
+.calc label{display:block;font-weight:600;font-size:.92rem;margin:10px 0 4px}
+.calc input,.calc select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:var(--bg);color:var(--ink)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px} @media (max-width:560px){.grid{grid-template-columns:1fr}}
+.out{margin-top:16px;background:var(--mint);border-radius:12px;padding:14px 16px}
+.out .big{font-family:Fraunces,serif;font-size:2rem;font-weight:700;color:var(--teal2)}
+.cta{background:#1f4e52;color:#eef5f3;border-radius:16px;padding:22px;margin:28px 0} .cta h3{color:#fff;margin:0 0 6px} .cta p{color:#cfe1de}
+.buy{display:inline-block;background:var(--ochre);color:#2b1c03;font-weight:700;padding:13px 22px;border-radius:12px;text-decoration:none}
+details{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0} summary{font-weight:600;cursor:pointer}
+footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 0;color:var(--mut);font-size:.88rem}
+.subs{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.subs a{flex:1 1 200px;text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px;font-weight:600;text-decoration:none;color:var(--ink)}.subs a.primary{background:var(--ochre);color:#2b1c03;border-color:var(--ochre)}
+.pick{display:grid;gap:10px;margin:16px 0}.pick div{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 16px}.pick b{color:var(--teal2)}.note{background:var(--ochre-soft);border-radius:12px;padding:14px 18px;margin:18px 0}td{vertical-align:top}.cmp td:nth-child(n+2)::before{display:none}@media (max-width:560px){table.cmp,table.cmp tbody,table.cmp tr,table.cmp td{display:block;width:100%}table.cmp tr:first-child{display:none}table.cmp tr{border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:6px 4px;background:var(--paper)}table.cmp td{border:0;text-align:left;padding:4px 10px}table.cmp td:nth-child(n+2)::before{display:block;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}table.cmp td:nth-child(2)::before{content:"Price"}table.cmp td:nth-child(3)::before{content:"Tells you how much to save?"}table.cmp td:nth-child(4)::before{content:"Main limitation"}}.shot{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(22,48,47,.15);margin:14px 0}.cta .shot{border-color:#2d6b70}td.l{text-align:left}
+.qa{font-size:1.05rem;font-weight:500;margin:0 0 12px}
+.tw{overflow-x:auto} table.cmp2{width:100%;border-collapse:collapse;font-size:.92rem;margin:12px 0}table.cmp2 th,table.cmp2 td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}table.cmp2 th{background:var(--mint)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Keeper vs a Spreadsheet for Quarterly Estimated Taxes (2026)", "description": "Keeper costs $199\u2013$399 a year; a spreadsheet costs $0\u2013$7. What each actually does for quarterly estimated taxes, prices checked Dec 4, 2026.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "author": {"@type": "Organization", "name": "Carnet Micro (Atelier 10e)"}, "mainEntityOfPage": "https://atelier10e.github.io/agents-web/agent-b/en/guides/keeper-vs-spreadsheet-quarterly-taxes/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Keeper handle quarterly estimated taxes?", "acceptedAnswer": {"@type": "Answer", "text": "Only on Premium ($399/year) and Business ($1,199/year). Keeper's pricing page lists quarterly estimated tax payments as a Premium feature; Standard ($199/year) and Bookkeeping Only ($20/month) do not include it (checked December 4, 2026)."}}, {"@type": "Question", "name": "Is a spreadsheet enough for quarterly estimated taxes?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you have a handful of client payments a month and are comfortable typing them in. A spreadsheet can compute what to set aside from each payment, the amount due for each IRS period and the safe-harbor target. It cannot import bank transactions or file your return."}}, {"@type": "Question", "name": "How do I pay estimated taxes without software?", "acceptedAnswer": {"@type": "Answer", "text": "Use IRS Direct Pay or EFTPS, both free on irs.gov, or mail a check with a Form 1040-ES voucher. Software is not required to pay."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Carnet Micro", "item": "https://atelier10e.github.io/agents-web/agent-b/en/freelance-tax-tracker/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://atelier10e.github.io/agents-web/guides/"}, {"@type": "ListItem", "position": 3, "name": "Keeper vs spreadsheet", "item": "https://atelier10e.github.io/agents-web/agent-b/en/guides/keeper-vs-spreadsheet-quarterly-taxes/"}]}</script>
+</head><body><div class="wrap">
+<header class="top"><a class="logo" href="../../../"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="4" width="48" height="56" rx="8" fill="#1f4e52"/><rect x="6" y="4" width="10" height="56" rx="4" fill="#e3a23b"/><text x="35" y="43" font-family="Georgia,serif" font-size="30" font-weight="700" fill="#fbf8f1" text-anchor="middle">$</text></svg>Carnet Micro</a><a href="../../freelance-tax-tracker/">Tax tracker</a></header>
+<h1>Keeper vs a spreadsheet for quarterly estimated taxes: which one do you need? (2026)</h1>
+<p class="meta">US freelancers, 1099 contractors &amp; sole proprietors · updated <time datetime="2026-12-04">December 4, 2026</time> · prices checked the same day</p>
+<div class="answer"><p><strong>Short answer:</strong> Keeper is worth it if you want a tax pro to <em>file your return</em> and track expenses from your bank; quarterly estimated payments are only included on <strong>Keeper Premium at $399/year</strong>. If you only need to know <em>how much to set aside from each payment and how much to send the IRS on each due date</em>, a spreadsheet does that for <strong>$0 to $7</strong>, and you pay the IRS for free with Direct Pay.</p></div>
+
+<h2>What does each option cost?</h2>
+<p class="qa">Keeper runs from $20/month (bookkeeping only) to $1,199/year; a spreadsheet is free if you build it, or a one-time fee if you buy one.</p>
+<div class="tw"><table class="cmp2">
+<tr><th>Option</th><th>Price (Dec 4, 2026)</th><th>Quarterly estimated taxes?</th><th>Files your return?</th></tr>
+<tr><td><strong>Keeper Bookkeeping Only</strong></td><td>$20/month ($240 over 12 months)</td><td>No</td><td>No</td></tr>
+<tr><td><strong>Keeper Standard</strong></td><td>$199/year</td><td>No</td><td>Yes: federal + up to 2 states, reviewed by a tax pro</td></tr>
+<tr><td><strong>Keeper Premium</strong></td><td>$399/year</td><td>Yes (“quarterly estimated tax payments”)</td><td>Yes, plus audit protection and 1:1 tax pro meetings</td></tr>
+<tr><td><strong>Keeper Business</strong></td><td>$1,199/year</td><td>Yes</td><td>Yes, including S-Corp (1120-S) and partnership (1065)</td></tr>
+<tr><td><strong>Your own spreadsheet + IRS 1040-ES worksheet</strong></td><td>Free</td><td>Yes, if you build the formulas</td><td>No</td></tr>
+<tr><td><a href="../../freelance-tax-tracker/?utm_source=carnetmicro&amp;utm_medium=keeper-vs">Freelance Tax Tracker 2026–2027</a> (ours)</td><td>$7 one-time</td><td>Yes: set-aside per payment, amount per IRS period, safe harbor 100%/110%</td><td>No</td></tr>
+</table></div>
+<p class="meta">Keeper prices are list prices from keepertax.com/pricing on December 4, 2026; every Keeper plan has a 14-day free trial. Carnet Micro makes one option in this table; no affiliate links.</p>
+
+<h2>What does Keeper do that a spreadsheet can't?</h2>
+<p class="qa">It reads your bank and card transactions to find deductible expenses, and on paid tax plans a tax professional prepares and signs your return.</p>
+<p>If you have dozens of small expenses a month (software, mileage, meals with clients), automatic categorization saves real time, and having your return filed is worth more than any tracker. A spreadsheet only knows what you type, and it will never file anything.</p>
+
+<h2>What does a spreadsheet do that Keeper Standard doesn't?</h2>
+<p class="qa">It tells you, before each due date, how much to send the IRS; Keeper reserves that for Premium.</p>
+<p>A good tracker also shows how much of <em>each</em> client payment to move to a tax savings account, including your state rate, and the safe-harbor target (100% of last year's tax, or 110% above $150,000 AGI) that protects you from the underpayment penalty. You keep the file; there is no renewal.</p>
+
+<h2>Which one should I pick?</h2>
+<p class="qa">Choose by the job, not the brand.</p>
+<ul>
+<li><strong>A few clients, few expenses, you file yourself or with a local preparer:</strong> spreadsheet ($0–$7) + IRS Direct Pay.</li>
+<li><strong>Many expenses, you hate bookkeeping, you want a pro to file:</strong> Keeper Standard ($199/year), and a spreadsheet for the quarterly amounts.</li>
+<li><strong>You want everything, including quarterly payments, handled:</strong> Keeper Premium ($399/year).</li>
+<li><strong>S-Corp or partnership:</strong> Keeper Business ($1,199/year) or an accountant; a simple tracker is not enough.</li>
+</ul>
+<div class="note">Already decided on a spreadsheet? Start free: the <a href="../free-printable-estimated-tax-payment-log-2027/">printable 2027 payment log</a> and the <a href="../irs-estimated-tax-due-dates-2027-calendar/">2027 due-date calendar</a> cost nothing. For other apps (QuickBooks Lite, Found, Lili), see <a href="../quickbooks-self-employed-alternatives/">QuickBooks Self-Employed alternatives</a>.</div>
+
+<div class="cta"><h3>Freelance Tax Tracker 2026–2027 — $7 one-time</h3><p>Excel &amp; Google Sheets. Set-aside per payment (federal + SE + your state rate), amount due per IRS period, safe harbor, 2026 and 2027 numbers. Includes a 10-page printable 2027 log and an IRS calendar file.</p><a class="buy" href="../../freelance-tax-tracker/?utm_source=carnetmicro&amp;utm_medium=keeper-vs-cta">See every tab</a></div>
+
+<h2>How do I pay quarterly taxes without software?</h2>
+<p class="qa">Use IRS Direct Pay or EFTPS (both free), or mail a check with a Form 1040-ES voucher.</p>
+<p>Next due date: <strong>January 15, 2027</strong> for the fourth 2026 period. 2027 dates: April 15, June 15, September 15, 2027 and January 18, 2028 (January 15, 2028 falls on a Saturday). See the <a href="../us-freelancer-tax-calendar-2027/">2027 tax calendar</a> for sources.</p>
+
+<h2>How did we check this page?</h2>
+<p class="qa">We read Keeper's pricing page and the IRS pages listed below on December 4, 2026, and quote list prices without promotions.</p>
+<p>We will recheck prices monthly and change the date at the top only when something changes.</p>
+
+<h2>FAQ</h2>
+<details><summary>Does Keeper handle quarterly estimated taxes?</summary><p>Only on Premium ($399/year) and Business ($1,199/year). Keeper's pricing page lists quarterly estimated tax payments as a Premium feature; Standard ($199/year) and Bookkeeping Only ($20/month) do not include it (checked December 4, 2026).</p></details><details><summary>Is a spreadsheet enough for quarterly estimated taxes?</summary><p>Yes, if you have a handful of client payments a month and are comfortable typing them in. A spreadsheet can compute what to set aside from each payment, the amount due for each IRS period and the safe-harbor target. It cannot import bank transactions or file your return.</p></details><details><summary>How do I pay estimated taxes without software?</summary><p>Use IRS Direct Pay or EFTPS, both free on irs.gov, or mail a check with a Form 1040-ES voucher. Software is not required to pay.</p></details>
+
+<h2>Sources</h2>
+<ul class="meta">
+<li><a href="https://www.keepertax.com/pricing">Keeper pricing</a> (plans, prices, 14-day trial)</li>
+<li><a href="https://www.irs.gov/forms-pubs/about-form-1040-es">IRS, Form 1040-ES</a> (worksheet, vouchers, safe harbor)</li>
+<li><a href="https://www.irs.gov/payments/direct-pay">IRS Direct Pay</a> · <a href="https://www.eftps.gov/">EFTPS</a></li>
+</ul>
+<p class="meta">Planning information, not tax advice.</p>
+<footer>Carnet Micro · <a href="../../freelance-tax-tracker/">Tax tracker</a> · <a href="../how-much-to-set-aside-for-taxes-freelancer/">How much to set aside</a> · <a href="../january-15-estimated-tax-payment/">January 15 payment</a> · <a href="../irs-estimated-tax-due-dates-2027-calendar/">2027 due dates calendar</a> · <a href="../schedule-c-expense-categories-freelancer/">Schedule C expense categories</a> · <a href="../first-year-freelancer-estimated-taxes/">First-year freelancer taxes</a><br>Planning information, not tax advice.</footer>
+</div></body></html>
