@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Freelance Hourly Rate Calculator 2027 (US, After SE Tax)</title>
+<meta name="description" content="Free calculator for US freelancers: the hourly and day rate you need to take home your target income after self-employment tax, income tax and expenses.">
+<link rel="canonical" href="https://atelier10e.github.io/agents-web/agent-b/en/freelance-rate-calculator/">
+<meta property="og:title" content="Freelance Hourly Rate Calculator 2027 (US, after self-employment tax)">
+<meta property="og:description" content="What hourly rate do you need to take home your target income as a US freelancer? Free calculator with self-employment tax built in.">
+<meta name="robots" content="index,follow">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Freelance Hourly Rate Calculator 2027 (US)","url":"https://atelier10e.github.io/agents-web/agent-b/en/freelance-rate-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any (web browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Atelier 10e"},"dateModified":"2026-12-04"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How do I calculate my freelance hourly rate in the US?","acceptedAnswer":{"@type":"Answer","text":"Add your target take-home pay, health insurance and retirement savings, gross it up for self-employment tax (15.3% on 92.35% of profit) and your income tax rates, add business expenses, then divide by your billable hours (working weeks × hours per week × share of hours actually billed)."}},
+{"@type":"Question","name":"How much more should a freelancer charge than an employee's hourly wage?","acceptedAnswer":{"@type":"Answer","text":"Usually 1.5 to 2.5 times the employee hourly wage, because a freelancer pays both halves of Social Security and Medicare, buys their own insurance and benefits, has unpaid time off, and bills only part of their working hours."}},
+{"@type":"Question","name":"What is the self-employment tax rate for 2027?","acceptedAnswer":{"@type":"Answer","text":"15.3% (12.4% Social Security + 2.9% Medicare) on 92.35% of net self-employment earnings. The Social Security part stops at the annual wage base, which the SSA announces each October."}},
+{"@type":"Question","name":"What share of my hours can I actually bill?","acceptedAnswer":{"@type":"Answer","text":"Many freelancers bill 50% to 75% of their working hours. The rest goes to sales, admin, invoicing, learning and gaps between projects. This calculator uses 65% by default; change it to match your own records."}}
+]}]}
+</script>
+<style>
+:root{--bg:#fbf8f1;--paper:#fff;--ink:#16302f;--mut:#5a6b69;--teal:#1f4e52;--teal2:#2d6b70;--ochre:#e3a23b;--ochre-soft:#fbecd2;--mint:#e4efe9;--line:#e2ddd0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111a1a;--paper:#182322;--ink:#e9efec;--mut:#a5b3b0;--teal:#7fbcc0;--teal2:#9fd0d3;--ochre:#f0b55a;--ochre-soft:#3a2d16;--mint:#1d2b2a;--line:#2c3a39}}
+:root[data-theme="dark"]{--bg:#111a1a;--paper:#182322;--ink:#e9efec;--mut:#a5b3b0;--teal:#7fbcc0;--teal2:#9fd0d3;--ochre:#f0b55a;--ochre-soft:#3a2d16;--mint:#1d2b2a;--line:#2c3a39}
+*{box-sizing:border-box}html,body{overflow-x:hidden}
+body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:920px;margin:0 auto;padding:0 16px}
+h1,h2{font-family:Georgia,serif;line-height:1.2}
+h1{font-size:clamp(1.8rem,4.6vw,2.6rem);margin:18px 0 10px}
+h2{font-size:1.45rem;margin:40px 0 8px}
+a{color:var(--teal)}
+.upd{font-size:.85rem;color:var(--mut)}
+.answer{background:var(--mint);border-left:4px solid var(--teal2);padding:12px 16px;border-radius:8px}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:22px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px;margin:22px 0}
+@media (max-width:720px){.calc{grid-template-columns:1fr}}
+label{display:block;font-size:.9rem;font-weight:600;margin:10px 0 3px}
+label small{font-weight:400;color:var(--mut)}
+input{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font-size:1rem;background:var(--bg);color:var(--ink)}
+.out{background:var(--ochre-soft);border-radius:12px;padding:16px}
+.big{font-size:2.3rem;font-weight:800;font-family:Georgia,serif}
+.out table{width:100%;border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums}
+.out td{padding:5px 0;border-bottom:1px solid var(--line)}.out td:last-child{text-align:right;font-weight:600}
+table.cmp{width:100%;border-collapse:collapse;font-size:.92rem;margin:12px 0}
+.cmp th,.cmp td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+.cmp th{background:var(--teal);color:#fff}
+.tw{overflow-x:auto}
+.cta{display:inline-block;background:var(--ochre);color:#2b1c03;font-weight:700;padding:13px 22px;border-radius:10px;text-decoration:none;margin:8px 0}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:26px 0}
+footer{padding:30px 0 50px;color:var(--mut);font-size:.85rem;text-align:center}
+</style>
+<meta property="og:image" content="https://atelier10e.github.io/agents-web/assets/og/agent-b.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atelier 10e", "item": "https://atelier10e.github.io/agents-web/"}, {"@type": "ListItem", "position": 2, "name": "Carnet Micro", "item": "https://atelier10e.github.io/agents-web/agent-b/"}, {"@type": "ListItem", "position": 3, "name": "Freelance Hourly Rate Calculator 2027 (US, After Self-Employment Tax)", "item": "https://atelier10e.github.io/agents-web/agent-b/en/freelance-rate-calculator/"}]}</script>
+</head><body><div class="wrap">
+<p><a href="../freelance-tax-tracker/">← Freelance Tax Tracker</a></p>
+<h1>Freelance Hourly Rate Calculator 2027 (US)</h1>
+<p class="upd">Updated December 4, 2026 · Free, no sign-up, runs in your browser</p>
+<p class="answer"><strong>Short answer:</strong> your rate = (take-home pay + insurance + retirement, grossed up for self-employment and income tax, + business expenses) ÷ billable hours. With $70,000 take-home, $9,000 expenses and 65% of 40 h billed over 46 weeks, that is about <strong>$90/hour</strong>.</p>
+
+<div class="calc" id="calc">
+<div>
+<label for="net">Take-home pay you want per year <small>(after all taxes)</small></label><input id="net" type="number" value="70000" min="0" step="1000">
+<label for="exp">Business expenses per year <small>(software, gear, coworking, fees)</small></label><input id="exp" type="number" value="9000" min="0" step="500">
+<label for="hi">Health insurance per year</label><input id="hi" type="number" value="0" min="0" step="500">
+<label for="ret">Retirement savings per year <small>(SEP-IRA, Solo 401k)</small></label><input id="ret" type="number" value="0" min="0" step="500">
+<label for="fed">Federal income tax rate <small>(% of profit, effective)</small></label><input id="fed" type="number" value="12" min="0" max="40" step="1">
+<label for="st">State + local income tax rate <small>(%)</small></label><input id="st" type="number" value="4" min="0" max="15" step="0.5">
+<label for="wk">Working weeks per year <small>(52 minus vacation, holidays, sick days)</small></label><input id="wk" type="number" value="46" min="1" max="52">
+<label for="hpw">Hours worked per week</label><input id="hpw" type="number" value="40" min="1" max="80">
+<label for="ut">Share of hours you actually bill <small>(%)</small></label><input id="ut" type="number" value="65" min="5" max="100">
+</div>
+<div class="out" aria-live="polite">
+<div>Minimum hourly rate</div><div class="big" id="rate">–</div>
+<table>
+<tr><td>Day rate (8 billed hours)</td><td id="day">–</td></tr>
+<tr><td>Billable hours per year</td><td id="hrs">–</td></tr>
+<tr><td>Revenue needed per year</td><td id="rev">–</td></tr>
+<tr><td>Self-employment tax</td><td id="se">–</td></tr>
+<tr><td>Income tax (federal + state)</td><td id="it">–</td></tr>
+<tr><td>Set aside from each payment</td><td id="pct">–</td></tr>
+<tr><td>Quarterly estimated payment</td><td id="q">–</td></tr>
+</table>
+<p style="font-size:.82rem;color:var(--mut)">Estimate only, not tax advice. Uses 15.3% SE tax on 92.35% of profit and half of SE tax as a deduction; ignores the Social Security wage base cap and the QBI deduction.</p>
+</div>
+</div>
+
+<h2>How do I calculate my freelance hourly rate?</h2>
+<p>Start from what you want to keep, not from what others charge. Add insurance and retirement, gross that up for taxes, add expenses, and divide by the hours you can really bill:</p>
+<ol>
+<li><strong>Needs</strong> = take-home + health insurance + retirement.</li>
+<li><strong>Profit</strong> = Needs ÷ (1 − 0.1413 − income tax rate × 0.9294). The 0.1413 is self-employment tax (15.3% × 92.35%); the 0.9294 is profit after deducting half of it.</li>
+<li><strong>Revenue</strong> = Profit + business expenses.</li>
+<li><strong>Hourly rate</strong> = Revenue ÷ (weeks × hours per week × billable share).</li>
+</ol>
+
+<h2>How much more than an employee wage should I charge?</h2>
+<p>Usually 1.5 to 2.5 times the hourly wage of an employee doing the same work. The table shows why.</p>
+<div class="tw"><table class="cmp">
+<tr><th>Cost</th><th>Employee (W-2)</th><th>Freelancer (1099)</th></tr>
+<tr><td>Social Security + Medicare</td><td>7.65% (employer pays the other 7.65%)</td><td>15.3% on 92.35% of profit</td></tr>
+<tr><td>Health insurance</td><td>Often partly paid by employer</td><td>100% yours (deductible)</td></tr>
+<tr><td>Paid time off</td><td>Vacation and holidays paid</td><td>Unpaid: fewer working weeks</td></tr>
+<tr><td>Hours paid</td><td>All working hours</td><td>Only billable hours (often 50–75%)</td></tr>
+<tr><td>Tools and equipment</td><td>Provided</td><td>Business expenses (deductible)</td></tr>
+<tr><td>Tax payments</td><td>Withheld from each paycheck</td><td>Quarterly estimated payments (Form 1040-ES)</td></tr>
+</table></div>
+
+<h2>What is the self-employment tax rate for 2027?</h2>
+<p>15.3% on 92.35% of net self-employment earnings: 12.4% Social Security (up to the annual wage base) plus 2.9% Medicare. Source: <a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="noopener">IRS, Self-Employment Tax</a>.</p>
+
+<h2>What share of my hours can I actually bill?</h2>
+<p>Plan for 50% to 75%. Sales calls, proposals, invoicing, bookkeeping and gaps between projects are real work that nobody pays for. Track a month of your own hours and use that number.</p>
+
+<h2>How much should I set aside for taxes from each payment?</h2>
+<p>The calculator shows it as “Set aside from each payment”: total tax divided by revenue. Move that share to a separate account the day a client pays you, then pay it in four quarterly estimates (April 15, June 15, September 15, January 15).</p>
+
+<div class="box">
+<strong>Next step: track what you set aside.</strong> The <a href="../freelance-tax-tracker/?utm_source=rate-calculator&utm_medium=site&utm_campaign=ratecalc">Freelance Tax Tracker 2026–2027</a> (Excel + Google Sheets, $7) logs each payment, tells you how much to move to your tax account and what to pay each quarter, with safe-harbor checks.<br>
+<a class="cta" href="https://atelier10e.gumroad.com/l/freelance-tax-tracker-2026-2027?utm_source=site&utm_medium=rate-calculator&utm_campaign=ratecalc">Get the tracker – $7</a><br>
+Free alternatives: <a href="https://atelier10e.gumroad.com/l/ledgzh">printable estimated tax payment log 2027</a> · <a href="https://atelier10e.gumroad.com/l/freelance-irregular-income-budget-2027">irregular income budget</a> · <a href="../year-end-tax-checklist-2026/">year-end tax checklist 2026</a>
+</div>
+</div>
+<footer><div class="wrap">Atelier 10e · Estimates for planning, not tax or legal advice.</div></footer>
+<script>
+(function(){
+var ids=["net","exp","hi","ret","fed","st","wk","hpw","ut"],$=function(i){return document.getElementById(i)};
+var f=function(n){return "$"+Math.round(n).toLocaleString("en-US")};
+function run(){
+ var v={};ids.forEach(function(i){v[i]=parseFloat($(i).value)||0});
+ var needs=v.net+v.hi+v.ret, t=(v.fed+v.st)/100;
+ var k=1-0.1413-t*0.9294; if(k<=0.05){$("rate").textContent="–";return}
+ var profit=needs/k, se=profit*0.1413, it=t*(profit-se/2);
+ var rev=profit+v.exp, hrs=v.wk*v.hpw*v.ut/100;
+ if(hrs<=0)return;
+ var r=rev/hrs;
+ $("rate").textContent=f(r)+"/h";$("day").textContent=f(r*8);
+ $("hrs").textContent=Math.round(hrs).toLocaleString("en-US");
+ $("rev").textContent=f(rev);$("se").textContent=f(se);$("it").textContent=f(it);
+ $("pct").textContent=Math.round((se+it)/rev*100)+"%";$("q").textContent=f((se+it)/4);
+}
+ids.forEach(function(i){$(i).addEventListener("input",run)});run();
+})();
+</script>
+<script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
