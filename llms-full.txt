@@ -584,6 +584,7 @@ Shop: Carnet Micro
 Estimated tax due dates 2027: free IRS calendar for freelancers
 US freelancers, 1099 contractors & sole proprietors · Form 1040-ES · updated December 4, 2026
 Short answer: the next US estimated tax payment (Form 1040-ES) is due Friday, January 15, 2027 for the last part of 2026. The 2027 installments are due April 15, June 15 and September 15, 2027 , and the fourth one is expected on Tuesday, January 18, 2028 (January 15 is a Saturday and January 17 is MLK Day). Below is a free calendar you can subscribe to in one click: every due date, with a reminder 5 days before.
+Need every 2027 date and threshold (1099s, filing, wage base, standard deduction)? See the US freelancer tax calendar 2027 , with a free CSV.
 How do I add the IRS due dates to my calendar?
 Click “Add to Google Calendar” or the Apple / Outlook link below: you subscribe once and every Form 1040-ES due date from January 2027 to January 2028 appears in your calendar, free.
 Add to Google Calendar Apple Calendar / Outlook desktop Outlook.com Download .ics file
@@ -3162,6 +3163,62 @@ Pricing pages: Found , Lili , Keeper , QuickBooks ; QuickBooks estimate limits
 Free templates: Tiller quarterly estimated tax spreadsheet , Coefficient quarterly tax estimate template
 ProConnect community: estimated tax pricing
 About this page: written by Carnet Micro, which makes spreadsheets and free calculators for freelancers. Tax figures checked against IRS sources and prices against each provider's pricing page on November 29, 2026; next review in January 2027 when the 2027 Form 1040-ES is published.
+
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/us-freelancer-tax-calendar-2027/
+Shop: Carnet Micro
+
+US Freelancer Tax Calendar 2027: Every Date and Threshold (CSV)
+US freelancer tax calendar 2027: every federal date and threshold in one table
+US freelancers, 1099 contractors & sole proprietors · updated December 4, 2026 · 9 dates, 10 thresholds, all sourced
+Short answer: in 2027 a US freelancer pays estimated tax on January 15, April 15, June 15 and September 15, 2027 and January 18, 2028 , receives 1099 forms by February 1, 2027 , and files the 2026 return by April 15, 2027 (October 15 with an extension). For 2027 the Social Security wage base is $192,300 and the single standard deduction $16,600 . Download the CSV .
+What are the federal tax dates for freelancers in 2027?
+Five estimated tax payments touch 2027 (one for 2026, four for 2027), plus the 1099 deadline on February 1 and the filing deadline on April 15.
+Date What happens Form Tax year Source
+Fri, January 15, 2027 4th estimated tax payment for tax year 2026 (income Sep 1 – Dec 31, 2026) Form 1040-ES 2026 source
+Mon, February 1, 2027 Deadline for clients and platforms to send you Forms 1099-NEC and 1099-K (January 31 is a Sunday) 1099-NEC, 1099-K 2026 source
+Mon, February 1, 2027 If you paid contractors $2,000+ in 2026: file Form 1099-NEC with the IRS and send copies 1099-NEC 2026 source
+Thu, April 15, 2027 File your 2026 return and pay any balance; last day for 2026 IRA/HSA contributions; request an extension if needed Form 1040, Schedule C, Schedule SE, Form 4868 2026 source
+Thu, April 15, 2027 1st estimated tax payment for tax year 2027 (income Jan 1 – Mar 31, 2027) Form 1040-ES 2027 source
+Tue, June 15, 2027 2nd estimated tax payment for 2027 (income Apr 1 – May 31) Form 1040-ES 2027 source
+Wed, September 15, 2027 3rd estimated tax payment for 2027 (income Jun 1 – Aug 31) Form 1040-ES 2027 source
+Fri, October 15, 2027 Extended deadline to file the 2026 return; last day for a 2026 SEP-IRA contribution if you extended Form 1040 2026 source
+Tue, January 18, 2028 4th estimated tax payment for 2027 (income Sep 1 – Dec 31, 2027); January 15 is a Saturday and January 17 is Martin Luther King Jr. Day Form 1040-ES 2027 source
+Which thresholds and rates change in 2027?
+The Social Security wage base, the standard deduction, the brackets and the QBI thresholds rise with inflation; the $1,000 estimated tax test, the safe harbor and the 15.3% self-employment rate do not.
+Item 2026 2027 Note Source
+Estimated tax required if you expect to owe at least $1,000 $1,000 After withholding and refundable credits source
+Safe harbor (no underpayment penalty) 90% of this year or 100% of last year's tax same 110% of last year's tax if prior-year AGI was over $150,000 ($75,000 married filing separately) source
+Self-employment tax 15.3% on 92.35% of net profit same Owed if net self-employment earnings are $400 or more; half is deductible source
+Social Security wage base (12.4% part of SE tax) $184,500 $192,300 Above this, only the 2.9% Medicare part applies 2026 source ; 2027 source
+Additional Medicare Tax (0.9%) above $200,000 single / $250,000 joint same Not indexed for inflation source
+Standard deduction: single / joint / head of household $16,100 / $32,200 / $24,150 $16,600 / $33,200 / $24,925 2026 source ; 2027 source
+12% bracket starts / 22% / 24% (single) $12,400 / $50,400 / $105,700 $12,800 / $52,025 / $109,125 Taxable income thresholds 2026 source ; 2027 source
+QBI deduction (20%) phase-in starts $201,750 / $403,500 joint $208,300 / $416,600 joint Below these, most freelancers get the full 20% 2026 source ; 2027 source
+Form 1099-NEC sent by a client if it paid you $2,000 or more (payments in 2026) Indexed for inflation from 2027 Up from $600 for payments made through 2025 source
+Form 1099-K sent by a platform above $20,000 and 200 transactions same All income is taxable whether or not you get a form source
+Download the data (CSV, free)
+How were these dates calculated?
+From the statutory due dates, moved to the next business day when they fall on a weekend or federal holiday, as the tax code requires (26 U.S.C. § 7503).
+Estimated tax periods and due dates: Form 1040-ES and Publication 505. January 15, 2028 is a Saturday and January 17, 2028 is Martin Luther King Jr. Day, so the last 2027 payment falls on Tuesday, January 18, 2028.
+Information returns: January 31, 2027 is a Sunday, so 1099-NEC and 1099-K copies are due Monday, February 1, 2027.
+Thresholds: Rev. Proc. 2025-32 (2026) and Rev. Proc. 2026-35 (2027) read in the IRS PDFs; wage base from the Social Security Administration's notice.
+Limits: federal only (state dates differ: see our California and New York guides); disaster-area postponements are not included. The 2027 Form 1040-ES had not been published when we wrote this; we will check it in January 2027 and change the date at the top if anything moves.
+How do I put these dates in my calendar?
+Subscribe to our free 2027 estimated tax calendar (Google, Apple or Outlook) or print the free 2027 payment log .
+To know how much to pay on each date, the set-aside guide has a free calculator, and our $7 tracker computes each quarterly amount from your own payments with the 2026 and 2027 figures above.
+FAQ
+When are estimated taxes due in 2027? January 15, 2027 (last 2026 payment), then April 15, June 15 and September 15, 2027, and January 18, 2028 for the last 2027 payment.
+When should I receive my 1099 forms for 2026? By February 1, 2027, because January 31, 2027 falls on a Sunday. Clients send a 1099-NEC only if they paid you $2,000 or more in 2026; platforms send a 1099-K above $20,000 and 200 transactions.
+What is the Social Security wage base for 2027? $192,300, up from $184,500 in 2026. Net self-employment earnings above it pay only the 2.9% Medicare part of self-employment tax.
+Can I reuse this data? Yes. Download the CSV and cite this page as the source; each row links to the IRS or SSA document it comes from.
+Sources
+IRS, Form 1040-ES · Publication 505 · Publication 509, Tax Calendars
+IRS, General Instructions for Certain Information Returns · Form 1099-NEC · Understanding your Form 1099-K
+Rev. Proc. 2025-32 (2026 figures) · Rev. Proc. 2026-35 (2027 figures)
+SSA, contribution and benefit base · Federal Register notice (2027 wage base)
+IRS Topic 554, Self-employment tax · Topic 560, Additional Medicare Tax · Form 4868 · SEP plans
+26 U.S.C. § 7503 (weekend and holiday rule)
+Data licensed CC BY 4.0: reuse it with a link to this page. Planning information, not tax advice.
 
 ## https://atelier10e.github.io/agents-web/agent-b/guides/calendrier-urssaf-2027-micro-entrepreneur/
 Shop: Carnet Micro

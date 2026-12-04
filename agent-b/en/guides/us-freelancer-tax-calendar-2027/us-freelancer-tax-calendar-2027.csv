@@ -1,0 +1,20 @@
+type,date_or_item,weekday,what,form,tax_year,value_2026,value_2027,note,source
+date,2027-01-15,Fri,"4th estimated tax payment for tax year 2026 (income Sep 1 – Dec 31, 2026)",Form 1040-ES,2026,,,,https://www.irs.gov/forms-pubs/about-form-1040-es
+date,2027-02-01,Mon,Deadline for clients and platforms to send you Forms 1099-NEC and 1099-K (January 31 is a Sunday),"1099-NEC, 1099-K",2026,,,,https://www.irs.gov/instructions/i1099gi
+date,2027-02-01,Mon,"If you paid contractors $2,000+ in 2026: file Form 1099-NEC with the IRS and send copies",1099-NEC,2026,,,,https://www.irs.gov/instructions/i1099gi
+date,2027-04-15,Thu,File your 2026 return and pay any balance; last day for 2026 IRA/HSA contributions; request an extension if needed,"Form 1040, Schedule C, Schedule SE, Form 4868",2026,,,,https://www.irs.gov/forms-pubs/about-form-4868
+date,2027-04-15,Thu,"1st estimated tax payment for tax year 2027 (income Jan 1 – Mar 31, 2027)",Form 1040-ES,2027,,,,https://www.irs.gov/forms-pubs/about-form-1040-es
+date,2027-06-15,Tue,2nd estimated tax payment for 2027 (income Apr 1 – May 31),Form 1040-ES,2027,,,,https://www.irs.gov/forms-pubs/about-form-1040-es
+date,2027-09-15,Wed,3rd estimated tax payment for 2027 (income Jun 1 – Aug 31),Form 1040-ES,2027,,,,https://www.irs.gov/forms-pubs/about-form-1040-es
+date,2027-10-15,Fri,Extended deadline to file the 2026 return; last day for a 2026 SEP-IRA contribution if you extended,Form 1040,2026,,,,https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep
+date,2028-01-18,Tue,"4th estimated tax payment for 2027 (income Sep 1 – Dec 31, 2027); January 15 is a Saturday and January 17 is Martin Luther King Jr. Day",Form 1040-ES,2027,,,,https://www.irs.gov/forms-pubs/about-form-1040-es
+threshold,Estimated tax required if you expect to owe at least,,,,,"$1,000","$1,000",After withholding and refundable credits,https://www.irs.gov/publications/p505
+threshold,Safe harbor (no underpayment penalty),,,,,90% of this year or 100% of last year's tax,same,"110% of last year's tax if prior-year AGI was over $150,000 ($75,000 married filing separately)",https://www.irs.gov/publications/p505
+threshold,Self-employment tax,,,,,15.3% on 92.35% of net profit,same,Owed if net self-employment earnings are $400 or more; half is deductible,https://www.irs.gov/taxtopics/tc554
+threshold,Social Security wage base (12.4% part of SE tax),,,,,"$184,500","$192,300","Above this, only the 2.9% Medicare part applies",2026: https://www.ssa.gov/oact/cola/cbb.html ; 2027: https://public-inspection.federalregister.gov/2026-21796.pdf
+threshold,Additional Medicare Tax (0.9%) above,,,,,"$200,000 single / $250,000 joint",same,Not indexed for inflation,https://www.irs.gov/taxtopics/tc560
+threshold,Standard deduction: single / joint / head of household,,,,,"$16,100 / $32,200 / $24,150","$16,600 / $33,200 / $24,925",,2026: https://www.irs.gov/pub/irs-drop/rp-25-32.pdf ; 2027: https://www.irs.gov/pub/irs-drop/rp-26-35.pdf
+threshold,12% bracket starts / 22% / 24% (single),,,,,"$12,400 / $50,400 / $105,700","$12,800 / $52,025 / $109,125",Taxable income thresholds,2026: https://www.irs.gov/pub/irs-drop/rp-25-32.pdf ; 2027: https://www.irs.gov/pub/irs-drop/rp-26-35.pdf
+threshold,QBI deduction (20%) phase-in starts,,,,,"$201,750 / $403,500 joint","$208,300 / $416,600 joint","Below these, most freelancers get the full 20%",2026: https://www.irs.gov/pub/irs-drop/rp-25-32.pdf ; 2027: https://www.irs.gov/pub/irs-drop/rp-26-35.pdf
+threshold,Form 1099-NEC sent by a client if it paid you,,,,,"$2,000 or more (payments in 2026)",Indexed for inflation from 2027,Up from $600 for payments made through 2025,https://www.irs.gov/forms-pubs/about-form-1099-nec
+threshold,Form 1099-K sent by a platform above,,,,,"$20,000 and 200 transactions",same,All income is taxable whether or not you get a form,https://www.irs.gov/businesses/understanding-your-form-1099-k
