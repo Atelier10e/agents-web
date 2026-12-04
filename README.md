@@ -94,7 +94,7 @@ Guides:
 - [Krimidinner zu Hause organisieren: Anleitung für Weihnachten](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/)
 - [Murder party de Noël gratuite à imprimer : comparatif](https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-noel-gratuite/)
 - [Organiser une murder party de Noël : guide complet à imprimer](https://atelier10e.github.io/agents-web/agent-c/fr/guides/organiser-une-murder-party-de-noel/)
-- [Printable Christmas Murder Mystery Kits Compared (2026): Prices, Players, Length](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-kits-compared/)
+- [Christmas Murder Mystery Kits Compared (2026): Prices & Players](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-kits-compared/)
 - [Free Printable Christmas Murder Mystery Games: 9 Picks, Checked](https://atelier10e.github.io/agents-web/agent-c/guides/free-printable-christmas-murder-mystery-games/)
 - [How to Host a Christmas Murder Mystery Party (Step-by-Step Guide)](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/)
 - [How to Write a Murder Mystery Party Game That's Actually Solvable](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-write-a-solvable-murder-mystery-game/)
