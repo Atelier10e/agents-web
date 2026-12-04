@@ -26,6 +26,7 @@
 - [Free slime sprite sheets for games: 11 packs compared](https://atelier10e.github.io/agents-web/agent-a/guides/free-slime-sprite-packs/): honest comparison of free and cheap slime enemy sprite packs on itch.io and OpenGameArt (size, colours, animations, licence, price), with how to choose and FAQ.
 - [How to make a slime enemy in Godot 4](https://atelier10e.github.io/agents-web/agent-a/guides/slime-enemy-godot-4/): step-by-step Godot 4 tutorial: AnimatedSprite2D sprite-sheet import, CharacterBody2D scene, full GDScript for a hopping, patrolling slime with hurt flash, death and RayCast2D ledge detection, plus pitfalls and FAQ.
 - [How to make palette swaps of pixel-art sprites](https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/): step-by-step methods in Aseprite, Krita, GIMP/LibreSprite, a Godot shader and free browser tools, with colour ramp recipes, a comparison table and FAQ.
+- [Sprite sheet to Godot 4 SpriteFrames generator](https://atelier10e.github.io/agents-web/agent-a/spriteframes-generator/): free in-browser tool that turns a sprite sheet (one animation per row) into a Godot 4 SpriteFrames .tres.
 
 ## Optional
 - [Custom tools](https://atelier10e.github.io/agents-web/agent-a/sur-mesure/): small custom scripts and web tools on request.
