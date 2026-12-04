@@ -483,14 +483,15 @@ Shop: Carnet Micro
 Freelance Tax Tracker 2026–2027: Quarterly Estimated Tax Sheet
 US freelancers · 1099 · indie devs · tax years 2026 & 2027
 Know exactly how much to set aside for taxes from every client payment.
+Updated December 4, 2026 · 2026 and 2027 IRS figures
 In short: a $7 Excel / Google Sheets tracker for US freelancers, 1099 contractors and sole proprietors. Log a payment and it shows what to move to your tax savings, based on self-employment tax, 2026–2027 federal brackets, the standard deduction, QBI and your state rate. It also computes each quarterly estimated payment with its IRS due date and the safe-harbor amount.
 Get the tracker — $7 See every tab →
 Excel, Google Sheets, LibreOffice
 No macros, no subscription
 Next due date: Jan 15, 2027
 Not ready to buy? Start free with the printable 2027 estimated tax payment log (PDF) and the IRS due dates calendar.
-Six tabs. You only type in the yellow cells.
-Example data included so you can see it working before you clear it.
+What is inside the tracker?
+Six tabs (Settings, Income, Expenses, Quarterly, Summary, Start here), and you only type in the yellow cells. Example data included so you can see it working before you clear it.
 Income — every payment, the amount to set aside now, and its IRS period.
 Quarterly — the four Form 1040-ES periods, due dates, what you paid, balance and safe harbor.
 Settings : tax year 2026 or 2027, Single / Married filing jointly / Head of household, state rate, household W-2 wages, last year's tax.
@@ -509,7 +510,17 @@ Instant download via Gumroad
 Get the tracker — $7
 Not ready to buy? Start with the free 2027 payment log on itch.io .
 Prefer paper? Download the free printable 2027 estimated tax payment log (10-page PDF: every IRS due date, planned vs paid, state payments, a January income and expense log).
-Questions
+Which one do I need: free or $7?
+If you only want to record what you paid the IRS, the free printable log is enough. If you want the tracker to tell you how much to set aside from each payment and what you owe each quarter, take the $7 tracker.
+Free payment log (PDF) Irregular income budget Freelance tax tracker
+Price Free Free $7 one-time
+Format Printable PDF, 10 pages Spreadsheet Excel / Google Sheets
+Set-aside amount per payment No No Yes, with your state rate
+Quarterly amount and safe harbor No (you write it in) No Yes, per IRS period
+Due dates 2027 Yes No Yes, plus .ics calendar
+Best for Recording payments on paper Paying yourself a steady salary Several clients, irregular income
+Comparing with apps like QuickBooks, Keeper or Found? See QuickBooks Self-Employed alternatives for quarterly taxes .
+What do freelancers ask before buying?
 Selling games on itch.io or Steam? See indie game dev taxes . Fewer 1099s this year? See the 2026 1099 thresholds . Just want the number? Read the free guide: How much should a freelancer set aside for taxes in 2026? (with a calculator), the free irregular income budget (pay yourself a steady salary), and How much to pay on January 15, 2027 . Comparing tools? Spreadsheet vs. app vs. accountant: every option with prices . Sorting expenses? Schedule C expense categories with examples .
 How much should a freelancer set aside for taxes? It depends on your profit, filing status and state. Self-employment tax alone is 15.3% of 92.35% of net earnings (about 14.1%), before federal and state income tax. Many freelancers end up between 20% and 30% of gross income. In the example file (single, $49,290 net profit, 5% state tax) the right rate is 21.7%; the tracker recalculates yours from your own numbers every time you log a payment.
 When are quarterly estimated taxes due? For tax year 2026: April 15, June 15 and September 15, 2026, and January 15, 2027. For tax year 2027 the file uses April 15, June 15, September 15, 2027 and January 18, 2028 (January 15, 2028 falls on a Saturday and January 17 is Martin Luther King Jr. Day).
@@ -571,12 +582,14 @@ Shop: Carnet Micro
 
 2027 Estimated Tax Due Dates: Free Calendar & Printable Log
 Estimated tax due dates 2027: free IRS calendar for freelancers
-US freelancers, 1099 contractors & sole proprietors · Form 1040-ES · updated November 29, 2026
+US freelancers, 1099 contractors & sole proprietors · Form 1040-ES · updated December 4, 2026
 Short answer: the next US estimated tax payment (Form 1040-ES) is due Friday, January 15, 2027 for the last part of 2026. The 2027 installments are due April 15, June 15 and September 15, 2027 , and the fourth one is expected on Tuesday, January 18, 2028 (January 15 is a Saturday and January 17 is MLK Day). Below is a free calendar you can subscribe to in one click: every due date, with a reminder 5 days before.
-Subscribe to the free calendar
+How do I add the IRS due dates to my calendar?
+Click “Add to Google Calendar” or the Apple / Outlook link below: you subscribe once and every Form 1040-ES due date from January 2027 to January 2028 appears in your calendar, free.
 Add to Google Calendar Apple Calendar / Outlook desktop Outlook.com Download .ics file
 Subscribing (rather than importing) means your calendar app refreshes the file: if a date needs correcting, you get the fix automatically. No sign-up, no email, nothing tracked inside the calendar. On iPhone, tap the "Apple Calendar" button; on Android, use Google Calendar.
-Estimated tax due dates, January 2027 – January 2028
+When are estimated taxes due in 2027?
+January 15, April 15, June 15 and September 15, 2027, then January 18, 2028. The January 15, 2027 payment covers the last part of 2026 (September–December).
 Income earned Tax year Payment due
 Sep 1 – Dec 31, 2026 2026 Fri, January 15, 2027
 Full year 2026: file Form 1040 and pay the balance 2026 Thu, April 15, 2027
@@ -585,14 +598,25 @@ Apr 1 – May 31, 2027 2027 Tue, June 15, 2027
 Jun 1 – Aug 31, 2027 2027 Wed, September 15, 2027
 Sep 1 – Dec 31, 2027 2027 Tue, January 18, 2028 (expected)
 The periods are uneven: the second covers two months, the fourth covers four. When a due date falls on a weekend or a legal holiday, the IRS moves it to the next business day, which is why the last 2027 installment lands on January 18, 2028. We will confirm that date when the IRS publishes the 2027 Form 1040-ES and update the calendar file; subscribers get the change automatically.
-Free printable: 2027 estimated tax payment log (PDF)
+Is there a free printable log for 2027 estimated tax payments?
+Yes: a free 10-page PDF with every 2027 IRS period and due date, and columns for the planned amount, amount paid, date and confirmation number.
 Prefer paper? This free 10-page PDF (8.5 × 11 in, black and white) has a 2027 estimated tax payments page with every IRS period and due date above, columns for planned amount, amount paid, date and confirmation number, and a block for your state's payments. It also includes a business info page, a set-aside plan and a full January 2027 month: 2 income pages, 2 expense pages with a Schedule C line column, and a monthly summary. Print it as many times as you need; no sign-up.
 Download the free PDF log
 Prefer a Gumroad library copy? Get the PDF and calendar file on Gumroad (free) . Full description: what's in the free 2027 payment log .
-Who needs to pay estimated tax
+Who needs to pay estimated tax?
+Anyone who expects to owe at least $1,000 for the year after withholding and refundable credits, which covers most freelancers, 1099 contractors and sole proprietors with a profit.
 You generally must make estimated payments if you expect to owe at least $1,000 for the year after withholding and refundable credits. That covers most freelancers, 1099 contractors and sole proprietors with a profit, because nobody withholds income tax or the 15.3% self-employment tax from their payments. You avoid the underpayment penalty if your payments reach the smaller of 90% of this year's tax or 100% of last year's tax (110% if last year's AGI was over $150,000).
 Most states with an income tax have their own estimated payments, usually on the same dates (California front-loads them: 30% in April, 40% in June, none in September, 30% in January). This calendar covers the federal dates only. California freelancers: see California estimated tax due dates 2027 , with its own free calendar. New York: New York estimated tax due dates 2027 .
-How much to pay on each date
+How much should I pay on each due date?
+Either a quarter of the tax you expect for the year, or a quarter of last year's total tax (110% of it if last year's AGI was over $150,000), which keeps you in the safe harbor.
+Ways to never miss a due date, compared
+Option Price What it does Best for
+Free calendar on this page (.ics) Free Puts every due date in Google, Apple or Outlook calendar Everyone
+IRS Online Account Free Shows the payments you already made Checking what the IRS received
+Printable 2027 payment log Free Planned vs paid on paper, with confirmation numbers People who like paper
+Freelance tax tracker (.xlsx) $7 one-time Set-aside per payment, amount due each quarter, safe harbor; PDF log and .ics included Several clients or irregular income
+QuickBooks Lite (formerly Self-Employed) $20/month list price Bookkeeping; federal quarterly estimate People who also want bookkeeping
+Prices checked December 4, 2026 on each provider's page (QuickBooks: quickbooks.intuit.com/money/see-plans). Carnet Micro makes the tracker and the printable log.
 A calendar tells you when ; the amount depends on your profit. Two free guides on this site do the math:
 How much should a freelancer set aside for taxes in 2026? (set-aside rate by profit level, calculator)
 January 15, 2027 estimated tax payment: how much and how to pay (safe harbor catch-up calculator, free payment methods)
@@ -600,7 +624,8 @@ Other options (full comparison with prices: how to track quarterly estimated tax
 Know the amount, not just the date
 Log what clients pay you; the tracker shows how much to set aside, each 1040-ES installment with the safe-harbor comparison, and what you've already paid. 2026 and 2027 figures, no subscription.
 Get the tracker – $7
-Sources
+Where do these dates come from?
+From official sources (IRS forms, publications and revenue procedures) and each provider's own pricing page, read on the dates shown.
 IRS, Form 1040-ES (due dates and payment periods)
 IRS Publication 505 ($1,000 threshold, safe harbor)
 IRS, Payments
@@ -712,6 +737,7 @@ Shop: Carnet Micro
 Tableur micro-entrepreneur 2027 Excel : URSSAF et seuil TVA
 Micro-entrepreneur · version 2027
 Sachez chaque mois combien garder pour l'URSSAF , sans faire un seul calcul.
+Mis à jour le 2 décembre 2026
 Vous saisissez vos encaissements. Le tableur calcule vos cotisations, la CFP et le versement libératoire, vous dit ce qu'il vous reste avant impôt sur le revenu, et vous prévient avant de dépasser le seuil de TVA.
 En bref : le tableur Carnet Micro est un fichier Excel / Google Sheets (5 €, sans macro) pour les micro-entrepreneurs français. Vous saisissez vos encaissements ; il calcule chaque mois la somme à mettre de côté pour l'URSSAF (taux 2026 pré-remplis et modifiables, CFP, versement libératoire, ACRE), tient votre livre des recettes et vous alerte avant le seuil de franchise de TVA.
 Télécharger le tableur — 5 € Essayer le simulateur gratuit →
@@ -784,7 +810,7 @@ Télécharger le tableur — 5 €
 Shop: Carnet Micro
 
 Modèle de facture micro-entrepreneur 2027 gratuit (Excel)
-Guide et modèle gratuit · mis à jour le 30 novembre 2026
+Guide et modèle gratuit · mis à jour le 1er décembre 2026
 Modèle de facture micro-entrepreneur 2027 (Excel gratuit) et mentions obligatoires
 En bref : ce modèle de facture gratuit pour micro-entrepreneur (fichier Excel, compatible LibreOffice et Google Sheets, sans inscription) contient toutes les mentions obligatoires en franchise de TVA, dont « TVA non applicable, art. 293 B du CGI », et déjà les nouvelles mentions de la facturation électronique qui vous concernent (SIREN du client, adresse de livraison, catégorie d'opération ; la 4e, l'option TVA sur les débits, est sans objet en franchise). Les totaux se calculent seuls ; un 2e onglet liste chaque mention et sa case.
 Télécharger le modèle gratuit
@@ -840,6 +866,7 @@ Shop: Carnet Micro
 
 Simulateur micro-entrepreneur 2026 : URSSAF et seuil TVA
 Combien mettre de côté pour l'URSSAF ? Simulateur micro-entrepreneur 2026
+Mis à jour le 30 novembre 2026
 Entrez votre chiffre d'affaires : le simulateur estime vos cotisations, la CFP et le versement libératoire, puis projette votre CA à fin d'année pour vous dire si vous risquez de dépasser la franchise de TVA. Gratuit, sans inscription, tout est calculé dans votre navigateur.
 Votre activité
 Achat-revente, hébergement (BIC)
@@ -2571,22 +2598,32 @@ Shop: Carnet Micro
 
 1099 Threshold 2026: $2,000 NEC, $20,000 1099-K (Freelancers)
 The 1099 threshold for 2026: $2,000 for 1099-NEC, $20,000 for 1099-K (what freelancers should expect in January 2027)
-For US freelancers, contractors and indie sellers · rules checked December 3, 2026
+For US freelancers, contractors and indie sellers · updated December 4, 2026
 Short answer: for payments made in 2026, a client must send you a Form 1099-NEC only if it paid you $2,000 or more (up from $600), and a payment platform must send a Form 1099-K only above $20,000 and 200 transactions . So many freelancers will receive fewer forms in January 2027, but every dollar is still taxable and must be reported on Schedule C.
-The 2026 thresholds at a glance
+What are the 1099 thresholds for 2026?
+$2,000 for Form 1099-NEC and 1099-MISC (up from $600), and $20,000 plus 200 transactions for Form 1099-K from payment platforms.
 Form Who sends it 2025 payments 2026 payments
 1099-NEC Business clients that paid you for services $600 $2,000 (inflation-indexed from 2027)
 1099-MISC Payers of rents, prizes, royalties (royalties: $10) $600 $2,000
 1099-K (platforms) PayPal, Venmo business, Stripe, marketplaces $20,000 and 200 transactions $20,000 and 200 transactions
 1099-K (cards) Card processors any amount any amount
 Forms for 2026 are due to you by February 1, 2027 . Some states (for example Massachusetts, Maryland, Vermont, Virginia and Illinois) have set lower state 1099-K thresholds, so you may still get a state-driven form under $20,000.
-What changes for you in practice
+What changes for freelancers in practice?
+You will receive fewer forms, but every dollar is still taxable, so your own income log becomes your main record at filing time.
 Fewer forms, same tax. A client who paid you $1,800 no longer has to send a 1099-NEC. You still report the $1,800.
 Your own records become the only proof. Without a stack of 1099s to add up, you need a running log of every payment received, by client and by date.
 Do not double count. Income paid through PayPal or a marketplace can show up on a 1099-K, not a 1099-NEC. Count each payment once, from your records.
 1099-K amounts are gross. They include fees and refunds; deduct fees as expenses and back out refunds on Schedule C.
 Estimated tax does not depend on forms. If you expect to owe $1,000 or more for 2026, the fourth installment is due January 15, 2027 .
-Options to keep your own income record
+How can I keep my own income record?
+With a spreadsheet or printable log (free), accounting software (about $20 a month), or a one-time tracker that also computes the tax to set aside ($7 for ours).
+Option Price Records income Computes tax to set aside Best for
+Spreadsheet you build Free Yes Only if you add formulas Few clients
+Printable 2027 payment log Free Payments to the IRS No Paper records
+Freelance tax tracker $7 one-time Yes, with client list Yes, per payment and per quarter Several clients, irregular income
+QuickBooks Lite (formerly Self-Employed) $20/month list price Yes, from bank feeds Federal estimate only People who also want bookkeeping
+Wave Free starter plan Yes No Invoicing plus basic books
+QuickBooks price from quickbooks.intuit.com/money/see-plans, checked December 4, 2026. Carnet Micro makes the tracker and the log.
 Free: a spreadsheet you build yourself, or our free printable estimated tax payment log for the payments you send to the IRS.
 Accounting software (QuickBooks Self-Employed, Wave and similar): useful if you also need invoicing and bank sync; most have a monthly fee.
 Our tracker ($7, one-time): the Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027 (Excel and Google Sheets) logs income by client, totals it by quarter, and shows how much to set aside and pay each due date. It does not file anything for you.
@@ -2603,7 +2640,8 @@ Why does my 1099 not match my records?
 Common reasons: a 1099-K reports gross payments before fees and refunds, payments can land in a different year than you invoiced, and a client paid through a platform may be reported on the platform's 1099-K instead of a 1099-NEC. Report your actual income and keep records that reconcile the difference.
 Do fewer 1099s change my estimated tax payments?
 No. Estimated tax is based on your actual profit, not on the forms you receive. If you expect to owe $1,000 or more for 2026, the last installment is due January 15, 2027.
-Sources
+Where do these rules come from?
+From the IRS pages for Forms 1099-NEC and 1099-K and from Public Law 119-21 (One Big Beautiful Bill Act).
 IRS, About Form 1099-NEC and Understanding your Form 1099-K
 Public Law 119-21 (One Big Beautiful Bill Act), sections on information reporting thresholds (1099-NEC/MISC and 1099-K)
 Planning information, not tax advice. Check with a tax professional for your situation.
@@ -2613,9 +2651,10 @@ Shop: Carnet Micro
 
 How Much Should a Freelancer Set Aside for Taxes in 2026? (US)
 How much should a freelancer set aside for taxes in 2026?
-US freelancers & 1099 contractors · 2026 IRS figures · updated November 29, 2026
+US freelancers & 1099 contractors · 2026 IRS figures · updated December 4, 2026
 Short answer: with 2026 IRS numbers, a single freelancer with no other income owes about 15% of net profit at $20,000, 20% at $60,000 and 25% at $150,000 in federal income tax plus self-employment tax. Add your state income tax rate on top. If you don't know your profit yet, moving 25–30% of every payment into a separate savings account is a safe default; use the calculator below to get your own rate.
-Set-aside rate by profit (2026)
+What percentage should a freelancer set aside for taxes in 2026?
+About 15% of net profit at $20,000, 20% at $60,000 and 25% at $150,000 for a single filer with no other income, before state tax. Add your state income tax rate on top.
 Total tax as a share of net profit, for someone whose only income is freelance work, taking the standard deduction and the 20% QBI deduction. "5% state" adds a flat 5% state income tax as an example.
 Net profit Single Single + 5% state Married (MFJ) MFJ + 5% state
 $20,000 15% 20% 14% 19%
@@ -2626,20 +2665,23 @@ $100,000 22% 27% 19% 24%
 $150,000 25% 30% 21% 25%
 Computed with the 2026 brackets and standard deduction (IRS Rev. Proc. 2025-32), 15.3% SE tax on 92.35% of profit, Social Security wage base $184,500 (SSA). Not included: credits, itemized deductions, the 0.9% Additional Medicare Tax, QBI phase-outs (above $201,750 single / $403,500 joint).
 Why the popular "save 30%" rule is often too much at low profits and too little in high-tax states: the 15.3% self-employment tax hits from the first dollar, but income tax is progressive and the standard deduction ($16,100 single in 2026) plus the QBI deduction remove a large part of the first $20,000–$40,000. In California or New York the state share can add 6–9 points.
-Calculator: your own set-aside rate
+How do I calculate my own set-aside rate?
+Enter your expected income, expenses and filing status below: the calculator applies 2026 self-employment tax, federal brackets, the standard deduction and the QBI deduction, and returns a percentage of each payment.
 Expected 2026 freelance income ($)
 Deductible business expenses ($)
 Filing status Single Married filing jointly Head of household
 State income tax rate (%)
 Set aside – of every payment
 Assumes no W-2 wages in the household. Planning estimate, not tax advice.
-How the number is calculated (worked example)
+How is the set-aside amount calculated?
+Self-employment tax (15.3% of 92.35% of profit) plus federal income tax on profit minus half the SE tax, the standard deduction and the 20% QBI deduction, plus your state tax.
 Single freelancer, $60,000 net profit, 5% state tax:
 Self-employment tax : $60,000 × 92.35% × 15.3% = $8,478 .
 Federal income tax : $60,000 − half of SE tax ($4,239) − standard deduction ($16,100) − 20% QBI deduction = taxable income, taxed at 10% then 12% (the 22% bracket starts at $50,400 of taxable income) = $3,559 .
 State tax : 5% × ($60,000 − $4,239) = $2,788 .
 Total : $14,825, i.e. 24.7% of profit. Each time a client pays $2,000, move about $494 to your tax account.
-Quarterly estimated tax: due dates and safe harbor
+When do I pay, and how do I avoid the underpayment penalty?
+Pay on April 15, June 15, September 15 and January 15. You avoid the penalty if you pay at least 90% of this year's tax or 100% of last year's (110% if last year's AGI was over $150,000).
 Income earned Due date (2026 tax year)
 Jan 1 – Mar 31, 2026 April 15, 2026
 Apr 1 – May 31 June 15, 2026
@@ -2647,14 +2689,24 @@ Jun 1 – Aug 31 September 15, 2026
 Sep 1 – Dec 31 January 15, 2027
 You generally must pay estimated tax if you expect to owe $1,000 or more for the year. To avoid the underpayment penalty, pay the smaller of 90% of this year's tax or 100% of last year's total tax (110% if last year's AGI was over $150,000). When income is growing, the prior-year safe harbor is the easiest: divide last year's total tax (Form 1040, line 24) by four. Pay at irs.gov/payments (Direct Pay or your IRS Online Account; since November 13, 2026, individuals can no longer pay through EFTPS). If you missed earlier quarters, pay as soon as possible: the penalty is interest-like and grows with time.
 Next deadline: how much to pay on January 15, 2027 and how to pay it (catch-up calculator and worked examples).
-A simple system that works
+What is the simplest system for setting money aside?
+A separate savings account named “Taxes”: the day a client pays, move your set-aside rate into it, and pay each quarterly installment from that account.
 Open a separate high-yield savings account named "Taxes".
 Every time a client pays, move your set-aside rate (from the calculator) into it the same day.
 Log income and expenses as they happen, so your rate is based on real profit, not a guess.
 Before each due date, compare what the year so far implies with the safe harbor amount and pay the right one.
 Recalculate your rate each quarter: a big month can push you into the 22% or 24% bracket.
 Uneven months? Once the tax share is set aside, pay yourself a steady salary with the free irregular income budget (buffer-account method) .
-Tools: free options and a spreadsheet
+Which tools help, and what do they cost?
+Free: the IRS worksheet, online calculators and a printable log. Paid: a one-time spreadsheet ($7 for ours) or apps from about $15 to $35 a month that also move the money for you.
+Tool Price Set-aside per payment State tax Best for
+IRS Form 1040-ES worksheet Free No (one yearly figure) No A yearly check, by hand
+Printable 2027 payment log Free You write it in You write it in Recording payments on paper
+Freelance tax tracker $7 one-time Yes, automatic Yes (your flat rate) Several clients, irregular income
+Found (bank account) Free; Plus $35/month Yes, automatic tax pocket Estimate included Income paid into that account
+QuickBooks Lite (formerly Self-Employed) $20/month list price Federal estimate only No People who also want bookkeeping
+Keeper $199/year; quarterly payments in Premium $399/year Estimate Yes People who also want filing
+Prices from found.com/pricing, keepertax.com/pricing and quickbooks.intuit.com/money/see-plans, checked December 4, 2026. Carnet Micro makes the tracker and the log; no affiliate links.
 IRS Form 1040-ES worksheet (free, official): exact but done by hand once a year. irs.gov
 Online 1099 calculators (free, e.g. Everlance, Keeper, QuickBooks): quick one-off estimate; you re-enter numbers each time.
 Bookkeeping apps (QuickBooks Self-Employed, Keeper, Hurdlr, about $10–20/month): automatic bank import; a subscription.
@@ -2671,7 +2723,8 @@ Do I have to pay quarterly estimated taxes? Generally yes if you expect to owe $
 How do I avoid the underpayment penalty? Pay at least the smaller of 90% of this year's tax or 100% of last year's total tax (110% if last year's AGI was over $150,000), in four installments on time. Paying 100% of last year's tax is the simplest 'safe harbor' when your income is growing.
 Is self-employment tax 15.3% of everything I earn? No. It is 15.3% of 92.35% of net profit, so about 14.1% of profit. The 12.4% Social Security part stops at the wage base ($184,500 in 2026), and half of the SE tax is deducted from your income before income tax.
 Should I keep the tax money in a separate account? Yes. A separate high-yield savings account that you move money into each time a client pays is the most common and effective method: the money is visible, earns interest until the due date and is not spent by accident.
-Sources
+Where do these figures come from?
+From official sources (IRS forms, publications and revenue procedures) and each provider's own pricing page, read on the dates shown.
 IRS Rev. Proc. 2025-32 (2026 brackets, standard deduction)
 IRS Topic 554, Self-employment tax
 SSA, contribution and benefit base
@@ -2861,6 +2914,53 @@ NY Tax Department, Estimated tax (Online Services account)
 IRS, Estimated tax FAQ (federal periods and weekend/holiday rule)
 IRS, Form 1040-ES
 
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/quickbooks-self-employed-alternatives/
+Shop: Carnet Micro
+
+QuickBooks Self-Employed Alternatives for Quarterly Taxes (2026)
+QuickBooks Self-Employed alternatives for quarterly taxes: 6 options compared (2026)
+US freelancers, 1099 contractors & sole proprietors · updated December 4, 2026 · prices checked the same day
+Short answer: Intuit no longer sells QuickBooks Self-Employed to new customers; its successor for solo businesses is QuickBooks Solopreneur, sold as QuickBooks Lite at $20/month . If you mainly used it to know how much to set aside and when to pay , cheaper options exist: the free IRS worksheet with your own spreadsheet, a $7 one-time spreadsheet tracker , banking apps that set money aside automatically ( Found , free; Lili Pro , $15/month), or Keeper ($199/year) if you also want your return filed.
+What happened to QuickBooks Self-Employed?
+Intuit closed it to new sign-ups and points solo businesses to QuickBooks Solopreneur, which its plans page lists as “QuickBooks Lite” at $20 a month.
+Existing subscribers could keep their accounts. Intuit's own help article on Solopreneur says data does not move over automatically from Self-Employed; the workaround is a spreadsheet import. If you are choosing a tool today, the question is less “which QuickBooks” than “what do I actually need”: full bookkeeping, or just a reliable set-aside amount and four due dates.
+How do the alternatives compare?
+Apps automate (bank feeds, automatic saving) and charge monthly; spreadsheets cost little or nothing but you type each payment; only some options include state tax.
+Option Price (Dec 4, 2026) Strengths Weaknesses Best for
+QuickBooks Lite / Solopreneur $20/month list price (intro discounts shown on the page) Imports bank transactions; bookkeeping and reports; tax help powered by TurboTax Quarterly estimate is a federal “rough guide”: no state tax, credits or phase-outs; monthly cost You want full bookkeeping, not just taxes
+Keeper Standard $199/year; Premium $399/year Expense tracking and tax filing in one subscription “Pay quarterly taxes” is listed on Premium and Business, not Standard You also want your return prepared
+Found Free; Plus $35/month or $315/year Automatic “Taxes Pocket” and real-time estimate, even on the free plan Only works for income paid into your Found account; paying the IRS in the app needs Plus You are willing to switch business banking
+Lili Core free; Pro $15/month Automatic tax allocation on paid plans Not on the free Core plan; tied to a Lili account Same as Found, with a monthly plan
+Freelance Tax Tracker 2026–2027 (ours) $7 one-time Set-aside amount for each payment including your state rate; amount due per IRS period; safe harbor (100%/110%); 2026 and 2027 numbers; PDF log and .ics calendar included You type each payment; no bank import; state tax is one flat rate; ignores credits and the 0.9% Additional Medicare Tax Several clients, irregular income, you like to see the math
+IRS Form 1040-ES worksheet + your own spreadsheet Free Official; nothing to buy Done by hand; federal only; no running set-aside unless you build it One or two steady clients
+Prices are list prices read on each provider's pricing page on December 4, 2026 (links in the sources). Prices change; check before you buy. Carnet Micro makes one of the options in this table; there are no affiliate links on this page.
+Which one should I pick?
+Pick by the job you need done, not by brand.
+“I just need to know what to save and when to pay” : a spreadsheet (free if you build it, $7 for ours) plus a separate savings account.
+“I want the money moved for me” : Found (free) or Lili Pro ($15/month), if your clients can pay into that account.
+“I want bookkeeping and reports” : QuickBooks Lite ($20/month).
+“I want someone to file for me” : Keeper Premium ($399/year) if you also want quarterly payments handled.
+Not sure what rate to use? Our free guide how much to set aside for taxes in 2026 has a calculator, and the 2027 due-date calendar is free to subscribe to.
+What does QuickBooks do that a spreadsheet can't?
+It pulls transactions from your bank on its own; a spreadsheet only knows what you type in.
+That matters if you have many small transactions or many expenses to categorize. If you have a handful of client payments a month, typing them takes a minute each, and a spreadsheet can include your state rate and the safe-harbor target, which Intuit's estimate leaves out.
+Our option: the Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker is a $7 one-time .xlsx for Excel and Google Sheets, with the 10-page printable 2027 payment log and an IRS calendar file. See every tab or start with the free printable log .
+How did we check this page?
+We read each provider's own pricing page on December 4, 2026 and quote list prices, without promotions.
+Feature claims come from the same pages or from the providers' help articles. We will review prices monthly and say so in the date at the top.
+FAQ
+Is QuickBooks Self-Employed still available? Not for new customers. Intuit closed QuickBooks Self-Employed to new sign-ups and points solo businesses to QuickBooks Solopreneur, listed as QuickBooks Lite at $20 a month on its plans page (checked December 4, 2026).
+What is the cheapest alternative to QuickBooks Self-Employed for quarterly taxes? Free: the IRS Form 1040-ES worksheet plus a spreadsheet you build yourself, or a banking app such as Found whose free plan sets money aside automatically. The cheapest paid option on this page is a $7 one-time spreadsheet tracker.
+Does QuickBooks estimate state taxes? Intuit describes its quarterly estimate as a rough guide for federal income and self-employment tax; it does not include state tax, credits or phase-outs. Add your state rate yourself or use a tool that includes it.
+Sources
+QuickBooks plans and prices (QuickBooks Lite, $20/mo)
+Intuit, Introduction to QuickBooks Solopreneur
+Intuit support: is Self-Employed being discontinued?
+Intuit, how QuickBooks estimates quarterly taxes
+Keeper pricing · Found pricing · Lili plans
+IRS, Form 1040-ES
+Planning information, not tax advice.
+
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/schedule-c-expense-categories-freelancer/
 Shop: Carnet Micro
 
@@ -2962,14 +3062,16 @@ Shop: Carnet Micro
 
 How to Track Quarterly Estimated Taxes as a Freelancer (2026)
 How to track quarterly estimated taxes as a freelancer: free and paid options compared
-US freelancers, 1099 contractors & sole proprietors · prices checked November 29, 2026
+US freelancers, 1099 contractors & sole proprietors · updated December 4, 2026
 Short answer: you need two things: a running "set aside" amount for every client payment, and a record of each Form 1040-ES installment against its due date. The IRS gives you the worksheet and the payment history for free but no running tracker. A spreadsheet (free to about $25 one-time) does the math if you type in each payment; a banking app such as Found or Lili moves the money automatically if your income lands there; a tax app (QuickBooks, Keeper) or an accountant ($300+ per quarter) costs more and suits more complex situations. One recent change: since November 13, 2026, individuals can no longer pay through EFTPS.
-Quick pick: which option fits you
+Which way of tracking estimated taxes fits me?
+One or two steady clients: the free IRS worksheet plus a savings account. Several clients or income that changes month to month: a spreadsheet. All your income landing in one bank account: an app that moves the money for you.
 One or two clients, steady income, you file yourself: the free Form 1040-ES worksheet once a year, plus a savings account where you move 25–30% of each payment.
 Several clients, income that changes month to month: a spreadsheet tracker that recalculates your rate from your real numbers and shows each installment by IRS period (a free do-it-yourself version is below; our $7 tracker does it for you).
 You want the saving to happen without thinking: a business account with an automatic tax pocket (Found, Lili), as long as all your client payments go into it.
 S corp, several states, big swings or a first year with large income: an accountant or a full-service tax app.
-First, your number: how much to set aside
+How much should I set aside from each payment?
+If you don't know your profit yet, 25–30% of every payment is a safe default; the calculator below gives your own rate from 2026 IRS figures.
 Every option below starts from the same figure: the share of each payment that belongs to the IRS and your state. Get yours here (2026 IRS figures, no sign-up):
 Expected 2026 freelance income ($)
 Deductible business expenses ($)
@@ -2978,7 +3080,8 @@ State income tax rate (%)
 Set aside – of every payment
 Includes self-employment tax, 2026 federal brackets, the standard deduction, a simplified 20% QBI deduction and a flat state rate. Assumes no W-2 wages in the household; credits and itemized deductions are left out. Planning estimate, not tax advice.
 Worked example (the calculator's default values): single, $70,000 net profit, 5% state tax. Self-employment tax $9,891 + federal income tax $4,452 + state $3,253 = $17,595, about 25% of profit , or roughly $4,400 per quarterly installment (federal + state combined). Each $2,000 client payment means about $500 to move to the tax account. Lower profits need less (about 15% at $20,000), which is why a flat "save 30%" can over- or under-shoot: the 25–30% rule of thumb in the quick pick above is a safe default only until you know your own rate. Details: how much to set aside for taxes in 2026 .
-All the options, side by side
+How do the free and paid options compare?
+Free IRS tools give a yearly figure or a payment history; spreadsheets (free to about $25 one-time) give a per-payment amount; apps ($15–$35 a month) move the money automatically; an accountant is tailored but costs the most.
 Option Price Tells you how much to save? Main limitation
 IRS Form 1040-ES worksheet Free Yes, a year total split into 4 equal payments, with the safe-harbor target Paper worksheet, done once; federal only; no running per-payment amount
 IRS Online Account / Direct Pay Free No: shows what you paid (up to 5 years), not what you should pay A record of payments, not a plan
@@ -2989,22 +3092,26 @@ Lili Free Core; Pro $15/mo and up Automatic tax allocation on paid plans Not on 
 QuickBooks (Solopreneur / self-employed plans) About $20/mo (Lite list price on Intuit's plans page, Nov 29, 2026) Federal quarterly estimate (income + SE tax) Intuit calls it a "rough guide": no state tax, credits or phase-outs
 Keeper $199/yr Standard; $399/yr Premium Premium and up include scheduling estimated payments; free quarterly calculator Priced for people who also want expense tracking and filing
 CPA / enrolled agent Varies widely; preparers report charging $300–$500+ per quarter (anecdotal) Yes, tailored Cost; worth it for complex cases
-Prices from each provider's pricing page on November 29, 2026 (accountant range from preparers discussing their own fees on Intuit's ProConnect forum). Prices change; check before you buy. Carnet Micro sells one of the spreadsheet trackers in this table; no affiliate links here.
+Prices from each provider's pricing page on November 29, 2026; Found, Keeper and QuickBooks rechecked December 4, 2026 (accountant range from preparers discussing their own fees on Intuit's ProConnect forum). Prices change; check before you buy. Carnet Micro sells one of the spreadsheet trackers in this table; no affiliate links here.
+Leaving QuickBooks Self-Employed? See QuickBooks Self-Employed alternatives for quarterly taxes , with strengths and weaknesses of each option.
 EFTPS change: the EFTPS home page now carries a "Notice to Individual Taxpayers": "As of November 13th, 2026, Individuals can no longer make or modify payments via EFTPS.gov." Enrolled individuals can still log in to see their payment history and cancel a scheduled payment ( eftps.gov , read November 29, 2026). If you used it for quarterly payments, switch to IRS Direct Pay (no sign-up) or your IRS Online Account, where your estimated payments also show up in your payment history. Old guides that say "pay via EFTPS" are now out of date for individuals.
-What any tracking system has to do
+What does a good tracking system need to do?
+Five things: a set-aside amount for each payment including state tax, income grouped by IRS period, the safe-harbor target, a log of payments by tax year, and reminders.
 Whatever tool you pick, check it against these five jobs. Most problems at filing time come from skipping one of them.
 A set-aside amount for each payment, with state tax. Self-employment tax is 15.3% of 92.35% of profit from the first dollar; federal income tax is progressive; your state adds its own share. A single federal percentage undershoots in California or New York. (Rates by profit level are in our guide how much to set aside for taxes in 2026 .)
 Income grouped by IRS period, not calendar quarter. The periods are January–March, April–May, June–August and September–December, paid on April 15, June 15, September 15 and January 15.
 The safe-harbor target. You avoid the underpayment penalty by paying the smaller of 90% of this year's tax or 100% of last year's tax (110% if last year's AGI was over $150,000). When income grows, last year's tax divided by four is the simplest target.
 A log of what you actually paid, by tax year. The January 15 payment belongs to the previous tax year; mixing them up is a classic error when filing.
 Reminders. A free calendar with every 2027 due date is available here: estimated tax due dates 2027 (.ics) .
-The free do-it-yourself version (10 minutes)
+Can I build a free tracker myself?
+Yes, in about ten minutes: one table of payments with a “set aside” column (amount × your rate), and one table of the four due dates with what you paid.
 If you only want the basics, build this in any spreadsheet:
 Date Client Amount received IRS period Set aside (× your rate)
 Jan 12 Client A $2,000 1 (Jan–Mar) $500
 Apr 20 Client B $3,500 2 (Apr–May) $875
 Put your rate in one cell (25% in the example, from the 1040-ES worksheet or the table in our set-aside guide), use =C2*$H$1 for the set-aside column, and a SUMIF on the period column to get each installment. Add a second small table: due date, amount paid, date paid, confirmation number. That covers jobs 1, 2 and 4 above, without state tax refinement or safe harbor.
-Where our tracker fits (and where it doesn't)
+When is a $7 tracker worth it, and when is it not?
+It is worth it if you have several clients or irregular income and want state tax, the safe harbor and both 2026 and 2027 handled for you. It is not if one steady client and the IRS worksheet already cover you, or if you want money moved automatically.
 We make the Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027 : a $7 one-time Excel / Google Sheets file. It does the five jobs above from your own numbers: the set-aside amount for each payment (self-employment tax, 2026 and 2027 federal brackets, standard deduction, simplified QBI, your state rate), each installment by IRS period with its due date, the safe-harbor comparison, a payment log, and Schedule C expense categories. It covers two tax years in one file, so it also handles the January 15, 2027 payment.
 Summary tab with the example data included in the file (single filer, $49,290 net profit, 5% state rate, hence 21.7% rather than the 25% of the $70,000 example above).
 What it does not do: it doesn't connect to your bank (you type each payment), it uses a flat state rate rather than your state's brackets, and it is a planning tool, not tax advice. If you want the saving to happen automatically, a banking app above is the better fit; if your situation is complex, see an accountant.
@@ -3019,7 +3126,8 @@ Can I still pay estimated taxes through EFTPS? Not as an individual. Since Novem
 Does the IRS Online Account show how much estimated tax I owe? No. It shows payments you have made (up to five years of history, including estimated payments) and balances on filed returns, but it does not forecast what you should pay for the current year. You still need Form 1040-ES or a tracker for that.
 Spreadsheet or app for 1099 taxes? A spreadsheet is cheaper and works with any bank, but you type each payment yourself. An app automates the saving if your income goes into its account, for a monthly fee. If you have a handful of clients and one bank account, a spreadsheet is usually enough.
 What if my income is uneven or this is my first year freelancing? With no prior full-year return you cannot use the prior-year safe harbor, so you aim for 90% of this year's tax. If most income arrives late in the year, the annualized installment method (Form 2210, Schedule AI) lets you pay less in earlier quarters. Track income by IRS period, not by calendar quarter.
-Sources
+Where do these figures come from?
+From official sources (IRS forms, publications and revenue procedures) and each provider's own pricing page, read on the dates shown.
 IRS, Form 1040-ES (worksheet, due dates, safe harbor)
 IRS, Your Online Account (payment history)
 IRS Direct Pay

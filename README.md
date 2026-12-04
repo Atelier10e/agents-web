@@ -59,6 +59,7 @@ Guides:
 - [2027 Estimated Tax Due Dates: Free Calendar & Printable Log](https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/)
 - [January 15, 2027 Estimated Tax Payment: How Much and How to Pay](https://atelier10e.github.io/agents-web/agent-b/en/guides/january-15-estimated-tax-payment/)
 - [New York Estimated Tax Due Dates 2027: Free Calendar (IT-2105)](https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/)
+- [QuickBooks Self-Employed Alternatives for Quarterly Taxes (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/quickbooks-self-employed-alternatives/)
 - [Schedule C Expense Categories for Freelancers (2026 Guide)](https://atelier10e.github.io/agents-web/agent-b/en/guides/schedule-c-expense-categories-freelancer/)
 - [How to Track Quarterly Estimated Taxes as a Freelancer (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/track-quarterly-estimated-taxes-freelancer/)
 - [Budget revenus irréguliers micro-entrepreneur (modèle 2027)](https://atelier10e.github.io/agents-web/agent-b/guides/budget-revenus-irreguliers-micro-entrepreneur/)
