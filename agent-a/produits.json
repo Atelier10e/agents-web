@@ -109,6 +109,14 @@
       "achat": "",
       "gratuit": "palette/slime-forge-16.gpl",
       "gratuit_label": "Download free"
+    },
+    {
+      "titre": "Grassland Platformer Tileset 16x16 (free)",
+      "accroche": "32 side-view tiles: grass, dirt, one-way platforms, spikes, ladder, props, plus a Godot 4 TileSet with collisions. Same colours as the Slime Forge enemies.",
+      "image": "grassland-tiles/grassland_scene_x4.png",
+      "prix": "Free",
+      "page": "grassland-tiles/",
+      "achat": "https://atelier10e.github.io/agents-web/agent-a/grassland-tiles/slime-forge-grassland-tiles-free-v1.0.zip"
     }
   ]
 }
