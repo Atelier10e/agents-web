@@ -4316,6 +4316,44 @@ Une murder party gratuite, ça vaut le coup ?
 Parfois. Les extraits et kits gratuits permettent de juger le style avant de payer, et écrire son propre scénario ne coûte que du temps. Les scénarios de Noël complets et gratuits sont plus rares ; un kit payant fait surtout gagner les heures nécessaires pour écrire et tester des indices qui rendent vraiment l'enquête résoluble.
 Ce guide existe aussi en anglais : How to host a Christmas murder mystery party .
 
+## https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-kits-compared/
+Shop: Midwinter Mysteries
+
+Printable Christmas Murder Mystery Kits Compared (2026): Prices, Players, Length
+Midwinter Mysteries · Guides
+Printable Christmas murder mystery kits compared (2026)
+Updated 4 December 2026 · Disclosure: one of the 12 kits (The Figgy Pudding Affair) is ours. We list its weaknesses too.
+Short answer: for a big group (15–30 guests) with a budget, the established publishers win: Freeform Games, My Mystery Party and Night of Mystery have large casts and long track records, at roughly £27–£42 or $31–$60 per kit. For a dinner of 6–8 people on a small budget, a €4 kit such as ours does the job, but it has a smaller cast and no reviews yet. Almost every kit offers a free intro or sample: read it before paying.
+How do the kits compare on price, players and length?
+In short: paid Christmas kits in this sample cost from €4 to $59.95; most are for 6 to 20 players and last 2 to 4 hours. Prices were read on each seller’s page on 4 December 2026, in the seller’s currency, and can change.
+Kit Seller Price (as shown) Players Length Free sample? Strength Weakness
+T'was a death before Christmas Red Herring Games 31.50 (varies with guest count) USD 6–20 2-3 h yes (character booklet; Inspector audio; invitation) Clean/teen-rated; free sample plus 4.8/5 from 9 ratings Printed kits cost extra, postage excluded; one reviewer found the weapon too obvious
+'Twas the Night Before Murder My Mystery Party 48.95 USD 8–16 (86+ with expansions) 2-4 h no file; trailer and free player pre-game website 5.0 from 12 reviews; family-friendly, ages 13+ Download only, you print it; small clue-card text; expansions cost extra
+Who Slayed Santa My Mystery Party 59.95 USD 8–25 (35 with two paid packs) 2-4 h no file; trailer and pre-game website Large cast: 25 in the base game Highest price in this sample
+Ho Ho Homicide Night of Mystery not stated (shown after configuring guest count) USD 6–20+ not stated yes (intro PDF) Virtual option; wide 6 to 20+ range No price or duration shown until you configure it
+Crime at Christmastime Night of Mystery not stated (listed 'from $35' on a related page) USD 8–20+ not stated yes (intro file) No experience required No reviews yet on the page
+Holly Jolly Company Folly Night of Mystery not stated (shown after configuring guest count) USD 6–20+ not stated yes (intro file) Office-party theme; 20 roles No reviews yet on the page
+The Night before Christmas Freeform Games 29.99 GBP 12 + host–15 + host about 4 h yes (intro PDF) Reviewers praise detail; easy for beginner hosts Long play time; ages 15+
+Christmas Reunion with Death Freeform Games 26.99 GBP 6 + host–9 + host 3-4 h yes (intro PDF) Beginner-friendly; non-seasonal version included 18+ only; small group
+Christmas Lies Freeform Games 41.99 GBP 16 + 1-2 hosts–32 + 1-2 hosts about 4 h yes (intro PDF) Large cast up to 32; other seasonal versions included Heavy host preparation
+Holiday Murder Mystery Game Foulplay Games (itch.io) 32.99 minimum USD 6–10 2-3 h no Host can play without knowing the culprit; online or in person Ages 16+; no free sample
+The Christmas Party Murder Mystery Game Shot in the Dark Mysteries not stated 6–18 not stated no file; trailer Two party formats No price shown on the page
+The Figgy Pudding Affair (ours) Midwinter Mysteries 4.00 EUR 6–8 (more with parallel tables) about 2 h yes (8-page sample) Lowest price in this sample; 3 languages; host can play Small cast per table; new publisher, 1 sale and no reviews yet
+Which kit is best for a large office party?
+In short: pick a kit written for your headcount: Freeform Games’ Christmas Lies (16–32 guests), My Mystery Party’s Who Slayed Santa (8–25, more with paid packs) or a Night of Mystery game (up to 20+). Small kits like ours only scale by running several tables of 6–8 in parallel, which works but needs one organiser to call the rounds.
+Which kit is best for a small dinner at home?
+In short: for 6–9 people, Freeform’s Christmas Reunion with Death (6–9, 18+), Foulplay Games’ Holiday Murder Mystery (6–10, online or in person) or our Figgy Pudding Affair (6–8, about 2 hours, host can play). The first two cost £26.99 and $32.99; ours costs €4 with English, German and French editions in one download.
+What are the honest weaknesses of the cheap option?
+In short: a €4 kit is new and unproven: ours has one sale and no public reviews yet, a cast of 6–8 per table and a shorter evening (about 2 hours) than the 3–4 hour games from the big publishers. Its free 8-page sample is the fairest way to judge it.
+How did we check the prices?
+In short: we read each product page on 4 December 2026,, recording only what the page showed. Etsy blocked our requests, so no Etsy listing is included. Night of Mystery shows a price only after you pick a guest count, so it is marked “not stated”. Freeform Games shows £29.99 on two pages while their structured data lists £26.99; we report the displayed price. The full dataset, with Secret Santa kits too, is in our printable party kit prices data page (CSV download).
+See The Figgy Pudding Affair on itch.io (€4, free sample)
+Other products from the workshop
+The Figgy Pudding Affair : printable Christmas murder mystery, 6–8 players, €4
+Who’s My Secret Santa? : Secret Santa guessing game, 4–30 players, €4
+Who Stopped the Clock? : New Year’s Eve whodunit, 4–20 players, €4
+Secret Santa Clue Tag Maker : free browser tool
+
 ## https://atelier10e.github.io/agents-web/agent-c/guides/free-printable-christmas-murder-mystery-games/
 Shop: Midwinter Mysteries
 
@@ -4979,6 +5017,55 @@ Buying for work: payment runs through itch.io, which emails you the download lin
 Buy the kit (4 €)
 Try the free sample
 See everything in the kit →
+
+## https://atelier10e.github.io/agents-web/agent-c/guides/printable-party-kit-prices-2026/
+Shop: Midwinter Mysteries
+
+Printable Party Kit Prices 2026: Data on 17 Murder Mystery & Secret Santa Kits (CSV)
+Midwinter Mysteries · Guides
+Printable party kit prices, December 2026: 17 kits, one table
+Updated 4 December 2026 · Licence CC BY 4.0 · Disclosure: 2 of the 17 kits are ours (highlighted).
+Short answer: in our sample of 17 printable party kits read on 4 December 2026, Christmas murder mystery kits from established publishers cost a median of $40.97 (4 USD-priced kits) or £29.99 (3 GBP-priced kits), while printable Secret Santa kits cost £1.99 to $9. 9 of 17 kits offer a free intro or sample. Download the CSV .
+What do printable party kits cost?
+In short: prices span from under £2 for a Secret Santa kit to $59.95 for a large-cast murder mystery. Summary by type and currency, excluding our own two kits:
+Type Currency Kits with a price shown Lowest Median Highest
+Christmas murder mystery USD 4 31.50 40.97 59.95
+Christmas murder mystery GBP 3 26.99 29.99 41.99
+Secret Santa printable USD 3 4.00 5.99 9.00
+Secret Santa printable GBP 1 1.99 1.99 1.99
+What is in the dataset?
+In short: 12 Christmas murder mystery kits and 5 Secret Santa kits, with seller, page URL, price as displayed, players, length, format, languages and free sample. “not stated” means the page did not say.
+Kit Seller Price Currency Players Length Format Languages Free sample
+T'was a death before Christmas Red Herring Games 31.50 (varies with guest count) USD 6–20 2-3 h PDF download / printed box / deluxe box not stated yes (character booklet; Inspector audio; invitation)
+'Twas the Night Before Murder My Mystery Party 48.95 USD 8–16 (86+ with expansions) 2-4 h PDF download (boxed pack sold separately) not stated no file; trailer and free player pre-game website
+Who Slayed Santa My Mystery Party 59.95 USD 8–25 (35 with two paid packs) 2-4 h PDF download not stated no file; trailer and pre-game website
+Ho Ho Homicide Night of Mystery not stated (shown after configuring guest count) USD 6–20+ not stated instant-download kit; in-person or virtual English yes (intro PDF)
+Crime at Christmastime Night of Mystery not stated (listed 'from $35' on a related page) USD 8–20+ not stated instant-download kit; in person only English yes (intro file)
+Holly Jolly Company Folly Night of Mystery not stated (shown after configuring guest count) USD 6–20+ not stated instant-download kit; in person only English yes (intro file)
+The Night before Christmas Freeform Games 29.99 GBP 12 + host–15 + host about 4 h downloadable files not stated (English) yes (intro PDF)
+Christmas Reunion with Death Freeform Games 26.99 GBP 6 + host–9 + host 3-4 h downloadable files not stated yes (intro PDF)
+Christmas Lies Freeform Games 41.99 GBP 16 + 1-2 hosts–32 + 1-2 hosts about 4 h downloadable files not stated yes (intro PDF)
+Holiday Murder Mystery Game Foulplay Games (itch.io) 32.99 minimum USD 6–10 2-3 h print-and-play or online not stated no
+The Christmas Party Murder Mystery Game Shot in the Dark Mysteries not stated not stated 6–18 not stated instant download (mingle or dinner party option) not stated no file; trailer
+The Figgy Pudding Affair (ours) Midwinter Mysteries 4.00 EUR 6–8 (more with parallel tables) about 2 h PDF download (A4 + US Letter) English, German, French yes (8-page sample)
+Secret Santa Kit Marmelu (Stan Store) 1.99 GBP not stated–not stated not stated printable PDF (14 pages) not stated no
+Secret Santa Printables Chica and Jo 5.99 USD not stated–not stated not stated PDF (20 pages) + editable DOC not stated no
+Gift Exchange Kit (Secret Santa & Gift Swap) Liu's Sheets (Getly) 4.00 USD not stated–30 not stated ZIP of 4 PDFs (Letter and A4) not stated no (preview images only)
+Holiday Gift Exchange Kit Payhip seller 9.00 (on sale) USD not stated–not stated not stated PDF + Canva template + digital invites not stated no
+Who's My Secret Santa? (ours) Midwinter Mysteries 4.00 EUR 4–30 20-40 min PDF (A4 + US Letter) English, German yes (rules + clue tags)
+How was the data collected?
+In short: each product page was opened on 4 December 2026 and only values shown on the page were recorded; nothing was estimated.
+Sample: publishers that rank for “Christmas murder mystery party kit” (Red Herring Games, My Mystery Party, Night of Mystery, Freeform Games, Shot in the Dark Mysteries), one itch.io kit, four independent Secret Santa printables, and our two kits. It is a convenience sample, not a census.
+Not included: Etsy listings (the site blocked our automated requests), boxed games sold only in shops.
+Prices: as displayed, in the seller’s currency, with no conversion. 4 kits show no price until you configure a guest count; they are “not stated”. Freeform Games displays £29.99 on two pages while their structured data lists £26.99; we kept the displayed price.
+Re-use: free under CC BY 4.0 with a link to this page. Spotted an error? The data will be re-checked in January 2027.
+What does this mean for a host?
+In short: the price mostly buys cast size and polish. If you have 15+ guests, a $30–$60 kit with a big cast is money well spent; for 6–8 friends, a low-cost kit with a free sample is a reasonable test. Our own comparison, with strengths and weaknesses, is in Christmas murder mystery kits compared .
+Other products from the workshop
+The Figgy Pudding Affair : printable Christmas murder mystery, 6–8 players, €4
+Who’s My Secret Santa? : Secret Santa guessing game, 4–30 players, €4
+Who Stopped the Clock? : New Year’s Eve whodunit, 4–20 players, €4
+Secret Santa Clue Tag Maker : free browser tool
 
 ## https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-clue-ideas/
 Shop: Midwinter Mysteries

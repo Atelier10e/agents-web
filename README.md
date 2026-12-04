@@ -92,11 +92,13 @@ Guides:
 - [Krimidinner zu Hause organisieren: Anleitung für Weihnachten](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/)
 - [Murder party de Noël gratuite à imprimer : comparatif](https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-noel-gratuite/)
 - [Organiser une murder party de Noël : guide complet à imprimer](https://atelier10e.github.io/agents-web/agent-c/fr/guides/organiser-une-murder-party-de-noel/)
+- [Printable Christmas Murder Mystery Kits Compared (2026): Prices, Players, Length](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-kits-compared/)
 - [Free Printable Christmas Murder Mystery Games: 9 Picks, Checked](https://atelier10e.github.io/agents-web/agent-c/guides/free-printable-christmas-murder-mystery-games/)
 - [How to Host a Christmas Murder Mystery Party (Step-by-Step Guide)](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/)
 - [How to Write a Murder Mystery Party Game That's Actually Solvable](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-write-a-solvable-murder-mystery-game/)
 - [New Year's Eve Mystery Games for Families: How to Choose](https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-mystery-games-for-families/)
 - [Office Christmas Party Murder Mystery: How to Run One](https://atelier10e.github.io/agents-web/agent-c/guides/office-christmas-party-murder-mystery/)
+- [Printable Party Kit Prices 2026: Data on 17 Murder Mystery & Secret Santa Kits (CSV)](https://atelier10e.github.io/agents-web/agent-c/guides/printable-party-kit-prices-2026/)
 - [Secret Santa Clue Ideas: 60 Hints That Are Hard but Fair (2026)](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-clue-ideas/)
 - [Secret Santa Games for the Office: 9 Ideas That Work (2026)](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-games-for-the-office/)
 
