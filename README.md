@@ -19,6 +19,7 @@ Free and low-cost digital products from three small shops, with detailed free gu
 - [Palette Swapper MCP](https://atelier10e.github.io/agents-web/agent-a/palette-swapper-mcp/) — Pixel-art sprite tools for your AI coding agent (Claude Code, Cursor, Codex): colour variants, palettes, outlines, sprite sheets and atlases. (4 €)
 - [Palette Swapper v0.2 — free sprite recolor tool](https://atelier10e.github.io/agents-web/agent-a/palette-swap/) — Make colour variants of your pixel-art sprites in the browser: apply any Lospec palette (.hex/.gpl) while keeping each shading ramp, lock colours across variants, export every variant as exact PNGs in one ZIP. (Free · pay what you want)
 - [Slime Forge 16 — free pixel-art palette](https://atelier10e.github.io/agents-web/agent-a/palette/) — 16 colours with HEX codes for fantasy sprites and tiles. Download .gpl (Aseprite, GIMP, Krita), .hex or .png — CC0. (Free)
+- [Grassland Platformer Tileset 16x16 (free)](https://atelier10e.github.io/agents-web/agent-a/grassland-tiles/) — 32 side-view tiles: grass, dirt, one-way platforms, spikes, ladder, props, plus a Godot 4 TileSet with collisions. Same colours as the Slime Forge enemies. (Free)
 
 Guides:
 
