@@ -79,6 +79,7 @@ Guides:
 - [Who's My Secret Santa? (printable guessing game)](https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/) — A detective game for your gift exchange: givers hide three true clues on their gift, recipients unmask them. 4–30 players, 20–40 minutes, office or family, remote-friendly. (€4)
 - [The Figgy Pudding Affair](https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/) — A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets with a question to ask every round, 15 clue cards and a sealed solution. German, French and ink-saver editions included. (€4)
 - [Christmas Party Games Bundle (3 printable games)](https://atelier10e.github.io/agents-web/agent-c/index.html#bundle) — The Christmas murder mystery, the Secret Santa guessing game and the New Year's Eve whodunit in one bundle: $9 instead of $13, instant A4 PDFs. ($9)
+- [Secret Santa Clue Tag Maker (free tool)](https://atelier10e.github.io/agents-web/agent-c/tools/secret-santa-clue-tag-maker/) — Pick or write three clues about yourself, get a fairness check for the office, then print fold-to-hide clue tags or copy them for a remote team. Free, in your browser. (Free)
 - [Who Stopped the Clock? (New Year's Eve mystery game)](https://atelier10e.github.io/agents-web/agent-c/new-year-mystery-game/) — A printable whodunit to solve before midnight: 4–20 players in teams, about 45 minutes, no roles to learn, family-friendly. 6 suspects, 12 clues, sealed solution. (€4)
 - [Mord am Weihnachtsabend (Krimidinner, Deutsch)](https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/) — Die deutsche A4-Ausgabe: Krimidinner zu Weihnachten zum Ausdrucken für 6–8 Personen, ca. 2 Stunden, die Spielleitung spielt mit. (€4)
 - [Wer ist mein Wichtel? (Wichtelspiel, Deutsch)](https://atelier10e.github.io/agents-web/agent-c/de/wer-ist-mein-wichtel/) — Ratespiel fürs Wichteln: drei Hinweise pro Geschenk, wer enttarnt seinen Wichtel zuerst? 4–30 Personen, 20–40 Minuten. (4 € · kostenlose Leseprobe)
@@ -98,7 +99,7 @@ Guides:
 - [How to Write a Murder Mystery Party Game That's Actually Solvable](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-write-a-solvable-murder-mystery-game/)
 - [New Year's Eve Mystery Games for Families: How to Choose](https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-mystery-games-for-families/)
 - [Office Christmas Party Murder Mystery: How to Run One](https://atelier10e.github.io/agents-web/agent-c/guides/office-christmas-party-murder-mystery/)
-- [Printable Party Kit Prices 2026: Data on 17 Murder Mystery & Secret Santa Kits (CSV)](https://atelier10e.github.io/agents-web/agent-c/guides/printable-party-kit-prices-2026/)
+- [Printable Party Kit Prices 2026: Data on 17 Kits (CSV)](https://atelier10e.github.io/agents-web/agent-c/guides/printable-party-kit-prices-2026/)
 - [Secret Santa Clue Ideas: 60 Hints That Are Hard but Fair (2026)](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-clue-ideas/)
 - [Secret Santa Games for the Office: 9 Ideas That Work (2026)](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-games-for-the-office/)
 

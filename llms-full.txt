@@ -1150,6 +1150,31 @@ Who's My Secret Santa? A guessing game for your gift exchange, 4–30 players. $
 Christmas Party Games Bundle : this murder mystery plus both games above for $9 instead of $13 (instant PDFs, checkout on Gumroad).
 Full kit · 4 € · instant PDF Buy now
 
+## https://atelier10e.github.io/agents-web/agent-c/tools/secret-santa-clue-tag-maker/
+Shop: Midwinter Mysteries
+
+Secret Santa Clue Tag Maker: Free Printable Clue Generator
+How do I make my clue tag?
+Choose one clue per level, or type your own. Clue 1 should fit several people, clue 2 two or three, clue 3 only you.
+Gift for (optional)
+How many copies on the print sheet? 1 2 4 6
+Add this tag to the sheet Surprise me (random clues)
+What will the printed tags look like?
+Print on A4 or US Letter, cut along the dashes, fold so only clue 1 shows, and tape the tag to the gift.
+Print the tags Copy as text (remote teams) Clear the sheet
+How does the guessing game work?
+In short: at the party, recipients read clue 1 and write a first guess, then unfold clue 2 and clue 3; early correct guesses score more points. Allow 20–40 minutes.
+Round What happens Points for a correct guess
+1 Gifts opened, clue 1 read aloud, everyone writes a suspect 3
+2 Unfold clue 2; keep or switch your guess 2
+3 Giveaway clue, final accusations, Santas reveal themselves 1
+Want everything ready to print (word-for-word host script for 4–30 players, 48 more workplace-safe prompts, detective sheet, scoreboard, certificates)? Who’s My Secret Santa? is our printable version, €4. The tag maker stays free either way.
+Other products from the workshop
+Who’s My Secret Santa? – printable guessing game for 4–30 players, €4
+The Figgy Pudding Affair – printable Christmas murder mystery for 6–8, €4
+Who Stopped the Clock? – New Year’s Eve whodunit for 4–20, €4
+60 Secret Santa clue ideas – free guide
+
 ## https://atelier10e.github.io/agents-web/agent-c/new-year-mystery-game/
 Shop: Midwinter Mysteries
 
@@ -5021,7 +5046,7 @@ See everything in the kit →
 ## https://atelier10e.github.io/agents-web/agent-c/guides/printable-party-kit-prices-2026/
 Shop: Midwinter Mysteries
 
-Printable Party Kit Prices 2026: Data on 17 Murder Mystery & Secret Santa Kits (CSV)
+Printable Party Kit Prices 2026: Data on 17 Kits (CSV)
 Midwinter Mysteries · Guides
 Printable party kit prices, December 2026: 17 kits, one table
 Updated 4 December 2026 · Licence CC BY 4.0 · Disclosure: 2 of the 17 kits are ours (highlighted).
