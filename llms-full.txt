@@ -1181,7 +1181,7 @@ Shop: Midwinter Mysteries
 
 Family New Year's Eve Mystery Game, Printable (No Murder)
 Who Stopped the Clock? A printable New Year’s Eve mystery game
-A whodunit to solve before midnight. At 11:47 pm the hotel ballroom clock stops and an antique gold pocket watch vanishes. Teams of detectives get 12 clues in three rounds and name the thief before the countdown. For 4 to 20 players, about 45 minutes, no roles to learn, family-friendly. A4 PDF, 6 pages, $4, with a free sample.
+A whodunit to solve before midnight. At 11:47 pm the hotel ballroom clock stops and an antique gold pocket watch vanishes. Teams of detectives get 12 clues in three rounds and name the thief before the countdown. For 4 to 20 players, about 45 minutes, no roles to learn, family-friendly. A4 + US Letter PDF, 6 pages, €4, with a free sample.
 Free sample (case, rules, suspects) Get the full PDF – €4
 How it plays
 Set-up (5 min): split into teams of 2–4, read the case, show the six suspects.
@@ -1821,6 +1821,43 @@ Use a palette swap: replace each colour of the original ramp with a matching col
 How do I use a slime sprite sheet in Godot 4?
 Set the project's Default Texture Filter to Nearest , add an AnimatedSprite2D , create a new SpriteFrames resource, and for each animation use Add frames from a Sprite Sheet with Horizontal set to the number of frames in the strip and Vertical set to the number of rows. Turn looping off for one-shot animations such as hurt and death. The Godot 4 slime tutorial has the full steps and script.
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/free-texturepacker-alternatives-godot-4/
+Shop: Slime Forge
+
+Free TexturePacker Alternatives for Godot 4 SpriteFrames (2026)
+Godot 4 · comparison · Dec 2026
+Free TexturePacker alternatives for Godot 4 SpriteFrames
+Updated 4 December 2026
+Short answer: for animated pixel-art sprites in Godot 4 you rarely need a paid packer. If your sheet is a grid with one animation per row, the editor's Add frames from a Sprite Sheet dialog or a free generator gives you a SpriteFrames resource directly. TexturePacker earns its price when you have hundreds of separate images to trim and pack into optimised atlases.
+How do the free and paid options compare?
+They do different jobs: some make the sheet (packers), others turn a sheet into animations (SpriteFrames). Prices were checked on 4 December 2026 on each vendor's page.
+Option Price What it does Result in Godot Strengths Weaknesses
+Godot editor : Add frames from a Sprite Sheet Free (built in) Slices a grid into frames of one animation SpriteFrames Nothing to install; exact control One animation at a time; frame count and names by hand for every row and every colour
+Slime Forge SpriteFrames generator (ours) Free, in the browser Reads a grid sheet with one animation per row, counts frames, lets you name rows A ready SpriteFrames .tres with every row Whole sheet in one file; image never uploaded Godot 4 only; no margins or gaps between cells; no trimming or atlas packing; one sheet at a time
+Aseprite Wizard (plugin) Free (MIT); needs your .aseprite files Imports Aseprite tags as animations SpriteFrames, AnimatedSprite2D/3D, AnimationPlayer Re-import on every change; uses your Aseprite tags Only useful if your art lives in .aseprite files (Aseprite is $19.99 on Steam)
+Spritesheet Generator (plugin by KoBeWi) Free (MIT) Builds a sprite sheet from separate images, trims by alpha A sprite sheet PNG Runs inside the editor; padding and columns options Makes the sheet, not the SpriteFrames: pair it with the editor dialog or our generator
+TexturePacker + official Godot importer $24.99 Indie or $49.99 Pro (perpetual, 1 year of updates) Packs and trims many images into optimised atlases AtlasTextures through the free MIT importer plugin Best atlas packing and trimming; many engines; command line for builds Paid; the importer produces AtlasTextures, so animations are still assembled in Godot
+rTexPacker $19.95 on itch.io Packs images into an atlas Atlas + a free importer plugin in the Godot Asset Library Cheaper than TexturePacker; small, fast tool Paid; same AtlasTexture-style result as other packers
+When is TexturePacker worth paying for?
+When your art arrives as many separate PNGs of different sizes and you care about texture memory: TexturePacker trims transparent borders, packs everything tightly and can run in a build script. For a few grid-based character or enemy sheets, the gain over a free option is small.
+Which free option fits your workflow?
+You draw in Aseprite: Aseprite Wizard, so tags become animations and changes re-import.
+You bought or downloaded a grid sprite sheet: the free SpriteFrames generator (all rows at once) or the editor dialog (one or two animations). Step by step: How to make a Godot 4 SpriteFrames from a sprite sheet .
+You have separate frame images: Spritesheet Generator to build the sheet, then one of the two options above.
+You need optimised atlases for many sprites: a packer (TexturePacker or rTexPacker) is the right tool.
+What are the limits of our own generator?
+It only handles evenly spaced grids without margins, outputs the Godot 4 format only, and does not trim or pack images. It is free and runs in your browser, so the sheet is never uploaded. We make it, so weigh our view accordingly.
+Where do these facts come from?
+TexturePacker prices: CodeAndWeb store (checked 4 Dec 2026); importer: Godot Asset Library entry "TexturePacker Importer (SpriteSheet, AtlasTexture)", MIT.
+rTexPacker price: its itch.io page (checked 4 Dec 2026); importer: Godot Asset Library "rTexPacker SpriteSheet Importer", MIT.
+Aseprite price: Steam store, $19.99 (checked 4 Dec 2026). Aseprite Wizard features: its GitHub page .
+Spritesheet Generator: Godot Asset Library description (MIT, Godot 4).
+Need enemies that already have SpriteFrames? The free animated slime pack ships a ready .tres for every colour, and the Dungeon Enemies bundle (6 €) adds bats, skeletons and ghosts.
+What else do people ask?
+Is TexturePacker free? No. It has paid perpetual licences ($24.99 Indie or $49.99 Pro with one year of updates, checked on 4 December 2026). Its Godot importer plugin is free (MIT).
+Can Godot 4 make SpriteFrames from a sprite sheet without plugins? Yes. In the SpriteFrames panel, the Add frames from a Sprite Sheet button slices a grid into frames for one animation.
+Do I need a texture packer for pixel art in Godot? Usually not for a few grid sheets. Packers help when you have many separate images and want to save texture memory.
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/
 Shop: Slime Forge
 
@@ -1980,6 +2017,47 @@ Why are my pixel-art sprites blurry in Godot 4? Godot filters textures linearly 
 Can I generate a SpriteFrames .tres file with a script? Yes. A .tres file is plain text: one ext_resource for the sheet, one AtlasTexture sub_resource per frame with its Rect2 region, and a resource block listing the animations with their frames, loop flag and speed. The script on this page writes it from a list of rows.
 Should hurt and death animations loop? No. Set loop to false for one-shot animations (hurt, death, attack) and listen to the animation_finished signal to know when they end; keep idle and walk/hop looping.
 What is the difference between SpriteFrames and AnimationPlayer for sprite sheets? SpriteFrames with AnimatedSprite2D is the simplest way to flip through frames at a fixed speed. AnimationPlayer with a Sprite2D's frame property is better when you also animate other properties (hitboxes, sounds, position) on the same timeline.
+
+## https://atelier10e.github.io/agents-web/agent-a/guides/itch-pixel-art-asset-prices-2026/
+Shop: Slime Forge
+
+Pixel Art Asset Prices on itch.io (Dec 2026): Medians by Category
+Original data · itch.io · Dec 2026
+How much do pixel-art game assets cost on itch.io? (December 2026 data)
+Updated 4 December 2026
+Short answer: among the top-selling paid pixel-art game assets on itch.io on 4 December 2026, the median list price was $7.99 (USD, 57 paid listings). Enemy packs and UI packs were the cheapest (median $4.99 ), tilesets the most expensive (median $9.99 ).
+We sell small pixel-art enemy packs, so we wanted a real answer to "what do pixel-art assets cost on itch.io?". This page gives the numbers, the method and the raw data, so you can check or reuse them.
+What is the median price of pixel-art assets on itch.io, by category?
+Medians are computed on paid listings only (list price before any discount). "Free" means a list price of $0, which includes pay-what-you-want packs with no minimum.
+Category (itch.io tags) Listings (USD) Paid Free Median paid price Middle half (Q1 – Q3) Min – max Paid under $5 On sale that day
+tilesets 71 49 31 % $9.99 $5.99 – $19.99 $2.00 – $130.00 12 % 52 %
+all pixel art 70 57 19 % $7.99 $5.00 – $15.00 $1.00 – $119.90 23 % 39 %
+characters 69 46 33 % $7.00 $4.67 – $13.24 $2.00 – $119.90 39 % 51 %
+monsters 71 58 18 % $6.99 $4.00 – $9.62 $1.00 – $50.00 26 % 37 %
+effects 71 58 18 % $6.00 $4.99 – $9.99 $1.00 – $199.99 38 % 62 %
+16x16 72 49 32 % $5.00 $3.99 – $9.50 $1.00 – $130.00 37 % 46 %
+enemies 70 60 14 % $4.99 $3.00 – $7.00 $1.00 – $24.99 52 % 30 %
+user interface 70 54 23 % $4.99 $3.00 – $6.50 $1.00 – $36.96 59 % 37 %
+Download the data (CSV, 576 rows)
+What stands out in the data?
+Enemy packs are cheap: 52 % of paid enemy packs cost under $5, and the middle half sits between $3.00 and $7.00.
+Tilesets cost about twice as much as enemy packs at the median ($9.99 vs $4.99), and 31 % of top tileset listings are free.
+Discounts are everywhere in December: between 30 % and 62 % of listings were on sale on the day of collection, depending on the category.
+Free packs are a minority among top sellers: from 14 % (enemies) to 33 % (characters, 16x16) of listings.
+How was this measured?
+Source: the public RSS feeds of itch.io's "Top sellers" game-asset pages, e.g. itch.io/game-assets/top-sellers/tag-pixel-art/tag-enemies.xml , pages 1 and 2 (up to 72 listings per category).
+Categories: the tag pixel-art alone, then combined with tileset , characters , enemies , monsters , gui , effects and 16x16 .
+Collected on 4 December 2026 (UTC). Price = the feed's full (undiscounted) price. 576 rows, 440 distinct listings (a pack can be in several categories).
+Listings priced in another currency than USD (12 rows, EUR or CAD) are kept in the CSV but left out of the table.
+What are the limits of this sample?
+Top sellers are the most successful packs, so this is the price of what sells, not of everything listed. Tags are chosen by creators, rankings change daily, and December sales move current prices. None of our own packs appear in the sample.
+How can creators use these numbers?
+If you sell a small enemy pack, $3 to $7 is the normal range among best sellers; asking more needs more content (bosses, many animations, engine-ready files). Our own prices sit at the low end: 3 € per enemy pack, 6 € for the 4-pack Dungeon Enemies bundle , and a free slime pack .
+You may reuse the numbers and the CSV with a link to this page.
+What else do people ask?
+What is the average price of a pixel-art asset pack on itch.io? In our sample of top-selling paid pixel-art assets (4 December 2026), the median list price was $7.99, with half of the packs between $5.00 and $15.00.
+How much should I charge for a pixel-art enemy pack? Top-selling enemy packs had a median list price of $4.99; 52 % of paid ones cost under $5.
+Where does the data come from? From the public RSS feeds of itch.io's top-seller pages for game assets, collected on 4 December 2026. The CSV is downloadable on this page.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/
 Shop: Slime Forge

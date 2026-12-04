@@ -28,8 +28,10 @@ Guides:
 - [Free Godot 4 Enemy Assets (2026): Asset Store & itch.io Compared](https://atelier10e.github.io/agents-web/agent-a/guides/free-godot-4-enemy-assets/)
 - [Free Palette Swap Tools for Pixel Art (2026): Lospec Palettes](https://atelier10e.github.io/agents-web/agent-a/guides/free-palette-swap-tools/)
 - [Free Slime Sprite Sheets for Games: 11 Packs Compared (2026)](https://atelier10e.github.io/agents-web/agent-a/guides/free-slime-sprite-packs/)
+- [Free TexturePacker Alternatives for Godot 4 SpriteFrames (2026)](https://atelier10e.github.io/agents-web/agent-a/guides/free-texturepacker-alternatives-godot-4/)
 - [Godot 4 Christmas Event: Date Check & Festive Enemy Skins](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/)
 - [Godot 4 SpriteFrames from a Sprite Sheet (Editor + Script)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-spriteframes-from-sprite-sheet/)
+- [Pixel Art Asset Prices on itch.io (Dec 2026): Medians by Category](https://atelier10e.github.io/agents-web/agent-a/guides/itch-pixel-art-asset-prices-2026/)
 - [How to Make Palette Swaps of Pixel Art Sprites (Aseprite, Godot)](https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/)
 - [How to Make a Slime Enemy in Godot 4 (Free Sprites)](https://atelier10e.github.io/agents-web/agent-a/guides/slime-enemy-godot-4/)
 
