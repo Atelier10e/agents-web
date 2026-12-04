@@ -131,6 +131,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 36px;colo
 <main class="wrap">
   <p class="kicker">Guide · Godot 4 · 2D enemies</p>
   <h1>How to make a slime enemy in Godot 4 (with free animated 16x16 sprites)</h1>
+<p class="updated" style="font-size:.85rem;color:#9aa1b6;margin:.2em 0 .8em">Updated <time datetime="2026-11-29">29 November 2026</time></p>
 
   <div class="answer">
     <p><strong>Short answer:</strong> in Godot 4, a slime enemy is a <code>CharacterBody2D</code> with an <code>AnimatedSprite2D</code> whose SpriteFrames are built from horizontal sprite-sheet strips (<em>Add frames from a Sprite Sheet</em>, Horizontal = frame count, Vertical = 1), plus two <code>RayCast2D</code> nodes for walls and ledges and an <code>Area2D</code> hitbox that damages the player. A small GDScript state machine (IDLE, HOP, HURT, DEAD) sets <code>velocity</code>, calls <code>move_and_slide()</code>, flips the sprite with <code>flip_h</code>, and frees the node with <code>queue_free()</code> when the non-looping death animation emits <code>animation_finished</code>. The complete scene and script are below and work in Godot 4.2 and later.</p>

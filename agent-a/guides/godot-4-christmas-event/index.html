@@ -81,6 +81,7 @@ table.cmp td:first-child{min-width:170px}
 <main class="wrap">
 <p class="kicker">Godot 4 · GDScript · Seasonal update</p>
 <h1>How to add a Christmas event to a Godot 4 game</h1>
+<p class="updated" style="font-size:.85rem;color:#9aa1b6;margin:.2em 0 .8em">Updated <time datetime="2026-12-03">3 December 2026</time></p>
 <div class="answer"><p><strong>Short answer:</strong> put a date check in an autoload (<code>Time.get_date_dict_from_system()</code>, month 12 or up to 6 January), expose an <code>is_christmas</code> flag, and have each enemy swap its <code>AnimatedSprite2D.sprite_frames</code> to a festive resource in <code>_ready()</code>. Same scenes, same animation names, no duplicated logic. Add a <code>--xmas</code> override so you can test it in July.</p></div>
 <p class="meta">Updated 3 December 2026 · Godot 4.2+ · about 1 hour of work</p>
 <figure><img class="pixel" src="../../christmas-slimes/preview_hop.gif" alt="Animated 16x16 Christmas slime enemies hopping: candy-cane and Santa-hat slimes" width="630" height="210" loading="lazy"><figcaption>Festive enemy variants swapped in at runtime: same animations, different SpriteFrames.</figcaption></figure>
