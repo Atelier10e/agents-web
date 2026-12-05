@@ -6036,7 +6036,7 @@ Facture de 1 200 € à un client professionnel, taux de pénalité indiqué sur
 Pénalités de retard 1 200 € × 12 % × 45 / 365 17,75 €
 Indemnité forfaitaire fixe, par facture 40,00 €
 Total à réclamer en plus 57,75 €
-Vérifiez que votre taux respecte le minimum légal (3 fois le taux d'intérêt légal du semestre, publié au Journal officiel). Ces sommes ne se réclament que si elles figurent sur la facture et dans vos conditions de paiement : c'est une mention obligatoire .
+Vérifiez que votre taux respecte le minimum légal : 3 fois le taux d'intérêt légal du semestre. Au 2nd semestre 2026, ce taux est de 2,75 % pour les professionnels (arrêté du 26 juin 2026), soit 8,25 % minimum . Ces sommes ne se réclament que si elles figurent sur la facture et dans vos conditions de paiement : c'est une mention obligatoire .
 Ce que dit la loi (sources)
 Pénalités (3 fois le taux d'intérêt légal au minimum, sinon taux BCE + 10 points) et indemnité forfaitaire de 40 € : article L441-10 du Code de commerce, résumé sur service-public.fr .
 Délais de paiement entre professionnels : même page service-public.fr .
