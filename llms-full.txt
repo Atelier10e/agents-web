@@ -3911,6 +3911,7 @@ From the IRS pages for Forms 1099-NEC and 1099-K and from Public Law 119-21 (One
 IRS, About Form 1099-NEC and Understanding your Form 1099-K
 Public Law 119-21 (One Big Beautiful Bill Act), sections on information reporting thresholds (1099-NEC/MISC and 1099-K)
 Planning information, not tax advice. Check with a tax professional for your situation.
+Getting ready to file? The freelancer tax documents checklist lists everything to gather for the 2026 return.
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/freelance-bookkeeping-how-to/
 Shop: Carnet Micro
@@ -4014,6 +4015,49 @@ What replaced QuickBooks Self-Employed? Intuit's self-employed pricing page now 
 Can a spreadsheet replace bookkeeping software for a freelancer? For a solo freelancer with a few dozen transactions a month, yes, if it sorts expenses by Schedule C line, tracks invoices and estimates quarterly taxes. Software wins when you need automatic bank feeds, receipt scanning or online card payments.
 What is the cheapest way to track mileage? A dated mileage log in a spreadsheet costs nothing. Apps such as Everlance detect trips automatically: its free Basic plan includes 30 automatic trips per month, and unlimited detection starts with the paid Starter plan.
 Do I need software to file Schedule C? No. You need totals per Schedule C line, a mileage log and records of your income. Any tool that produces those totals works; your tax preparer or tax software does the filing.
+
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/freelancer-tax-documents-checklist-2027/
+Shop: Carnet Micro
+
+Freelancer Tax Documents Checklist (2026 Return, Filed 2027)
+Freelancer tax documents checklist for the 2026 return (filed in 2027)
+US freelancers, 1099 contractors & sole proprietors · updated December 5, 2026
+Short answer: for the 2026 tax year (filed in early 2027) a freelancer needs every 1099 received plus your own income log , expense totals by Schedule C line , a dated mileage log , home office square footage , the dates and amounts of your estimated payments , health insurance and retirement contribution records, and last year's return . The return is due April 15, 2027 .
+The checklist
+Area Bring Notes
+Income Every 1099-NEC and 1099-K you received (clients send a 1099-NEC only from $2,000 for 2026 payments; platforms a 1099-K above $20,000 and 200 transactions) Your own income log for the year: it must include payments with no form
+Expenses Totals by Schedule C line (8 to 27b) Receipts for anything large or unusual; meals at 50%
+Car Dated mileage log; business miles Jan–Jun (72.5¢) and Jul–Dec (76¢) 2026 Odometer on Jan 1 and Dec 31, date the vehicle was placed in service
+Home office Square feet used regularly and exclusively for business, total home square feet Simplified method: $5 per sq ft, up to 300 sq ft
+Estimated tax Dates and amounts of each 2026 estimated payment, including the January 15, 2027 one IRS online account or bank confirmations
+Health & retirement Form 1095-A if you bought marketplace insurance; SEP-IRA or solo 401(k) contributions Self-employed health insurance goes on Schedule 1, not Schedule C
+Last year Your 2025 return (prior-year AGI to e-file, safe-harbor amount) State return too, if you file one
+Identity & bank SSN or ITIN for you and dependents, bank routing and account number for a refund EIN if you have one
+Thresholds: 1099-NEC $2,000 for payments made from 2026; 1099-K $20,000 and 200 transactions. Mileage: IRS standard mileage rates page. Planning information, not tax advice.
+Key dates for the 2027 filing season
+Date What
+January 15, 2027 4th estimated payment for 2026
+February 1, 2027 Deadline for clients and platforms to send 2026 Forms 1099-NEC and 1099-K (January 31 is a Sunday)
+April 15, 2027 File the 2026 return and pay the balance; 1st estimated payment for 2027; last day for 2026 IRA and HSA contributions
+October 15, 2027 Extended filing deadline (an extension to file is not an extension to pay)
+All 2027 dates with sources: US freelancer tax calendar 2027 .
+Missing a 1099?
+You still report the income. Use your own records (invoices, bank deposits, platform reports). A client who paid you less than $2,000 in 2026 does not have to send a form at all.
+Make next year's checklist a 10-minute job
+Most of this list is the output of four logs kept during the year: income, expenses by Schedule C line, mileage and estimated payments. See how to do bookkeeping as a freelancer .
+Everything above, produced by one spreadsheet
+The Freelance Bookkeeping & Tax Workbook 2027 keeps the four logs and gives you a Schedule C summary, mileage totals at the right 2026 rates, a 1099 check per client and a 16-step year-end checklist.
+See the workbook
+Related
+1099 threshold changes for 2026
+Schedule C expense categories
+Free mileage log 2026
+Year-end tax checklist 2026 (before December 31)
+FAQ
+What tax documents does a freelancer need? Forms 1099-NEC and 1099-K received, your own record of all income, expense totals by Schedule C line, a mileage log, home office measurements, records of estimated tax payments, health insurance and retirement contribution records, and last year's return.
+When will I receive my 1099 forms for 2026? Clients and platforms must send them by February 1, 2027, because January 31, 2027 is a Sunday.
+Do I need a 1099 to report freelance income? No. All income is taxable whether or not you receive a form. For 2026 payments, clients only have to send a 1099-NEC if they paid you $2,000 or more.
+When is the 2026 tax return due? April 15, 2027. An extension (Form 4868) moves filing to October 15, 2027 but not the payment.
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/how-much-to-set-aside-for-taxes-freelancer/
 Shop: Carnet Micro
@@ -4653,6 +4697,7 @@ SSA, contribution and benefit base · Federal Register notice (2027 wage base)
 IRS Topic 554, Self-employment tax · Topic 560, Additional Medicare Tax · Form 4868 · SEP plans
 26 U.S.C. § 7503 (weekend and holiday rule)
 Data licensed CC BY 4.0: reuse it with a link to this page. Planning information, not tax advice.
+Getting ready to file? The freelancer tax documents checklist lists everything to gather for the 2026 return.
 
 ## https://atelier10e.github.io/agents-web/agent-b/guides/calendrier-urssaf-2027-micro-entrepreneur/
 Shop: Carnet Micro

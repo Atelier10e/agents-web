@@ -69,6 +69,7 @@ Guides:
 - [Free Printable 2027 Estimated Tax Payment Log (PDF, 1040-ES)](https://atelier10e.github.io/agents-web/agent-b/en/guides/free-printable-estimated-tax-payment-log-2027/)
 - [How to Do Bookkeeping as a Freelancer (8 Steps, 2027)](https://atelier10e.github.io/agents-web/agent-b/en/guides/freelance-bookkeeping-how-to/)
 - [Wave vs QuickBooks vs a Spreadsheet for Freelancers (2027 Prices)](https://atelier10e.github.io/agents-web/agent-b/en/guides/freelance-bookkeeping-software-vs-spreadsheet/)
+- [Freelancer Tax Documents Checklist (2026 Return, Filed 2027)](https://atelier10e.github.io/agents-web/agent-b/en/guides/freelancer-tax-documents-checklist-2027/)
 - [How Much Should a Freelancer Set Aside for Taxes in 2026? (US)](https://atelier10e.github.io/agents-web/agent-b/en/guides/how-much-to-set-aside-for-taxes-freelancer/)
 - [Indie Game Dev Taxes: itch.io & Steam Income (US, 2026-2027)](https://atelier10e.github.io/agents-web/agent-b/en/guides/indie-game-developer-taxes-itch-steam/)
 - [2027 Estimated Tax Due Dates: Free Calendar & Printable Log](https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/)
