@@ -1049,6 +1049,7 @@ Libéral réglementé (CIPAV) 23,2 % 0,2 % 2,2 %
 Sources : service-public.fr, cotisations du régime micro-social (page vérifiée le 21 février 2026), service-public.fr, versement libératoire et autoentrepreneur.urssaf.fr . Les taux de CFP sont ceux de l'URSSAF. Tous les taux sont détaillés dans le guide des taux 2026 .
 Avec le versement libératoire, l'impôt sur le revenu est payé en même temps : 1 % (vente), 1,7 % (services BIC) ou 2,2 % (BNC) du CA. La projection de fin d'année suppose que vous continuez au même rythme mensuel ; elle sert à anticiper, pas à prédire.
 Seuils 2026 utilisés : franchise de TVA 85 000 € (vente) / 37 500 € (services), seuils majorés 93 500 € / 41 250 € ; plafond du régime micro 203 100 € / 83 600 €. En activité mixte, le simulateur applique 12,3 % (et 1 % de versement libératoire) aux ventes de marchandises et le taux de votre activité de services au reste ; la CFP s'applique au taux choisi sur tout le CA. Le CA total est comparé aux seuils vente (85 000 € / 93 500 € / 203 100 €) et la part prestations aux seuils services (37 500 € / 41 250 € / 83 600 €).
+Rappel : le simulateur et l'URSSAF ne comptent que l'argent encaissé. Une facture en retard ? Calendrier de relance, modèles et indemnité de 40 € .
 Questions fréquentes
 Quels sont les taux de cotisations micro-entrepreneur en 2026 ?
 En 2026, les cotisations sociales sont de 12,3 % du chiffre d'affaires encaissé pour la vente de marchandises et l'hébergement, 21,2 % pour les prestations de services BIC, 25,6 % pour les professions libérales non réglementées (BNC, SSI) et 23,2 % pour les libéraux affiliés à la CIPAV. S'ajoute la contribution à la formation professionnelle (0,1 % à 0,3 % selon l'activité).
@@ -5172,6 +5173,54 @@ AIFE (ministère de l'Économie) : facturation électronique interentreprises, r
 economie.gouv.fr : qu'est-ce que l'annuaire de la facturation électronique ?
 À lire aussi : calendrier URSSAF 2027 · modèle de livre des recettes gratuit · déclarer son chiffre d'affaires · seuil de TVA 2026
 
+## https://atelier10e.github.io/agents-web/agent-b/guides/logiciel-micro-entrepreneur-indy-abby-freebe/
+Shop: Carnet Micro
+
+Indy, Abby, Freebe ou tableur : quel outil en micro (2027) ?
+Indy, Abby, Freebe, Henrri ou un tableur : quel outil pour un micro-entrepreneur en 2027 ?
+Micro-entrepreneurs · tarifs relevés le 5 décembre 2026 sur les pages officielles
+En bref : pour facturer , un outil gratuit suffit (Henrri, Abby Basique, Indy Essentiel). Pour que la déclaration URSSAF soit préparée à votre place, il faut payer : 9 € HT/mois chez Abby (Start) , 12,50 € HT/mois chez Freebe (tout inclus), ou l'offre Autonomie d'Indy. Si vous émettez quelques factures par mois, un tableur fait le livre des recettes, le calcul des cotisations et le suivi des seuils pour un prix unique. Tarifs relevés sur les pages officielles le 5 décembre 2026.
+Comparatif des offres (décembre 2026)
+Outil Prix Ce qui est inclus Limites pour un micro
+Henrri Gratuit Devis et factures illimités, relances, suivi des paiements, facture électronique (émission et réception) Pas de déclaration URSSAF, pas de synchro bancaire
+Abby Basique 0 € Facture électronique, devis et factures illimités, livre des recettes, estimation des cotisations Pas de déclaration URSSAF ni de connexion bancaire
+Abby Start 9 € HT/mois + déclaration URSSAF, paiement par carte Relances et connexion bancaire dans Plus (15 € HT/mois)
+Indy Essentiel 0 € Facture électronique, devis et factures illimités, catégorisation, compte pro Pas d'URSSAF ni de relances
+Indy Plus 9 € HT/mois (108 € HT/an) + relances, factures récurrentes, signature électronique URSSAF automatisée dans l'offre Autonomie (prix selon le statut)
+Freebe 12,50 € HT/mois ou 150 € TTC/an Tout inclus : factures, synchro bancaire, déclaration URSSAF pré-remplie, livre des recettes ; essai 30 jours Pas d'offre gratuite durable
+Tableur Carnet Micro 5 € une fois Livre des recettes, registre des achats, cotisations du mois, alerte seuils TVA, échéances 2027 Pas de synchro bancaire ni de facture électronique ; vous saisissez vous-même
+Sources : abby.fr/tarifs , indy.fr/tarifs , freebe.me/tarifs , henrri.com , lus le 5 décembre 2026. Les prix changent souvent : vérifiez avant de souscrire. Transparence : Carnet Micro édite le tableur de la dernière ligne.
+Combien ça coûte sur un an
+Choix 12 mois
+Outil gratuit + déclaration URSSAF faite vous-même 0 €
+Abby Start 108 € HT
+Freebe (annuel) 150 € TTC
+Abby Plus 180 € HT
+Tableur 5 € (une fois)
+Quel choix selon votre situation
+Moins de 5 factures par mois — un outil de facturation gratuit + un tableur pour le livre des recettes et les cotisations. La déclaration URSSAF se fait en 5 minutes à partir du total du mois.
+Beaucoup de factures, paiements par carte — un logiciel avec synchro bancaire (Abby Plus, Freebe) fait gagner du temps chaque semaine.
+Vous voulez ne plus penser à l'URSSAF — Abby Start ou Freebe préparent la déclaration ; vérifiez quand même le montant avant de valider.
+Vous approchez du seuil de TVA — quel que soit l'outil, suivez votre CA cumulé chaque mois ( seuils 2026 ).
+Ce que la loi demande vraiment
+Un livre des recettes chronologique (et un registre des achats si vous vendez des marchandises) : modèle gratuit .
+Des factures avec les mentions obligatoires : modèle 2027 .
+Une déclaration de CA mensuelle ou trimestrielle : calendrier 2027 .
+La facture électronique : réception au 1er septembre 2026, émission au 1er septembre 2027 pour les micro-entreprises ( ce qui change ).
+Le tableur, pour ceux qui préfèrent un fichier
+Livre des recettes, cotisations du mois, alerte avant le seuil de TVA, échéances 2027. Excel, Google Sheets, LibreOffice, sans abonnement.
+Voir le tableur à 5 €
+À lire aussi
+Tableur micro-entrepreneur 2027 : gratuit, 5 € ou logiciel ?
+Relancer une facture impayée
+Simulateur URSSAF gratuit
+Information générale, pas un conseil. Tarifs hors promotions, relevés le 5 décembre 2026.
+Questions fréquentes
+Quel logiciel gratuit pour un micro-entrepreneur ? Pour facturer : Henrri, Abby Basique et Indy Essentiel sont gratuits (devis et factures illimités, facture électronique annoncée). Aucun de ces gratuits ne fait la déclaration URSSAF à votre place : elle reste à saisir sur autoentrepreneur.urssaf.fr, ce qui prend quelques minutes.
+Combien coûte la déclaration URSSAF automatique ? Au 5 décembre 2026 : 9 € HT par mois avec Abby Start, 12,50 € HT par mois (ou 150 € TTC par an) avec Freebe, et l'offre Autonomie d'Indy, dont le prix affiché varie selon le statut (voir sa page tarifs).
+Un tableur suffit-il en micro-entreprise ? Oui si vous émettez peu de factures : la loi demande un livre des recettes (et un registre des achats pour la vente), pas un logiciel. Un tableur calcule aussi les cotisations et surveille les seuils. Il ne remplace pas une plateforme agréée pour la facture électronique quand elle deviendra obligatoire pour vous (émission au 1er septembre 2027 pour les micro-entreprises).
+Faut-il un logiciel pour la facture électronique ? Toutes les entreprises doivent pouvoir recevoir des factures électroniques à partir du 1er septembre 2026 et les micro-entreprises devront les émettre à partir du 1er septembre 2027, via une plateforme agréée. Les offres gratuites d'Indy, Abby et Henrri annoncent cette fonction.
+
 ## https://atelier10e.github.io/agents-web/agent-b/guides/micro-entrepreneur-artisan-cotisations-2026/
 Shop: Carnet Micro
 
@@ -5561,6 +5610,7 @@ Quelle est la différence entre le tableur Carnet Micro et un logiciel comme Ind
 Le tableur fonctionne-t-il pour une activité mixte (vente et prestation) ? Oui. Chaque encaissement porte sa catégorie (vente BIC, prestation BIC, libéral BNC) et le tableur applique le taux de chacune, pour les cotisations, la CFP et le versement libératoire. Les modèles gratuits que nous avons examinés ne traitent pas l'activité mixte.
 Faut-il un logiciel de comptabilité quand on est micro-entrepreneur ? Non, ce n'est pas obligatoire. Un logiciel devient intéressant si vous émettez beaucoup de factures, si vous voulez rapprocher automatiquement vos encaissements bancaires, ou à partir du 1er septembre 2027 pour émettre vos factures électroniques.
 À lire aussi : modèle de livre des recettes gratuit (PDF) · simulateur de cotisations gratuit (activité mixte) · déclarer son chiffre d'affaires à l'URSSAF · facture électronique 2027
+Prix à jour : Indy, Abby, Freebe et Henrri comparés (tarifs du 5 décembre 2026) .
 
 ## https://atelier10e.github.io/agents-web/agent-b/guides/taux-cotisations-micro-entrepreneur-2026/
 Shop: Carnet Micro

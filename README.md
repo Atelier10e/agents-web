@@ -89,6 +89,7 @@ Guides:
 - [Déclarer son chiffre d'affaires URSSAF micro-entrepreneur 2027](https://atelier10e.github.io/agents-web/agent-b/guides/declarer-chiffre-affaires-urssaf-micro-entrepreneur/)
 - [Micro-entrepreneur : la checklist pour bien démarrer 2027](https://atelier10e.github.io/agents-web/agent-b/guides/demarrer-2027-micro-entrepreneur/)
 - [Facture électronique micro-entrepreneur 2027 : dates et démarches](https://atelier10e.github.io/agents-web/agent-b/guides/facture-electronique-micro-entrepreneur-2027/)
+- [Indy, Abby, Freebe ou tableur : quel outil en micro (2027) ?](https://atelier10e.github.io/agents-web/agent-b/guides/logiciel-micro-entrepreneur-indy-abby-freebe/)
 - [Artisan en micro-entreprise : cotisations 2026 et obligations](https://atelier10e.github.io/agents-web/agent-b/guides/micro-entrepreneur-artisan-cotisations-2026/)
 - [Formateur indépendant en micro-entreprise : cotisations 2026](https://atelier10e.github.io/agents-web/agent-b/guides/micro-entrepreneur-formateur-cotisations-2026/)
 - [Graphiste freelance en micro-entreprise : cotisations 2026](https://atelier10e.github.io/agents-web/agent-b/guides/micro-entrepreneur-graphiste-cotisations-2026/)
