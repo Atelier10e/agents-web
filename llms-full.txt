@@ -7156,7 +7156,7 @@ Spiele für die Weihnachtsfeier mit großen Gruppen (20–50+)
 Leitfaden · Betriebsfeiern, Vereine, große Familienrunden
 Spiele für die Weihnachtsfeier mit großen Gruppen (20, 30, 50+ Personen)
 Kurz gesagt: Für 20 bis 60 Personen eignen sich Spiele, bei denen Teams gleichzeitig spielen: ein Weihnachts-Quiz, Montagsmaler, Staffeln, eine Schnitzeljagd oder Schrottwichteln in Gruppen zu 10 bis 12 Personen. Ergänzen Sie ein Mingle-Spiel wie das Babyfoto-Raten für alle, die nicht gern im Rampenlicht stehen. Planen Sie insgesamt 60 bis 90 Minuten Programm, aufgeteilt in zwei oder drei Formate von jeweils 20 bis 30 Minuten.
-Von Midwinter Mysteries · Veröffentlicht am 5. Dezember 2026 · Etwa 8 Minuten Lesezeit · English
+Von Midwinter Mysteries · Veröffentlicht am 5. Dezember 2026 · Etwa 8 Minuten Lesezeit · English · Français
 1. Was ein Spiel für viele Gäste braucht
 Alle spielen gleichzeitig. Ein Spiel, bei dem eine Person vorführt und 40 zuschauen, trägt zwei Minuten, aber keine zwanzig.
 Teams statt Einzelne. Teams zu 5 bis 8 Personen machen aus 50 Gästen 7 oder 8 Einheiten, die eine Moderation gut im Blick behält.
@@ -7219,6 +7219,72 @@ Wie gelingen die Spiele ohne Alkohol? Wählen Sie Spiele, bei denen der Spaß au
 Wie binden wir Kolleginnen und Kollegen im Homeoffice ein? Geben Sie Remote-Gästen eine Rolle, die auf den Bildschirm passt: ein eigenes Team im Quiz, die Jury beim Babyfoto-Raten oder ein Ermittlerteam im Krimispiel. Zeigen Sie Folien oder Hinweisblätter für beide Gruppen gleichzeitig am Bildschirm, und bestimmen Sie eine Person im Raum, die den Chat vorliest.
 Funktioniert ein Krimidinner mit 60 Personen? Ja, wenn nur 8 bis 16 Personen Figuren spielen und alle anderen in Ermittlerteams mitraten. Das Mistelzweig-Memo ist genau so aufgebaut, mit Ermittlerteams bis etwa 60 Personen. Mehr dazu lesen Sie in unserem Leitfaden zum Krimidinner bei der Weihnachtsfeier in der Firma.
 
+## https://atelier10e.github.io/agents-web/agent-c/fr/guides/jeux-soiree-noel-entreprise-grand-groupe/
+Shop: Midwinter Mysteries
+
+Jeux de Noël d'entreprise en grand groupe (20, 30, 50+)
+Guide · Soirées de Noël d'entreprise, associations, grandes tablées
+Jeux pour la soirée de Noël d'entreprise en grand groupe (20, 30, 50+ personnes)
+Pour 20 à 60 personnes et plus, les jeux qui marchent sont ceux où les équipes jouent en parallèle : quiz de Noël par équipes, Pictionary, blind test, chasse au trésor, relais minute, ou échange de cadeaux « empoisonnés » découpé en groupes de 10 à 12. Ajoutez un jeu où l'on circule, comme « devinez le bébé », pour ceux qui évitent la scène. Prévoyez 60 à 90 minutes de jeux en tout, en deux ou trois formats de 20 à 30 minutes.
+Par Midwinter Mysteries · Publié le 5 décembre 2026 · Environ 8 minutes de lecture · English · Deutsch
+1. Ce qui marche pour une grande salle
+Tout le monde joue en même temps. Un jeu où une personne se produit devant 40 spectateurs est drôle deux minutes, pas vingt.
+Des équipes, pas des individus. Des équipes de 5 à 8 transforment 50 personnes en 7 ou 8 unités : un seul animateur peut les gérer.
+La scène est facultative. Donnez toujours un rôle aux discrets : secrétaire, compteur de points, juge, vérificateur de réponses.
+Une seule explication, 60 secondes. Si les règles demandent une feuille, le jeu ne convient pas à la salle.
+2. Neuf jeux comparés
+Les huit premiers sont gratuits ou presque et se préparent avec ce que vous avez sous la main. Le dernier est notre jeu à imprimer, signalé comme payant. Le coût indiqué est celui du matériel ; cadeaux et buffet restent à votre main.
+Faites défiler le tableau →
+Jeu Taille du groupe Durée Préparation Matériel Coût Pourquoi ça marche en grand groupe
+Quiz de Noël par équipes 10–100+ 20–30 min 1 h pour écrire 20 questions Stylos, feuilles de réponses, diaporama ou voix de l'animateur Gratuit Un animateur gère toute la salle ; ce sont les équipes qui réfléchissent, donc la taille compte peu.
+Cadeaux empoisonnés (Yankee swap), par groupes 10–12 par groupe 25–35 min Cadeaux apportés par les invités, numéros tirés Cadeaux emballés, petits papiers numérotés Le prix des cadeaux (fixez un plafond) Les groupes limitent l'attente ; lancez 3 ou 4 échanges en même temps, chacun avec un arbitre.
+Devinez le bébé 20–80 Toute la soirée Collecter les photos 2 semaines avant, les numéroter Photos imprimées, une feuille par invité, un stylo Impression seulement Un jeu où l'on circule : on discute pour trouver les réponses, sans scène ni performance.
+Relais minute 20–60 (équipes de 5–6) 10–20 min Tester chaque épreuve une fois Gobelets, balles de ping-pong, papier cadeau, biscuits, chronomètre Quelques euros Court, bruyant et visible ; deux équipes jouent, les autres encouragent.
+Pictionary de Noël par équipes 15–60 20–25 min 20 cartes de mots par équipe Fiches bristol, grandes feuilles de paperboard ou tableaux blancs Gratuit Toutes les équipes dessinent en même temps ; un juge bénévole pour 2 équipes valide les réponses.
+Chasse au trésor de Noël 20–60 (équipes) 20–30 min Dresser une liste de 15 à 20 choses à trouver ou à photographier Liste imprimée, téléphones pour les photos Gratuit Les gens se dispersent dans le lieu : pas de file d'attente devant un jeu.
+Blind test de chansons de Noël 15–100 15–20 min Une playlist de 20 extraits de 10 secondes Enceinte, téléphone, feuilles de réponses Gratuit Les équipes écrivent les titres ; personne n'a à chanter et chacun peut contribuer.
+Père Noël secret à indices 10–60 20–40 min Chaque donateur écrit 3 indices, 15 minutes Étiquettes en papier, cadeaux Gratuit (fait maison) Transforme un échange de cadeaux que tout le monde subit en jeu de devinettes.
+« Meurtre à Holly Lodge » (payant) 6–8 joueurs par table, plusieurs tables en parallèle Environ 90 min en version entreprise Imprimer un jeu par table, désigner un meneur par table PDF A4 imprimé, ciseaux, enveloppes 4 € un seul achat pour toutes les tables de votre soirée Une même histoire jouée par petites tables : les plus discrets parlent plus facilement qu'en plénière.
+Comment animer les classiques gratuits
+Quiz : quatre manches de cinq questions (chansons, films, gastronomie, culture de Noël). Les équipes échangent leurs feuilles pour corriger. Départagez les ex æquo par une question à réponse chiffrée.
+Cadeaux empoisonnés (Yankee swap) : chacun apporte un cadeau emballé dans la limite du budget annoncé, et on tire un numéro. Le premier ouvre un cadeau ; les suivants ouvrent un cadeau neuf ou volent un cadeau déjà ouvert, qui revient alors à son voleur, et la victime choisit à son tour. Limitez à deux vols par cadeau. À 30 personnes ou plus, formez des groupes de 10 à 12 avec un arbitre chacun. Le plafond de prix compte plus que toute autre règle.
+Devinez le bébé : numérotez chaque photo, affichez-les sur un mur ou un panneau, et distribuez une feuille. Qui associe le plus de photos aux bons noms gagne. Révélez à la fin, avec une petite anecdote par photo.
+Relais minute : 60 secondes par épreuve, par exemple empiler des gobelets, déplacer un biscuit du front à la bouche (prévoyez une alternative sans nourriture) ou emballer une boîte d'une seule main. Deux équipes jouent à la fois, les autres encouragent.
+Pictionary : un dessinateur par équipe et par tour, 60 secondes par mot, tout le monde passe à tour de rôle.
+Chasse au trésor : une liste d'objets ou de photos, par exemple un selfie avec quelqu'un d'un autre service, un objet rouge, un jeu de mots sur l'hiver. Fixez 20 minutes et un point de rendez-vous.
+Blind test : extraits de 10 secondes, on demande le titre et, pour des points en plus, l'interprète ou le film.
+Père Noël secret à indices : au lieu de révéler tout de suite le donateur, chacun glisse trois indices vrais sur une étiquette collée au cadeau, et le destinataire devine. Pour un tirage au sort classique, annoncez le budget et la date à l'avance et gardez la révélation pour la soirée.
+3. Déroulé de 90 minutes pour 40 personnes
+Trois jeux, un animateur, un coanimateur qui tient le score. Huit équipes de 5, tirées au chapeau pour que chacun s'assoie avec des collègues qu'il ne côtoie pas tous les jours.
+Minutes Au programme Il faut
+0–10 Accueil, tirage des noms d'équipe au chapeau, explication du décompte des points Petits papiers, tableau des scores sur paperboard
+10–35 Jeu 1 : quiz de Noël, 4 manches de 5 questions, corrections croisées entre équipes Diaporama ou questions imprimées, feuilles de réponses
+35–40 Courte pause, on se ressert, mise à jour du tableau —
+40–75 Jeu 2 : cadeaux empoisonnés en quatre groupes de 10, un arbitre par groupe Cadeaux et papiers numérotés
+75–85 Jeu 3 : relais minute, deux équipes à la fois, 90 secondes chacune Gobelets, balles, papier cadeau, chronomètre
+85–90 Scores finaux, petits prix pour l'équipe gagnante et la meilleure prestation, remerciements Petits prix
+Envie d'une enquête au milieu de la soirée ? Remplacez les cadeaux empoisonnés par une murder party à plusieurs tables et supprimez les relais : voir notre guide de la murder party de Noël en entreprise .
+4. Conseils pour les grandes salles
+Micro : au-delà de 30 personnes, une enceinte avec micro ménage la voix de l'animateur et rend les règles claires. Testez-la avant l'arrivée des invités.
+Équipes : tirez-les au chapeau ou placez les gens à des tables mélangées à l'avance ; ne laissez pas choisir, sinon les mêmes groupes se retrouvent et quelques personnes restent debout.
+Points : un seul tableau visible, tenu par une seule personne. Barème simple : 3, 2, 1 points par jeu.
+Sans alcool et pour tous : aucun jeu ne doit dépendre de la boisson, d'un déguisement, d'un contact physique ou du chant. Prévoyez une variante assise pour chaque jeu actif et une alternative sans nourriture pour les relais.
+Rôles pour les discrets : secrétaire, chronométreur, juge et photographe comptent comme jouer.
+Invités à distance : faites-en une équipe ; diapositives partagées à l'écran, réponses dans le chat, une personne sur place les lit à voix haute. Les photos de bébé peuvent leur être montrées sur une diapositive.
+Accessibilité : grands caractères sur toutes les feuilles, questions à l'écran et lues à voix haute, chaises pour qui en a besoin.
+Prix : petits, c'est très bien. Le prix pour rire (« le voleur de cadeaux de la soirée ») déclenche souvent le plus de rires.
+5. Notre option payante, honnêtement
+Nous vendons un jeu en français qui correspond à ce sujet. C'est une option, pas une obligation : tous les jeux gratuits ci-dessus fonctionnent sans lui.
+Meurtre à Holly Lodge (4 €) : une murder party de Noël à imprimer pour 6 à 8 joueurs par table, environ 2 heures (90 minutes en version entreprise), avec livrets de personnage, 15 cartes indices en 3 manches, invitations et solution sous enveloppe. Le guide de l'organisateur ne révèle pas le coupable : l'organisateur peut donc jouer. Pour une soirée de plus de 8 personnes, faites jouer plusieurs tables en même temps : un jeu imprimé par table, la même histoire, et un seul achat couvre toutes les tables de votre propre soirée. Acheter sur itch.io . Détails de l'organisation : murder party de Noël en entreprise .
+Acheter « Meurtre à Holly Lodge » (4 €) Voir la page du jeu
+Questions fréquentes
+Quel est le meilleur jeu pour un Noël d'entreprise à 50 personnes ? Les jeux par équipes passent le mieux à l'échelle : un quiz de Noël ou un Pictionary en équipes de 5 à 8 fonctionne à 50, car l'animateur gère un seul jeu pour toute la salle et les équipes font le reste. Ajoutez un jeu où l'on circule, comme « devinez le bébé », pour ceux qui n'aiment pas se donner en spectacle.
+Comment organiser des cadeaux empoisonnés avec 30 personnes ou plus ? Formez des groupes de 10 à 12 et lancez un échange par groupe en même temps, avec un arbitre bénévole chacun. Un seul échange à 40 dure bien plus d'une heure et laisse la plupart des gens attendre. Limitez les vols à deux par cadeau et annoncez un budget maximum dans l'invitation.
+Combien de temps durent les jeux d'une grande soirée de Noël ? Comptez 60 à 90 minutes de jeux au total, en deux ou trois formats de 20 à 30 minutes. Au-delà de 90 minutes, une grande salle se disperse et ceux qui voulaient surtout discuter commencent à partir.
+Comment animer sans alcool ? Choisissez des jeux où le plaisir vient des équipes et de la bonne humeur, pas du verre : quiz, relais, dessin et devinettes n'ont besoin d'aucune boisson. Proposez de bonnes boissons sans alcool sur la même table que le reste et ne faites jamais d'une boisson une règle du jeu.
+Comment inclure des collègues à distance dans une soirée sur place ? Donnez-leur un rôle qui passe par l'écran : une équipe à distance au quiz, le jury du jeu des photos de bébé, ou des équipes d'enquêteurs dans une murder party. Partagez les diapositives ou les indices à l'écran pour les deux groupes et désignez une personne dans la salle qui lit le chat à voix haute.
+Une murder party peut-elle se jouer à 40 personnes ? Oui, en faisant jouer plusieurs tables en parallèle : un jeu imprimé par table de 6 à 8, toutes sur la même histoire, l'organisateur annonçant les manches pour toute la salle. Avec « Meurtre à Holly Lodge », un seul achat à 4 € couvre toutes les tables de votre propre soirée ; le plan détaillé est dans notre guide sur la murder party en entreprise.
+
 ## https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-entreprise-noel/
 Shop: Midwinter Mysteries
 
@@ -7273,6 +7339,7 @@ Prix relevés sur les sites des vendeurs le 5 décembre 2026.
 Notre kit en français : Meurtre à Holly Lodge , murder party de Noël pour 6 à 8 joueurs par table, environ 2 heures (90 minutes en version entreprise), livrets de personnages, 15 cartes indices en 3 manches, invitations, solution sous enveloppe. 4 € sur itch.io, le même achat contient aussi les éditions anglaise et allemande : pratique pour une équipe internationale.
 Acheter le kit (4 €) Extrait gratuit (PDF)
 Vous organisez tout le repas ? Voir aussi notre guide complet pour organiser une murder party de Noël .
+Pour compléter la soirée : jeux de Noël d'entreprise en grand groupe .
 Questions fréquentes
 Peut-on faire une murder party avec 30 collègues ou plus ? Oui, de deux façons : un jeu écrit pour une grande distribution (8 à 16 personnages, le reste des invités en équipes d'enquêteurs), ou plusieurs tables de 6 à 8 qui jouent la même murder party en parallèle, avec un meneur bénévole par table et l'organisateur qui annonce les manches pour toute la salle.
 Combien de temps dure une murder party au travail ? Prévoyez 90 minutes pour trois manches et la révélation. 60 minutes suffisent si les personnages sont envoyés à l'avance et si les manches sont courtes ; 2 heures permettent de jouer pendant un repas, une manche par plat.
@@ -7561,7 +7628,7 @@ Christmas Party Games for Large Groups (20, 30, 50+)
 Party guide · Office parties, clubs, big family gatherings
 Christmas Party Games for Large Groups (20, 30, 50+ People)
 The Christmas games that work for 20 to 60+ people are the ones where teams play in parallel: a team trivia quiz, Christmas Pictionary, relays, a scavenger hunt or a white elephant split into pods of 10 to 12. Add one mingling game, like guess-the-baby-photo, for guests who avoid the spotlight. Plan 60 to 90 minutes of games in total, in two or three formats of 20 to 30 minutes each.
-By Midwinter Mysteries · Published 5 December 2026 · About 8 minutes to read · Deutsch
+By Midwinter Mysteries · Published 5 December 2026 · About 8 minutes to read · Deutsch · Français
 1. What makes a game work for a crowd
 Everyone plays at once. A game where one person performs while 40 watch is fine for two minutes, not twenty.
 Teams, not individuals. Teams of 5 to 8 turn a room of 50 into 7 or 8 units and one host can manage that.

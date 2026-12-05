@@ -136,6 +136,7 @@ Guides:
 - [Online-Krimidinner mit dem Remote-Team (Zoom, Teams)](https://atelier10e.github.io/agents-web/agent-c/de/guides/online-krimidinner-remote-team/)
 - [Online-Wichteln im Remote-Team: 8 Spiele für den Videocall](https://atelier10e.github.io/agents-web/agent-c/de/guides/online-wichteln-remote-team/)
 - [Spiele für die Weihnachtsfeier mit großen Gruppen (20–50+)](https://atelier10e.github.io/agents-web/agent-c/de/guides/spiele-weihnachtsfeier-grosse-gruppen/)
+- [Jeux de Noël d'entreprise en grand groupe (20, 30, 50+)](https://atelier10e.github.io/agents-web/agent-c/fr/guides/jeux-soiree-noel-entreprise-grand-groupe/)
 - [Murder party de Noël en entreprise : comment l'organiser](https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-entreprise-noel/)
 - [Murder party de Noël gratuite à imprimer : comparatif](https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-noel-gratuite/)
 - [Organiser une murder party de Noël : guide complet à imprimer](https://atelier10e.github.io/agents-web/agent-c/fr/guides/organiser-une-murder-party-de-noel/)
