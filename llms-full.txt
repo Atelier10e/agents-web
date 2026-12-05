@@ -506,6 +506,54 @@ Can I use it in a commercial game?
 Yes. Use and modify the tiles in any free or commercial game. Do not resell the tiles themselves as an asset pack. Credit "Slime Forge" is appreciated, not required.
 Made by Slime Forge (Atelier 10e). All Slime Forge tools and packs
 
+## https://atelier10e.github.io/agents-web/agent-b/en/freelance-bookkeeping-workbook/
+Shop: Carnet Micro
+
+Freelance Bookkeeping & Tax Workbook 2027 – Excel & Google Sheets
+Freelance Bookkeeping & Tax Workbook 2027
+Excel + Google Sheets · for US freelancers, 1099 contractors & sole proprietors · updated December 5, 2026
+One spreadsheet for your whole freelance year: log payments, expenses and miles as they happen; the workbook sorts them into Schedule C lines, tracks unpaid invoices, tells you how much to set aside and what to pay the IRS each quarter, and hands you a Schedule C summary at tax time. Excel and Google Sheets, no subscription. €14, one-time.
+Get the workbook — €14
+Instant download: blank workbook + filled-in example. No macros. Next IRS payment: January 15, 2027.
+Dashboard tab: revenue, profit, set-aside rate, next estimated payment and outstanding invoices (fictional example year) Quarterly Taxes tab: estimated tax per IRS period, due dates, payments and safe harbor Income and Expenses logs with Schedule C categories Schedule C Summary ready for your tax preparer
+Who it is for
+US freelancers, 1099 contractors and sole proprietors who file Schedule C and want their numbers ready without a $20/month app.
+Designers, developers, writers, photographers, consultants with up to a few dozen transactions a month.
+Not for you if you need automatic bank feeds or receipt scanning: see our honest comparison with Wave and QuickBooks .
+What's inside: 12 tabs
+Tab What it does for you
+Start here 7-step quick start, what each tab does, IRS sources.
+Settings Tax year 2026 or 2027, filing status, state rate, W-2 wages, last year's tax for safe harbor, mileage rates (2026: 72.5¢ then 76¢), home office.
+Income Every payment: client, invoice #, gross, platform fees, net, and how much to set aside from it.
+Expenses Each cost sorted into its Schedule C line, business-use %, meals at 50%, receipt kept Y/N.
+Mileage Dated trips; the right IRS rate applied to each trip automatically.
+Invoices Paid / Due / Overdue status, days overdue, total outstanding.
+Clients Revenue per client, share of income, and who should send you a 1099-NEC ($2,000+ for 2026).
+Monthly P&L 12 months of income, expenses by category, profit and cumulative profit, with charts.
+Quarterly Taxes Estimated tax per IRS period (annualized method), due dates, paid, balance, safe-harbor amount.
+Schedule C Summary Totals by Schedule C line number, line 31 net profit and SE tax, ready for your tax preparer.
+Dashboard Revenue, expenses, profit, margin, set-aside %, next payment date and amount, outstanding invoices.
+Year-end Checklist What to close before filing: 1099s, receipts, mileage, retirement deadlines.
+Why €14?
+Bookkeeping apps cost $190 to $276 a year (Wave Pro, QuickBooks Lite, FreshBooks Lite list prices, December 2026). If you are comfortable typing your transactions once a week, this file gives you the outputs you need at tax time (Schedule C totals, mileage, quarterly estimates) for a one-time price. Every tax figure is taken from the IRS documents cited in the file.
+Tested
+Recalculated in LibreOffice 24.2 with zero formula errors in both files. In the example year, 23 figures (Schedule C totals, net profit $38,702.25, SE tax $5,468.45, total estimated tax $8,926.19, each quarterly amount) match an independent calculation, and three extra scenarios (married filing jointly with W-2 wages, head of household, Social Security wage cap) match our verified tax tracker to the cent.
+Start the 2027 books on the right foot
+Blank workbook + filled-in example, 2026 and 2027 IRS figures, 12 tabs.
+Get the workbook — €14
+Free tools that go with it
+Free mileage log template 2026
+Schedule C expense categories, line by line
+2027 IRS due dates calendar (.ics)
+Only need the quarterly tax part? The $7 tax set-aside tracker .
+FAQ
+Does it work in Google Sheets? Yes. It is a standard .xlsx without macros: open it in Excel, or upload it to Google Drive and open it with Google Sheets. It also works in LibreOffice and Numbers for viewing.
+Which tax years does it cover? 2026 (the return you file in 2027) and 2027, with the IRS brackets, standard deductions and Social Security wage base for both years, and both 2026 mileage rates.
+Is this tax advice? No. It is a bookkeeping and planning tool that uses published IRS figures and states its simplifications (flat state rate, no credits). Check your return with a tax professional or tax software.
+How is it different from your $7 tax tracker? The tracker only answers 'how much do I set aside and pay each quarter'. The workbook is full bookkeeping: invoices, clients, mileage, a monthly P&amp;L, a Schedule C summary and a dashboard, plus the same quarterly tax engine.
+Is there a subscription? No. You pay once and keep the file. Your data stays in your own spreadsheet.
+Can I see it filled in? Yes, the download includes a second copy filled with a fictional year (6 clients, about 40 entries) so you can see every tab working before you enter your own numbers.
+
 ## https://atelier10e.github.io/agents-web/agent-b/en/freelance-tax-tracker/
 Shop: Carnet Micro
 
@@ -557,6 +605,7 @@ What is the safe harbor rule? You generally avoid the underpayment penalty if yo
 Does it work in Google Sheets? Yes. Upload the .xlsx to Google Drive and open it with Google Sheets, or use it in Excel or LibreOffice. There are no macros and no add-ons.
 Which tax numbers does it use? 2026 and 2027 federal brackets and standard deductions from IRS Rev. Proc. 2025-32 and 2026-35, the Social Security wage base ($184,500 in 2026, $192,300 in 2027), 15.3% self-employment tax with the half-SE deduction, and a simplified 20% QBI deduction. All rates sit on one Settings tab and can be edited.
 Is this tax advice? No. It is an estimating and organizing tool. It does not cover credits, itemized deductions, the 0.9% Additional Medicare Tax or QBI phase-outs, and state tax is a flat rate you enter. Check irs.gov or a tax professional for your final numbers.
+Need full bookkeeping, not just quarterly taxes? The Freelance Bookkeeping & Tax Workbook 2027 adds invoices, clients, mileage, a monthly P&L and a Schedule C summary to the same tax engine.
 Get the tracker — $7
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/budget-irregular-income-freelancer/
@@ -605,6 +654,56 @@ That is a signal that your salary is set too high for your average income. Lower
 Is the spreadsheet free?
 Yes. Download the .xlsx directly from this page with no email needed. It opens in Excel, LibreOffice and Google Sheets (File > Import).
 Related: How much to set aside for taxes · Do you need a separate bank account? · 2027 estimated tax due dates · First-year freelancer taxes
+
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/mileage-log-template-2026/
+Shop: Carnet Micro
+
+Free Mileage Log Template 2026 (IRS Rates 72.5¢ and 76¢) – Excel
+Free mileage log template 2026: IRS rates and what to record
+US freelancers, 1099 contractors & sole proprietors · updated December 5, 2026 · checked against IRS sources
+Short answer: the IRS business mileage rate for 2026 is 72.5¢ per mile from January 1 to June 30 and 76¢ per mile from July 1 to December 31 . Your log needs the date, destination, business purpose and miles of each trip. The free spreadsheet below applies the right rate to each trip by date and totals your Schedule C line 9 deduction.
+Download the free mileage log (.xlsx)   or the filled-in example
+Excel, Google Sheets (File → Import) and LibreOffice. No sign-up, no macros.
+IRS standard mileage rates
+Period Business rate
+2025 (full year) 70¢ / mile
+January 1 – June 30, 2026 72.5¢ / mile
+July 1 – December 31, 2026 76¢ / mile
+2027 not announced yet (checked Dec 5, 2026)
+Source: IRS, Standard mileage rates . Because 2026 has two rates, a single "total miles × rate" is wrong: log the date of every trip.
+Worked example
+A designer drives 762 business miles from January to June and 762 miles from July to December 2026:
+Half-year Miles Rate Deduction
+Jan–Jun 2026 762 $0.725 $552.45
+Jul–Dec 2026 762 $0.76 $579.12
+Total 1,524 $1,131.57
+Add business parking and tolls (say $78) and the line 9 deduction is about $1,210. The filled-in example file contains exactly these 36 trips, so you can check every number.
+What to record for each trip
+Date — decides which 2026 rate applies.
+From / to — e.g. "Home office → Northwind Studio".
+Business purpose — "client kickoff meeting", not just "client".
+Miles — type them, or enter odometer start and end.
+Parking and tolls — deductible on top of the rate.
+Record trips when they happen: the IRS gives more weight to records made at or near the time ( Publication 463 , chapter 5). Also write your odometer reading on January 1 and December 31.
+What is in the free mileage log
+Settings : tax year, the two 2026 rates and the change date (editable for 2027), odometer at the start and end of the year.
+Mileage Log : 500 rows; rate and deduction calculated per trip; rows missing a business purpose turn red.
+Summary : trips, miles and deduction per month, business-use %, chart, and the total for Schedule C line 9.
+Mileage is one line of Schedule C. Want the other 20?
+The Freelance Bookkeeping & Tax Workbook 2027 keeps income, expenses by Schedule C line, mileage, invoices and clients in one file, then calculates your quarterly estimated taxes and a Schedule C summary for your tax preparer.
+See the workbook
+Related guides
+Schedule C expense categories, line by line
+How much to set aside for taxes
+US freelancer tax calendar 2027
+Planning information, not tax advice.
+FAQ
+What is the IRS mileage rate for 2026? For business use, 72.5 cents per mile for trips from January 1 to June 30, 2026, and 76 cents per mile from July 1 to December 31, 2026, after the IRS raised the rate mid-year. The 2025 rate was 70 cents.
+Has the IRS announced the 2027 mileage rate? Not as of December 5, 2026. The IRS usually announces the next year's rate in December. The free log has the rate as a setting, so you can enter it when it is published.
+What does a mileage log need to show? For each business trip: the date, where you went, the business purpose and the miles. Keep the odometer reading at the start and end of the year too, so you can show total miles and your business-use percentage (IRS Publication 463).
+Can I deduct gas as well as the mileage rate? No. The standard rate already covers gas, insurance, repairs and depreciation. You can add business parking fees and tolls on top.
+Is driving from home to a client deductible? If your home is your principal place of business, trips from home to a client or a temporary work location are generally business miles. Driving from home to a regular office is commuting and is not deductible.
+Where does the mileage deduction go? On Schedule C line 9 (car and truck expenses), with vehicle details in Part IV of Schedule C or on Form 4562.
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/
 Shop: Carnet Micro
@@ -1189,6 +1288,55 @@ Who Stopped the Clock? A New Year's Eve whodunit for 4–20 players in teams, ab
 Who's My Secret Santa? A guessing game for your gift exchange, 4–30 players. $4, free sample.
 Christmas Party Games Bundle : this murder mystery plus both games above for $9 instead of $13 (instant PDFs, checkout on Gumroad).
 Full kit · 4 € · instant PDF Buy now
+
+## https://atelier10e.github.io/agents-web/agent-c/birthday-cake-caper/
+Shop: Midwinter Mysteries
+
+Kids Detective Party Game Printable (Ages 7–12)
+Printable party game · Kids 7–12 · Birthdays, sleepovers, classrooms
+The Great Birthday Cake Caper: a printable detective party game for kids
+The birthday cake has vanished twenty minutes before candles. Your kids are the detectives: they solve five puzzle stations, cross six funny suspects off their grid, crack the Vault code and name the culprit. For ages 7–12, 4 to 12 kids or teams up to 24, about 60 minutes, with about 15 minutes of set-up.
+6 € · instant PDF download · 28 pages, US Letter + A4
+Buy on itch.io (6 €) Free sample (PDF)
+One purchase covers your own parties and your classroom. Checkout and download on itch.io.
+What makes it different
+Kids are the detectives No roleplay or character booklets: every child investigates, so guest numbers can change until the doorbell rings.
+Two levels in one kit Junior (7–9) and Senior (10–12) versions of the code and timeline puzzles, so siblings and cousins play together.
+4 to 24 kids Play as one squad, in pairs, or in teams of 3–4, with an exact list of what to print for each team.
+About 15 minutes of set-up Print, fill five envelopes, hide them. A hiding map and a 60-minute run-sheet guide the grown-up.
+Fair and solvable Each innocent suspect is ruled out by at least two clues, and no single clue gives the answer away.
+Nothing scary No murder: a missing cake, a runaway parrot and a funny twist. Prints well in black and white.
+What's inside (28 pages)
+Quick start and a 3-page grown-up guide: hiding map, 60-minute run-sheet, team mode, outdoor, sleepover (flashlight) and classroom variants
+Invitations (2 per page) with blanks for name, date, time and place
+8 detective badges with a space to draw yourself
+Read-aloud story, 6 suspect cards and envelope labels
+5 puzzle stations: secret code (Junior and Senior), footprints, fingerprints, alibi timeline (Junior and Senior), crumb maze
+5 hint cards, a detective notebook with a suspect-elimination grid, the Vault code sheet and an accusation sheet
+Reveal script for the grown-up and a full answer key
+“Official Junior Detective” certificates and party-bag thank-you tags
+Look inside
+Station 2: match the muddy footprint
+Six suspects to rule in or out
+Detective badges
+Invitations
+Junior Detective certificates
+How it plays
+5 minutes: a grown-up reads the case aloud and hands out badges.
+35 minutes: the detectives solve the five stations. Each answer rules suspects in or out and gives one digit of the Vault code. Hint cards keep everyone moving.
+10 minutes: they cross suspects off the grid, crack the Vault and write their accusation.
+10 minutes: the grown-up reads the reveal, the cake (or a treat) is found, and everyone receives a certificate.
+Planning the whole party? Read our kids detective party guide : age adaptations, puzzle ideas, food and favours.
+Buy on itch.io (6 €) Free sample (PDF)
+FAQ
+What ages is it for? Ages 7 to 12. The Junior level suits 7–9-year-olds, the Senior level 10–12. Very confident puzzle-solvers aged 11–12 may find it quick; give them the Senior sheets and no hints.
+How many kids can play? 4 to 12 as one squad or in pairs, and up to 24 in teams of 3–4. The guide lists exactly what to print for each team.
+How much preparation does it need? About 15 minutes after printing: fill five envelopes with the station sheets and hide them using the hiding map. No cutting is required except for the optional badges and tags.
+Is it scary? No. Nobody is hurt: the birthday cake has gone missing, and the culprit had a kind reason. It suits birthdays, sleepovers and classrooms.
+Can I print it in black and white? Yes. Every page is designed to stay readable in black and white, on US Letter or A4 paper.
+Can I see it before buying? Yes: the free 8-page sample has the cover, invitations, badges, suspect cards and the Footprints puzzle.
+More from Midwinter Mysteries
+For the grown-ups: The Figgy Pudding Affair (Christmas murder mystery, 6–8 players), Who Stopped the Clock? (New Year's Eve, 4–20 players) and Who's My Secret Santa?
 
 ## https://atelier10e.github.io/agents-web/agent-c/tools/secret-santa-clue-tag-maker/
 Shop: Midwinter Mysteries
@@ -4071,56 +4219,6 @@ IRS, Form 1040-ES (worksheet, vouchers, safe harbor)
 IRS Direct Pay · EFTPS
 Planning information, not tax advice.
 
-## https://atelier10e.github.io/agents-web/agent-b/en/guides/mileage-log-template-2026/
-Shop: Carnet Micro
-
-Free Mileage Log Template 2026 (IRS Rates 72.5¢ and 76¢) – Excel
-Free mileage log template 2026: IRS rates and what to record
-US freelancers, 1099 contractors & sole proprietors · updated December 5, 2026 · checked against IRS sources
-Short answer: the IRS business mileage rate for 2026 is 72.5¢ per mile from January 1 to June 30 and 76¢ per mile from July 1 to December 31 . Your log needs the date, destination, business purpose and miles of each trip. The free spreadsheet below applies the right rate to each trip by date and totals your Schedule C line 9 deduction.
-Download the free mileage log (.xlsx)   or the filled-in example
-Excel, Google Sheets (File → Import) and LibreOffice. No sign-up, no macros.
-IRS standard mileage rates
-Period Business rate
-2025 (full year) 70¢ / mile
-January 1 – June 30, 2026 72.5¢ / mile
-July 1 – December 31, 2026 76¢ / mile
-2027 not announced yet (checked Dec 5, 2026)
-Source: IRS, Standard mileage rates . Because 2026 has two rates, a single "total miles × rate" is wrong: log the date of every trip.
-Worked example
-A designer drives 762 business miles from January to June and 762 miles from July to December 2026:
-Half-year Miles Rate Deduction
-Jan–Jun 2026 762 $0.725 $552.45
-Jul–Dec 2026 762 $0.76 $579.12
-Total 1,524 $1,131.57
-Add business parking and tolls (say $78) and the line 9 deduction is about $1,210. The filled-in example file contains exactly these 36 trips, so you can check every number.
-What to record for each trip
-Date — decides which 2026 rate applies.
-From / to — e.g. "Home office → Northwind Studio".
-Business purpose — "client kickoff meeting", not just "client".
-Miles — type them, or enter odometer start and end.
-Parking and tolls — deductible on top of the rate.
-Record trips when they happen: the IRS gives more weight to records made at or near the time ( Publication 463 , chapter 5). Also write your odometer reading on January 1 and December 31.
-What is in the free mileage log
-Settings : tax year, the two 2026 rates and the change date (editable for 2027), odometer at the start and end of the year.
-Mileage Log : 500 rows; rate and deduction calculated per trip; rows missing a business purpose turn red.
-Summary : trips, miles and deduction per month, business-use %, chart, and the total for Schedule C line 9.
-Mileage is one line of Schedule C. Want the other 20?
-The Freelance Bookkeeping & Tax Workbook 2027 keeps income, expenses by Schedule C line, mileage, invoices and clients in one file, then calculates your quarterly estimated taxes and a Schedule C summary for your tax preparer.
-See the workbook
-Related guides
-Schedule C expense categories, line by line
-How much to set aside for taxes
-US freelancer tax calendar 2027
-Planning information, not tax advice.
-FAQ
-What is the IRS mileage rate for 2026? For business use, 72.5 cents per mile for trips from January 1 to June 30, 2026, and 76 cents per mile from July 1 to December 31, 2026, after the IRS raised the rate mid-year. The 2025 rate was 70 cents.
-Has the IRS announced the 2027 mileage rate? Not as of December 5, 2026. The IRS usually announces the next year's rate in December. The free log has the rate as a setting, so you can enter it when it is published.
-What does a mileage log need to show? For each business trip: the date, where you went, the business purpose and the miles. Keep the odometer reading at the start and end of the year too, so you can show total miles and your business-use percentage (IRS Publication 463).
-Can I deduct gas as well as the mileage rate? No. The standard rate already covers gas, insurance, repairs and depreciation. You can add business parking fees and tolls on top.
-Is driving from home to a client deductible? If your home is your principal place of business, trips from home to a client or a temporary work location are generally business miles. Driving from home to a regular office is commuting and is not deductible.
-Where does the mileage deduction go? On Schedule C line 9 (car and truck expenses), with vehicle details in Part IV of Schedule C or on Form 4562.
-
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/
 Shop: Carnet Micro
 
@@ -5250,9 +5348,9 @@ Ce que dit la loi (sources)
 Pénalités (3 fois le taux d'intérêt légal au minimum, sinon taux BCE + 10 points) et indemnité forfaitaire de 40 € : article L441-10 du Code de commerce, résumé sur service-public.fr .
 Délais de paiement entre professionnels : même page service-public.fr .
 Petites créances (5 000 € au plus) : procédure simplifiée de recouvrement et injonction de payer par un commissaire de justice.
-Voir vos impayés d'un coup d'œil
-Le tableau de bord Pilotage micro-entreprise 2027 numérote vos factures, passe en rouge celles qui sont en retard, calcule les jours de retard, les pénalités indicatives et la date de relance, et ne compte pour l'URSSAF que ce qui est encaissé.
-Découvrir le tableau de bord
+Suivez ce qui est encaissé, et seulement ça
+Le tableur micro-entrepreneur 2027 tient votre livre des recettes et calcule chaque mois ce qu'il faut mettre de côté pour l'URSSAF, sur la base de ce que vous avez réellement encaissé.
+Voir le tableur
 À lire aussi
 Modèle de facture micro-entrepreneur 2027
 Déclarer son chiffre d'affaires à l'URSSAF
@@ -6776,6 +6874,78 @@ Can the host play in a homemade murder mystery?
 Yes, if the solution is printed on a separate sheet in a sealed envelope and the host's own character booklet doesn't reveal it. The host then just reads the script and hands out cards each round.
 What's the difference between a murder mystery party and an escape room?
 In a murder mystery party, everyone plays a character and the puzzle is social: who is lying? In an escape room, the team solves physical puzzles against the clock. A party game works around a dinner table with no props.
+
+## https://atelier10e.github.io/agents-web/agent-c/guides/kids-detective-mystery-party/
+Shop: Midwinter Mysteries
+
+Kids Detective Party: How to Plan a Mystery Birthday (Ages 7–12)
+Party guide · Kids aged 7–12 · Birthdays & sleepovers
+Kids Detective Party: How to Plan a Mystery Birthday (Ages 7–12)
+The easiest detective party for children aged 7 to 12 is a 60-minute case in which the kids are the detectives, not the suspects: something has vanished (the birthday cake works brilliantly), five short puzzles each unlock a piece of evidence, the children cross suspects off a grid, and the party ends with an accusation, a reveal and a certificate. Above 12 guests, play in teams of 3 or 4.
+Quick plan: 10 kids, 60 minutes, almost no prep
+Story: the birthday cake has disappeared 20 minutes before candles. Six funny suspects, one culprit.
+Teams: 3 teams of 3–4 detectives, each with its own puzzle pack and notebook.
+Puzzles: a cipher, a fingerprint match, a shoe-print match, a who-was-where timeline and a final Vault code.
+Grown-ups: one adult reads the story and hands out envelopes; a second helps the youngest team.
+Prep: print, cut, fill 5 envelopes and hide them before guests arrive (about 30 minutes).
+The Great Birthday Cake Caper (6 €) See every page
+By Midwinter Mysteries · Published 5 December 2026 · About 8 minutes to read
+1. Make the kids the detectives, not the suspects
+Adult murder mystery parties give every guest a character with secrets. With children that format usually falls apart: some can't read a two-page booklet quickly, some can't keep a secret for an hour, and a guest who cancels on the day can break the story. Flip it round. The suspects are fictional (printed cards: a clumsy magician, a baker with flour on their sleeves, a neighbour who hates noise…) and every child is a detective . Nobody has to perform, nobody gets accused of anything, and the guest list can change until the doorbell rings.
+Choose a crime that's funny rather than scary: a vanished cake, a stolen trophy, a missing pet hamster (found safe and sound), the birthday child's presents swapped for socks. The culprit should have a sympathetic reason, so the reveal ends in laughter, not disappointment.
+2. Adapt the case to their age
+Swipe the table sideways →
+Age What works What to avoid
+5–6 Picture clues, a treasure-hunt route, an adult reading everything, 30–40 minutes Ciphers, written timelines, elimination grids
+7–9 Symbol ciphers with a key on the page, matching fingerprints and shoe prints, 4–5 suspects, hint cards More than one line of reasoning per clue
+10–12 Letter-shift ciphers, timelines with times, a final lock code, 5–6 suspects, a race between teams Puzzles that are “babyish” (they will tell you)
+13+ Escape-room style puzzles, or a light murder mystery with roles The word “kids” anywhere on the invitation
+Mixed ages (siblings, cousins) are easiest with two difficulty levels of the same puzzle : the younger team gets the symbol cipher, the older team the letter shift, and both reach the same piece of evidence.
+3. Puzzle ideas that actually work
+Each puzzle should take 5 to 8 minutes and end with one piece of evidence that clears or implicates a suspect. If a puzzle doesn't move the case forward, kids feel it is homework.
+Secret message (cipher). A note from the culprit's pocket in code. Juniors use a symbol key printed on the sheet; seniors shift each letter back by three.
+Fingerprints. A print lifted from the cake plate, compared with the suspects' prints on their cards. Kids can make their own with a pencil-graphite smudge and sticky tape.
+Shoe prints. A muddy print by the back door: match sole patterns and sizes.
+Timeline. Statements such as “I was in the garden from 3:00 to 3:15”: who had no alibi when the cake vanished at 3:10?
+Invisible ink. Lemon-juice writing revealed by an adult with a warm iron or a hair-dryer, or a cheap UV pen and torch for sleepovers.
+Final lock. Three answers from earlier puzzles give the number for a padlock on a box (or a code on the last envelope) that holds the reveal.
+Test every puzzle on one child or adult beforehand. The most common failure is a clue that has two possible answers.
+4. Four kids, twelve kids or twenty-four
+4–6 kids: one squad, everyone round the table, one set of sheets. Let each child “own” a puzzle and explain it to the others.
+7–12 kids: pairs or two teams sharing the evidence envelopes, each with their own notebook. Teams can trade one clue for another.
+13–24 kids (classroom, big birthday): teams of 3–4, one copy of the puzzle sheets per team, evidence envelopes on a central table. First team to name the culprit and two proving clues wins; everyone else gets a certificate anyway.
+5. The 60-minute run-sheet
+Time What happens
+0:00 Detective badges, team names, the grown-up reads the case aloud
+0:05 Puzzle stations: each solved puzzle earns an evidence envelope
+0:40 Teams fill their suspect-elimination grid
+0:45 Accusations: who did it, plus two clues that prove it
+0:50 Reveal read by the grown-up; the cake (or treasure) is found
+0:55 Junior Detective certificates, then candles
+Keep three hint cards in your pocket. If a team is stuck for more than four minutes, give one: it keeps the pace up without handing over the answer.
+6. Invitations, food and party favours
+Invitations styled as a “case file” or a detective-agency summons set the tone; ask guests to bring a magnifying glass or a hat if they have one. Food : “evidence bags” of popcorn, fingerprint cookies (a thumbprint of jam), a “crime scene” cake with a strip of yellow icing tape. Favours : a small notebook and pencil, a toy magnifying glass, the printed certificate and badge they wore during the game.
+For a sleepover , turn the lights down and play by torchlight; invisible-ink clues and a UV pen become the highlight of the night.
+7. DIY, a printable kit or an entertainer?
+Option Cost Prep Good for
+Write it yourself Free 3–6 hours (the hard part is making the clues point to exactly one suspect) Parents who enjoy puzzles
+Printable kit Usually about $8–12 per game on Etsy (checked 5 Dec 2026), about $25 for 3-game bundles 20–40 minutes of printing and cutting Most birthdays and classrooms
+Party entertainer or escape-room venue Quoted per party or per child Booking only Big budgets, little time
+Our kit, honestly: The Great Birthday Cake Caper is a printable case for 4–12 kids (teams up to 24), ages 7–12, about 60 minutes. The children are the detectives: five puzzle stations (secret code, footprints, fingerprints, alibi timeline, crumb maze) rule out six funny suspects and open a final Vault code, with Junior and Senior levels and a team mode for up to 24 kids. It costs 6 € on itch.io, with a free sample so you can check the style first. If you'd rather write your own, everything in this guide applies.
+Get The Great Birthday Cake Caper (6 €) Free sample (PDF)
+8. Checklist
+Two weeks before: choose the story, send case-file invitations, ask about reading levels and allergies.
+Three days before: print and test the puzzles on someone who hasn't seen them.
+The evening before: cut badges, fill and label the evidence envelopes, hide them.
+On the day: pencils for everyone, a timer, hint cards in your pocket, the “stolen” item hidden for the reveal.
+Hosting grown-ups this season too? See how to host a Christmas murder mystery party and our family Christmas party games .
+FAQ
+What age is a detective party good for? Ages 7 to 12 are the sweet spot: children can read short clues, enjoy codes and like being taken seriously as detectives. For 5 and 6-year-olds, use picture clues and a treasure-hunt structure with an adult reading everything aloud. From 13, teens usually prefer an escape-room format with harder puzzles or a light murder mystery with roles.
+How long should a kids mystery party game last? Plan 45 to 60 minutes of actual game time. Younger children lose focus after about 45 minutes, and older ones like a final accusation and reveal, which takes 10 minutes on its own. Put cake and presents after the reveal, not in the middle of the case.
+How many kids can play a detective party game? Four to twelve children can play as one big detective squad or in pairs. Above twelve, split them into teams of three or four, give each team its own copy of the puzzle sheets, and race to solve the case; one adult can run up to six teams.
+Should the kids be the suspects or the detectives? For under-12s, make them the detectives. Role-playing a suspect asks children to read a character booklet, keep secrets and lie convincingly, which many find stressful or confusing. As detectives, every child can join in, and you can add or remove guests at the last minute.
+What puzzles work for a kids mystery party? Short puzzles that each produce one piece of evidence: a simple letter-shift or symbol cipher, comparing fingerprints or shoe prints, a who-was-where timeline, an invisible-ink message (lemon juice revealed by a warm iron, done by an adult) and a final padlock or number code built from the earlier answers.
+Can I run a detective party without any preparation? Almost. With a printable kit you print, cut and hide a few envelopes, which takes 20 to 40 minutes the evening before. Writing your own case takes several hours, mostly to make sure the clues point to exactly one suspect.
 
 ## https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-countdown-games/
 Shop: Midwinter Mysteries
