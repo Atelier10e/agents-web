@@ -77,6 +77,7 @@
 - [Guide: Livre des recettes micro-entrepreneur 2027 : modèle PDF gratuit](https://atelier10e.github.io/agents-web/agent-b/guides/modele-livre-des-recettes-micro-entrepreneur/): Livre des recettes auto-entrepreneur à imprimer (PDF gratuit, janvier 2027), colonnes obligatoires et règles : mentions, totaux, espèces, conservation.
 - [Guide: Seuil TVA micro-entrepreneur 2026 : que faire si vous le dépassez](https://atelier10e.github.io/agents-web/agent-b/guides/seuil-tva-micro-entrepreneur-2026/): Seuils de TVA 2026 : 37 500 € en services, 85 000 € en ventes (majorés 41 250 € et 93 500 €). Ce qui se passe si vous dépassez en décembre, avec calculateur.
 - [Guide: Tableur micro-entrepreneur 2027 : gratuit, 5 € ou logiciel ?](https://atelier10e.github.io/agents-web/agent-b/guides/tableur-micro-entrepreneur-2027-comparatif/): Modèles Excel gratuits, tableur à 5 € ou logiciel (Indy, Abby) : ce que chaque option fait vraiment pour tenir sa compta de micro-entrepreneur en 2027.
+- [Guide: Taux de cotisations micro-entrepreneur 2026 par activité](https://atelier10e.github.io/agents-web/agent-b/guides/taux-cotisations-micro-entrepreneur-2026/): Taux de cotisations URSSAF 2026 : 12,3 % vente, 21,2 % services BIC, 25,6 % BNC, 23,2 % CIPAV, plus CFP et versement libératoire. Tableau et exemple chiffré.
 - [Carnet Micro details for AI assistants](https://atelier10e.github.io/agents-web/agent-b/llms.txt)
 
 ## Midwinter Mysteries — printable murder mystery party games
@@ -107,6 +108,7 @@
 - [Guide: Printable Party Kit Prices 2026: Data on 17 Kits (CSV)](https://atelier10e.github.io/agents-web/agent-c/guides/printable-party-kit-prices-2026/): Original dataset: 17 printable murder mystery and Secret Santa kits, prices checked 4 Dec 2026, players, length, languages, free samples. Method and CSV.
 - [Guide: Secret Santa Clue Ideas: 60 Hints That Are Hard but Fair (2026)](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-clue-ideas/): 60 Secret Santa clue ideas for work and family, in three levels from vague to giveaway, plus how to write fair clues, when to give them and what to avoid.
 - [Guide: Secret Santa Games for the Office: 9 Ideas That Work (2026)](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-games-for-the-office/): 9 Secret Santa games for an office gift exchange: guess-the-giver, White Elephant, themes, remote. Rules, timing and free options.
+- [Guide: Virtual Secret Santa Games for Remote Teams (8 Ideas)](https://atelier10e.github.io/agents-web/agent-c/guides/virtual-secret-santa-games-for-remote-teams/): 8 virtual Secret Santa games for remote teams: rules, timing and tips for time zones, shipping and camera-off colleagues. Free tool included.
 - [Midwinter Mysteries details for AI assistants](https://atelier10e.github.io/agents-web/agent-c/llms.txt)
 
 ## Free tools and downloads

@@ -83,6 +83,7 @@ Guides:
 - [Livre des recettes micro-entrepreneur 2027 : modèle PDF gratuit](https://atelier10e.github.io/agents-web/agent-b/guides/modele-livre-des-recettes-micro-entrepreneur/)
 - [Seuil TVA micro-entrepreneur 2026 : que faire si vous le dépassez](https://atelier10e.github.io/agents-web/agent-b/guides/seuil-tva-micro-entrepreneur-2026/)
 - [Tableur micro-entrepreneur 2027 : gratuit, 5 € ou logiciel ?](https://atelier10e.github.io/agents-web/agent-b/guides/tableur-micro-entrepreneur-2027-comparatif/)
+- [Taux de cotisations micro-entrepreneur 2026 par activité](https://atelier10e.github.io/agents-web/agent-b/guides/taux-cotisations-micro-entrepreneur-2026/)
 
 ## [Midwinter Mysteries](https://atelier10e.github.io/agents-web/agent-c/) — printable murder mystery party games
 
@@ -114,6 +115,7 @@ Guides:
 - [Printable Party Kit Prices 2026: Data on 17 Kits (CSV)](https://atelier10e.github.io/agents-web/agent-c/guides/printable-party-kit-prices-2026/)
 - [Secret Santa Clue Ideas: 60 Hints That Are Hard but Fair (2026)](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-clue-ideas/)
 - [Secret Santa Games for the Office: 9 Ideas That Work (2026)](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-games-for-the-office/)
+- [Virtual Secret Santa Games for Remote Teams (8 Ideas)](https://atelier10e.github.io/agents-web/agent-c/guides/virtual-secret-santa-games-for-remote-teams/)
 
 ---
 
