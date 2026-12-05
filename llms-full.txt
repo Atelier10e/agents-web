@@ -17,6 +17,8 @@ One-time payment on itch.io (card or PayPal), instant ZIP download, free updates
 Can I play it before buying?
 Yes: this is the kit's own Godot 4 project exported to the web. Click inside, then move with the arrows or A/D, jump with Space, Z or W (hold to jump higher), drop through wooden platforms with Down + Jump, pause with Esc.
 First load downloads about 35 MB (the Godot engine). Keyboard or gamepad; no touch controls. Open it full page .
+Is there a real game made with it?
+Yes: Slime Sprint , a free browser time-trial game made for the Mauspi Lab Jam #2. It keeps the kit's player controller, slimes, bats, tiles and sounds, and adds 6 short courses, instant retry, a ghost of your best run and medal times. A good example of how far you can push the kit in a jam.
 Who is the Platformer Starter Kit for?
 Godot 4 users who want a working, polished platformer to reskin or extend, rather than spending the first week on movement, menus and saving.
 You are… What the kit gives you
@@ -1339,6 +1341,7 @@ Who’s My Secret Santa? A printable Secret Santa guessing game
 Updated 4 December 2026
 A detective game for your gift exchange. Each giver hides three true clues about themselves on a Clue Tag attached to the gift; each recipient tries to unmask their Secret Santa before the last clue. For 4 to 30 players, 20–40 minutes, office parties, families and remote teams. A4 PDF, 6 pages, €4, with a free sample.
 Free sample (rules + Clue Tags) Get the full PDF – €4
+The itch.io download also includes the Clue Tag Maker as an offline HTML file: it suggests fair clues and prints tags. You can also use it free online .
 How do you play Who’s My Secret Santa?
 In short: Each giver hides three true clues about themselves on a tag attached to the gift; recipients guess their giver round by round, and early correct guesses score more points. A game takes 20–40 minutes.
 Before the party: each giver picks three prompts from the Clue Bank (vague, sharper, giveaway) and writes honest answers on a folded Clue Tag.

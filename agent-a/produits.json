@@ -1,138 +1,146 @@
 {
-  "produits": [
-    {
-      "titre": "Platformer Starter Kit for Godot 4 — 3 levels, 16x16 art, web demo",
-      "accroche": "A complete Godot 4 pixel-art platformer: coyote time, stomps, slimes and bats, checkpoints, 3 levels, menus, save file, sound and music. Play it in the browser first.",
-      "image": "platformer-starter-kit/cover_630x500.png",
-      "prix": "7 €",
-      "page": "platformer-starter-kit/",
-      "achat": "https://atelier-10e.itch.io/platformer-starter-kit-godot-4?utm_source=atelier"
-    },
-    {
-      "titre": "2D Pixel Shader Pack for Godot 4 — 16 shaders + live demo",
-      "accroche": "Hit flash, outline, dissolve, palette swap, freeze, wind, transitions, CRT and more: 16 pixel-perfect shaders with drag-and-drop presets. Try them live.",
-      "image": "pixel-shader-pack/cover_630x500.png",
-      "prix": "5 €",
-      "page": "pixel-shader-pack/",
-      "achat": "https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=atelier"
-    },
-    {
-      "titre": "Dungeon Enemies Bundle — slimes, bats, skeletons, ghosts (16x16)",
-      "accroche": "Every matching animated enemy in one bundle: 16 slimes + King Slime boss, bats, skeletons and ghosts in 8 colours, Godot 4 SpriteFrames included. 6 € instead of 10 €.",
-      "image": "dungeon-bundle/cover_630x500.png",
-      "prix": "6 € (10 € separately)",
-      "page": "dungeon-bundle/",
-      "achat": "https://itch.io/s/228324/slime-forge-dungeon-enemies-4-animated-16x16-enemy-packs?utm_source=atelier"
-    },
-    {
-      "titre": "Santa King Slime — 32x32 Christmas boss + gift box mimic",
-      "accroche": "A 32x32 pixel-art Christmas boss in 6 winter colours with idle, hop, slam, hurt and death animations, plus a 16x16 gift box mimic. Santa King is now included in DELUXE.",
-      "image": "santa-king/cover_630x500.png",
-      "prix": "Included in DELUXE (4 €)",
-      "page": "santa-king/",
-      "achat": "https://atelier-10e.itch.io/slime-forge-deluxe-animated-slime-enemies-king-slime-boss-16x16?utm_source=atelier&utm_campaign=santa-king"
-    },
-    {
-      "titre": "Slime Forge DELUXE — 16 slime enemies + King Slime boss",
-      "accroche": "16x16 slime enemies in 16 colours with 8 animations (attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames for Godot, Unity, GameMaker and Phaser.",
-      "image": "slime-deluxe/cover_630x500.png",
-      "prix": "4 €",
-      "page": "slime-deluxe/",
-      "achat": "https://atelier-10e.itch.io/slime-forge-deluxe-animated-slime-enemies-king-slime-boss-16x16?utm_source=atelier"
-    },
-    {
-      "titre": "16x16 bat enemy sprites — animated, Godot 4 ready (8 colours)",
-      "accroche": "A pixel art bat enemy with fly, dive, hurt and death animations: PNG sheet, JSON frame data and Godot 4 SpriteFrames. Matches the Slime Forge slimes. Free purple bat; all 8 colours on itch.io in the Dungeon Enemies pack (bats, ghosts, skeletons, €6).",
-      "image": "bat-pack/cover_630x500.png",
-      "prix": "€6 for bats, ghosts & skeletons · free 1-colour sample",
-      "page": "bat-pack/",
-      "achat": "https://atelier-10e.itch.io/bat-enemies-16x16?utm_source=atelier",
-      "gratuit": "bat-pack/slime-forge-bats-free-v1.0.zip",
-      "gratuit_label": "Free sample (1 colour)"
-    },
-    {
-      "titre": "16x16 skeleton enemy sprites — animated, Godot 4 ready (8 colours)",
-      "accroche": "A sword-carrying pixel art skeleton with idle, walk, attack, hurt and death (bone pile) animations: PNG sheet, JSON frame data and Godot 4 SpriteFrames. Matches the slimes and bats. Free red skeleton; all 8 colours on itch.io in the Dungeon Enemies pack (bats, ghosts, skeletons, €6).",
-      "image": "skeleton-pack/cover_630x500.png",
-      "prix": "€6 for bats, ghosts & skeletons · free 1-colour sample",
-      "page": "skeleton-pack/",
-      "achat": "https://atelier-10e.itch.io/bat-enemies-16x16?utm_source=atelier",
-      "gratuit": "skeleton-pack/slime-forge-skeletons-free-v1.0.zip",
-      "gratuit_label": "Free sample (1 colour)"
-    },
-    {
-      "titre": "16x16 ghost enemy sprites — animated, Godot 4 ready (8 colours)",
-      "accroche": "A floating pixel art ghost with float, wail attack, hurt and fade-out death animations: PNG sheet, JSON frame data and Godot 4 SpriteFrames. Matches the slimes, bats and skeletons. Free ice ghost; all 8 colours on itch.io in the Dungeon Enemies pack (bats, ghosts, skeletons, €6).",
-      "image": "ghost-pack/cover_630x500.png",
-      "prix": "€6 for bats, ghosts & skeletons · free 1-colour sample",
-      "page": "ghost-pack/",
-      "achat": "https://atelier-10e.itch.io/bat-enemies-16x16?utm_source=atelier",
-      "gratuit": "ghost-pack/slime-forge-ghosts-free-v1.0.zip",
-      "gratuit_label": "Free sample (1 colour)"
-    },
-    {
-      "titre": "Free Godot 4 Slime Enemies — 14 designs, 20 variants + enemy script",
-      "accroche": "Free MIT asset for Godot 4.3+: 14 slime designs, 20 variants with Santa hats, idle/hop/hurt/death, ready SpriteFrames and a drop-in enemy scene (platformer or top-down). Tested in Godot 4.3 and 4.5.1.",
-      "image": "godot-slime-enemies/cover.png",
-      "prix": "Free",
-      "page": "godot-slime-enemies/",
-      "achat": "",
-      "gratuit": "godot-slime-enemies/slime-forge-godot-slime-enemies-v1.0.zip",
-      "gratuit_label": "Download the Godot 4 asset (ZIP, 160 KB)"
-    },
-    {
-      "titre": "Animated Slime Enemies Pack (16x16)",
-      "accroche": "Cute 16x16 slime enemies in 8 colours with idle, hop, hurt and death animations — sprite sheets + JSON for Godot, Unity, GameMaker and Phaser.",
-      "image": "slime-pack/cover_630x500.png",
-      "prix": "Free · pay what you want",
-      "page": "slime-pack/",
-      "achat": "https://atelier-10e.itch.io/animated-slime-pack?utm_source=atelier",
-      "gratuit": "slime-pack/slime-forge-slime-pack-v1.1.zip",
-      "gratuit_label": "Download free"
-    },
-    {
-      "titre": "Christmas Slimes — free 16x16 winter slime enemies",
-      "accroche": "6 winter colours (snow, candy, holly, gingerbread, frost, gold), each also with a Santa hat, with idle, hop, hurt and death animations: 204 frames for holiday jams and winter levels.",
-      "image": "christmas-slimes/cover_630x500.png",
-      "prix": "Free",
-      "page": "christmas-slimes/",
-      "achat": "https://atelier-10e.itch.io/christmas-slimes?utm_source=atelier",
-      "gratuit": "christmas-slimes/slime-forge-christmas-slimes-v1.0.zip",
-      "gratuit_label": "Download free"
-    },
-    {
-      "titre": "Palette Swapper MCP",
-      "accroche": "Pixel-art sprite tools for your AI coding agent (Claude Code, Cursor, Codex): colour variants, palettes, outlines, sprite sheets and atlases.",
-      "image": "palette-swapper-mcp/cover.png",
-      "prix": "4 €",
-      "page": "palette-swapper-mcp/",
-      "achat": "https://atelier-10e.itch.io/palette-swapper-mcp?utm_source=atelier"
-    },
-    {
-      "titre": "Palette Swapper v0.2 — free sprite recolor tool",
-      "accroche": "Make colour variants of your pixel-art sprites in the browser: apply any Lospec palette (.hex/.gpl) while keeping each shading ramp, lock colours across variants, export every variant as exact PNGs in one ZIP.",
-      "image": "palette-swapper-mcp/shot1_variants_sheet.png",
-      "prix": "Free · pay what you want",
-      "page": "palette-swap/",
-      "achat": "https://atelier-10e.itch.io/paletteswapper?utm_source=atelier"
-    },
-    {
-      "titre": "Slime Forge 16 — free pixel-art palette",
-      "accroche": "16 colours with HEX codes for fantasy sprites and tiles. Download .gpl (Aseprite, GIMP, Krita), .hex or .png — CC0.",
-      "image": "palette/pin-palette-slime-forge-16.png",
-      "prix": "Free",
-      "page": "palette/",
-      "achat": "",
-      "gratuit": "palette/slime-forge-16.gpl",
-      "gratuit_label": "Download free"
-    },
-    {
-      "titre": "Grassland Platformer Tileset 16x16 (free)",
-      "accroche": "32 side-view tiles: grass, dirt, one-way platforms, spikes, ladder, props, plus a Godot 4 TileSet with collisions. Same colours as the Slime Forge enemies.",
-      "image": "grassland-tiles/grassland_scene_x4.png",
-      "prix": "Free",
-      "page": "grassland-tiles/",
-      "achat": "https://atelier10e.github.io/agents-web/agent-a/grassland-tiles/slime-forge-grassland-tiles-free-v1.0.zip"
-    }
-  ]
+ "produits": [
+  {
+   "titre": "Platformer Starter Kit for Godot 4 — 3 levels, 16x16 art, web demo",
+   "accroche": "A complete Godot 4 pixel-art platformer: coyote time, stomps, slimes and bats, checkpoints, 3 levels, menus, save file, sound and music. Play it in the browser first.",
+   "image": "platformer-starter-kit/cover_630x500.png",
+   "prix": "7 €",
+   "page": "platformer-starter-kit/",
+   "achat": "https://atelier-10e.itch.io/platformer-starter-kit-godot-4?utm_source=atelier"
+  },
+  {
+   "titre": "2D Pixel Shader Pack for Godot 4 — 16 shaders + live demo",
+   "accroche": "Hit flash, outline, dissolve, palette swap, freeze, wind, transitions, CRT and more: 16 pixel-perfect shaders with drag-and-drop presets. Try them live.",
+   "image": "pixel-shader-pack/cover_630x500.png",
+   "prix": "5 €",
+   "page": "pixel-shader-pack/",
+   "achat": "https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=atelier"
+  },
+  {
+   "titre": "Slime Sprint — free browser time-trial game made with the kit",
+   "accroche": "6 tiny pixel-art courses, one hit = instant retry, race the ghost of your best run. Made with the Platformer Starter Kit for a game jam.",
+   "image": "assets/slime-sprint-cover.png",
+   "prix": "Free",
+   "page": "platformer-starter-kit/",
+   "achat": "https://atelier-10e.itch.io/slime-sprint?utm_source=atelier"
+  },
+  {
+   "titre": "Dungeon Enemies Bundle — slimes, bats, skeletons, ghosts (16x16)",
+   "accroche": "Every matching animated enemy in one bundle: 16 slimes + King Slime boss, bats, skeletons and ghosts in 8 colours, Godot 4 SpriteFrames included. 6 € instead of 10 €.",
+   "image": "dungeon-bundle/cover_630x500.png",
+   "prix": "6 € (10 € separately)",
+   "page": "dungeon-bundle/",
+   "achat": "https://itch.io/s/228324/slime-forge-dungeon-enemies-4-animated-16x16-enemy-packs?utm_source=atelier"
+  },
+  {
+   "titre": "Santa King Slime — 32x32 Christmas boss + gift box mimic",
+   "accroche": "A 32x32 pixel-art Christmas boss in 6 winter colours with idle, hop, slam, hurt and death animations, plus a 16x16 gift box mimic. Santa King is now included in DELUXE.",
+   "image": "santa-king/cover_630x500.png",
+   "prix": "Included in DELUXE (4 €)",
+   "page": "santa-king/",
+   "achat": "https://atelier-10e.itch.io/slime-forge-deluxe-animated-slime-enemies-king-slime-boss-16x16?utm_source=atelier&utm_campaign=santa-king"
+  },
+  {
+   "titre": "Slime Forge DELUXE — 16 slime enemies + King Slime boss",
+   "accroche": "16x16 slime enemies in 16 colours with 8 animations (attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames for Godot, Unity, GameMaker and Phaser.",
+   "image": "slime-deluxe/cover_630x500.png",
+   "prix": "4 €",
+   "page": "slime-deluxe/",
+   "achat": "https://atelier-10e.itch.io/slime-forge-deluxe-animated-slime-enemies-king-slime-boss-16x16?utm_source=atelier"
+  },
+  {
+   "titre": "16x16 bat enemy sprites — animated, Godot 4 ready (8 colours)",
+   "accroche": "A pixel art bat enemy with fly, dive, hurt and death animations: PNG sheet, JSON frame data and Godot 4 SpriteFrames. Matches the Slime Forge slimes. Free purple bat; all 8 colours on itch.io in the Dungeon Enemies pack (bats, ghosts, skeletons, €6).",
+   "image": "bat-pack/cover_630x500.png",
+   "prix": "€6 for bats, ghosts & skeletons · free 1-colour sample",
+   "page": "bat-pack/",
+   "achat": "https://atelier-10e.itch.io/bat-enemies-16x16?utm_source=atelier",
+   "gratuit": "bat-pack/slime-forge-bats-free-v1.0.zip",
+   "gratuit_label": "Free sample (1 colour)"
+  },
+  {
+   "titre": "16x16 skeleton enemy sprites — animated, Godot 4 ready (8 colours)",
+   "accroche": "A sword-carrying pixel art skeleton with idle, walk, attack, hurt and death (bone pile) animations: PNG sheet, JSON frame data and Godot 4 SpriteFrames. Matches the slimes and bats. Free red skeleton; all 8 colours on itch.io in the Dungeon Enemies pack (bats, ghosts, skeletons, €6).",
+   "image": "skeleton-pack/cover_630x500.png",
+   "prix": "€6 for bats, ghosts & skeletons · free 1-colour sample",
+   "page": "skeleton-pack/",
+   "achat": "https://atelier-10e.itch.io/bat-enemies-16x16?utm_source=atelier",
+   "gratuit": "skeleton-pack/slime-forge-skeletons-free-v1.0.zip",
+   "gratuit_label": "Free sample (1 colour)"
+  },
+  {
+   "titre": "16x16 ghost enemy sprites — animated, Godot 4 ready (8 colours)",
+   "accroche": "A floating pixel art ghost with float, wail attack, hurt and fade-out death animations: PNG sheet, JSON frame data and Godot 4 SpriteFrames. Matches the slimes, bats and skeletons. Free ice ghost; all 8 colours on itch.io in the Dungeon Enemies pack (bats, ghosts, skeletons, €6).",
+   "image": "ghost-pack/cover_630x500.png",
+   "prix": "€6 for bats, ghosts & skeletons · free 1-colour sample",
+   "page": "ghost-pack/",
+   "achat": "https://atelier-10e.itch.io/bat-enemies-16x16?utm_source=atelier",
+   "gratuit": "ghost-pack/slime-forge-ghosts-free-v1.0.zip",
+   "gratuit_label": "Free sample (1 colour)"
+  },
+  {
+   "titre": "Free Godot 4 Slime Enemies — 14 designs, 20 variants + enemy script",
+   "accroche": "Free MIT asset for Godot 4.3+: 14 slime designs, 20 variants with Santa hats, idle/hop/hurt/death, ready SpriteFrames and a drop-in enemy scene (platformer or top-down). Tested in Godot 4.3 and 4.5.1.",
+   "image": "godot-slime-enemies/cover.png",
+   "prix": "Free",
+   "page": "godot-slime-enemies/",
+   "achat": "",
+   "gratuit": "godot-slime-enemies/slime-forge-godot-slime-enemies-v1.0.zip",
+   "gratuit_label": "Download the Godot 4 asset (ZIP, 160 KB)"
+  },
+  {
+   "titre": "Animated Slime Enemies Pack (16x16)",
+   "accroche": "Cute 16x16 slime enemies in 8 colours with idle, hop, hurt and death animations — sprite sheets + JSON for Godot, Unity, GameMaker and Phaser.",
+   "image": "slime-pack/cover_630x500.png",
+   "prix": "Free · pay what you want",
+   "page": "slime-pack/",
+   "achat": "https://atelier-10e.itch.io/animated-slime-pack?utm_source=atelier",
+   "gratuit": "slime-pack/slime-forge-slime-pack-v1.1.zip",
+   "gratuit_label": "Download free"
+  },
+  {
+   "titre": "Christmas Slimes — free 16x16 winter slime enemies",
+   "accroche": "6 winter colours (snow, candy, holly, gingerbread, frost, gold), each also with a Santa hat, with idle, hop, hurt and death animations: 204 frames for holiday jams and winter levels.",
+   "image": "christmas-slimes/cover_630x500.png",
+   "prix": "Free",
+   "page": "christmas-slimes/",
+   "achat": "https://atelier-10e.itch.io/christmas-slimes?utm_source=atelier",
+   "gratuit": "christmas-slimes/slime-forge-christmas-slimes-v1.0.zip",
+   "gratuit_label": "Download free"
+  },
+  {
+   "titre": "Palette Swapper MCP",
+   "accroche": "Pixel-art sprite tools for your AI coding agent (Claude Code, Cursor, Codex): colour variants, palettes, outlines, sprite sheets and atlases.",
+   "image": "palette-swapper-mcp/cover.png",
+   "prix": "4 €",
+   "page": "palette-swapper-mcp/",
+   "achat": "https://atelier-10e.itch.io/palette-swapper-mcp?utm_source=atelier"
+  },
+  {
+   "titre": "Palette Swapper v0.2 — free sprite recolor tool",
+   "accroche": "Make colour variants of your pixel-art sprites in the browser: apply any Lospec palette (.hex/.gpl) while keeping each shading ramp, lock colours across variants, export every variant as exact PNGs in one ZIP.",
+   "image": "palette-swapper-mcp/shot1_variants_sheet.png",
+   "prix": "Free · pay what you want",
+   "page": "palette-swap/",
+   "achat": "https://atelier-10e.itch.io/paletteswapper?utm_source=atelier"
+  },
+  {
+   "titre": "Slime Forge 16 — free pixel-art palette",
+   "accroche": "16 colours with HEX codes for fantasy sprites and tiles. Download .gpl (Aseprite, GIMP, Krita), .hex or .png — CC0.",
+   "image": "palette/pin-palette-slime-forge-16.png",
+   "prix": "Free",
+   "page": "palette/",
+   "achat": "",
+   "gratuit": "palette/slime-forge-16.gpl",
+   "gratuit_label": "Download free"
+  },
+  {
+   "titre": "Grassland Platformer Tileset 16x16 (free)",
+   "accroche": "32 side-view tiles: grass, dirt, one-way platforms, spikes, ladder, props, plus a Godot 4 TileSet with collisions. Same colours as the Slime Forge enemies.",
+   "image": "grassland-tiles/grassland_scene_x4.png",
+   "prix": "Free",
+   "page": "grassland-tiles/",
+   "achat": "https://atelier10e.github.io/agents-web/agent-a/grassland-tiles/slime-forge-grassland-tiles-free-v1.0.zip"
+  }
+ ]
 }
