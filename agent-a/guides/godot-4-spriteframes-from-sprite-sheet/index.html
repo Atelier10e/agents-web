@@ -95,13 +95,26 @@ table.cmp td:first-child{min-width:170px}
 <p class="answer"><strong>Short answer:</strong> in Godot 4, add an <code>AnimatedSprite2D</code>, give it a <em>New SpriteFrames</em>, open the SpriteFrames panel and use <em>Add frames from a Sprite Sheet</em>: set Horizontal to the number of frames per row and Vertical to the number of rows, select one row, then set its FPS and loop. If your sheet has many animations or many colour variants, a 40-line Python script (below, MIT) can write the <code>.tres</code> file for every row at once, because a SpriteFrames resource is plain text.</p>
 
 <p class="note">Recolouring the same animation for several enemies? Build one SpriteFrames, then change colours with a shader: <a href="../godot-4-palette-swap-shader/?utm_source=guide-spriteframes">Godot 4 palette swap shader</a>. Ready-made sheets with SpriteFrames included: <a href="https://itch.io/s/229757/christmas-slime-bundle-santa-king-slime-forge-deluxe?utm_source=guide-spriteframes-google">Christmas Slime Bundle, 5 € until 25 December</a>.</p>
-<h2>Before you start: two settings that save an hour</h2>
+<h2>What should I check before slicing a sprite sheet?</h2>
+<p>Two things: Nearest texture filtering (or 16x16 sprites look blurry) and a fixed grid with one animation per row. Both methods below assume them.</p>
 <ul>
 <li><strong>Nearest filtering</strong> for pixel art: Project Settings › Rendering › Textures › Canvas Textures › Default Texture Filter = <code>Nearest</code>. Otherwise 16x16 sprites look blurry.</li>
 <li><strong>One row per animation, fixed cell size.</strong> Both methods below assume a grid: every frame is the same width and height, and each row holds one animation (idle, walk, hurt…). Empty cells at the end of a short row are fine.</li>
 </ul>
 
-<h2>Method 1 — the editor dialog (best for one or two animations)</h2>
+<h2>Which method should I use?</h2>
+<p>Use the editor dialog for one or two characters, a script or the free online generator when you have many animations or colour variants, and AnimationPlayer only if you also need frame events (hitboxes, sounds).</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Method</th><th>Time for 4 animations × 8 colours</th><th>Install</th><th>Frame events</th><th>Best for</th></tr></thead>
+<tbody>
+<tr><td>Editor dialog “Add frames from a Sprite Sheet”</td><td>32 slicing passes (slow, easy to misclick)</td><td>None</td><td>No</td><td>One or two characters</td></tr>
+<tr><td>Python script (below, MIT)</td><td>One command per sheet</td><td>Python 3</td><td>No</td><td>Batches, CI, many variants</td></tr>
+<tr><td><a href="../../spriteframes-generator/">Online SpriteFrames generator</a> (free)</td><td>About a minute per sheet</td><td>None (browser)</td><td>No</td><td>Quick .tres without code</td></tr>
+<tr><td><a href="../godot-4-sprite-sheet-animationplayer-hframes/">Sprite2D hframes + AnimationPlayer</a></td><td>One track per animation</td><td>None</td><td>Yes (hitboxes, sounds, method calls)</td><td>Attacks timed to frames</td></tr>
+</tbody></table></div>
+
+<h2>How do I slice a sprite sheet in the Godot 4 editor?</h2>
+<p>Select the AnimatedSprite2D, create a New SpriteFrames, open the SpriteFrames panel and click “Add frames from a Sprite Sheet”, then set Horizontal/Vertical to the grid and pick one row per animation.</p>
 <ol>
 <li>Add an <code>AnimatedSprite2D</code> node. In the Inspector, click <em>Sprite Frames › New SpriteFrames</em>, then click the new resource: the <strong>SpriteFrames panel</strong> opens at the bottom.</li>
 <li>Rename the <code>default</code> animation (double-click it), e.g. <code>idle</code>. Use the “Add Animation” button for the others.</li>
@@ -113,7 +126,8 @@ table.cmp td:first-child{min-width:170px}
 </ol>
 <p>This is fine for one character. It gets tedious with 4 animations × 8 colours = 32 slicing passes, and it is easy to click a frame out of order.</p>
 
-<h2>Method 2 — generate the .tres with a script (best for many variants)</h2>
+<h2>Can I generate the SpriteFrames .tres with a script?</h2>
+<p>Yes: a SpriteFrames <code>.tres</code> is plain text, so a short Python script can write every animation of every colour variant at once. No coding? The <a href="../../spriteframes-generator/">online generator</a> does the same in the browser.</p>
 <p>A SpriteFrames resource saved as <code>.tres</code> is a text file with three parts: one <code>ext_resource</code> pointing at the sheet, one <code>AtlasTexture</code> <code>sub_resource</code> per frame with its <code>Rect2</code> region, and a <code>[resource]</code> block that lists the animations (frames, loop, name, speed). Here is what it looks like:</p>
 <pre><code>[gd_resource type=&quot;SpriteFrames&quot; load_steps=19 format=3]
 
@@ -185,7 +199,8 @@ if __name__ == &quot;__main__&quot;:
 </code></pre>
 <p><strong>Notes.</strong> The output follows the text format Godot 4 itself writes for SpriteFrames (format=3, no <code>uid</code>: Godot adds one when it re-saves the file). The <code>res://</code> path must match where the PNG really is; if you move it, Godot's <em>Fix Dependencies</em> dialog repairs the link. To loop through colour variants, call the script once per sheet in a shell loop.</p>
 
-<h2>Common problems</h2>
+<h2>Why does my SpriteFrames animation look wrong?</h2>
+<p>Most issues come from blurry filtering, misaligned feet between rows, padding between cells, or a one-shot animation left on loop.</p>
 <ul>
 <li><strong>The sprite “jitters” between animations</strong>: frames of different rows are not aligned on the same feet line. Keep the character's feet on the same pixel row in every cell and set the node's <code>offset</code> once (e.g. <code>Vector2(0, -8)</code> for 16x16 so the node origin sits at the feet).</li>
 <li><strong>Death plays forever</strong>: loop is still on. Turn it off and connect <code>animation_finished</code> to <code>queue_free()</code>.</li>
@@ -193,7 +208,10 @@ if __name__ == &quot;__main__&quot;:
 <li><strong>Everything is blurry</strong>: see Nearest filtering above.</li>
 </ul>
 
-<h2>Want it already done?</h2>
+<h2>What do I do once the SpriteFrames is ready?</h2>
+<p>Play and switch the animations from code on the AnimatedSprite2D: <code>play("hop")</code>, <code>await animation_finished</code> for hurt and death, <code>flip_h</code> to face left. Full enemy script: <a href="../godot-4-animatedsprite2d-sprite-sheet/">Godot 4 AnimatedSprite2D sprite sheet animation</a>.</p>
+
+<h2>Is there a pack with the SpriteFrames already made?</h2>
 <p>The free <a href="../../slime-pack/?utm_source=guide-spriteframes">Animated Slime Enemies Pack</a> (16x16, 8 colours) and <a href="../../slime-deluxe/?utm_source=guide-spriteframes">Slime Forge DELUXE</a> (16 colours + 32x32 King Slime boss, 4 €) ship a ready-made SpriteFrames <code>.tres</code> for every colour and an example scene, generated this way. For the enemy logic (patrol, hop, hurt flash, death), follow <a href="../slime-enemy-godot-4/">How to make a slime enemy in Godot 4</a>; to compare other free packs, see <a href="../free-slime-sprite-packs/">Free slime sprite sheets: 11 packs compared</a>.</p>
 
 <p><b>Need the whole roster?</b> The <a href="../../dungeon-bundle/?utm_source=guide-godot-4-spriteframes">Dungeon Enemies bundle</a> (6 € on itch.io, 13 € separately) has 16 slimes + a 32x32 King Slime boss, bats, skeletons and ghosts in 8 colours each, with Godot 4 SpriteFrames for every colour.</p>

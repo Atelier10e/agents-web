@@ -1887,6 +1887,124 @@ Is TexturePacker free? No. It has paid perpetual licences ($24.99 Indie or $49.9
 Can Godot 4 make SpriteFrames from a sprite sheet without plugins? Yes. In the SpriteFrames panel, the Add frames from a Sprite Sheet button slices a grid into frames for one animation.
 Do I need a texture packer for pixel art in Godot? Usually not for a few grid sheets. Packers help when you have many separate images and want to save texture memory.
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-animatedsprite2d-sprite-sheet/
+Shop: Slime Forge
+
+Godot 4 AnimatedSprite2D: Play Sprite Sheet Animations
+Godot 4 · AnimatedSprite2D · 5 Dec 2026
+Godot 4 AnimatedSprite2D with a sprite sheet: play, switch and control animations
+Updated on 5 December 2026
+Short answer: give the AnimatedSprite2D a SpriteFrames resource built from your sheet, then call sprite.play("hop") from a script to start or switch an animation. For one-shot animations such as hurt and death, turn Loop off and await sprite.animation_finished before moving on.
+This is the second step after slicing the sheet. If you do not have a SpriteFrames resource yet, start with how to make a SpriteFrames from a sprite sheet , or drop the PNG into the free sprite sheet to SpriteFrames generator . The examples use an enemy with four animations: idle , hop , hurt and death . All code is GDScript for Godot 4.2 or newer.
+How do I set up an AnimatedSprite2D from a sprite sheet?
+Add an AnimatedSprite2D node, assign a SpriteFrames resource whose animations were sliced from your sheet, and give each animation a name and an FPS. The node only plays what is in that resource, so the names you choose there are the names you pass to play() .
+Scene tree: a CharacterBody2D (the enemy), with an AnimatedSprite2D and a CollisionShape2D as children.
+Select the sprite, set Sprite Frames to your .tres file (or create a new one and slice the sheet in the SpriteFrames panel).
+Name the animations idle , hop , hurt , death . Turn Loop on for idle and hop , off for hurt and death .
+Optional: tick Autoplay on Load on idle so the sprite is never frozen on frame 0.
+How do I play and switch animations from code?
+Call play() with the animation name; calling it with a different name switches immediately. Calling it with the name that is already playing does nothing, so it is safe to call from _physics_process .
+@onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
+func _ready() -> void:
+sprite.play("idle")
+func _physics_process(_delta: float) -> void:
+if velocity.length() > 0.0:
+sprite.play("hop")
+else:
+sprite.play("idle")
+Useful members: sprite.animation (current name), sprite.frame (current frame index), sprite.is_playing() , sprite.stop() (stops where it is) and sprite.play_backwards("hop") . Setting sprite.frame = 0 after stop() shows the first frame as a still image.
+How do I play a hurt or death animation once and then do something?
+Turn Loop off for that animation, play it, and wait for the animation_finished signal. A looping animation never finishes, so the signal would never fire.
+You can set the flag in the editor, or from code:
+sprite.sprite_frames.set_animation_loop("death", false)
+sprite.sprite_frames.set_animation_loop("hurt", false)
+# Option 1: wait inline
+sprite.play("death")
+await sprite.animation_finished
+queue_free()
+# Option 2: connect once and react to whichever animation ended
+func _ready() -> void:
+sprite.animation_finished.connect(_on_animation_finished)
+func _on_animation_finished() -> void:
+if sprite.animation == "hurt":
+sprite.play("hop")
+The signal carries no argument, so read sprite.animation to know which one ended. Looping animations emit animation_looped instead of animation_finished .
+A complete enemy script
+This patrols with a hop, plays hurt when damaged and returns to hop, and plays death once before removing the node.
+extends CharacterBody2D
+@export var speed: float = 40.0
+@export var health: int = 3
+@onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
+var direction: float = 1.0
+var busy: bool = false # true during hurt/death
+func _ready() -> void:
+sprite.sprite_frames.set_animation_loop("hurt", false)
+sprite.sprite_frames.set_animation_loop("death", false)
+sprite.play("hop")
+func _physics_process(_delta: float) -> void:
+if busy:
+velocity.x = 0.0
+else:
+if is_on_wall():
+direction = -direction
+velocity.x = direction * speed
+sprite.flip_h = direction < 0.0
+velocity.y += 600.0 * get_physics_process_delta_time()
+move_and_slide()
+func take_damage(amount: int) -> void:
+if busy:
+return
+health -= amount
+if health <= 0:
+die()
+return
+busy = true
+sprite.play("hurt")
+await sprite.animation_finished
+busy = false
+sprite.play("hop")
+func die() -> void:
+busy = true
+sprite.play("death")
+await sprite.animation_finished
+queue_free()
+The busy flag stops patrol logic from overriding hurt or death with hop . Adjust the gravity line to your game; it is only there so the example works on a floor.
+How do I flip the sprite to face left or right?
+Set sprite.flip_h to true when the character faces left, assuming your sheet is drawn facing right. It mirrors the image only, so the collision shape and any child nodes stay where they are.
+if velocity.x != 0.0:
+sprite.flip_h = velocity.x < 0.0
+If you also need hitboxes or an attack area to flip, set scale.x = -1 on a parent node instead, or move those children yourself.
+How do I change animation speed?
+Use sprite.speed_scale to scale every animation on the node, and the per-animation FPS in the SpriteFrames panel for the base speed. A speed_scale of 2.0 plays twice as fast, 0 pauses, and negative values play backwards.
+sprite.speed_scale = 1.5 # enraged: 50% faster
+sprite.play("hop", 2.0) # custom_speed argument, this call only
+sprite.sprite_frames.set_animation_speed("hop", 12.0) # change base FPS of one animation
+Set the FPS per animation first (for example idle 6, hop 10, death 10), and use speed_scale for temporary effects such as slow-motion or a frozen enemy.
+AnimatedSprite2D or AnimationPlayer + Sprite2D: which should I use?
+Use AnimatedSprite2D when you only flip through frames, which covers most enemies and simple characters. Use AnimationPlayer with a Sprite2D when the animation must also drive hitboxes, sounds, particles or other properties on the same timeline.
+AnimatedSprite2D AnimationPlayer + Sprite2D
+Setup time Minutes: slice the sheet, name animations, call play() Longer: set Hframes/Vframes, then key the frame property on a track for every animation
+Frame events, hitboxes Not built in. You can react to frame_changed and check sprite.frame in code Native: call-method tracks and property tracks can enable a hitbox or play a sound on an exact frame
+Blending None, animations switch instantly Cross-fade of animated properties is possible, though pixel frames do not blend visually; AnimationTree adds state machines
+Best for Enemies, pickups, effects, simple characters Player attacks with precise hit frames, bosses, cutscene-like sequences
+Both can be mixed: AnimatedSprite2D for the body, an AnimationPlayer for a hitbox only.
+Why is my AnimatedSprite2D not animating correctly?
+Blurry pixels. Set Project Settings > Rendering > Textures > Canvas Textures > Default Texture Filter to Nearest , or set the node's Texture > Filter to Nearest.
+Stuck on the first frame. Nothing called play() and no animation has Autoplay on Load. Calling play() every frame with the same name does not restart the animation in Godot 4, so that is not the cause; look instead for stop() , a speed_scale of 0, or a code path that calls play() with another name each frame.
+Hurt or death loops forever. Loop is still on for that animation, and animation_finished is never emitted for looping animations.
+Hurt never returns to hop. Your patrol code calls play("hop") every frame and cuts hurt short. Use a flag like busy above.
+Sprite jumps between animations. The feet are not on the same pixel row in every cell of the sheet. Fix the sheet or set the node's offset once.
+Error: animation not found. The name passed to play() must match the SpriteFrames name exactly, including case.
+FAQ
+Why does my AnimatedSprite2D stay on the first frame? Usually nothing started it. Call play() with an animation name from code, or tick Autoplay on Load for one animation in the SpriteFrames panel. Also check that the animation has more than one frame and that speed_scale is not 0.
+Does calling play() every frame restart the animation? No. In Godot 4, calling play() with the name of the animation that is already playing does not restart it, so play("walk") in _physics_process is safe. To restart on purpose, call stop() first or set frame = 0.
+Why is animation_finished never emitted? The signal is only emitted when an animation ends. A looping animation never ends, so turn Loop off for that animation (for example hurt or death) and the signal fires after its last frame.
+How do I flip an AnimatedSprite2D to face left? Set flip_h to true on the AnimatedSprite2D when the character moves left, and to false when it moves right. This mirrors the sprite without changing the node's scale or its collision shapes.
+Where to go next
+For a full enemy walkthrough with hit detection, read How to make a slime enemy in Godot 4 . To reuse one animation set for several colours, see the Godot 4 palette swap shader . To try everything above without drawing anything, the free animated 16x16 slime pack includes a ready-made SpriteFrames with idle, hop, hurt and death.
+Want it already done?
+The Christmas Slime Bundle (Santa King Slime + Slime Forge DELUXE) is 5 € until 25 December, with a SpriteFrames file for every colour. The Dungeon Enemies bundle adds bats, ghosts and skeletons for 6 €.
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/
 Shop: Slime Forge
 
@@ -2036,6 +2154,109 @@ No-code alternative: the free Palette Swapper exports baked PNG variants in the 
 Related: How to make a Godot 4 SpriteFrames (.tres) from a sprite sheet .
 Sources: Godot 4 documentation, CanvasItem shaders and shading language .
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-sprite-sheet-animationplayer-hframes/
+Shop: Slime Forge
+
+Godot 4 Sprite Sheet Animation: hframes + AnimationPlayer
+Godot 4 · sprite sheets · AnimationPlayer
+Animate a sprite sheet in Godot 4 with Sprite2D hframes and AnimationPlayer
+Updated on 5 December 2026
+Short answer: set the Sprite2D's Hframes and Vframes to the number of columns and rows in your sheet, then add an AnimationPlayer and key the Sprite2D's frame property over time with update mode Discrete . Each row of the sheet becomes one animation, and because it is a normal timeline you can also key hitboxes, sounds and method calls on the same frame.
+This is the alternative to the AnimatedSprite2D route described in SpriteFrames from a sprite sheet . There is a comparison further down so you can pick the right one; the sister guide AnimatedSprite2D with a sprite sheet covers the other side in detail.
+How do hframes and vframes slice a sprite sheet?
+Select the Sprite2D, assign the sheet to Texture , then open Animation in the Inspector and set Hframes to the number of columns and Vframes to the number of rows. Godot cuts the texture into equal cells and shows the one selected by frame .
+Frames are numbered left to right, then top to bottom, starting at 0, so frame = row * hframes + column . frame_coords is the same thing as a Vector2i(column, row) . For a sheet that is 6 frames wide and 4 rows tall, row 2 (the third) starts at frame 12.
+extends Sprite2D
+# Sprite2D set up in the editor: texture = the sheet, hframes = 6, vframes = 4
+func _ready() -> void:
+var cell := 3 * hframes + 2 # row 3, column 2
+frame = cell
+frame_coords = Vector2i(2, 3) # same cell: (column, row)
+This requires a regular grid: every cell has the same size and there is no padding between cells. Empty cells at the end of a short row are fine; just never key them. Set Project Settings › Rendering › Textures › Canvas Textures › Default Texture Filter to Nearest for pixel art.
+How do I animate the frame property with AnimationPlayer?
+Add an AnimationPlayer next to the Sprite2D, create an animation, and add a property track for frame with one key per frame. Set the track's update mode to Discrete so the value jumps instead of blending.
+Add an AnimationPlayer as a sibling of the Sprite2D (its default Root Node is its parent, so paths like Sprite2D:frame work).
+Open the Animation panel, click Animation › New and name it, for example idle .
+Select the Sprite2D, set Frame to the first frame of the row, and click the key icon next to it. Accept Create when Godot offers a new track.
+Set the track's update mode to Discrete (the icon at the right of the track header). Without it, Godot treats frame as a value to interpolate and the sprite can flick through intermediate frames.
+Set the animation Length to frame_count / fps (4 frames at 6 fps is 0.667 s) and move the playhead to each step, change Frame and key it again. Snap to the step with the Step field, for example 0.1667.
+Turn on Loop for idle and walk; leave it off for hurt and death. Tick Autoplay on Load on idle .
+The tedious part is repeating this for every row. The script below builds all rows from one table, so you can use it instead of clicking.
+extends Node2D
+# Scene: Node2D > Sprite2D (hframes/vframes set) + AnimationPlayer (sibling)
+@onready var sprite: Sprite2D = $Sprite2D
+@onready var anim_player: AnimationPlayer = $AnimationPlayer
+# One animation per row: [name, frame count, fps, loops?]
+const ROWS := [
+["idle", 4, 6.0, true],
+["hop", 6, 10.0, true],
+["hurt", 2, 8.0, false],
+["death", 5, 10.0, false],
+]
+func _ready() -> void:
+var lib := AnimationLibrary.new()
+for row in ROWS.size():
+var name: String = ROWS[row][0]
+var count: int = ROWS[row][1]
+var step: float = 1.0 / float(ROWS[row][2])
+var anim := Animation.new()
+anim.length = count * step
+anim.loop_mode = Animation.LOOP_LINEAR if ROWS[row][3] else Animation.LOOP_NONE
+var track := anim.add_track(Animation.TYPE_VALUE)
+anim.track_set_path(track, NodePath("%s:frame" % sprite.name))
+anim.value_track_set_update_mode(track, Animation.UPDATE_DISCRETE)
+anim.track_set_interpolation_type(track, Animation.INTERPOLATION_NEAREST)
+for i in count:
+anim.track_insert_key(track, i * step, row * sprite.hframes + i)
+lib.add_animation(name, anim)
+anim_player.add_animation_library("", lib)
+anim_player.play("idle")
+Notes on this code: Godot 4 stores animations inside an AnimationLibrary , and a library named "" is the default one, so play("idle") needs no prefix. The track path is relative to the AnimationPlayer's Root Node , which is its parent by default. If you already have a default library in the scene, use anim_player.get_animation_library("").add_animation(name, anim) instead of creating a new one. Animations built at runtime are not saved with the scene; this is fine for a loader, but animations you want to tweak in the editor should be authored there.
+Prefer not to type the table? The free sprite sheet to SpriteFrames generator writes a .tres from a PNG in your browser if you choose the AnimatedSprite2D route. The free animated 16x16 slime pack is a handy test sheet because each row is exactly one animation.
+How do I add a hitbox or sound on a specific frame?
+Add more tracks to the same animation and key them at the time of the frame you care about. A single AnimationPlayer then drives the sprite, the collision and the audio together.
+Hitbox: key CollisionShape2D:disabled (or Area2D:monitoring ) as false on the first active attack frame and back to true on the last. Use a Discrete update mode here as well. If you change collision from a physics callback in your own script, use set_deferred ; the animation track itself is fine.
+Method call: add a Call Method Track , pick the node, and key a function such as spawn_dust() at the footstep frame.
+Sound: add an Audio Playback Track , drag an audio file onto it at the frame time. For a simple footstep, a Call Method key that calls $AudioStreamPlayer.play() works just as well.
+This is the main reason to choose AnimationPlayer: the event sits on the frame, so changing the animation speed or reordering frames keeps the hit in sync.
+How do I switch animations from code?
+Call play() with the animation name and connect to animation_finished to react when a non-looping animation ends. queue() adds an animation to play afterwards.
+func hurt() -> void:
+anim_player.play("hurt")
+anim_player.queue("idle") # plays after hurt ends
+func _ready() -> void:
+anim_player.animation_finished.connect(_on_anim_finished)
+func _on_anim_finished(anim_name: StringName) -> void:
+if anim_name == &"death":
+queue_free()
+The signal passes anim_name as a StringName , which is why the comparison uses &"death" . It is not emitted for animations with LOOP_LINEAR . Calling play() with the animation that is already running does not restart it, so state machines can call it every frame; use play_backwards() or seek(0.0) when you want to restart on purpose.
+AnimationPlayer or AnimatedSprite2D: which should I pick?
+Pick AnimatedSprite2D when the sprite only needs to flip through frames, and AnimationPlayer when other things must happen on the same timeline. Both work on the same kind of sheet.
+Criterion Sprite2D + AnimationPlayer AnimatedSprite2D
+Setup speed Slower: one track and keys per animation (or build from code) Faster: slice the sheet in the SpriteFrames panel
+Events on a frame Yes: method calls, audio, hitboxes on the timeline Only frame_changed signal and your own code
+Animating other properties Yes: position, scale, modulate, collision, anything No, only the frames
+Shader or palette parameters Can be keyed ( material:shader_parameter/name ) Set from code
+AnimationTree blending Supported Not supported
+Per-frame duration Any, by key time Relative duration per frame, plus FPS
+Best for Attacks, bosses, anything with timed effects Simple loops: idle, walk, pickups, props
+Many projects use both: AnimatedSprite2D for simple enemies and AnimationPlayer for the player and bosses. The editor workflow for the other route is in this guide .
+What are the common problems?
+Most issues come from texture filtering, a wrong grid, or the update mode. Check these three first.
+Blurry sprite: set the node's Texture › Filter to Nearest , or change the project default.
+Wrong or cut frames: hframes or vframes does not match the sheet, or the sheet has spacing between cells. hframes/vframes cannot skip padding; re-export without spacing, or use a region-based setup (AtlasTexture or Region on the Sprite2D) instead. If you pack sheets yourself, see free TexturePacker alternatives for Godot 4 and export with no padding.
+Animation snaps or interpolates oddly: the frame track is not Discrete. Set the update mode to Discrete ( Animation.UPDATE_DISCRETE in code).
+The sprite shows frame 0 when nothing plays: the sheet's first cell is the default. Autoplay idle or set frame in _ready() .
+Last frame cut short: the animation Length is too short. It should be frames / fps , otherwise the last key is never reached.
+Want it already done?
+The Christmas Slime Bundle (Santa King Slime + Slime Forge DELUXE) costs 5 € until 25 December. For more enemy types, the Dungeon Enemies bundle has bats, ghosts, skeletons and slimes for 6 €. In these packs each sheet row is one animation, so the ROWS table above matches them directly. Start with the free slime pack to test.
+FAQ
+Do I need AnimatedSprite2D to play a sprite sheet in Godot 4? No. A Sprite2D with Hframes and Vframes set, plus an AnimationPlayer that keys the frame property, plays a sprite sheet with no SpriteFrames resource.
+Why does my AnimationPlayer slide between frames instead of snapping? The frame track uses interpolation or update mode Continuous. Set the track's update mode to Discrete so the value changes only at each key.
+Can I trigger a sound or hitbox on one frame? Yes. Because the animation is a timeline, you can key CollisionShape2D disabled, add a Call Method track, or add an Audio track at the time of the frame you want.
+How do I know when an animation ended? Connect AnimationPlayer's animation_finished signal. It passes the animation name as a StringName, and it is not emitted for looping animations.
+How do I get the frame index from a row and column? frame = row * hframes + column. You can also set frame_coords to Vector2i(column, row).
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-spriteframes-from-sprite-sheet/
 Shop: Slime Forge
 
@@ -2045,10 +2266,19 @@ How to make a Godot 4 SpriteFrames (.tres) from a sprite sheet
 Updated 5 December 2026
 Short answer: in Godot 4, add an AnimatedSprite2D , give it a New SpriteFrames , open the SpriteFrames panel and use Add frames from a Sprite Sheet : set Horizontal to the number of frames per row and Vertical to the number of rows, select one row, then set its FPS and loop. If your sheet has many animations or many colour variants, a 40-line Python script (below, MIT) can write the .tres file for every row at once, because a SpriteFrames resource is plain text.
 Recolouring the same animation for several enemies? Build one SpriteFrames, then change colours with a shader: Godot 4 palette swap shader . Ready-made sheets with SpriteFrames included: Christmas Slime Bundle, 5 € until 25 December .
-Before you start: two settings that save an hour
+What should I check before slicing a sprite sheet?
+Two things: Nearest texture filtering (or 16x16 sprites look blurry) and a fixed grid with one animation per row. Both methods below assume them.
 Nearest filtering for pixel art: Project Settings › Rendering › Textures › Canvas Textures › Default Texture Filter = Nearest . Otherwise 16x16 sprites look blurry.
 One row per animation, fixed cell size. Both methods below assume a grid: every frame is the same width and height, and each row holds one animation (idle, walk, hurt…). Empty cells at the end of a short row are fine.
-Method 1 — the editor dialog (best for one or two animations)
+Which method should I use?
+Use the editor dialog for one or two characters, a script or the free online generator when you have many animations or colour variants, and AnimationPlayer only if you also need frame events (hitboxes, sounds).
+Method Time for 4 animations × 8 colours Install Frame events Best for
+Editor dialog “Add frames from a Sprite Sheet” 32 slicing passes (slow, easy to misclick) None No One or two characters
+Python script (below, MIT) One command per sheet Python 3 No Batches, CI, many variants
+Online SpriteFrames generator (free) About a minute per sheet None (browser) No Quick .tres without code
+Sprite2D hframes + AnimationPlayer One track per animation None Yes (hitboxes, sounds, method calls) Attacks timed to frames
+How do I slice a sprite sheet in the Godot 4 editor?
+Select the AnimatedSprite2D, create a New SpriteFrames, open the SpriteFrames panel and click “Add frames from a Sprite Sheet”, then set Horizontal/Vertical to the grid and pick one row per animation.
 Add an AnimatedSprite2D node. In the Inspector, click Sprite Frames › New SpriteFrames , then click the new resource: the SpriteFrames panel opens at the bottom.
 Rename the default animation (double-click it), e.g. idle . Use the “Add Animation” button for the others.
 With an animation selected, click the grid icon Add frames from a Sprite Sheet and pick your PNG.
@@ -2057,7 +2287,8 @@ Click the frames of one row , in order, then Add N frame(s) .
 Set the animation speed (FPS) and toggle Loop off for one-shot animations (hurt, death, attack).
 Repeat for each row, tick Autoplay on Load for idle , and save the SpriteFrames as a .tres (right-click the property › Save) so other enemies can reuse it.
 This is fine for one character. It gets tedious with 4 animations × 8 colours = 32 slicing passes, and it is easy to click a frame out of order.
-Method 2 — generate the .tres with a script (best for many variants)
+Can I generate the SpriteFrames .tres with a script?
+Yes: a SpriteFrames .tres is plain text, so a short Python script can write every animation of every colour variant at once. No coding? The online generator does the same in the browser.
 A SpriteFrames resource saved as .tres is a text file with three parts: one ext_resource pointing at the sheet, one AtlasTexture sub_resource per frame with its Rect2 region, and a [resource] block that lists the animations (frames, loop, name, speed). Here is what it looks like:
 [gd_resource type="SpriteFrames" load_steps=19 format=3]
 [ext_resource type="Texture2D" path="res://slime_forge/slimes/green/green_all.png" id="1_sheet"]
@@ -2118,12 +2349,15 @@ sys.stdout.write("\n".join(out))
 if __name__ == "__main__":
 main(sys.argv)
 Notes. The output follows the text format Godot 4 itself writes for SpriteFrames (format=3, no uid : Godot adds one when it re-saves the file). The res:// path must match where the PNG really is; if you move it, Godot's Fix Dependencies dialog repairs the link. To loop through colour variants, call the script once per sheet in a shell loop.
-Common problems
+Why does my SpriteFrames animation look wrong?
+Most issues come from blurry filtering, misaligned feet between rows, padding between cells, or a one-shot animation left on loop.
 The sprite “jitters” between animations : frames of different rows are not aligned on the same feet line. Keep the character's feet on the same pixel row in every cell and set the node's offset once (e.g. Vector2(0, -8) for 16x16 so the node origin sits at the feet).
 Death plays forever : loop is still on. Turn it off and connect animation_finished to queue_free() .
 Frames bleed from the next cell : the sheet has padding; account for it in Separation (editor) or in the Rect2 maths (script).
 Everything is blurry : see Nearest filtering above.
-Want it already done?
+What do I do once the SpriteFrames is ready?
+Play and switch the animations from code on the AnimatedSprite2D: play("hop") , await animation_finished for hurt and death, flip_h to face left. Full enemy script: Godot 4 AnimatedSprite2D sprite sheet animation .
+Is there a pack with the SpriteFrames already made?
 The free Animated Slime Enemies Pack (16x16, 8 colours) and Slime Forge DELUXE (16 colours + 32x32 King Slime boss, 4 €) ship a ready-made SpriteFrames .tres for every colour and an example scene, generated this way. For the enemy logic (patrol, hop, hurt flash, death), follow How to make a slime enemy in Godot 4 ; to compare other free packs, see Free slime sprite sheets: 11 packs compared .
 Need the whole roster? The Dungeon Enemies bundle (6 € on itch.io, 13 € separately) has 16 slimes + a 32x32 King Slime boss, bats, skeletons and ghosts in 8 colours each, with Godot 4 SpriteFrames for every colour.
 FAQ
@@ -2799,6 +3033,7 @@ Know your safe-harbor amount before January 15
 Excel, Google Sheets and LibreOffice. No macros, no subscription. Example data included so you can see it working first. You pay on Gumroad and download the .xlsx immediately.
 Get the tracker – $7
 Income comes in lumps? First-year freelancers often have the most uneven months: the free irregular income budget turns them into a steady salary after setting the tax share aside.
+Pricing your work? Taxes start with the rate you charge. The free freelance hourly rate calculator shows the hourly and day rate you need to take home your target income after self-employment tax, income tax and expenses.
 FAQ
 Do I have to pay estimated taxes my first year freelancing? Generally yes if you expect to owe at least $1,000 after withholding. You are exempt for 2026 only if you were a US citizen or resident alien for all of 2025 and had no tax liability for the full 12-month 2025 tax year. Even then, the tax itself is still due with your return on April 15, 2027.
 I worked a W-2 job all of 2025. Can I use last year's tax as my safe harbor? Yes. The prior-year safe harbor requires a 2025 return covering all 12 months, not a year of self-employment. Paying 100% of your 2025 total tax (110% if your 2025 AGI was over $150,000) through 2026 withholding plus estimated payments avoids the underpayment penalty, even if your 2026 tax ends up much higher.
@@ -2936,6 +3171,7 @@ Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) wit
 Want this done for you every time you get paid?
 The tracker recalculates your set-aside rate from your real income and expenses, with the 2026 and 2027 IRS figures on one editable Settings tab. No macros, no subscription.
 Get the tracker — $7
+Pricing your work? Taxes start with the rate you charge. The free freelance hourly rate calculator shows the hourly and day rate you need to take home your target income after self-employment tax, income tax and expenses.
 FAQ
 How much should I set aside for taxes as a 1099 contractor? For 2026, a single freelancer with no other income and no state tax owes roughly 15% of net profit at $20,000, 20% at $60,000 and 25% at $150,000 (federal income tax plus 15.3% self-employment tax). Add your state's rate on top. Saving 25–30% of every payment is a safe default for most people; work out your own rate once you know your profit.
 Is the percentage based on gross income or profit? Tax is calculated on net profit (income minus deductible business expenses). If your expenses are small, saving a percentage of every gross payment is simpler and slightly too much, which is the safe side.
@@ -2996,6 +3232,7 @@ Carnet Micro tax tracker (Excel / Google Sheets) $7 once Logging each payout, se
 Log each itch.io or Steam payout and see what to set aside
 One row per payout: the spreadsheet computes the set-aside, quarterly estimated tax and Schedule C totals for 2026–2027. One-time $7, Excel and Google Sheets.
 Get the tracker ($7)
+Pricing your work? Taxes start with the rate you charge. The free freelance hourly rate calculator shows the hourly and day rate you need to take home your target income after self-employment tax, income tax and expenses.
 FAQ
 Do I have to pay taxes on itch.io or Steam sales? Yes. Sales are taxable whether or not you receive a 1099. With a profit motive, report them on Schedule C and pay self-employment tax plus income tax.
 Do I report gross sales or the payout I received? Report gross sales (matching any 1099) and deduct the platform's share and fees as an expense. Profit is the same; the numbers stay consistent with what the IRS receives.
