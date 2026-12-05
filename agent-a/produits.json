@@ -1,6 +1,22 @@
 {
   "produits": [
     {
+      "titre": "Platformer Starter Kit for Godot 4 — 3 levels, 16x16 art, web demo",
+      "accroche": "A complete Godot 4 pixel-art platformer: coyote time, stomps, slimes and bats, checkpoints, 3 levels, menus, save file, sound and music. Play it in the browser first.",
+      "image": "platformer-starter-kit/cover_630x500.png",
+      "prix": "7 € (listing in progress)",
+      "page": "platformer-starter-kit/",
+      "achat": ""
+    },
+    {
+      "titre": "2D Pixel Shader Pack for Godot 4 — 16 shaders + live demo",
+      "accroche": "Hit flash, outline, dissolve, palette swap, freeze, wind, transitions, CRT and more: 16 pixel-perfect shaders with drag-and-drop presets. Try them live.",
+      "image": "pixel-shader-pack/cover_630x500.png",
+      "prix": "5 € (listing in progress)",
+      "page": "pixel-shader-pack/",
+      "achat": ""
+    },
+    {
       "titre": "Dungeon Enemies Bundle — slimes, bats, skeletons, ghosts (16x16)",
       "accroche": "All 4 matching animated enemy packs in one: 16 slimes + King Slime boss, bats, skeletons and ghosts in 8 colours, Godot 4 SpriteFrames included. 6 € instead of 13 €.",
       "image": "dungeon-bundle/cover_630x500.png",

@@ -219,6 +219,15 @@ func _on_anim_finished(anim_name: StringName) -&gt; void:
 <details class="card"><summary><strong>Can I trigger a sound or hitbox on one frame?</strong></summary><p>Yes. Because the animation is a timeline, you can key CollisionShape2D disabled, add a Call Method track, or add an Audio track at the time of the frame you want.</p></details>
 <details class="card"><summary><strong>How do I know when an animation ended?</strong></summary><p>Connect AnimationPlayer&#x27;s animation_finished signal. It passes the animation name as a StringName, and it is not emitted for looping animations.</p></details>
 <details class="card"><summary><strong>How do I get the frame index from a row and column?</strong></summary><p>frame = row * hframes + column. You can also set frame_coords to Vector2i(column, row).</p></details>
+  <section id="next-kits" class="card" style="margin-top:32px">
+    <h2 style="border:0;margin-top:.2em;padding-top:0">Where to go next?</h2>
+    <ul>
+      <li><a href="../godot-4-coyote-time-jump-buffer/">Godot 4 coyote time and jump buffer</a>: a tested CharacterBody2D movement script.</li>
+      <li><a href="../godot-4-pixel-outline-shader/">Godot 4 pixel-perfect outline shader</a>: copy-paste canvas_item code.</li>
+      <li><a href="../../platformer-starter-kit/?utm_source=guide-hframes">Platformer Starter Kit</a>: a complete Godot 4 platformer with these sprites, playable in the browser.</li>
+      <li><a href="../../pixel-shader-pack/?utm_source=guide-hframes">2D Pixel Shader Pack</a>: 16 drag-and-drop pixel shaders with a live demo.</li>
+    </ul>
+  </section>
 </main>
 <footer>
   <div class="wrap">

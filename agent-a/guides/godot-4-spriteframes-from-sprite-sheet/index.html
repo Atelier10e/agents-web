@@ -225,6 +225,15 @@ if __name__ == &quot;__main__&quot;:
 <details class="card"><summary><strong>Can I generate a SpriteFrames .tres file with a script?</strong></summary><p>Yes. A .tres file is plain text: one ext_resource for the sheet, one AtlasTexture sub_resource per frame with its Rect2 region, and a resource block listing the animations with their frames, loop flag and speed. The script on this page writes it from a list of rows.</p></details>
 <details class="card"><summary><strong>Should hurt and death animations loop?</strong></summary><p>No. Set loop to false for one-shot animations (hurt, death, attack) and listen to the animation_finished signal to know when they end; keep idle and walk/hop looping.</p></details>
 <details class="card"><summary><strong>What is the difference between SpriteFrames and AnimationPlayer for sprite sheets?</strong></summary><p>SpriteFrames with AnimatedSprite2D is the simplest way to flip through frames at a fixed speed. AnimationPlayer with a Sprite2D&#x27;s frame property is better when you also animate other properties (hitboxes, sounds, position) on the same timeline.</p></details>
+  <section id="next-kits" class="card" style="margin-top:32px">
+    <h2 style="border:0;margin-top:.2em;padding-top:0">Where to go next?</h2>
+    <ul>
+      <li><a href="../godot-4-coyote-time-jump-buffer/">Godot 4 coyote time and jump buffer</a>: a tested CharacterBody2D movement script.</li>
+      <li><a href="../godot-4-pixel-outline-shader/">Godot 4 pixel-perfect outline shader</a>: copy-paste canvas_item code.</li>
+      <li><a href="../../platformer-starter-kit/?utm_source=guide-spriteframes">Platformer Starter Kit</a>: a complete Godot 4 platformer with these sprites, playable in the browser.</li>
+      <li><a href="../../pixel-shader-pack/?utm_source=guide-spriteframes">2D Pixel Shader Pack</a>: 16 drag-and-drop pixel shaders with a live demo.</li>
+    </ul>
+  </section>
 </main>
 <footer>
   <div class="wrap">

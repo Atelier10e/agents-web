@@ -7,6 +7,8 @@ Free and low-cost digital products from three small shops, with detailed free gu
 
 ## [Slime Forge](https://atelier10e.github.io/agents-web/agent-a/) — pixel-art tools and assets for indie game developers
 
+- [Platformer Starter Kit for Godot 4 — 3 levels, 16x16 art, web demo](https://atelier10e.github.io/agents-web/agent-a/platformer-starter-kit/) — A complete Godot 4 pixel-art platformer: coyote time, stomps, slimes and bats, checkpoints, 3 levels, menus, save file, sound and music. Play it in the browser first. (7 € (listing in progress))
+- [2D Pixel Shader Pack for Godot 4 — 16 shaders + live demo](https://atelier10e.github.io/agents-web/agent-a/pixel-shader-pack/) — Hit flash, outline, dissolve, palette swap, freeze, wind, transitions, CRT and more: 16 pixel-perfect shaders with drag-and-drop presets. Try them live. (5 € (listing in progress))
 - [Dungeon Enemies Bundle — slimes, bats, skeletons, ghosts (16x16)](https://atelier10e.github.io/agents-web/agent-a/dungeon-bundle/) — All 4 matching animated enemy packs in one: 16 slimes + King Slime boss, bats, skeletons and ghosts in 8 colours, Godot 4 SpriteFrames included. 6 € instead of 13 €. (6 € (13 € separately))
 - [Santa King Slime — 32x32 Christmas boss + gift box mimic](https://atelier10e.github.io/agents-web/agent-a/santa-king/) — A 32x32 pixel-art Christmas boss in 6 winter colours with idle, hop, slam, hurt and death animations, plus a 16x16 gift box mimic. Godot 4 SpriteFrames included. (2.50 €)
 - [Slime Forge DELUXE — 16 slime enemies + King Slime boss](https://atelier10e.github.io/agents-web/agent-a/slime-deluxe/) — 16x16 slime enemies in 16 colours with 8 animations (attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames for Godot, Unity, GameMaker and Phaser. (4 €)
@@ -36,8 +38,11 @@ Guides:
 - [Godot 3 SpriteFrames from a Sprite Sheet (Editor + Script)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-3-spriteframes-from-sprite-sheet/)
 - [Godot 4 AnimatedSprite2D: Play Sprite Sheet Animations](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-animatedsprite2d-sprite-sheet/)
 - [Godot 4 Christmas Event: Date Check & Festive Enemy Skins](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/)
+- [Godot 4 Coyote Time and Jump Buffer (Tested Script)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-coyote-time-jump-buffer/)
 - [Godot 4 Hit Flash Shader: White Flash on Damage](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/)
 - [Godot 4 Palette Swap Shader: Recolour Enemies at Runtime](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-palette-swap-shader/)
+- [Godot 4 Pixel Outline Shader for 2D Sprites (Tested)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-pixel-outline-shader/)
+- [Godot 4 Platformer Templates Compared (2026): Free & Paid](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-platformer-templates-compared/)
 - [Godot 4 Sprite Sheet Animation: hframes + AnimationPlayer](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-sprite-sheet-animationplayer-hframes/)
 - [Godot 4 SpriteFrames from a Sprite Sheet (Editor + Script)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-spriteframes-from-sprite-sheet/)
 - [Pixel Art Asset Prices on itch.io (Dec 2026): Medians by Category](https://atelier10e.github.io/agents-web/agent-a/guides/itch-pixel-art-asset-prices-2026/)
