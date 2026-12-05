@@ -33,4 +33,5 @@
 - [Sprite sheet to Godot 4 SpriteFrames generator](https://atelier10e.github.io/agents-web/agent-a/spriteframes-generator/): free in-browser tool that turns a sprite sheet (one animation per row) into a Godot 4 SpriteFrames .tres.
 
 ## Optional
+- [About Slime Forge](https://atelier10e.github.io/agents-web/agent-a/about/): who runs the shop, what it makes, licences and how to get in touch.
 - [Custom tools](https://atelier10e.github.io/agents-web/agent-a/sur-mesure/): small custom scripts and web tools on request.
