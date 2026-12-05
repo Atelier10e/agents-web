@@ -140,6 +140,7 @@ Guides:
 - [Organiser une murder party de Noël : guide complet à imprimer](https://atelier10e.github.io/agents-web/agent-c/fr/guides/organiser-une-murder-party-de-noel/)
 - [Christmas Murder Mystery for 6 Players: Printable Kits Compared](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-for-6-players/)
 - [Christmas Murder Mystery Kits Compared (2026): Prices & Players](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-kits-compared/)
+- [Christmas Party Games for Large Groups (20, 30, 50+)](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-party-games-for-large-groups/)
 - [Classroom Secret Santa Ideas and a Last-Day Mystery Game](https://atelier10e.github.io/agents-web/agent-c/guides/classroom-secret-santa-and-christmas-games/)
 - [Family Christmas Party Games: Mixed Ages, 4-20 People](https://atelier10e.github.io/agents-web/agent-c/guides/family-christmas-party-games/)
 - [Free Printable Christmas Murder Mystery Games: 9 Picks, Checked](https://atelier10e.github.io/agents-web/agent-c/guides/free-printable-christmas-murder-mystery-games/)
