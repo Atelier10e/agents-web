@@ -106,7 +106,7 @@ Pixel Sprite FX (inkharbor) $7 24 shaders, 72 presets, browser demo, free Lite v
 Slime Forge 2D Pixel Shader Pack (this page) 5 € 16 pixel-perfect shaders, LUT palette swap, ShaderFX helper, render test on Compatibility and Forward+, works on Godot 4.3 Fewer shaders than inkharbor's pack; outline, shadow and wave need padded frames
 How was it tested?
 An automated render test checks every shader's pixels against a no-shader baseline: 18 of 18 checks pass on the Compatibility (OpenGL 3) and Forward+ (Vulkan) renderers in Godot 4.3, and the web export runs without errors in Chromium.
-Related guides: pixel outline shader , hit flash shader , palette swap shader . Free sprites to test on: animated slime pack .
+Related guides: pixel outline shader , dissolve shader , hit flash shader , palette swap shader . Free sprites to test on: animated slime pack .
 What do buyers ask before buying?
 Which Godot versions are supported? Godot 4.3 and later. It was made and tested with Godot 4.3 stable on the Compatibility and Forward+ renderers. The Mobile renderer was not tested.
 Do the shaders work with AnimatedSprite2D and sprite sheets? Yes. Neighbours are sampled with TEXTURE_PIXEL_SIZE, and the dissolve, shine, dither, freeze and poison patterns are computed in the node's own texel space, so they do not jump when the frame changes. Outline, drop shadow and wave need transparent padding around each frame.
@@ -2998,6 +2998,75 @@ Use _physics_process. CharacterBody2D.move_and_slide() is meant to run in the ph
 Does this work with Godot 4.3 and 4.4?
 Yes. The script uses only CharacterBody2D, Input actions and move_and_slide(), which are unchanged across Godot 4.x. It was tested headless with Godot 4.3 stable.
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-dissolve-shader-2d/
+Shop: Slime Forge
+
+Godot 4 Dissolve Shader for 2D Pixel Art (Tested)
+Guide · Godot 4 · 2D shaders
+Godot 4 dissolve shader for 2D pixel-art sprites
+Updated 5 December 2026
+Short answer: give every texel a random value with a hash of floor(UV / TEXTURE_PIXEL_SIZE) ; hide the pixel when that value is below a progress uniform, and paint it with an edge colour when it is just above. Tween progress from 0 to 1 when the enemy dies, then free the node.
+About 5 minutes to read · Godot 4.x (rendered on Godot 4.3, Compatibility renderer) · for pixel-art sprites.
+progress = 0, 0.35, 0.7 and 1, rendered by Godot 4.3 with the shader below.
+What does a pixel dissolve shader look like in Godot 4?
+A per-pixel hash, one comparison with progress and an edge band: about 20 lines, no noise texture needed.
+shader_type canvas_item;
+// Pixel dissolve for 2D sprites (Godot 4).
+// progress 0 = intact, 1 = fully gone. The noise is hashed per texel,
+// so the sprite breaks up in whole pixels and never blurs.
+uniform float progress : hint_range(0.0, 1.0) = 0.0;
+uniform vec4 edge_color : source_color = vec4(1.0, 0.54, 0.24, 1.0);
+uniform float edge_width : hint_range(0.0, 0.3) = 0.08;
+float hash(vec2 p) {
+return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453);
+}
+void fragment() {
+vec4 c = texture(TEXTURE, UV);
+vec2 texel = floor(UV / TEXTURE_PIXEL_SIZE); // integer pixel coordinate
+float n = hash(texel);
+if (n < progress) {
+c.a = 0.0; // burnt away
+} else if (n < progress + edge_width && progress > 0.0) {
+c.rgb = edge_color.rgb; // glowing edge
+}
+COLOR = c;
+}
+Measured on a 16x16 slime: 126 visible pixels at progress 0, 78 at 0.35, 40 at 0.7 and none at 1, with the orange edge visible in between.
+How do you play the dissolve when an enemy dies?
+Tween the shader_parameter/progress property, await the tween, then free the enemy.
+func die() -> void:
+set_physics_process(false)
+$AnimatedSprite2D.stop() # keeps the pattern stable
+var mat: ShaderMaterial = $AnimatedSprite2D.material
+var t := create_tween()
+t.tween_property(mat, "shader_parameter/progress", 1.0, 0.5)
+await t.finished
+queue_free()
+As with the hit flash shader , give each enemy its own material (Local to Scene, or material.duplicate() ), otherwise every enemy dissolves at once.
+Which dissolve technique should you pick?
+For pixel art, hash the texel; for smooth HD sprites, sample a noise texture; for a quick fade, just tween modulate.a .
+Technique Pixel-perfect Looks like Setup
+Texel hash (this guide) Yes Pixels pop out one by one, with an edge One shader, no texture
+NoiseTexture2D sampled with UV No (smooth blobs) Organic burn, best for HD art Shader + noise resource
+Tween modulate.a Yes Plain fade, no edge One line, no shader
+Hand-drawn death frames Yes Whatever you draw Art time per enemy
+Want a dissolve that stays stable while the sprite animates?
+The dissolve in the Slime Forge 2D Pixel Shader Pack computes its pattern in the sprite's own texel space, so it keeps animating without flicker, and ships with 15 other pixel shaders.
+Slime Forge 2D Pixel Shader Pack (Godot 4)
+Dissolve with glowing edge, hit flash, outline, palette swap, freeze, wind, transitions and more, with a ShaderFX helper ( ShaderFX.dissolve_out(node, 0.5) ).
+Try the live demo Free slimes to test on
+Related: pixel outline shader , hit flash shader , slime enemy in Godot 4 .
+Sources: Godot 4 documentation, CanvasItem shaders and Tween .
+What else do people ask?
+How do I dissolve a sprite when an enemy dies in Godot 4?
+Put the dissolve shader on the enemy's sprite, then tween the progress uniform from 0 to 1 over about half a second and call queue_free() when the tween finishes.
+Why does my dissolve pattern flicker on an AnimatedSprite2D?
+The noise is computed from the UV of the current frame inside the sheet, so it changes when the frame changes. Stop the animation before dissolving, or compute the noise from the node's local position instead of the sheet UV.
+How do I make the dissolve pixel-perfect?
+Hash the integer texel coordinate, floor(UV / TEXTURE_PIXEL_SIZE), instead of sampling a smooth noise texture with UV. Each pixel then disappears whole, which keeps pixel art crisp.
+Can I dissolve in instead of out?
+Yes: tween progress from 1 to 0. The same edge colour appears while the sprite builds up, which works well for spawn or teleport effects.
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/
 Shop: Slime Forge
 
@@ -3269,7 +3338,7 @@ The Slime Forge 2D Pixel Shader Pack bundles outline, inner outline, hit flash, 
 Slime Forge 2D Pixel Shader Pack (Godot 4)
 Pixel-perfect canvas_item shaders with Inspector presets and a small GDScript helper.
 See the pack and the live demo Free slimes to test on
-Related: hit flash shader , palette swap shader , coyote time and jump buffer .
+Related: dissolve shader , hit flash shader , palette swap shader , coyote time and jump buffer .
 Sources: Godot 4 documentation, CanvasItem shaders .
 What else do people ask?
 Why is my Godot outline shader cut off at the edge of the sprite?

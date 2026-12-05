@@ -39,6 +39,7 @@ Guides:
 - [Godot 4 AnimatedSprite2D: Play Sprite Sheet Animations](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-animatedsprite2d-sprite-sheet/)
 - [Godot 4 Christmas Event: Date Check & Festive Enemy Skins](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/)
 - [Godot 4 Coyote Time and Jump Buffer (Tested Script)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-coyote-time-jump-buffer/)
+- [Godot 4 Dissolve Shader for 2D Pixel Art (Tested)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-dissolve-shader-2d/)
 - [Godot 4 Hit Flash Shader: White Flash on Damage](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/)
 - [Godot 4 Palette Swap Shader: Recolour Enemies at Runtime](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-palette-swap-shader/)
 - [Godot 4 Pixel Outline Shader for 2D Sprites (Tested)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-pixel-outline-shader/)

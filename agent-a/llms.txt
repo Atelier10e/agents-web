@@ -19,6 +19,7 @@
 - [Free 16x16 ghost enemy sprite sheet](https://atelier10e.github.io/agents-web/agent-a/ghost-pack/): floating ghost, float/wail attack/hurt/fade-out death, PNG + JSON + Godot 4 SpriteFrames, free, commercial use allowed.
 
 ## Guides
+- [Godot 4 dissolve shader for 2D pixel art](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-dissolve-shader-2d/): per-texel hash dissolve with a glowing edge, death tween and comparison of techniques, rendered on Godot 4.3.
 - [Godot 4 coyote time and jump buffer](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-coyote-time-jump-buffer/): tested CharacterBody2D script with coyote time, jump buffering and variable jump height, default values and a headless test.
 - [Godot 4 pixel-perfect outline shader](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-pixel-outline-shader/): canvas_item outline with 4 or 8 neighbours, padding rules and fixes, rendered on Godot 4.3.
 - [Godot 4 platformer templates compared (2026)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-platformer-templates-compared/): five itch.io platformer templates and starter kits by price, content, strengths and weaknesses, checked 5 December 2026.
