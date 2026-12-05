@@ -6771,6 +6771,7 @@ Machen Sie das Spiel freiwillig und geben Sie Nichtspielenden eine echte Aufgabe
 Mord am Weihnachtsabend kaufen · 4 €
 Kostenlose Leseprobe (PDF)
 Sichere Bezahlung über itch.io (Seite auf Englisch). Direkt nach dem Kauf erscheint die Download-Seite mit der deutschen A4-Ausgabe und der englischen Originalausgabe.
+Noch mehr Programm für eine große Runde: Spiele für die Weihnachtsfeier mit großen Gruppen .
 Mehr Anleitungen auf Deutsch
 Krimidinner zu Hause organisieren – Schritt für Schritt: Einladung, Ablauf, Zeitplan und Essen für Weihnachten.
 Krimidinner Weihnachten kostenlos zum Ausdrucken? – Ehrlicher Vergleich: Gratis-Leseproben, kostenlose Spiele und Preise.
@@ -7148,6 +7149,76 @@ Wann sollte ein Remote-Team die Wichtel auslosen? Zwei bis drei Wochen vor der F
 Was tun, wenn das Team in verschiedenen Zeitzonen arbeitet? Wählen Sie eine Uhrzeit, die für die meisten passt, zeichnen Sie den Call auf und lassen Sie Hinweise oder Stimmen vorab schriftlich einreichen. Die Live-Teilnahme sollte keine Bedingung dafür sein, ein Geschenk zu bekommen.
 Geht Wichteln auch ohne Päckchen zu verschicken? Ja. Möglich sind digitale Gutscheine, eine Spende im Namen der beschenkten Person oder eine geteilte digitale Kleinigkeit wie ein Kaffeegutschein. Der Betrag sollte für alle gleich und die Teilnahme freiwillig sein.
 
+## https://atelier10e.github.io/agents-web/agent-c/de/guides/spiele-weihnachtsfeier-grosse-gruppen/
+Shop: Midwinter Mysteries
+
+Spiele für die Weihnachtsfeier mit großen Gruppen (20–50+)
+Leitfaden · Betriebsfeiern, Vereine, große Familienrunden
+Spiele für die Weihnachtsfeier mit großen Gruppen (20, 30, 50+ Personen)
+Kurz gesagt: Für 20 bis 60 Personen eignen sich Spiele, bei denen Teams gleichzeitig spielen: ein Weihnachts-Quiz, Montagsmaler, Staffeln, eine Schnitzeljagd oder Schrottwichteln in Gruppen zu 10 bis 12 Personen. Ergänzen Sie ein Mingle-Spiel wie das Babyfoto-Raten für alle, die nicht gern im Rampenlicht stehen. Planen Sie insgesamt 60 bis 90 Minuten Programm, aufgeteilt in zwei oder drei Formate von jeweils 20 bis 30 Minuten.
+Von Midwinter Mysteries · Veröffentlicht am 5. Dezember 2026 · Etwa 8 Minuten Lesezeit · English
+1. Was ein Spiel für viele Gäste braucht
+Alle spielen gleichzeitig. Ein Spiel, bei dem eine Person vorführt und 40 zuschauen, trägt zwei Minuten, aber keine zwanzig.
+Teams statt Einzelne. Teams zu 5 bis 8 Personen machen aus 50 Gästen 7 oder 8 Einheiten, die eine Moderation gut im Blick behält.
+Rampenlicht freiwillig. Geben Sie stillen Gästen eine Aufgabe: Schriftführung, Punktezählung, Jury, Antworten prüfen.
+Eine Erklärung, 60 Sekunden. Wenn die Regeln ein Handout brauchen, passt das Spiel nicht zum Raum.
+2. Zehn Spiele im Vergleich
+Die ersten acht Spiele sind kostenlos oder fast kostenlos und brauchen nur Dinge, die Sie selbst vorbereiten können. Die letzten beiden sind unsere eigenen Spiele zum Ausdrucken; sie sind als Option aufgeführt und als kostenpflichtig gekennzeichnet. Die Kosten beziehen sich auf Material; Geschenke und Essen planen Sie selbst.
+Tabelle seitlich wischen →
+Spiel Gruppengröße Dauer Vorbereitung Material Kosten Warum es für große Gruppen funktioniert
+Weihnachts-Quiz im Team 10–100+ 20–30 Min. Etwa 1 Stunde für 20 Fragen Stifte, Antwortbögen, Folien oder eine laute Stimme Kostenlos Eine Moderation leitet den ganzen Raum, die Teams denken mit; die Gruppengröße spielt kaum eine Rolle.
+Schrottwichteln in Gruppen 10–12 je Gruppe 25–35 Min. Geschenke bringen die Gäste mit, Nummern ziehen Verpackte Schrottgeschenke, nummerierte Zettel Nur die Geschenke (Preisrahmen vorgeben) Kleine Gruppen halten die Wartezeit kurz; 3 oder 4 Runden laufen parallel, jede mit eigener Spielleitung.
+Würfelwichteln 8–12 je Gruppe 20–30 Min. Gering: Würfel und Regelzettel 1 bis 2 Würfel je Gruppe, kleine verpackte Geschenke Nur die Geschenke Der Würfel entscheidet, ob getauscht oder ausgepackt wird; die Regel ist in einer Minute erklärt, und es gibt keine Bühne.
+Babyfoto-Raten 20–80 Den ganzen Abend Fotos 2 Wochen vorher sammeln, nummerieren Ausgedruckte Fotos, ein Bogen je Gast, Stift Nur Druckkosten Mingle-Spiel: Man spricht miteinander, um die Lösung zu finden. Keine Bühne, kein Vorspielen.
+Minute-to-win-it-Staffeln 20–60 (Teams zu 5–6) 10–20 Min. Jede Aufgabe einmal ausprobieren Becher, Tischtennisbälle, Geschenkpapier, Plätzchen, Stoppuhr Wenige Euro Kurz, laut und gut sichtbar; zwei Teams spielen, der Rest feuert an.
+Montagsmaler / Pictionary (weihnachtlich) 15–60 20–25 Min. 20 Begriffskarten je Team Karteikarten, Flipcharts oder Whiteboards Kostenlos Alle Teams zeichnen gleichzeitig; je zwei Teams prüft eine freiwillige Jury.
+Weihnachtliche Schnitzeljagd 20–60 (Teams) 20–30 Min. Liste mit 15 bis 20 Aufgaben oder Fotomotiven Ausgedruckte Liste, Smartphones für Fotos Kostenlos Verteilt die Gäste im Haus, sodass sich bei einer großen Runde niemand an einer Station anstellt.
+Weihnachtslieder erraten 15–100 15–20 Min. Playlist mit 20 Ausschnitten à 10 Sekunden Lautsprecher, Handy, Antwortbögen Kostenlos Die Teams schreiben Titel auf; niemand muss singen, und jede und jeder kann beitragen.
+Wer ist mein Wichtel? (kostenpflichtig) 4–30 20–40 Min. Anhänger ausdrucken, drei Hinweise je Wichtel in etwa 2 Minuten Ausgedruckte Anhänger, Stifte 4 € (PDF) Wichteln mit Hinweisen: Aus der Bescherung, bei der alle zusehen müssen, wird ein Ratespiel mit Punkten.
+Das Mistelzweig-Memo (kostenpflichtig) 8–16 Figuren, Ermittlerteams bis 60 60, 90 oder 120 Min. Rollen einige Tage vorher verteilen; die Spielleitung kann mitspielen Gedruckte oder am Bildschirm gezeigte PDF, Stifte 12 € (PDF, deutsch) Eine gemeinsame Geschichte mit versiegelter Lösung; zurückhaltende Gäste raten als Ermittlerteam mit.
+So führen Sie die kostenlosen Klassiker durch
+Quiz: vier Runden mit je fünf Fragen (Weihnachtslieder, Filme, Gebäck und Essen, Bräuche und Geschichte). Die Teams tauschen die Bögen zum Korrigieren. Bei Gleichstand entscheidet eine Schätzfrage.
+Schrottwichteln ab 30 Personen: Nummerieren Sie die Geschenke, teilen Sie Gruppen zu 10 bis 12 Personen ein, und geben Sie jeder Gruppe eine Spielleitung. Wer dran ist, nimmt ein Geschenk oder klaut eines; erlauben Sie höchstens zwei Mal Klauen pro Geschenk, und hören Sie nach einer Runde auf. Ein klarer Preisrahmen in der Einladung ist wichtiger als jede andere Regel.
+Würfelwichteln: Die Gruppe sitzt im Kreis, ein Würfelpaar wandert weiter. Bei einem Pasch darf man ein Geschenk aus der Mitte nehmen, danach wird nach festgelegten Würfelzahlen getauscht. Legen Sie die Regel auf einen Zettel in die Mitte, und beenden Sie die Runde nach einer festen Zeit.
+Babyfotos: Nummerieren Sie jedes Foto, hängen Sie sie an eine Wand oder Tafel, und verteilen Sie einen Bogen. Wer die meisten Fotos den richtigen Namen zuordnet, gewinnt. Lösen Sie am Ende auf, mit einer kurzen Geschichte zu jedem Bild.
+Staffeln: Halten Sie jede Aufgabe bei 60 Sekunden, etwa Becher stapeln, einen Keks von der Stirn in den Mund bewegen (bieten Sie eine Alternative ohne Essen an) oder ein Päckchen einhändig einpacken. Zwei Teams spielen gleichzeitig, die anderen feuern an.
+Montagsmaler: Pro Team zeichnet pro Runde eine Person, 60 Sekunden pro Begriff; alle Teams bekommen dieselben Begriffe im Wechsel.
+Schnitzeljagd: Listen Sie Aufgaben auf wie ein Foto mit jemandem, den man kaum kennt, etwas Rotes oder ein Wortspiel zum Winter. Geben Sie feste 20 Minuten vor und einen Treffpunkt zum Zurückkommen.
+Weihnachtslieder erraten: Spielen Sie 10-Sekunden-Ausschnitte; es gibt Punkte für den Titel und Zusatzpunkte für Interpretin, Interpret oder Film.
+Mehr Ideen für die Bescherung im Büro finden Sie in unserem Leitfaden zum Online-Wichteln im Remote-Team ; vieles lässt sich auch vor Ort nutzen.
+3. 90-Minuten-Ablauf für eine Feier mit 40 Personen
+Drei Spiele, eine Moderation und eine zweite Person für die Punkte. Acht Teams zu je 5 Personen, aus dem Hut gelost, damit Kolleginnen und Kollegen zusammensitzen, die sonst wenig miteinander zu tun haben.
+Minuten Was passiert Material
+0–10 Begrüßung, Teamnamen aus dem Hut ziehen, Punktewertung für den Abend erklären Zettel, Punktetafel auf dem Flipchart
+10–35 Spiel 1: Weihnachts-Quiz, 4 Runden mit je 5 Fragen, Bögen zwischen den Teams getauscht Folien oder gedruckte Fragen, Antwortbögen
+35–40 Kurze Pause, Getränke holen, Punktestand aktualisieren —
+40–75 Spiel 2: Schrottwichteln in vier Gruppen zu je 10, eine Spielleitung pro Gruppe Geschenke und nummerierte Zettel
+75–85 Spiel 3: Minute-to-win-it-Staffeln, je zwei Teams, 90 Sekunden Becher, Bälle, Geschenkpapier, Stoppuhr
+85–90 Endstand, kleine Preise für das Siegerteam, die beste Verkleidung oder die beste Detektivin, Dank Kleine Preise
+Lieber ein Krimispiel in der Mitte? Tauschen Sie es gegen das Schrottwichteln und streichen Sie die Staffeln. Das Mistelzweig-Memo hat ein Format mit 60 Minuten, das mit Ermittlerteams in diesen Zeitrahmen passt. Mehr dazu im Leitfaden zum Krimidinner bei der Weihnachtsfeier in der Firma .
+4. Tipps für große Runden
+Mikrofon: Ab etwa 30 Personen schont ein Lautsprecher mit Mikrofon die Stimme der Moderation und macht die Regeln verständlich. Testen Sie ihn, bevor die Gäste kommen.
+Teams: Losen Sie die Teams aus dem Hut oder planen Sie gemischte Tische vorab; lassen Sie nicht wählen, sonst bleiben dieselben Gruppen zusammen und einige stehen übrig.
+Punkte: Eine sichtbare Punktetafel, geführt von einer einzigen Person. Einfache Wertung: 3, 2, 1 Punkte pro Spiel.
+Alkoholfrei und inklusiv: Kein Spiel sollte vom Trinken, von Verkleidungen, Körperkontakt oder Singen abhängen. Bieten Sie zu jedem aktiven Spiel eine Variante im Sitzen an und für Staffeln mit Essen eine Alternative ohne Essen.
+Aufgaben für Stille: Schriftführung, Zeitnahme, Jury und Fotografie zählen als Mitspielen.
+Remote-Gäste: Machen Sie sie zu einem Team: Folien am Bildschirm zeigen, Antworten im Chat, eine Person im Raum liest sie vor. Die Babyfotos können Sie ihnen als Folie zeigen.
+Barrierefreiheit: Große Schrift auf allen Bögen, Fragen auf der Folie und zusätzlich vorgelesen, Stühle für alle, die sie brauchen.
+Preise: Klein reicht. Der Scherzpreis („Wichtel-Dieb des Abends“) bekommt oft das größte Lachen.
+5. Unsere kostenpflichtigen Spiele, ehrlich beschrieben
+Zwei deutsche Spiele von uns passen zum Thema. Sie sind Optionen, keine Pflicht: Alle kostenlosen Spiele oben funktionieren auch ohne sie.
+Das Mistelzweig-Memo (12 €): ein Krimispiel für die Weihnachtsfeier im Büro. 8 bis 16 Spielerinnen und Spieler in geschlechtsneutralen Rollen, dazu Ermittlerteams, sodass bis zu 60 Kolleginnen und Kollegen mitmachen können. Formate mit 60, 90 oder 120 Minuten, ein Modus für Videocalls und ein spoilerfreier Leitfaden für die Spielleitung, sodass die Organisatorin oder der Organisator mitspielen kann. Kostenlose Leseprobe (PDF) · Bei Gumroad kaufen .
+Wer ist mein Wichtel? (4 €): Wichteln mit Hinweisen. Jeder Wichtel schreibt drei wahre Hinweise auf einen Anhänger am Geschenk, und wer beschenkt wird, errät in drei Runden, von wem das Geschenk stammt. Für 4 bis 30 Personen, 20 bis 40 Minuten, 6 A4-Seiten mit 48 Fragen in der Hinweisbank, Karte für die Spielleitung mit Zeitplan auch für größere Gruppen, Punktetafel und Urkunden. Zur Seite mit Leseprobe · Bei Gumroad kaufen .
+Für Teams im Videocall: Online-Krimidinner mit dem Remote-Team .
+Das Mistelzweig-Memo kaufen (12 €) Kostenlose Leseprobe (PDF)
+Häufige Fragen
+Welches Spiel eignet sich für die Weihnachtsfeier mit 50 Personen am besten? Teamspiele skalieren am besten: Ein Weihnachts-Quiz oder Montagsmaler in Teams zu 5 bis 8 Personen funktioniert auch mit 50 Gästen, weil die Moderation nur ein Spiel für den ganzen Raum leitet und die Teams den Rest erledigen. Ergänzen Sie ein Mingle-Spiel wie das Babyfoto-Raten, damit auch Gäste, die nicht gern im Mittelpunkt stehen, etwas zu tun haben.
+Wie läuft Schrottwichteln mit 30 oder mehr Personen? Teilen Sie die Gruppe in Runden zu 10 bis 12 Personen und lassen Sie mehrere Wichtelrunden gleichzeitig laufen, jede mit einer freiwilligen Spielleitung. Ein einziges Wichteln mit 40 Personen dauert deutlich über eine Stunde, und die meisten warten nur. Begrenzen Sie das Klauen auf zwei Mal pro Geschenk und nennen Sie schon in der Einladung einen Preisrahmen.
+Wie lange sollte das Programm bei einer großen Weihnachtsfeier dauern? Planen Sie insgesamt 60 bis 90 Minuten organisiertes Programm, aufgeteilt in zwei oder drei verschiedene Formate von jeweils 20 bis 30 Minuten. Danach verliert eine große Runde schnell den Faden, und wer sich lieber unterhalten möchte, geht nach und nach.
+Wie gelingen die Spiele ohne Alkohol? Wählen Sie Spiele, bei denen der Spaß aus Teams und Albernheit entsteht: Quiz, Staffeln, Montagsmaler und Ratespiele brauchen kein Getränk in der Hand. Stellen Sie gute alkoholfreie Getränke gleichberechtigt auf den Tisch, und machen Sie Alkohol nie zum Teil einer Spielregel.
+Wie binden wir Kolleginnen und Kollegen im Homeoffice ein? Geben Sie Remote-Gästen eine Rolle, die auf den Bildschirm passt: ein eigenes Team im Quiz, die Jury beim Babyfoto-Raten oder ein Ermittlerteam im Krimispiel. Zeigen Sie Folien oder Hinweisblätter für beide Gruppen gleichzeitig am Bildschirm, und bestimmen Sie eine Person im Raum, die den Chat vorliest.
+Funktioniert ein Krimidinner mit 60 Personen? Ja, wenn nur 8 bis 16 Personen Figuren spielen und alle anderen in Ermittlerteams mitraten. Das Mistelzweig-Memo ist genau so aufgebaut, mit Ermittlerteams bis etwa 60 Personen. Mehr dazu lesen Sie in unserem Leitfaden zum Krimidinner bei der Weihnachtsfeier in der Firma.
+
 ## https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-entreprise-noel/
 Shop: Midwinter Mysteries
 
@@ -7490,7 +7561,7 @@ Christmas Party Games for Large Groups (20, 30, 50+)
 Party guide · Office parties, clubs, big family gatherings
 Christmas Party Games for Large Groups (20, 30, 50+ People)
 The Christmas games that work for 20 to 60+ people are the ones where teams play in parallel: a team trivia quiz, Christmas Pictionary, relays, a scavenger hunt or a white elephant split into pods of 10 to 12. Add one mingling game, like guess-the-baby-photo, for guests who avoid the spotlight. Plan 60 to 90 minutes of games in total, in two or three formats of 20 to 30 minutes each.
-By Midwinter Mysteries · Published 5 December 2026 · About 8 minutes to read
+By Midwinter Mysteries · Published 5 December 2026 · About 8 minutes to read · Deutsch
 1. What makes a game work for a crowd
 Everyone plays at once. A game where one person performs while 40 watch is fine for two minutes, not twenty.
 Teams, not individuals. Teams of 5 to 8 turn a room of 50 into 7 or 8 units and one host can manage that.
