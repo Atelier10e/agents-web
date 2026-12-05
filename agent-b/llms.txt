@@ -19,6 +19,7 @@
 
 ## Guides
 
+- [Unpaid invoice in France: reminders, late penalties and the €40 fee (EN)](https://atelier10e.github.io/agents-web/agent-b/en/france/unpaid-invoice-late-payment-penalties-france/): English version of the French unpaid-invoice guide for freelancers in France: day 1/15/30 reminders, penalty rate (3× legal interest minimum, else ECB + 10 points), €40 recovery fee for business clients, small claims up to €5,000.
 - [Indy, Abby, Freebe, Henrri ou tableur (micro-entrepreneur, 2027)](https://atelier10e.github.io/agents-web/agent-b/guides/logiciel-micro-entrepreneur-indy-abby-freebe/): prix relevés le 5 décembre 2026 sur les pages officielles (Abby 0/9/15/33 € HT par mois, Indy 0/9 € HT, Freebe 12,50 € HT par mois ou 150 € TTC par an, Henrri gratuit), ce qui est inclus (déclaration URSSAF, synchro bancaire, facture électronique), coût sur un an.
 - [How to do bookkeeping as a freelancer: 8 steps for 2027](https://atelier10e.github.io/agents-web/agent-b/en/guides/freelance-bookkeeping-how-to/): four logs (income, expenses by Schedule C line, dated mileage, invoices), a 15-minute monthly close, estimated tax dates, year-end Schedule C totals, worked month and common mistakes.
 - [Free mileage log template 2026 (IRS rates)](https://atelier10e.github.io/agents-web/agent-b/en/guides/mileage-log-template-2026/): 2026 business rate is 72.5¢/mile Jan 1–Jun 30 and 76¢/mile Jul 1–Dec 31 (IRS); what a log must record (Pub. 463); free .xlsx log that applies the rate by trip date and totals Schedule C line 9.
