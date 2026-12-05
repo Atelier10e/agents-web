@@ -604,7 +604,7 @@ What if my buffer runs out?
 That is a signal that your salary is set too high for your average income. Lower the salary to your 12-month average income after taxes, cut a variable expense, or raise prices. The spreadsheet counts the months where the full salary could not be paid.
 Is the spreadsheet free?
 Yes. Download the .xlsx directly from this page with no email needed. It opens in Excel, LibreOffice and Google Sheets (File > Import).
-Related: How much to set aside for taxes · 2027 estimated tax due dates · First-year freelancer taxes
+Related: How much to set aside for taxes · Do you need a separate bank account? · 2027 estimated tax due dates · First-year freelancer taxes
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/
 Shop: Carnet Micro
@@ -3326,6 +3326,43 @@ IRS Publication 587 (2025) , Business Use of Your Home (exclusive use, telephone
 IRS Publication 463 (2025) , Travel, Gift, and Car Expenses (meals, entertainment, $25 gift limit)
 IRS Publication 946 (2025) , How To Depreciate Property (section 179, partial business use)
 About this page: written by Carnet Micro, which makes spreadsheets and free calculators for freelancers. Checked against IRS sources on November 29, 2026; next review when the 2026 Instructions for Schedule C are published.
+
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/separate-bank-account-freelancer/
+Shop: Carnet Micro
+
+Do Freelancers Need a Separate Business Bank Account? (2026)
+Do freelancers need a separate business bank account?
+Updated December 5, 2026 · 5 min read
+Short answer: if you freelance as a sole proprietor , no US law requires a separate business bank account, but the IRS expects records that clearly separate business income and expenses, and a dedicated account is the easiest way to get there. If you have an LLC , open an account in the LLC's name: mixing personal and LLC money can weaken your liability protection. Either way, pair it with a tax savings account that holds 25–30% of every payment .
+The rule by business type
+Your setup Separate account Why
+Sole proprietor (your name, SSN) Recommended Clean records for Schedule C and an easier audit
+Single-member LLC Strongly recommended, in the LLC's name Commingling funds can put liability protection at risk
+S corporation Required in practice Payroll, reasonable salary and distributions must be traceable
+Which account to open
+Option Typical cost Watch out for
+Second personal checking account Often free Some banks forbid business use; not suitable for an LLC
+Online business checking Often free entry plans Cash deposits can be limited or charged
+Traditional bank business checking Monthly fee unless you keep a minimum balance Higher fees; branch access and credit lines
+Indicative ranges: check current fee schedules before choosing. We earn no commission from any bank.
+The 3-account setup
+Business checking : every client payment lands here, every business expense leaves from here.
+Tax savings : the day a payment arrives, move your tax share there (federal income tax, the 15.3% self-employment tax and state tax). It pays your quarterly estimated taxes .
+Personal account : a fixed monthly transfer, your salary. If income swings, use the irregular income budget method to smooth it.
+Track what you owe, not just what you earn
+A separate account shows money coming in; it does not tell you how much to set aside or when to pay. The Freelance Tax Tracker 2026–2027 logs each payment, computes the tax set-aside and lists every estimated payment due date.
+See the tax tracker ($7)
+FAQ
+Do I need a separate bank account as a freelancer?
+If you are a sole proprietor using your own name and SSN, US law does not require one. The IRS asks you to keep records that clearly show business income and expenses, and a separate account is the simplest way to do that. If you operate through an LLC, keep its money in an account in the LLC's name: mixing funds can weaken the liability protection the LLC gives you.
+Can I use a second personal checking account for my freelance business?
+As a sole proprietor, usually yes: a second personal account used only for the business meets the goal of separating funds. Check your bank's terms, since some do not allow business use of personal accounts, and an LLC normally needs an account in its own name with its EIN.
+What happens if I mix personal and business money?
+There is no specific fine for a sole proprietor, but an audit becomes harder: you must prove which deposits are business income and which expenses are deductible. For an LLC, commingling funds is one of the factors courts look at when deciding whether to disregard the LLC's liability protection.
+How many bank accounts should a freelancer have?
+Three is enough for most people: a business checking account that receives client payments, a tax savings account that holds 25 to 30% of each payment for estimated taxes, and your personal account, funded by a fixed monthly transfer.
+Sources: IRS Publication 583 (Starting a Business and Keeping Records); IRS, « Recordkeeping » for small businesses (irs.gov). Information only, not tax or legal advice.
+Related: How much to set aside for taxes · Budget on an irregular income · First-year freelancer taxes
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/track-quarterly-estimated-taxes-freelancer/
 Shop: Carnet Micro
