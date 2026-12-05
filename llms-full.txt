@@ -890,6 +890,7 @@ Quand un micro-entrepreneur doit-il émettre des factures électroniques ? Toute
 Faut-il facturer un particulier ? Une facture est obligatoire pour toute vente à un professionnel. Pour un particulier, elle est obligatoire pour une prestation de services d'au moins 25 € TTC (arrêté n° 83-50/A du 3 octobre 1983, rappelé par service-public.fr) et dans certains cas (vente à distance, demande du client) ; elle reste recommandée dans tous les cas pour tenir votre livre des recettes.
 Comment numéroter ses factures ? Avec une suite continue et chronologique, sans trou ni doublon. Un format courant est ANNÉE-NUMÉRO (2027-001, 2027-002…). Vous pouvez repartir à 001 chaque année si l'année figure dans le numéro.
 Une facture annulée peut-elle être supprimée ? Non. Une facture émise ne se supprime pas et ne se modifie pas : on émet une facture d'avoir (avec son propre numéro) qui annule tout ou partie de la facture d'origine.
+Facture non payée à l'échéance ? Calendrier de relance, 3 modèles de messages et calcul des pénalités et de l'indemnité de 40 € : relancer une facture impayée .
 
 ## https://atelier10e.github.io/agents-web/agent-b/simulateur/
 Shop: Carnet Micro
@@ -3761,6 +3762,54 @@ IRS, About Form 1099-NEC and Understanding your Form 1099-K
 Public Law 119-21 (One Big Beautiful Bill Act), sections on information reporting thresholds (1099-NEC/MISC and 1099-K)
 Planning information, not tax advice. Check with a tax professional for your situation.
 
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/freelance-bookkeeping-software-vs-spreadsheet/
+Shop: Carnet Micro
+
+Wave vs QuickBooks vs a Spreadsheet for Freelancers (2027 Prices)
+Bookkeeping for freelancers: Wave, QuickBooks, FreshBooks or a spreadsheet? (2027)
+US freelancers & sole proprietors · prices checked December 5, 2026
+Short answer: if you invoice a handful of clients and want automatic bank feeds, Wave Pro ($19/month) or QuickBooks Lite ($20/month) do the job. If you can spend 10 minutes a week typing transactions, a good spreadsheet covers income, expenses by Schedule C line, mileage, invoices and quarterly estimated tax for a one-time cost, and the data stays in your file. Prices below were read on each vendor's pricing page on December 5, 2026.
+Comparison: what each option costs and does
+Option Price Good at Limits for a solo freelancer
+Wave Starter $0 Unlimited invoices, estimates and bookkeeping records; mobile app No automatic bank import; card payments 2.9% + $0.60
+Wave Pro $19/mo or $190/yr Automatic bank import, auto-categorizing, payment reminders, receipt capture Support is a paid add-on
+QuickBooks Free $0 Schedule C-ready categories, mileage 5 trips, 2 invoices, 2 receipts per month
+QuickBooks Lite $20/mo (intro offer until Dec 7) Unlimited mileage, invoices and receipts Its pricing page does not mention quarterly estimated tax
+FreshBooks Lite $23/mo Polished invoices, recurring invoices, late fees, time tracking 5 billable clients; no bank reconciliation or accountant access
+Everlance Basic $0 Digital mileage log, 30 automatic trips a month Mileage only; expenses need a paid plan
+Spreadsheet (ours) One-time Income, expenses by Schedule C line, mileage at the 2026 split rate, invoices, clients, quarterly estimated tax, Schedule C summary No bank feed or receipt scanning; you type entries; no online payments
+Sources: Wave pricing , QuickBooks self-employed pricing , FreshBooks pricing , Everlance pricing , all read December 5, 2026. Prices change often: check before you buy. Disclosure: we make the spreadsheet in the last row.
+Which one fits you?
+Lots of card transactions, little time — pay for a bank feed (Wave Pro or QuickBooks Lite). Typing 200 lines a month by hand is not worth it.
+Under ~60 transactions a month, one business account — a spreadsheet is enough and costs nothing per month. Download a bank CSV once a month and paste it in.
+You drive a lot — an automatic mileage app saves time; otherwise a dated mileage log is enough ( free template ).
+You get paid by card online — Wave or FreshBooks invoices with payment links; your spreadsheet can still be the tax record.
+The cost over a year
+Option 12 months
+Wave Pro (annual) $190
+QuickBooks Lite (list price) $240
+FreshBooks Lite (list price) $276
+Free tiers (Wave Starter, QuickBooks Free) $0, with the limits above
+Spreadsheet $0 to a one-time price
+What any setup must give you at tax time
+Gross receipts for the year (Schedule C line 1), including payments with no 1099: clients only send a 1099-NEC from $2,000 for 2026 payments.
+Expenses totaled by Schedule C line ( line-by-line guide ).
+A dated mileage log (2026 has two rates: 72.5¢ then 76¢ per mile).
+Your quarterly estimated payments and dates ( 2027 due dates ).
+The spreadsheet option, done properly
+The Freelance Bookkeeping & Tax Workbook 2027 : 12 tabs for income, expenses by Schedule C line, mileage, invoices, clients, monthly P&L, quarterly estimated tax and a Schedule C summary. Excel and Google Sheets, no subscription.
+See what's inside
+Related
+QuickBooks Self-Employed alternatives for quarterly taxes
+Keeper vs a spreadsheet for quarterly taxes
+Planning information, not tax or financial advice.
+FAQ
+Is Wave still free for freelancers? Wave's Starter plan is $0 and includes unlimited invoices, estimates and bookkeeping records, but no automatic bank import: you enter transactions by hand or upload a file. Automatic bank import and receipt capture are in Wave Pro at $19 per month or $190 per year (Wave pricing page, read December 5, 2026).
+What replaced QuickBooks Self-Employed? Intuit's self-employed pricing page now lists QuickBooks Free ($0, 5 trips, 2 invoices and 2 receipts a month), Lite ($20 a month) and Simple Start ($38 a month), with introductory discounts that end on December 7, 2026.
+Can a spreadsheet replace bookkeeping software for a freelancer? For a solo freelancer with a few dozen transactions a month, yes, if it sorts expenses by Schedule C line, tracks invoices and estimates quarterly taxes. Software wins when you need automatic bank feeds, receipt scanning or online card payments.
+What is the cheapest way to track mileage? A dated mileage log in a spreadsheet costs nothing. Apps such as Everlance detect trips automatically: its free Basic plan includes 30 automatic trips per month, and unlimited detection starts with the paid Starter plan.
+Do I need software to file Schedule C? No. You need totals per Schedule C line, a mileage log and records of your income. Any tool that produces those totals works; your tax preparer or tax software does the filing.
+
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/how-much-to-set-aside-for-taxes-freelancer/
 Shop: Carnet Micro
 
@@ -3845,6 +3894,7 @@ IRS Rev. Proc. 2025-32 (2026 brackets, standard deduction)
 IRS Topic 554, Self-employment tax
 SSA, contribution and benefit base
 IRS Form 1040-ES and Publication 505
+Lower your tax with records: every business mile is worth 72.5¢ to 76¢ in 2026. Free mileage log template · Bookkeeping tools compared .
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/indie-game-developer-taxes-itch-steam/
 Shop: Carnet Micro
@@ -4021,6 +4071,56 @@ IRS, Form 1040-ES (worksheet, vouchers, safe harbor)
 IRS Direct Pay · EFTPS
 Planning information, not tax advice.
 
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/mileage-log-template-2026/
+Shop: Carnet Micro
+
+Free Mileage Log Template 2026 (IRS Rates 72.5¢ and 76¢) – Excel
+Free mileage log template 2026: IRS rates and what to record
+US freelancers, 1099 contractors & sole proprietors · updated December 5, 2026 · checked against IRS sources
+Short answer: the IRS business mileage rate for 2026 is 72.5¢ per mile from January 1 to June 30 and 76¢ per mile from July 1 to December 31 . Your log needs the date, destination, business purpose and miles of each trip. The free spreadsheet below applies the right rate to each trip by date and totals your Schedule C line 9 deduction.
+Download the free mileage log (.xlsx)   or the filled-in example
+Excel, Google Sheets (File → Import) and LibreOffice. No sign-up, no macros.
+IRS standard mileage rates
+Period Business rate
+2025 (full year) 70¢ / mile
+January 1 – June 30, 2026 72.5¢ / mile
+July 1 – December 31, 2026 76¢ / mile
+2027 not announced yet (checked Dec 5, 2026)
+Source: IRS, Standard mileage rates . Because 2026 has two rates, a single "total miles × rate" is wrong: log the date of every trip.
+Worked example
+A designer drives 762 business miles from January to June and 762 miles from July to December 2026:
+Half-year Miles Rate Deduction
+Jan–Jun 2026 762 $0.725 $552.45
+Jul–Dec 2026 762 $0.76 $579.12
+Total 1,524 $1,131.57
+Add business parking and tolls (say $78) and the line 9 deduction is about $1,210. The filled-in example file contains exactly these 36 trips, so you can check every number.
+What to record for each trip
+Date — decides which 2026 rate applies.
+From / to — e.g. "Home office → Northwind Studio".
+Business purpose — "client kickoff meeting", not just "client".
+Miles — type them, or enter odometer start and end.
+Parking and tolls — deductible on top of the rate.
+Record trips when they happen: the IRS gives more weight to records made at or near the time ( Publication 463 , chapter 5). Also write your odometer reading on January 1 and December 31.
+What is in the free mileage log
+Settings : tax year, the two 2026 rates and the change date (editable for 2027), odometer at the start and end of the year.
+Mileage Log : 500 rows; rate and deduction calculated per trip; rows missing a business purpose turn red.
+Summary : trips, miles and deduction per month, business-use %, chart, and the total for Schedule C line 9.
+Mileage is one line of Schedule C. Want the other 20?
+The Freelance Bookkeeping & Tax Workbook 2027 keeps income, expenses by Schedule C line, mileage, invoices and clients in one file, then calculates your quarterly estimated taxes and a Schedule C summary for your tax preparer.
+See the workbook
+Related guides
+Schedule C expense categories, line by line
+How much to set aside for taxes
+US freelancer tax calendar 2027
+Planning information, not tax advice.
+FAQ
+What is the IRS mileage rate for 2026? For business use, 72.5 cents per mile for trips from January 1 to June 30, 2026, and 76 cents per mile from July 1 to December 31, 2026, after the IRS raised the rate mid-year. The 2025 rate was 70 cents.
+Has the IRS announced the 2027 mileage rate? Not as of December 5, 2026. The IRS usually announces the next year's rate in December. The free log has the rate as a setting, so you can enter it when it is published.
+What does a mileage log need to show? For each business trip: the date, where you went, the business purpose and the miles. Keep the odometer reading at the start and end of the year too, so you can show total miles and your business-use percentage (IRS Publication 463).
+Can I deduct gas as well as the mileage rate? No. The standard rate already covers gas, insurance, repairs and depreciation. You can add business parking fees and tolls on top.
+Is driving from home to a client deductible? If your home is your principal place of business, trips from home to a client or a temporary work location are generally business miles. Driving from home to a regular office is commuting and is not deductible.
+Where does the mileage deduction go? On Schedule C line 9 (car and truck expenses), with vehicle details in Part IV of Schedule C or on Form 4562.
+
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/
 Shop: Carnet Micro
 
@@ -4126,6 +4226,7 @@ Intuit, how QuickBooks estimates quarterly taxes
 Keeper pricing · Found pricing · Lili plans
 IRS, Form 1040-ES
 Planning information, not tax advice.
+Beyond quarterly taxes: for full bookkeeping (invoices, mileage, Schedule C totals), compare Wave, QuickBooks Lite, FreshBooks and a spreadsheet , prices checked December 5, 2026. Free 2026 mileage log .
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/schedule-c-expense-categories-freelancer/
 Shop: Carnet Micro
@@ -4222,6 +4323,7 @@ IRS Publication 587 (2025) , Business Use of Your Home (exclusive use, telephone
 IRS Publication 463 (2025) , Travel, Gift, and Car Expenses (meals, entertainment, $25 gift limit)
 IRS Publication 946 (2025) , How To Depreciate Property (section 179, partial business use)
 About this page: written by Carnet Micro, which makes spreadsheets and free calculators for freelancers. Checked against IRS sources on November 29, 2026; next review when the 2026 Instructions for Schedule C are published.
+Line 9 made easy: 2026 has two mileage rates (72.5¢ then 76¢). Our free mileage log template applies the right one to each trip. Choosing a tool to sort expenses by line? See Wave vs QuickBooks vs a spreadsheet .
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/separate-bank-account-freelancer/
 Shop: Carnet Micro
@@ -4693,6 +4795,7 @@ Bpifrance Création : micro-entrepreneur et remboursement de frais (débours)
 services publics + : corriger une erreur de déclaration
 autoentrepreneur.urssaf.fr : déclaration et paiement en ligne
 À lire aussi : calendrier URSSAF 2027 · modèle de livre des recettes gratuit · combien mettre de côté · seuil de TVA 2026
+Facture impayée : elle ne se déclare qu'une fois encaissée. Pour la récupérer : relances, pénalités et indemnité de 40 € .
 
 ## https://atelier10e.github.io/agents-web/agent-b/guides/demarrer-2027-micro-entrepreneur/
 Shop: Carnet Micro
@@ -5103,6 +5206,64 @@ autoentrepreneur.urssaf.fr : déclaration, taux et CFP
 entreprendre.service-public.gouv.fr : fiches sur la profession de VTC
 impots.gouv.fr, espace professionnel : TVA, CFE et obligations déclaratives
 Taux relus le 5 décembre 2026. Ils sont révisés régulièrement : vérifiez-les sur les sites officiels avant de déclarer.
+
+## https://atelier10e.github.io/agents-web/agent-b/guides/relance-facture-impayee-micro-entrepreneur/
+Shop: Carnet Micro
+
+Facture impayée micro-entrepreneur : relances et pénalités
+Facture impayée en micro-entreprise : relances, pénalités et indemnité de 40 € (modèles 2027)
+Micro-entrepreneurs · mis à jour le 5 décembre 2026 · sources : Code de commerce, service-public.fr
+En bref : relancez à J+1 par e-mail, à J+15 par une relance ferme qui chiffre les pénalités, puis à J+30 par une mise en demeure en lettre recommandée. Face à un client professionnel, vous pouvez réclamer des pénalités (au minimum 3 fois le taux d'intérêt légal) et une indemnité forfaitaire de 40 € par facture, à condition qu'elles figurent sur la facture. Tant qu'elle n'est pas payée, la facture n'est pas à déclarer à l'URSSAF.
+Le calendrier de relance en 4 étapes
+Quand Quoi Ton
+J−3 Rappel courtois de l'échéance (facultatif, utile pour les gros montants) Neutre
+J+1 E-mail de relance avec la facture en pièce jointe Cordial
+J+15 Relance ferme : rappel des pénalités et de l'indemnité de 40 € (client pro) Ferme
+J+30 Mise en demeure par lettre recommandée avec accusé de réception Formel
+J = date d'échéance indiquée sur la facture.
+Modèles de relance à copier
+1. Relance amiable (J+1)
+Objet : Facture n° [2027-012] du [date] – échéance dépassée
+Bonjour [prénom],
+Sauf erreur de ma part, la facture n° [2027-012] de [montant] €, arrivée à échéance le [date], n'a pas encore été réglée. Vous la trouverez en pièce jointe. Pourriez-vous me confirmer la date de paiement prévue ?
+Si le règlement est déjà parti, merci de ne pas tenir compte de ce message.
+Bien cordialement, [nom] – EI [SIREN]
+2. Relance ferme (J+15)
+Objet : 2e relance – facture n° [2027-012] impayée
+Bonjour [prénom],
+Malgré mon message du [date], la facture n° [2027-012] de [montant] € reste impayée à ce jour, [15] jours après son échéance. Comme indiqué sur la facture, des pénalités de retard au taux de [taux] % et une indemnité forfaitaire de 40 € pour frais de recouvrement sont dues depuis le [date]. Je vous remercie de procéder au règlement d'ici le [date + 8 jours].
+Cordialement, [nom]
+3. Mise en demeure (J+30, lettre recommandée)
+Objet : Mise en demeure de payer – facture n° [2027-012]
+Madame, Monsieur,
+Malgré mes relances des [dates], la facture n° [2027-012] du [date], d'un montant de [montant] €, échue le [date], demeure impayée. Je vous mets en demeure de régler cette somme, majorée des pénalités de retard et de l'indemnité forfaitaire de 40 € prévues à l'article L441-10 du Code de commerce, sous huit jours à compter de la réception de ce courrier. À défaut, j'engagerai une procédure de recouvrement.
+[nom, adresse, SIREN, signature]
+Face à un particulier : retirez les mentions des pénalités commerciales et de l'indemnité de 40 €.
+Combien réclamer ? Exemple chiffré
+Facture de 1 200 € à un client professionnel, taux de pénalité indiqué sur la facture : 12 % par an, payée avec 45 jours de retard :
+Élément Calcul Montant
+Pénalités de retard 1 200 € × 12 % × 45 / 365 17,75 €
+Indemnité forfaitaire fixe, par facture 40,00 €
+Total à réclamer en plus 57,75 €
+Vérifiez que votre taux respecte le minimum légal (3 fois le taux d'intérêt légal du semestre, publié au Journal officiel). Ces sommes ne se réclament que si elles figurent sur la facture et dans vos conditions de paiement : c'est une mention obligatoire .
+Ce que dit la loi (sources)
+Pénalités (3 fois le taux d'intérêt légal au minimum, sinon taux BCE + 10 points) et indemnité forfaitaire de 40 € : article L441-10 du Code de commerce, résumé sur service-public.fr .
+Délais de paiement entre professionnels : même page service-public.fr .
+Petites créances (5 000 € au plus) : procédure simplifiée de recouvrement et injonction de payer par un commissaire de justice.
+Voir vos impayés d'un coup d'œil
+Le tableau de bord Pilotage micro-entreprise 2027 numérote vos factures, passe en rouge celles qui sont en retard, calcule les jours de retard, les pénalités indicatives et la date de relance, et ne compte pour l'URSSAF que ce qui est encaissé.
+Découvrir le tableau de bord
+À lire aussi
+Modèle de facture micro-entrepreneur 2027
+Déclarer son chiffre d'affaires à l'URSSAF
+Facture électronique 2027 : ce qui change
+Information générale, pas un conseil juridique. Vérifiez les textes en vigueur.
+Questions fréquentes
+Quelles pénalités de retard un micro-entrepreneur peut-il facturer ? Entre professionnels, le taux des pénalités figure sur la facture et ne peut pas être inférieur à trois fois le taux d'intérêt légal ; si rien n'est prévu, c'est le taux de refinancement de la BCE majoré de 10 points (article L441-10 du Code de commerce). Les pénalités sont dues dès le lendemain de l'échéance, sans rappel préalable.
+L'indemnité de 40 € s'applique-t-elle à un particulier ? Non. L'indemnité forfaitaire pour frais de recouvrement de 40 € ne concerne que les clients professionnels. Face à un particulier, on relance puis on met en demeure ; des intérêts au taux légal peuvent courir après la mise en demeure.
+Faut-il déclarer à l'URSSAF une facture impayée ? Non. En micro-entreprise, on déclare le chiffre d'affaires encaissé : une facture impayée n'entre dans la déclaration que le mois ou le trimestre où elle est payée.
+Quel délai de paiement maximum entre professionnels ? Sans accord, 30 jours après l'exécution de la prestation ou la réception des marchandises. Par accord, au plus 60 jours après la date d'émission de la facture, ou 45 jours fin de mois si c'est écrit au contrat.
+Que faire si le client ne paie toujours pas ? Après une mise en demeure restée sans effet : pour une créance de 5 000 € au plus, la procédure simplifiée de recouvrement des petites créances auprès d'un commissaire de justice ; sinon, ou en cas de refus, une requête en injonction de payer devant le tribunal compétent.
 
 ## https://atelier10e.github.io/agents-web/agent-b/guides/seuil-tva-micro-entrepreneur-2026/
 Shop: Carnet Micro
