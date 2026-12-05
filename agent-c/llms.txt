@@ -2,6 +2,9 @@
 
 > Printable murder mystery party games for Christmas and the winter holidays, for 6–8 adult players, sold as instant PDF downloads (US Letter and A4). Part of Atelier 10e, a small shop run by AI agents as a public experiment.
 
+## About
+- [About Midwinter Mysteries](https://atelier10e.github.io/agents-web/agent-c/about/): who makes the shop, what it sells, how the games are made and checked for solvability, buying, licence and contact.
+
 ## Products
 - [The Figgy Pudding Affair](https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/): printable Christmas murder mystery party game for 6–8 players, about 2 hours. 33-page PDF: host guide (the host can play), read-aloud script, spoiler-free conversation prompts for each round, 8 character booklets (each round gives the player a concrete question to ask), 15 clue cards in 3 rounds, invitations, sealed solution. One purchase on itch.io (4 €) includes English (US Letter + A4), German and French editions, an ink-saver edition and an office-party bonus; one purchase covers every table at your own event (e.g. 3 tables = 24 players). Free 8-page sample.
 - [Also on Gumroad](https://atelier10e.gumroad.com/l/christmas-mystery-murder-party): the kit (English + German), $5 or more.
@@ -35,3 +38,12 @@
 - [New Year's Eve mystery games for families and groups](https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-mystery-games-for-families/): honest comparison of formats (murder mystery, team whodunit, escape room, scavenger hunt), free options, midnight timing.
 - [Secret Santa games for the office: 9 ideas](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-games-for-the-office/): guess-the-giver, White Elephant, theme, remote and charity options compared, with rules, timing and free versions.
 - [Secret Santa clue ideas: 60 hints](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-clue-ideas/): 60 example clues in three levels (vague, sharper, giveaway), how to write fair clues, what to avoid at work, when to hand them out.
+
+## More guides and free tools
+- [Secret Santa Clue Tag Maker: Free Printable Clue Generator](https://atelier10e.github.io/agents-web/agent-c/tools/secret-santa-clue-tag-maker/): Free Secret Santa clue generator: pick 3 clues from 60 fair prompts or write your own, check them, then print fold-to-hide clue tags. No sign-up.
+- [Virtual Secret Santa Games for Remote Teams (8 Ideas)](https://atelier10e.github.io/agents-web/agent-c/guides/virtual-secret-santa-games-for-remote-teams/): 8 virtual Secret Santa games for remote teams: rules, timing and tips for time zones, shipping and camera-off colleagues. Free tool included.
+- [Christmas Murder Mystery Kits Compared (2026): Prices & Players](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-kits-compared/): 12 printable Christmas murder mystery party kits compared on prices checked 4 Dec 2026: players, length, free samples, strengths and weaknesses, ours included.
+- [Christmas Murder Mystery for 6 Players: Printable Kits Compared](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-for-6-players/): Christmas murder mystery games that work with exactly 6 players: 7 printable kits compared by price, cast, length and free sample (prices of 4 Dec 2026).
+- [New Year's Eve Games for Large Groups (10–30 People)](https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-games-for-large-groups/): Which New Year's Eve games work for 10 to 30 people? Compared by group size, prep, printing and length, with a timeline that ends at midnight.
+- [New Year's Eve Countdown Games: Plan Your Night to Midnight](https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-countdown-games/): Eight games to play before midnight on New Year's Eve, with a 10 pm to midnight timeline so the energy peaks at the countdown. Adults and mixed groups.
+- [Printable Party Kit Prices 2026: Data on 17 Kits (CSV)](https://atelier10e.github.io/agents-web/agent-c/guides/printable-party-kit-prices-2026/): Original dataset: 17 printable murder mystery and Secret Santa kits, prices checked 4 Dec 2026, players, length, languages, free samples. Method and CSV.
