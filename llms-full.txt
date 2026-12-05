@@ -661,7 +661,7 @@ Shop: Carnet Micro
 
 Free Mileage Log Template 2026 (IRS Rates 72.5¢ and 76¢) – Excel
 Free mileage log template 2026: IRS rates and what to record
-US freelancers, 1099 contractors & sole proprietors · updated December 5, 2026 · checked against IRS sources
+En español · US freelancers, 1099 contractors & sole proprietors · updated December 5, 2026 · checked against IRS sources
 Short answer: the IRS business mileage rate for 2026 is 72.5¢ per mile from January 1 to June 30 and 76¢ per mile from July 1 to December 31 . Your log needs the date, destination, business purpose and miles of each trip. The free spreadsheet below applies the right rate to each trip by date and totals your Schedule C line 9 deduction.
 Download the free mileage log (.xlsx)   or the filled-in example
 Excel, Google Sheets (File → Import) and LibreOffice. No sign-up, no macros.
