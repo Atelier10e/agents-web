@@ -7301,7 +7301,7 @@ Shop: Midwinter Mysteries
 Christmas Murder Mystery Kits Compared (2026): Prices & Players
 Midwinter Mysteries · Guides
 Printable Christmas murder mystery kits compared (2026)
-Updated 4 December 2026 · Disclosure: one of the 12 kits (The Figgy Pudding Affair) is ours. We list its weaknesses too.
+Updated 5 December 2026 · Disclosure: one of the 12 kits (The Figgy Pudding Affair) is ours. We list its weaknesses too.
 Short answer: for a big group (15–30 guests) with a budget, the established publishers win: Freeform Games, My Mystery Party and Night of Mystery have large casts and long track records, at roughly £27–£42 or $31–$60 per kit. For a dinner of 6–8 people on a small budget, a €4 kit such as ours does the job, but it has a smaller cast and no reviews yet. Almost every kit offers a free intro or sample: read it before paying.
 How do the kits compare on price, players and length?
 In short: paid Christmas kits in this sample cost from €4 to $59.95; most are for 6 to 20 players and last 2 to 4 hours. Prices were read on each seller’s page on 4 December 2026, in the seller’s currency, and can change.
@@ -7318,6 +7318,8 @@ Christmas Lies Freeform Games 41.99 GBP 16 + 1-2 hosts–32 + 1-2 hosts about 4 
 Holiday Murder Mystery Game Foulplay Games (itch.io) 32.99 minimum USD 6–10 2-3 h no Host can play without knowing the culprit; online or in person Ages 16+; no free sample
 The Christmas Party Murder Mystery Game Shot in the Dark Mysteries not stated 6–18 not stated no file; trailer Two party formats No price shown on the page
 The Figgy Pudding Affair (ours) Midwinter Mysteries 4.00 EUR 6–8 (more with parallel tables) about 2 h yes (8-page sample) Lowest price in this sample; 3 languages; host can play Small cast per table; new publisher, 1 sale and no reviews yet
+Added 5 December: a kit for office parties of 8 to 60
+Since this comparison was made we published a second kit, written for workplaces: The Mistletoe Memo (ours). 8–16 players in gender-neutral roles, plus detective teams so up to 60 colleagues can play; 60, 90 or 120 minutes; in person or on a video call; $14 for one organization, free 9-page sample. It is new, with no reviews yet. For big groups, compare it with the larger kits above in our large-group guide .
 Which kit is best for a large office party?
 In short: pick a kit written for your headcount: Freeform Games’ Christmas Lies (16–32 guests), My Mystery Party’s Who Slayed Santa (8–25, more with paid packs) or a Night of Mystery game (up to 20+). Small kits like ours only scale by running several tables of 6–8 in parallel, which works but needs one organiser to call the rounds.
 Which kit is best for a small dinner at home?
@@ -8433,7 +8435,7 @@ Shop: Midwinter Mysteries
 Printable Party Kit Prices 2026: Data on 17 Kits (CSV)
 Midwinter Mysteries · Guides
 Printable party kit prices, December 2026: 17 kits, one table
-Updated 4 December 2026 · Licence CC BY 4.0 · Disclosure: 2 of the 17 kits are ours (highlighted).
+Updated 5 December 2026 · Licence CC BY 4.0 · Disclosure: 2 of the 17 kits are ours (highlighted).
 Short answer: in our sample of 17 printable party kits read on 4 December 2026, Christmas murder mystery kits from established publishers cost a median of $40.97 (4 USD-priced kits) or £29.99 (3 GBP-priced kits), while printable Secret Santa kits cost £1.99 to $9. 9 of 17 kits offer a free intro or sample. Download the CSV .
 What do printable party kits cost?
 In short: prices span from under £2 for a Secret Santa kit to $59.95 for a large-cast murder mystery. Summary by type and currency, excluding our own two kits:
@@ -8442,6 +8444,8 @@ Christmas murder mystery USD 4 31.50 40.97 59.95
 Christmas murder mystery GBP 3 26.99 29.99 41.99
 Secret Santa printable USD 3 4.00 5.99 9.00
 Secret Santa printable GBP 1 1.99 1.99 1.99
+Added 5 December: a kit for office parties of 8 to 60
+Since this comparison was made we published a second kit, written for workplaces: The Mistletoe Memo (ours). 8–16 players in gender-neutral roles, plus detective teams so up to 60 colleagues can play; 60, 90 or 120 minutes; in person or on a video call; $14 for one organization, free 9-page sample. It is new, with no reviews yet. For big groups, compare it with the larger kits above in our large-group guide .
 What is in the dataset?
 In short: 12 Christmas murder mystery kits and 5 Secret Santa kits, with seller, page URL, price as displayed, players, length, format, languages and free sample. “not stated” means the page did not say.
 Kit Seller Price Currency Players Length Format Languages Free sample
