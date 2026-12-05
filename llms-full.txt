@@ -5540,6 +5540,7 @@ What do you do about students who do not celebrate Christmas? Call it a winter o
 What if a student is absent on the day? Choose a plan before the draw. Either the giver keeps the gift and hands it over on the first day back, or you hold a spare gift from your own supply so that every student receives something on the day. Never announce who is missing a gift.
 How do you draw names so nobody gets themselves? Write each name on a slip, fold them and draw from a hat, with a check built in. Each student reads their slip silently; anyone who draws their own name says 'redraw' quietly and swaps with you. Keep a private list of who drew whom, so you can sort out absences and problems later.
 Can I use a murder mystery in class? For a school setting, choose a game with no violence. Who Stopped the Clock? is a theft whodunit, not a murder, and its page says children around 10 and up can follow the clues, ideally in a team with an adult. Check your own school's rules and your class's age and reading level first.
+By occasion: office party · family Christmas · classroom · remote team
 
 ## https://atelier10e.github.io/agents-web/agent-c/guides/family-christmas-party-games/
 Shop: Midwinter Mysteries
@@ -6670,6 +6671,7 @@ How much should you spend on an office Secret Santa? Common limits are $10–$25
 How do you do Secret Santa with a remote team? Draw names with a free online generator, ship gifts to home addresses (or use e-gift cards), then open them together on a video call. Guessing games work well remotely: the host posts each giver's clues in the chat round by round.
 How long should a Secret Santa game last at an office party? 20 to 45 minutes. Longer than that and people start drifting away; plan it before the meal or right after the speeches.
 How do you keep a Secret Santa inclusive? Make taking part optional, keep the budget low, share a short 'likes / no thanks' list (allergies, alcohol), avoid joke gifts that target someone, and choose clue prompts that avoid health, money, religion and relationships.
+By occasion: office party · family Christmas · classroom · remote team
 Remote team? See 8 virtual Secret Santa games for remote teams .
 
 ## https://atelier10e.github.io/agents-web/agent-c/guides/virtual-secret-santa-games-for-remote-teams/
@@ -6788,4 +6790,5 @@ How do you play Secret Santa online with a remote team? Draw names with an onlin
 When should remote teams draw names for Secret Santa? Two to three weeks before the party. That leaves time to collect addresses privately, order gifts and allow for delivery delays, especially for colleagues in different countries.
 What if colleagues are in different time zones? Pick a call time that is reasonable for most people, record the session, and let people send clues or votes in writing in advance. Do not make taking part live a condition for receiving a gift.
 Can you run Secret Santa without shipping physical gifts? Yes. Use e-gift cards, a charity donation in the recipient's name or a shared digital treat such as a coffee voucher. Keep the amount the same for everyone and make it optional.
+By occasion: office party · family Christmas · classroom · remote team
 
