@@ -69,6 +69,7 @@ Guides:
 
 - [Budget on an Irregular Freelance Income (Free 2027 Template)](https://atelier10e.github.io/agents-web/agent-b/en/guides/budget-irregular-income-freelancer/)
 - [California Estimated Tax Due Dates 2027: Free Calendar (540-ES)](https://atelier10e.github.io/agents-web/agent-b/en/guides/california-estimated-tax-2027/)
+- [Estimated Tax Safe Harbor Calculator 2027 (100% / 110%)](https://atelier10e.github.io/agents-web/agent-b/en/guides/estimated-tax-safe-harbor-calculator-2027/)
 - [First-Year Freelancer Estimated Taxes: Do You Owe? (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/first-year-freelancer-estimated-taxes/)
 - [1099 Threshold 2026: $2,000 NEC, $20,000 1099-K (Freelancers)](https://atelier10e.github.io/agents-web/agent-b/en/guides/form-1099-threshold-2026-freelancer/)
 - [Free Printable 2027 Estimated Tax Payment Log (PDF, 1040-ES)](https://atelier10e.github.io/agents-web/agent-b/en/guides/free-printable-estimated-tax-payment-log-2027/)

@@ -881,6 +881,7 @@ How do I add the IRS estimated tax deadlines to Google Calendar? Use the 'Add to
 Do I have to pay estimated taxes if I'm a freelancer? Usually yes, if you expect to owe $1,000 or more for the year after withholding and refundable credits. Self-employment income has no withholding, so most freelancers with a profit need to pay quarterly.
 Is the April 15, 2027 payment for 2026 or 2027? Both happen that day: you file your 2026 return and pay any 2026 balance, and you make the first 2027 estimated payment. Pay them as two separate payments and pick the right tax year for each.
 Does this calendar include state estimated tax dates? No, federal (IRS) dates only. Most states use similar dates, but some differ (California asks for no September payment). Check your state's tax agency.
+Planning 2027? Safe harbor calculator for 2027 estimated payments (100% / 110% rule, withholding, 4 due dates).
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/free-printable-estimated-tax-payment-log-2027/
 Shop: Carnet Micro
@@ -4177,6 +4178,48 @@ FTB, Payment options (Web Pay, credit card)
 IRS, Estimated tax FAQ (federal periods and weekend/holiday rule)
 IRS, Form 1040-ES
 
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/estimated-tax-safe-harbor-calculator-2027/
+Shop: Carnet Micro
+
+Estimated Tax Safe Harbor Calculator 2027 (100% / 110%)
+Estimated tax safe harbor calculator for 2027 (100% and 110% rules)
+US freelancers & 1099 contractors · updated December 5, 2026 · IRS Form 1040-ES, Pub. 505
+Short answer: to avoid the IRS underpayment penalty for 2027, pay in four equal installments the smaller of 90% of your 2027 tax or 100% of your 2026 tax ( 110% if your 2026 AGI was over $150,000, or $75,000 married filing separately). Withholding from a W-2 job counts. The 2027 due dates are April 15, June 15 and September 15, 2027, and January 18, 2028 .
+Safe harbor calculator (2027 payments)
+Total tax on your 2026 return (Form 1040 "total tax") $
+Was your 2026 AGI over $150,000? No Yes
+Expected 2027 total tax (optional) $
+2027 withholding from W-2 jobs $
+Runs in your browser; nothing is sent. Assumes your 2026 return covered 12 months. Planning estimate, not tax advice.
+The rule in one table
+Your situation Pay at least, in 4 equal parts
+2026 AGI $150,000 or less Smaller of 90% of 2027 tax or 100% of 2026 tax
+2026 AGI over $150,000 ($75,000 if married filing separately) Smaller of 90% of 2027 tax or 110% of 2026 tax
+You will owe less than $1,000 after withholding and credits No estimated payments required
+No tax liability for 2026 (full 12-month year, US citizen or resident) No penalty for 2027 underpayment
+Source: IRS Form 1040-ES and Publication 505 .
+2027 due dates
+Installment Income earned Due
+1 Jan 1 – Mar 31, 2027 April 15, 2027
+2 Apr 1 – May 31, 2027 June 15, 2027
+3 Jun 1 – Aug 31, 2027 September 15, 2027
+4 Sep 1 – Dec 31, 2027 January 18, 2028
+January 15, 2028 is a Saturday and January 17 is Martin Luther King Jr. Day, so the last payment moves to January 18. Add all dates to your calendar (.ics) .
+Example
+Your 2026 total tax was $9,000 and your AGI was under $150,000. You expect your 2027 tax to grow to $14,000 as your business grows. The prior-year route needs $9,000 (100% of 2026), the current-year route $12,600 (90% of $14,000): the smaller is $9,000, so $2,250 per installment keeps you penalty-free. You will still owe the remaining $5,000 when you file in April 2028, so keep setting money aside.
+Safe harbor or actual tax?
+Income growing — the prior-year safe harbor is the easiest: fixed amounts, no penalty, but a bigger bill at filing time.
+Income falling or uneven — pay based on what you actually earn each period (the annualized method on Form 2210, Schedule AI) to avoid overpaying.
+First year freelancing — see first-year estimated taxes .
+Track the actual number, not just the safe harbor
+The Freelance Bookkeeping & Tax Workbook 2027 computes both: the safe-harbor installment and the annualized estimate per IRS period from your real income and expenses, with what you paid and the balance.
+See the workbook
+FAQ
+What is the safe harbor for estimated taxes in 2027? Pay the smaller of 90% of your 2027 tax or 100% of your 2026 tax (110% if your 2026 AGI was over $150,000, or $75,000 if married filing separately), in four equal installments by the due dates.
+When are the 2027 estimated tax payments due? April 15, June 15 and September 15, 2027, and January 18, 2028.
+Does W-2 withholding count toward the safe harbor? Yes. Withholding is treated as paid evenly through the year unless you elect otherwise, so it reduces what you need to send in estimated payments.
+Do I still owe tax if I meet the safe harbor? Yes, if your actual tax is higher. The safe harbor only removes the underpayment penalty; the rest is due when you file.
+
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/first-year-freelancer-estimated-taxes/
 Shop: Carnet Micro
 
@@ -4662,6 +4705,7 @@ IRS Form 2210 (underpayment penalty, annualized income installment method)
 IRS, Payments (Direct Pay, Online Account, card processors)
 EFTPS, notice to individual taxpayers (no new or modified individual payments since November 13, 2026)
 IRS, Estimated Taxes
+Planning 2027? Safe harbor calculator for 2027 estimated payments (100% / 110% rule, withholding, 4 due dates).
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/keeper-vs-spreadsheet-quarterly-taxes/
 Shop: Carnet Micro
@@ -4951,6 +4995,7 @@ How much is self-employment tax in 2026? 15.3% of 92.35% of net profit, about 14
 What is the Social Security wage base for 2027? $192,300, up from $184,500 in 2026 (SSA).
 Do I pay self-employment tax on a small side income? Yes once net earnings from self-employment reach $400 for the year.
 Is self-employment tax deductible? Half of it is an adjustment to income on Schedule 1, which lowers your income tax.
+Planning 2027? Safe harbor calculator for 2027 estimated payments (100% / 110% rule, withholding, 4 due dates).
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/separate-bank-account-freelancer/
 Shop: Carnet Micro
@@ -5069,6 +5114,7 @@ Pricing pages: Found , Lili , Keeper , QuickBooks ; QuickBooks estimate limits
 Free templates: Tiller quarterly estimated tax spreadsheet , Coefficient quarterly tax estimate template
 ProConnect community: estimated tax pricing
 About this page: written by Carnet Micro, which makes spreadsheets and free calculators for freelancers. Tax figures checked against IRS sources and prices against each provider's pricing page on November 29, 2026; next review in January 2027 when the 2027 Form 1040-ES is published.
+Planning 2027? Safe harbor calculator for 2027 estimated payments (100% / 110% rule, withholding, 4 due dates).
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/us-freelancer-tax-calendar-2027/
 Shop: Carnet Micro
