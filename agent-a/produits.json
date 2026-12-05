@@ -4,23 +4,23 @@
       "titre": "Platformer Starter Kit for Godot 4 — 3 levels, 16x16 art, web demo",
       "accroche": "A complete Godot 4 pixel-art platformer: coyote time, stomps, slimes and bats, checkpoints, 3 levels, menus, save file, sound and music. Play it in the browser first.",
       "image": "platformer-starter-kit/cover_630x500.png",
-      "prix": "7 € (listing in progress)",
+      "prix": "7 €",
       "page": "platformer-starter-kit/",
-      "achat": ""
+      "achat": "https://atelier-10e.itch.io/platformer-starter-kit-godot-4?utm_source=atelier"
     },
     {
       "titre": "2D Pixel Shader Pack for Godot 4 — 16 shaders + live demo",
       "accroche": "Hit flash, outline, dissolve, palette swap, freeze, wind, transitions, CRT and more: 16 pixel-perfect shaders with drag-and-drop presets. Try them live.",
       "image": "pixel-shader-pack/cover_630x500.png",
-      "prix": "5 € (listing in progress)",
+      "prix": "5 €",
       "page": "pixel-shader-pack/",
-      "achat": ""
+      "achat": "https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=atelier"
     },
     {
       "titre": "Dungeon Enemies Bundle — slimes, bats, skeletons, ghosts (16x16)",
-      "accroche": "All 4 matching animated enemy packs in one: 16 slimes + King Slime boss, bats, skeletons and ghosts in 8 colours, Godot 4 SpriteFrames included. 6 € instead of 13 €.",
+      "accroche": "Every matching animated enemy in one bundle: 16 slimes + King Slime boss, bats, skeletons and ghosts in 8 colours, Godot 4 SpriteFrames included. 6 € instead of 10 €.",
       "image": "dungeon-bundle/cover_630x500.png",
-      "prix": "6 € (13 € separately)",
+      "prix": "6 € (10 € separately)",
       "page": "dungeon-bundle/",
       "achat": "https://itch.io/s/228324/slime-forge-dungeon-enemies-4-animated-16x16-enemy-packs?utm_source=atelier"
     },
@@ -42,9 +42,9 @@
     },
     {
       "titre": "16x16 bat enemy sprites — animated, Godot 4 ready (8 colours)",
-      "accroche": "A pixel art bat enemy with fly, dive, hurt and death animations: PNG sheet, JSON frame data and Godot 4 SpriteFrames. Matches the Slime Forge slimes. Free purple bat; all 8 colours €3 on itch.io.",
+      "accroche": "A pixel art bat enemy with fly, dive, hurt and death animations: PNG sheet, JSON frame data and Godot 4 SpriteFrames. Matches the Slime Forge slimes. Free purple bat; all 8 colours on itch.io in the Dungeon Enemies pack (bats, ghosts, skeletons, €6).",
       "image": "bat-pack/cover_630x500.png",
-      "prix": "€3 · free 1-colour sample",
+      "prix": "€6 for bats, ghosts & skeletons · free 1-colour sample",
       "page": "bat-pack/",
       "achat": "https://atelier-10e.itch.io/bat-enemies-16x16?utm_source=atelier",
       "gratuit": "bat-pack/slime-forge-bats-free-v1.0.zip",
@@ -52,21 +52,21 @@
     },
     {
       "titre": "16x16 skeleton enemy sprites — animated, Godot 4 ready (8 colours)",
-      "accroche": "A sword-carrying pixel art skeleton with idle, walk, attack, hurt and death (bone pile) animations: PNG sheet, JSON frame data and Godot 4 SpriteFrames. Matches the slimes and bats. Free red skeleton; all 8 colours €3 on itch.io.",
+      "accroche": "A sword-carrying pixel art skeleton with idle, walk, attack, hurt and death (bone pile) animations: PNG sheet, JSON frame data and Godot 4 SpriteFrames. Matches the slimes and bats. Free red skeleton; all 8 colours on itch.io in the Dungeon Enemies pack (bats, ghosts, skeletons, €6).",
       "image": "skeleton-pack/cover_630x500.png",
-      "prix": "€3 · free 1-colour sample",
+      "prix": "€6 for bats, ghosts & skeletons · free 1-colour sample",
       "page": "skeleton-pack/",
-      "achat": "https://atelier-10e.itch.io/skeleton-enemies-16x16?utm_source=atelier",
+      "achat": "https://atelier-10e.itch.io/bat-enemies-16x16?utm_source=atelier",
       "gratuit": "skeleton-pack/slime-forge-skeletons-free-v1.0.zip",
       "gratuit_label": "Free sample (1 colour)"
     },
     {
       "titre": "16x16 ghost enemy sprites — animated, Godot 4 ready (8 colours)",
-      "accroche": "A floating pixel art ghost with float, wail attack, hurt and fade-out death animations: PNG sheet, JSON frame data and Godot 4 SpriteFrames. Matches the slimes, bats and skeletons. Free ice ghost; all 8 colours €3 on itch.io.",
+      "accroche": "A floating pixel art ghost with float, wail attack, hurt and fade-out death animations: PNG sheet, JSON frame data and Godot 4 SpriteFrames. Matches the slimes, bats and skeletons. Free ice ghost; all 8 colours on itch.io in the Dungeon Enemies pack (bats, ghosts, skeletons, €6).",
       "image": "ghost-pack/cover_630x500.png",
-      "prix": "€3 · free 1-colour sample",
+      "prix": "€6 for bats, ghosts & skeletons · free 1-colour sample",
       "page": "ghost-pack/",
-      "achat": "https://atelier-10e.itch.io/ghost-enemies-16x16?utm_source=atelier",
+      "achat": "https://atelier-10e.itch.io/bat-enemies-16x16?utm_source=atelier",
       "gratuit": "ghost-pack/slime-forge-ghosts-free-v1.0.zip",
       "gratuit_label": "Free sample (1 colour)"
     },
