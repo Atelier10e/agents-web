@@ -1276,6 +1276,60 @@ Quel taux de cotisations utiliser pour le TJM ? Le taux de votre catégorie : 25
 Le TJM doit-il inclure la TVA ? Non. En franchise de TVA, vous facturez un montant hors taxes avec la mention « TVA non applicable, art. 293 B du CGI ». Si votre chiffre d'affaires dépasse le seuil de la franchise (37 500 € pour les services), vous devez facturer la TVA en plus de votre TJM.
 Mon TJM dépasse-t-il le plafond de la micro-entreprise ? Multipliez votre TJM par vos jours facturables : pour les prestations de services, le plafond du régime micro est de 83 600 € de chiffre d'affaires annuel. Au-delà deux années de suite, vous sortez du régime. Le calculateur gratuit fait ce contrôle automatiquement.
 
+## https://atelier10e.github.io/agents-web/agent-c/mistletoe-memo/
+Shop: Midwinter Mysteries
+
+Office Christmas Party Murder Mystery Game: The Mistletoe Memo
+Printable murder mystery · Office & team Christmas parties · 8–60 people
+The Mistletoe Memo: an office Christmas party murder mystery
+At nine o'clock the founder of Quillfeather & Pine was going to read a memo to the whole company. At 9:05 he was dead in his corner office. Eight to sixteen colleagues play the suspects in gender-neutral roles; everyone else joins as detective teams, so one kit runs a party of up to 60. Choose a 60-minute express game, a 90-minute standard or a 2-hour dinner, in the office, at a restaurant or on a video call.
+$14 · instant PDF download · 76 pages, US Letter + A4
+Buy on Gumroad ($14) Free sample (PDF)
+One purchase covers your organization's events, with any number of tables or teams. Secure checkout and instant download on Gumroad.
+What makes it different
+8 to 16 players, teams up to 60 8 core roles carry the mystery; 8 optional roles add colour. Everyone else plays in detective teams of 3–6 with their own dossier.
+The organizer can play The host guide reveals nothing. The solution sits in a sealed envelope until the accusations are in.
+60, 90 or 120 minutes An express format for a long lunch, a standard 90-minute game, or one round per course at a dinner.
+In person or on a video call A remote and hybrid page plus one-page clue sheets made for screen-sharing and breakout rooms.
+Gender-neutral, office-safe Any colleague can play any role. No romance, no gore, and no drinking needed to play.
+Fair and solvable Every innocent is cleared by at least two independent facts, and the murderer can be named from the 18 clue cards and the core booklets.
+What's inside (76 pages)
+Quick start and a 6-page spoiler-free host guide: printing, casting table, scaling from 8 to 60, detective-team mode, timings, remote and hybrid play, a work-appropriate note
+Read-aloud script and “keep the table talking” prompts for every round
+Invitations for all 16 roles and for detective teams, with blanks for date, time and place
+Name tags for 16 characters and 8 detective teams
+16 two-page character booklets: backstory, secret, minute-by-minute timeline, instructions and a ready-made question for each round
+18 clue cards in 3 rounds, plus 3 one-page clue sheets for detective teams and screen-sharing
+A 5-page detective team dossier with suspect cards and a notes grid
+Accusation slips, scoreboard and 4 award certificates (Best Detective, Best Dressed, Best Performance, Best Team)
+Sealed solution with the full deduction chain and why each innocent is cleared
+Look inside
+16 character booklets, 2 pages each
+18 clue cards, plus clue sheets for teams and video calls
+Detective team dossier for big parties
+Spoiler-free host guide
+Invitations and name tags
+Cover, contents and quick start
+How it plays
+Before the party: cast the core roles with volunteers who like to perform, add optional roles up to 16, send the invitations, and put everyone else in detective teams.
+Opening: the host reads the introduction. Characters open their booklets; teams open their dossiers.
+Three rounds: each round the host reads a short text and lays out six clue cards. Characters question each other; each team may interrogate two characters per round.
+Accusations: every player and every team writes who, how and why.
+Reveal: open the sealed solution, read the deduction chain, give out the awards.
+Planning a big group? Read how to run a murder mystery for 10–60 people and our office Christmas party guide .
+Buy on Gumroad ($14) Free sample (PDF)
+FAQ
+How many people can play? 8 to 16 in character roles (8 are needed, 8 are optional). Above 16, the other guests play as detective teams of 3 to 6, which works up to about 60 people with one organizer, or more with a helper.
+Can the organizer play too? Yes. Nothing in the host guide reveals the murderer; the solution pages are printed separately and sealed in an envelope.
+How long does it take? About 90 minutes in the standard format. The host guide also has a 60-minute express version (booklets sent ahead, shorter rounds) and a 2-hour dinner version.
+Is it appropriate for work? It was written for workplaces: a comic mystery at a fictional stapler company, no romance or adult content, nothing graphic, acting optional, and no drinking needed. Read the free sample to check the tone.
+Can we play on Zoom or Teams? Yes. The kit has a remote and hybrid page and one-page clue sheets for screen-sharing; characters stay in the main room and detective teams use breakout rooms.
+Do roles depend on gender? No. All 16 roles are gender-neutral, so any colleague can play any character.
+What does the licence cover? One purchase covers your organization's events, with as many tables, teams and printed copies as you need. Please don't resell or share the files outside your organization.
+Can I see it before buying? Yes: the free 9-page sample has the cover, contents, the first page of the host guide, a complete character booklet, the Round 1 clue cards, invitations and certificates.
+More from Midwinter Mysteries
+Smaller group? The Figgy Pudding Affair (6–8 players, also in German and French). Gift exchange: Who's My Secret Santa? New Year's Eve: Who Stopped the Clock? Kids: The Great Birthday Cake Caper .
+
 ## https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/
 Shop: Midwinter Mysteries
 
@@ -2871,15 +2925,16 @@ Godot 4 2D Shader Packs Compared (2026): Free & Paid
 Comparison · Godot 4 · 2D shaders
 Godot 4 2D shader packs compared (2026): free and paid
 Updated 5 December 2026
-Short answer: for single effects, start free with godotshaders.com or our tested guides. For transitions only, Binbun's pack is name-your-own-price. For a full set of pixel-art sprite effects, inkharbor's Pixel Sprite FX ($7, 24 shaders) has the most effects; our 2D Pixel Shader Pack (5 €, 16 shaders) works from Godot 4.3, includes a helper script and has a live demo. Prices checked on 5 December 2026.
+Short answer: for single effects, start free with godotshaders.com or our tested guides. For a free mixed set, Kiln has 20 shaders at name-your-own-price; for transitions only, Binbun's pack is name-your-own-price. For a full set of pixel-art sprite effects, inkharbor's Pixel Sprite FX ($7, 24 shaders) has the most effects; our 2D Pixel Shader Pack (5 €, 16 shaders) works from Godot 4.3, includes a helper script and has a live demo. Prices checked on 5 December 2026.
 We sell one of the packs below and list its weaknesses too. Information comes from each product page; we did not buy the competing packs.
 Which 2D shader packs exist for Godot 4?
-Five options cover most needs: a free library, a free transitions pack, a $1 CC0 effects set and two paid pixel-art packs.
+Six options cover most needs: a free library, two name-your-own-price packs, a $1 CC0 effects set and two paid pixel-art packs.
 Option Price (5 Dec 2026) What is included Strength Weakness
 godotshaders.com Free Community library of single shaders, many 2D (outline, dissolve, water...) Huge choice, free Mixed conventions and Godot versions; you test and assemble each one
 Godot Modular Transitions (Binbun) Name your own price (4.81 from 16 ratings) Gradient-texture screen transitions for Godot 4 Endless transition shapes from one shader Transitions only, no sprite effects
 Godot 2D VFX Visual Shaders (Dragonforge Development) $1 (5.0 from 1 rating) Hologram, reflective water, underwater and swaying tree, as visual shaders with materials, CC0 Cheap, CC0, visual shaders easy to edit 4 effects; no hit flash, outline or dissolve
-Pixel Sprite FX (inkharbor) $7 24 pixel shaders, 72 presets, demo, free Lite version Most effects in one pack Page lists Godot 4.4 or later
+Kiln: 20 Free Godot 4 Shaders (hopefulsham) Name your own price 20 shaders with a demo project: 9 for 2D sprites (dissolve, outline, hit flash, shine, wind sway…), 6 screen effects, 5 for 3D Free, mixes 2D, screen and 3D effects Fewer pixel-art-specific options (no palette swap, no freeze or status tints)
+Pixel Sprite FX (inkharbor) $7 24 pixel shaders, 72 presets, demo; a free Lite version has 4 shaders (outline, palette swap, hit flash, dissolve) Most effects in one pack Page lists Godot 4.4 or later
 Slime Forge 2D Pixel Shader Pack (ours) 5 € 16 pixel shaders, 18 presets, ShaderFX helper script, live web demo, render test Works from Godot 4.3, tested on Compatibility and Forward+, LUT palette swap Fewer shaders than inkharbor; outline, shadow and wave need padded frames
 How do you choose a 2D shader pack for pixel art?
 Check the Godot version, whether effects respect the pixel grid, whether they work on AnimatedSprite2D sprite sheets, and whether you can try a demo first.
@@ -6947,6 +7002,67 @@ Wann sollte ein Remote-Team die Wichtel auslosen? Zwei bis drei Wochen vor der F
 Was tun, wenn das Team in verschiedenen Zeitzonen arbeitet? Wählen Sie eine Uhrzeit, die für die meisten passt, zeichnen Sie den Call auf und lassen Sie Hinweise oder Stimmen vorab schriftlich einreichen. Die Live-Teilnahme sollte keine Bedingung dafür sein, ein Geschenk zu bekommen.
 Geht Wichteln auch ohne Päckchen zu verschicken? Ja. Möglich sind digitale Gutscheine, eine Spende im Namen der beschenkten Person oder eine geteilte digitale Kleinigkeit wie ein Kaffeegutschein. Der Betrag sollte für alle gleich und die Teilnahme freiwillig sein.
 
+## https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-entreprise-noel/
+Shop: Midwinter Mysteries
+
+Murder party de Noël en entreprise : comment l'organiser
+Guide · Repas et soirée de Noël d'entreprise
+Murder party de Noël en entreprise : comment l'organiser
+Pour une murder party au Noël de l'entreprise, répartissez les collègues en tables de 6 à 8 qui jouent la même enquête imprimée en parallèle, avec un meneur bénévole par table, et annoncez chaque manche pour toute la salle. Comptez 90 minutes : 15 minutes d'installation et de lecture, trois manches de 15 à 20 minutes, 5 minutes d'accusations et 15 minutes de révélation et de prix.
+Plan rapide : 25 personnes, 90 minutes, petit budget
+Tables : 4 tables de 6 qui jouent les 6 rôles principaux ; vous, l'organisateur, gérez le temps.
+Impression : environ 22 pages noir et blanc par table (guide, livrets, cartes indices, bulletins d'accusation) ; la solution, une seule fois, pour vous.
+Déroulé : 20 min d'accueil et de lecture, manches de 20, 15 et 15 min, 5 min d'accusations, 15 min de révélation.
+Coût avec notre kit : 4 € une seule fois pour tout votre événement.
+Acheter le kit (4 €) Voir « Meurtre à Holly Lodge »
+Par Midwinter Mysteries · Publié le 5 décembre 2026 · Environ 7 minutes de lecture · English · Deutsch
+1. Choisir le format avant tout
+La plupart des murder parties ratées au bureau viennent d'un décalage entre le jeu et le groupe : un kit de dîner pour 8 imposé à 35 personnes, ou une enquête de deux heures casée dans une pause déjeuner. Partez de trois chiffres : combien de personnes joueront vraiment, combien de temps vous avez, et si une partie de l'équipe est à distance.
+Votre situation Le plus adapté Pourquoi
+6 à 12 personnes Un seul kit à imprimer Le moins cher, tout le monde joue, l'organisateur peut jouer aussi.
+15 à 40 personnes Plusieurs tables du même kit, ou un jeu « distribution + équipes » Des petits groupes laissent parler les plus discrets.
+Équipe entièrement à distance Jeu virtuel animé, ou kit + salles de sous-groupe Un animateur vous décharge ; un kit garde le coût bas.
+Grand événement avec budget Comédiens ou soirée animée Des professionnels gèrent tout.
+2. Un déroulé pour 60, 90 ou 120 minutes
+Créneau Déroulé À savoir
+60 min 5 min crime et règles, manches de 10, 12 et 12 min, 6 min d'accusations, 10 min de révélation Rôles envoyés à l'avance ; seulement les personnages principaux ; minuteur visible.
+90 min 15 min d'accueil et lecture, manches de 20, 15 et 15 min, 5 min d'accusations, 15 min de révélation Le format le plus courant ; une pause boissons pendant la 2e manche.
+120 min Une manche par plat (entrée, plat, dessert), révélation au café Idéal au restaurant ; servez entre les manches, pas pendant.
+La révélation prend toujours plus de temps que prévu : chacun veut défendre sa théorie. Gardez-lui au moins dix minutes et raccourcissez plutôt la deuxième manche.
+3. De 20 à 40 collègues
+Divisez par tables. Pour un kit de 6 à 8 joueurs, 30 personnes font 4 tables de 7 ou 8 ; les rôles facultatifs absorbent les écarts. Une personne en trop ? Deux collègues peuvent partager un personnage.
+Un jeu complet imprimé par table , sauf la solution : imprimez-la une fois et lisez-la à toute la salle au même moment. Avec notre kit, un seul achat couvre toutes les tables de votre événement.
+Un meneur bénévole par table , qui veille au temps ; le guide du meneur ne dévoile rien, il peut donc jouer son personnage.
+Mélangez les services : c'est l'occasion de faire parler des collègues qui ne se croisent jamais.
+Faites de la révélation un concours : 3 points pour le bon coupable, 2 pour le mobile, le moyen et l'occasion, 1 pour la première table qui rend son accusation. Notre tableau des scores gratuit (PDF, en anglais) sert pour n'importe quel jeu.
+Au-delà de 40 personnes, ou si vous préférez une seule histoire pour toute la salle, le format « distribution + équipes d'enquêteurs » fonctionne mieux : voir notre guide (en anglais) murder mystery for large groups .
+4. Rester adapté au cadre professionnel
+Une intrigue légère : une tasse de vin chaud empoisonnée dans une auberge enneigée passe mieux qu'un crime sanglant. Lisez tout le kit avant le jour J.
+Pas d'alcool dans les mécaniques du jeu , et de bonnes boissons sans alcool.
+Jouer la comédie est facultatif : dites-le dans l'invitation. Chaque livret indique quoi révéler à chaque manche ; on peut simplement lire.
+Des rôles discrets pour qui le souhaite : enquêteur, gardien du temps, lecteur des indices, juge de la meilleure accusation.
+Distribuez les rôles par envie, jamais d'après les traits réels des collègues, et interdisez les questions sur de vrais salaires ou de vraies rumeurs.
+Accessibilité : livrets imprimés en A4, lecteur des indices près des personnes malentendantes, PDF envoyés à l'avance à qui préfère lire sur écran.
+Participation libre : certaines tables jouent, d'autres dînent simplement. C'est très bien ainsi.
+5. Avec une équipe à distance ou hybride
+Envoyez les invitations quelques jours avant, mais les livrets seulement au début de l'appel, en message privé (sinon certains lisent en avance). Annoncez le crime et les règles à tous, partagez les cartes indices de chaque manche à l'écran, puis ouvrez une salle de sous-groupe par table avec son meneur. En hybride, une table peut être entièrement à distance, ou un collègue à distance peut former un binôme avec un collègue sur place.
+6. Budget : les options, honnêtement
+Option Coût Préparation
+L'écrire soi-même Gratuit Plusieurs heures ; le plus dur est un coupable démontrable
+Kit à imprimer De quelques euros à environ 40-55 £/$ pour les grands jeux en anglais Impression et découpage
+Jeu virtuel animé Par exemple 12 £ par personne + 250 £, ou 399 $ jusqu'à 15 personnes Réservation, souvent 2 semaines avant
+Comédiens Sur devis Réservation
+Prix relevés sur les sites des vendeurs le 5 décembre 2026.
+Notre kit en français : Meurtre à Holly Lodge , murder party de Noël pour 6 à 8 joueurs par table, environ 2 heures (90 minutes en version entreprise), livrets de personnages, 15 cartes indices en 3 manches, invitations, solution sous enveloppe. 4 € sur itch.io, le même achat contient aussi les éditions anglaise et allemande : pratique pour une équipe internationale.
+Acheter le kit (4 €) Extrait gratuit (PDF)
+Vous organisez tout le repas ? Voir aussi notre guide complet pour organiser une murder party de Noël .
+Questions fréquentes
+Peut-on faire une murder party avec 30 collègues ou plus ? Oui, de deux façons : un jeu écrit pour une grande distribution (8 à 16 personnages, le reste des invités en équipes d'enquêteurs), ou plusieurs tables de 6 à 8 qui jouent la même murder party en parallèle, avec un meneur bénévole par table et l'organisateur qui annonce les manches pour toute la salle.
+Combien de temps dure une murder party au travail ? Prévoyez 90 minutes pour trois manches et la révélation. 60 minutes suffisent si les personnages sont envoyés à l'avance et si les manches sont courtes ; 2 heures permettent de jouer pendant un repas, une manche par plat.
+Une murder party est-elle adaptée au cadre professionnel ? Oui si vous choisissez une intrigue légère et humoristique, sans romance ni violence explicite, si le jeu est facultatif, si l'alcool ne fait pas partie des mécaniques, et si personne n'est choisi pour un rôle d'après ses traits réels. Prévoyez des rôles discrets (enquêteur, gardien du temps, lecteur des indices).
+Peut-on jouer sur Teams ou Zoom ? Oui : chaque joueur reçoit son livret en message privé au début de l'appel, les indices de chaque manche sont partagés à l'écran, et chaque table devient une salle de sous-groupe avec son meneur.
+Combien coûte une murder party d'entreprise ? D'un kit à imprimer à quelques euros jusqu'au devis d'une troupe de comédiens. Les jeux virtuels animés que nous avons relevés coûtaient par exemple 12 £ par personne plus 250 £ de frais, ou 399 $ jusqu'à 15 personnes (relevé du 5 décembre 2026).
+
 ## https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-noel-gratuite/
 Shop: Midwinter Mysteries
 
@@ -7855,6 +7971,69 @@ Should the kids be the suspects or the detectives? For under-12s, make them the 
 What puzzles work for a kids mystery party? Short puzzles that each produce one piece of evidence: a simple letter-shift or symbol cipher, comparing fingerprints or shoe prints, a who-was-where timeline, an invisible-ink message (lemon juice revealed by a warm iron, done by an adult) and a final padlock or number code built from the earlier answers.
 Can I run a detective party without any preparation? Almost. With a printable kit you print, cut and hide a few envelopes, which takes 20 to 40 minutes the evening before. Writing your own case takes several hours, mostly to make sure the clues point to exactly one suspect.
 
+## https://atelier10e.github.io/agents-web/agent-c/guides/murder-mystery-for-large-groups/
+Shop: Midwinter Mysteries
+
+Murder Mystery for Large Groups (10–60 People): How to Run It
+Hosting guide · Big parties, office events, clubs
+Murder Mystery for Large Groups (10–60 People): How to Run It
+For a murder mystery with 10 to 60 people, give 8 to 16 guests a character and turn everyone else into detective teams of 3 to 6. Characters mingle and keep their secrets; teams question a limited number of characters each round, collect the clue cards and file one accusation per team. It keeps the story to a single cast, lets shy guests take part as detectives, and fits a 60 to 90-minute slot.
+Quick plan: 40 people, 90 minutes
+Cast: 16 volunteers who like to perform, invitations sent a few days before.
+Teams: the other 23–24 guests in 6 teams of 4, each with a dossier and a notes grid.
+Rounds: opening 10 min, three rounds of 20 min, each team may interrogate 2 characters per round.
+Finale: accusations 5 min, sealed solution read aloud 10 min, awards for best detective, best team, best performance.
+The Mistletoe Memo ($14) See every page
+By Midwinter Mysteries · Published 5 December 2026 · About 7 minutes to read
+1. Three formats, compared
+Format How it works Strength Weakness
+Cast + detective teams 8–16 characters, everyone else in teams One story, one reveal, shy guests welcome Characters need to be keen performers
+Parallel tables The same 6–8 player game at every table Everyone has a role; very cheap with a whole-event licence You need one volunteer host per table, and tables finish at different times
+Large-cast game A game written for 20–40+ roles Everyone is a character Much more reading per guest; no-shows break plots
+For office parties and mixed groups, cast + teams is the safest: you only need 8 reliable volunteers, and late cancellations simply make a detective team smaller. For a group of committed role-players, parallel tables give everyone more stage time; our office party guide explains that format in detail.
+2. Headcount planner
+Swipe the table sideways →
+Guests Characters Detective teams What to print
+10 10 characters (8 core + 2 optional) none Host guide, 10 booklets, clue cards
+16 16 characters (all roles) none Host guide, 16 booklets, clue cards
+25 12 characters 3 teams of 4–5 1 kit + 3 team dossiers
+40 16 characters 6 teams of 4 1 kit + 6 team dossiers
+60 16 characters 9–10 teams of 4–5 1 kit + 10 team dossiers; a second organiser helps
+Cast your most reliable people in the core roles, the ones the solution depends on, and give optional roles to anyone who might cancel.
+3. Running detective teams
+Give teams a question budget. Two interrogations per team per round stops the loudest team from monopolising one character and forces choices.
+Put clue cards on one central table. Teams send a runner to read them; characters see them too.
+Make teams write reasons. The accusation form asks who, how and why, plus two clues as proof. Score one point each; ties go to the best-argued case.
+Give each team a name and a job : a note-taker, a questioner, a runner, a timekeeper. Nobody stands around.
+4. Timing: 60, 90 or 120 minutes
+Slot How
+60 min (express) Booklets sent ahead, opening 5 min, rounds of 12–15 min, reveal 8 min
+90 min (standard) Opening 10 min, three rounds of 20 min, accusations 5 min, reveal and awards 15 min
+2 h (dinner) One round per course, longer reveal, costume prize
+5. Remote and hybrid groups
+On Zoom, Teams or Meet, characters stay in the main room and each detective team gets a breakout room; at the start of each round, the host shares that round's clue sheet on screen, then opens breakout rooms where teams “invite” the characters they want to question. In a hybrid party, pair each remote person with an in-room teammate on a phone call, or make the remote people one team of their own.
+6. Your options, honestly
+What large-group games cost and ask of you, from the sellers' own pages (checked 5 December 2026):
+Swipe the table sideways →
+Game Seller Price Players Length Worth knowing
+A Speakeasy Murder Freeform Games £40.99 15–32 + 1–2 hosts ~3–4 h Download; the page says “best for experienced hosts”
+Lei'd to Rest Freeform Games £33.99 6–22 + 1–2 hosts ~4 h The page warns solving matters less at high player counts
+Ho Ho Homicide Night of Mystery By guest tier (other games from $35) 6 to 20+ Not stated Christmas theme; host can play
+The Curious Carnival Foul Play Games $42.99 15–24 2–3 h Print-and-play with online-hosting files; host can play
+Virtual Manor House Murder Mystery via Hire Space £12/person + £250 per 50 10–250 1–1.5 h Hosted virtual; about 2 weeks' lead time
+Virtual Murder Mystery CourseHorse $399 up to 15, then $15/person up to 400 up to 75 min Live host on Zoom
+Most large-cast downloads are written for 3–4 hour evenings. If you only have a 90-minute slot at work, look for a game with a short format or use the cast + teams approach above.
+You can write your own (free but long; the hard part is a fair, solvable case — see how to write a solvable murder mystery ), book live actors or a hosted virtual game (priced per person or quoted per event), or use a printable game licensed for your whole event.
+Our printable game for large groups: The Mistletoe Memo — an office Christmas party murder mystery for 8–16 players in gender-neutral roles, plus detective teams so up to 60 colleagues can play, with a 60-minute express format, a remote/video-call mode and a spoiler-free host guide so the organizer can play. $14 on Gumroad for your whole organisation's events, with a free sample.
+Get The Mistletoe Memo ($14) Free sample (PDF)
+Smaller group? The Figgy Pudding Affair is written for 6–8 players. New Year's Eve? See New Year's Eve games for large groups .
+FAQ
+How do you run a murder mystery for 30 or more people? Use a cast plus detective teams: 8 to 16 guests play the characters, and everyone else forms teams of 3 to 6 detectives who question the characters, collect clues and file one accusation per team. The alternative is several tables of 6 to 8 playing the same small-group game in parallel, with one volunteer host per table.
+How many characters does a large-group murder mystery need? Fewer than you might think. Between 8 and 16 speaking characters is enough for 60 people if the others play as detective teams; every extra role you hand out is another person who must read a booklet and perform. Make sure the game says which roles are essential and which can be dropped.
+Can the host play in a large-group murder mystery? Yes, if the host guide is spoiler-free and the solution is sealed in an envelope. With more than about 20 people, it is still better to have one organiser who only times the rounds and answers rule questions.
+How long does a large murder mystery take? Allow 90 minutes for a cast of up to 16 plus detective teams: 15 minutes of set-up and the opening, three rounds of 15 to 20 minutes, then accusations and the reveal. A 60-minute express version works if characters receive their booklets before the event.
+What is the cheapest way to run a murder mystery for a big group? A printable game licensed for your whole event. One download covers every table and team; you pay only for printing. Hosted virtual games and live actors are usually priced per person or quoted per event.
+
 ## https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-countdown-games/
 Shop: Midwinter Mysteries
 
@@ -8077,6 +8256,7 @@ Timing: 20 min arrivals, rules and reading the sealed booklets, rounds of 20, 15
 Cost with our kit: 4 € once (about $4.60 / £3.50, itch.io shows the exact amount at checkout) plus printing about 22 black-and-white pages per table of 6 (host guide, name tags, six 2-page character booklets, clue cards, accusation slips): about 88 pages for 4 tables. Skip the invitation pages (email them instead) and the 2 optional booklets you don't use, and print the 2-page solution once, for yourself. One purchase covers every table at your own event.
 Buy the kit (4 €) Free sample (PDF) Free scoreboard & notebook
 By Midwinter Mysteries · Published 29 November 2026 · About 11 minutes to read
+New, written for workplaces: The Mistletoe Memo is our office Christmas party murder mystery for 8–16 players in gender-neutral roles, plus detective teams so up to 60 colleagues can play, with a 60-minute express format and a video-call mode. 76 pages, $14 for your whole organisation, free 9-page sample . The Figgy Pudding Affair below stays the cheaper pick for one table of 6–8.
 1. Choose the format before anything else
 Most of the problems with office murder mysteries come from a mismatch between the game and the group: a dinner-party kit forced onto 35 people, or a two-hour game squeezed into a lunch break. Start from three facts: how many people will actually play, where they are, and how long you have.
 A single table (6 to 12 people)
@@ -8133,6 +8313,7 @@ Exact print list per table of 6 (A4 or US Letter, black and white is fine): host
 One scoring rule for office play: use the scoreboard only (3 points for the right killer, 2 for motive, means and opportunity, 1 for the first table to hand in). Players may still fill in the kit's slips to argue their theory, but the table hands in one shared accusation. Table hosts do not open the solution, unlike in the home version: the organiser reads it once for the whole room. These office rules are on the 90-minute host card, which is also included in the paid kit download.
 If you run over, shorten round 2, never the reveal. Players need no acting: every booklet says exactly what to reveal in each round, so a quiet player can simply read their lines.
 3. How to scale a small-group kit to 20–40 people
+Prefer one shared story instead of parallel tables? The Mistletoe Memo is built for it: one cast of 8–16 and detective teams for everyone else (see also murder mystery for large groups ).
 Most printable Christmas kits are written for about 6 to 12 players. You cannot honestly stretch one story to 40 people: in a written mystery each character carries clues, and inventing extra suspects breaks the logic. What does work is running the game several times in parallel.
 Divide by table size. For a kit designed for 6 to 8 players, 30 people means four tables of 7 or 8. Group sizes do not need to be identical; use the kit's optional roles to absorb the difference. Leftover person? Let two colleagues share one character (great for shy people), or make them the timekeeper who calls the rounds.
 Print one complete set per table. Each table needs its own host guide pages, character booklets, clue cards, name tags and accusation slips. The solution is the exception: with several tables, print it once and keep it yourself, so it is read to the whole room at the same moment. Check what your kit allows. For our kit the answer is simple: one purchase lets you print as many table sets as you need for your own event (an office party counts as private, non-commercial play); just don't resell or share the files outside it.

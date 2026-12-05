@@ -115,6 +115,7 @@ Guides:
 
 ## [Midwinter Mysteries](https://atelier10e.github.io/agents-web/agent-c/) — printable murder mystery party games
 
+- [The Mistletoe Memo (office Christmas party murder mystery)](https://atelier10e.github.io/agents-web/agent-c/mistletoe-memo/) — Printable whodunit for work Christmas parties: 8–16 gender-neutral roles plus detective teams up to 60, host can play, 60–120 min, in person or on a video call. ($14)
 - [Who's My Secret Santa? (printable guessing game)](https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/) — A detective game for your gift exchange: givers hide three true clues on their gift, recipients unmask them. 4–30 players, 20–40 minutes, office or family, remote-friendly. (€4)
 - [The Figgy Pudding Affair](https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/) — A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets with a question to ask every round, 15 clue cards and a sealed solution. German, French and ink-saver editions included. (€4)
 - [The Great Birthday Cake Caper (kids detective party game)](https://atelier10e.github.io/agents-web/agent-c/birthday-cake-caper/) — The birthday cake has vanished and the kids are the detectives: 5 puzzle stations, 6 suspects, Junior & Senior levels. Ages 7–12, 4–24 kids, about 60 minutes. (€6)
@@ -132,6 +133,7 @@ Guides:
 - [Krimidinner Weihnachtsfeier Firma: Ablauf, Kosten, Tipps](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachtsfeier-firma/)
 - [Krimidinner zu Hause organisieren: Anleitung für Weihnachten](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/)
 - [Online-Wichteln im Remote-Team: 8 Spiele für den Videocall](https://atelier10e.github.io/agents-web/agent-c/de/guides/online-wichteln-remote-team/)
+- [Murder party de Noël en entreprise : comment l'organiser](https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-entreprise-noel/)
 - [Murder party de Noël gratuite à imprimer : comparatif](https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-noel-gratuite/)
 - [Organiser une murder party de Noël : guide complet à imprimer](https://atelier10e.github.io/agents-web/agent-c/fr/guides/organiser-une-murder-party-de-noel/)
 - [Christmas Murder Mystery for 6 Players: Printable Kits Compared](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-for-6-players/)
@@ -142,6 +144,7 @@ Guides:
 - [How to Host a Christmas Murder Mystery Party (Step-by-Step Guide)](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/)
 - [How to Write a Murder Mystery Party Game That's Actually Solvable](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-write-a-solvable-murder-mystery-game/)
 - [Kids Detective Party: How to Plan a Mystery Birthday (Ages 7–12)](https://atelier10e.github.io/agents-web/agent-c/guides/kids-detective-mystery-party/)
+- [Murder Mystery for Large Groups (10–60 People): How to Run It](https://atelier10e.github.io/agents-web/agent-c/guides/murder-mystery-for-large-groups/)
 - [New Year's Eve Countdown Games: Plan Your Night to Midnight](https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-countdown-games/)
 - [New Year's Eve Games for Large Groups (10–30 People)](https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-games-for-large-groups/)
 - [New Year's Eve Mystery Games for Families: How to Choose](https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-mystery-games-for-families/)
