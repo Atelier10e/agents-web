@@ -21,6 +21,9 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/"/></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/de/mistelzweig-memo/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/mistletoe-memo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/mistelzweig-memo/"/></url>
   <url><loc>https://atelier10e.github.io/agents-web/agent-c/de/wer-ist-mein-wichtel/</loc><lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/wer-ist-mein-wichtel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/"/></url>
@@ -69,7 +72,9 @@
   <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/virtual-secret-santa-games-for-remote-teams/</loc><lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/guides/virtual-secret-santa-games-for-remote-teams/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/guides/online-wichteln-remote-team/"/></url>
-  <url><loc>https://atelier10e.github.io/agents-web/agent-c/mistletoe-memo/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/mistletoe-memo/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/mistletoe-memo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/mistelzweig-memo/"/></url>
   <url><loc>https://atelier10e.github.io/agents-web/agent-c/new-year-mystery-game/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/</loc><lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/"/>

@@ -1586,6 +1586,51 @@ What is in the free sample? The case, the full rules, the scoring and the six su
 Free alternatives? A classic game of Mafia/Werewolf or a home-made quiz also works on New Year’s Eve; this kit adds a ready-made story with fair clues and a solution timed for midnight.
 Guide: New Year’s Eve mystery games for families: how to choose · all games
 
+## https://atelier10e.github.io/agents-web/agent-c/de/mistelzweig-memo/
+Shop: Midwinter Mysteries
+
+Krimidinner für die Weihnachtsfeier in der Firma (8–60)
+Krimidinner zum Ausdrucken · Firmen-Weihnachtsfeier · 8–60 Personen
+Das Mistelzweig-Memo: Krimidinner für die Weihnachtsfeier in der Firma
+Um 21 Uhr wollte der Firmengründer von Quillfeather & Pine der ganzen Belegschaft ein Memo vorlesen. Um 21:05 Uhr war er tot. 8 bis 16 Kolleginnen und Kollegen spielen die Verdächtigen in geschlechtsneutralen Rollen; alle anderen ermitteln in Teams, so trägt ein Spiel eine Feier mit bis zu 60 Personen. 60 Minuten Express, 90 Minuten Standard oder 2 Stunden zum Essen, im Büro, im Restaurant oder im Videocall.
+12 € · PDF-Download · 76 Seiten, A4
+Bei Gumroad kaufen (12 €) Gratis-Leseprobe (PDF)
+Ein Kauf gilt für die Veranstaltungen Ihrer Organisation, mit beliebig vielen Tischen und Teams. Sichere Zahlung und sofortiger Download bei Gumroad.
+Was es besonders macht
+8 bis 16 Rollen, Teams bis 60 8 Hauptrollen tragen den Fall, 8 optionale füllen den Raum. Alle anderen spielen in Ermittlerteams mit eigenem Dossier und zwei Verhören pro Runde.
+Die Spielleitung spielt mit Der Leitfaden verrät nichts; die Lösung liegt im verschlossenen Umschlag.
+60, 90 oder 120 Minuten Express für die lange Mittagspause, Standard oder eine Runde pro Gang beim Essen.
+Vor Ort oder im Videocall Eine Seite für online und hybrid, dazu einseitige Hinweisblätter zum Teilen am Bildschirm.
+Geschlechtsneutral, firmentauglich Jede Person kann jede Rolle spielen. Keine Romanze, nichts Blutiges, kein Alkohol nötig.
+Fair und lösbar Jede unschuldige Person wird durch mindestens zwei unabhängige Fakten entlastet; der Täter lässt sich aus den 18 Hinweiskarten und den Hauptrollen ermitteln.
+Was drin ist (76 Seiten, A4)
+Schnellstart und 6-seitiger Leitfaden ohne Spoiler: Drucken, Rollenverteilung, von 8 auf 60 skalieren, Ermittlerteams, Zeitpläne, online und hybrid
+Vorlesetext und Gesprächsimpulse für jede Runde
+Einladungen für alle 16 Rollen und für Ermittlerteams
+Namensschilder für 16 Rollen und 8 Teams
+16 zweiseitige Rollenhefte: Hintergrund, Geheimnis, Minutenprotokoll, Anweisungen und eine fertige Frage pro Runde
+18 Hinweiskarten in 3 Runden, dazu 3 Hinweisblätter für Teams und Bildschirm
+5-seitiges Dossier für Ermittlerteams
+Anklagezettel, Punktetafel und 4 Urkunden
+Versiegelte Lösung mit der vollständigen Beweiskette
+Einblick
+Titel, Inhalt und Schnellstart
+16 Rollenhefte mit je 2 Seiten
+18 Hinweiskarten in 3 Runden, Hinweisblätter für Teams
+Dossier für Ermittlerteams (Bild: englische Ausgabe)
+Bei Gumroad kaufen (12 €) Gratis-Leseprobe (PDF)
+Planung: Krimidinner bei der Weihnachtsfeier in der Firma · Online-Krimidinner mit dem Remote-Team · English edition
+Häufige Fragen
+Wie viele Personen können mitspielen? 8 bis 16 in Rollen (8 sind nötig, 8 optional). Alle weiteren Gäste spielen in Ermittlerteams von 3 bis 6 Personen; mit einer Spielleitung funktioniert das bis etwa 60 Personen.
+Kann die Spielleitung mitspielen? Ja. Der Leitfaden verrät nichts; die Lösung wird separat gedruckt und kommt in einen verschlossenen Umschlag.
+Wie lange dauert das Spiel? Etwa 90 Minuten in der Standardversion. Der Leitfaden enthält auch eine 60-Minuten-Express-Variante und eine 2-Stunden-Version mit einer Runde pro Gang.
+Ist es für die Firma geeignet? Es wurde für Firmenfeiern geschrieben: ein humorvoller Fall in einer erfundenen Tacker-Firma, keine Romanze, nichts Blutiges, Schauspielern ist freiwillig, Alkohol ist nicht nötig. Die Leseprobe zeigt den Ton.
+Geht das auch online mit Zoom oder Teams? Ja. Eine Seite erklärt das Spiel im Videocall und hybrid; die Verdächtigen bleiben im Hauptraum, die Ermittlerteams arbeiten in Breakout-Räumen mit einseitigen Hinweisblättern zum Teilen am Bildschirm.
+Was deckt die Lizenz ab? Ein Kauf gilt für die Veranstaltungen Ihrer Organisation, mit beliebig vielen Tischen, Teams und Ausdrucken. Bitte nicht weiterverkaufen oder öffentlich teilen.
+Gibt es das Spiel auch auf Englisch? Ja, als „The Mistletoe Memo“ (US Letter und A4): praktisch für internationale Teams. Die Fälle sind identisch, Sie können also gemischt spielen.
+Mehr von Midwinter Mysteries
+Kleinere Runde zu Hause? Mord am Weihnachtsabend (6–8 Personen, 4 €). Wichteln: Wer ist mein Wichtel?
+
 ## https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/
 Shop: Midwinter Mysteries
 
@@ -6587,6 +6632,7 @@ Zeit: 20 Min. Ankommen, Regeln und Lesen der versiegelten Rollenhefte, Runden vo
 Kosten mit unserem Spiel: einmalig 4 €, dazu rund 22 Seiten A4 in Schwarz-Weiß pro Tisch: Spielleitung mit Vorlesetexten und Gesprächsimpulsen (S. 2–5), Namensschilder (1), sechs Rollenhefte à 2 Seiten, Hinweiskarten (3), Anklagezettel (2, je 4 Zettel pro Seite). Also etwa 88 Seiten für 4 Tische. Nicht drucken: Titelblatt, optionale Rollenhefte und Einladungen (die gehen per E-Mail). Die zweiseitige Auflösung drucken Sie nur einmal, für sich. Ein Kauf reicht für alle Tische Ihrer eigenen Feier.
 Spiel kaufen · 4 € Kostenlose Leseprobe (PDF)
 Von Midwinter Mysteries · Veröffentlicht am 29. November 2026 · Etwa 10 Minuten Lesezeit · English
+Neu, für Firmenfeiern geschrieben: Das Mistelzweig-Memo , ein Krimidinner für 8–16 Rollen plus Ermittlerteams bis 60 Personen, vor Ort oder im Videocall, 60–120 Minuten, 12 € für Ihre Organisation, mit Gratis-Leseprobe.
 1. Zuerst das Format, dann das Spiel
 Die meisten Pannen entstehen, weil Spiel und Gruppe nicht zusammenpassen: ein Krimidinner für acht, gedehnt auf 35 Leute, oder ein Zwei-Stunden-Spiel in der Mittagspause. Gehen Sie von drei Fragen aus: Wie viele spielen wirklich mit, wo sind sie, und wie viel Zeit haben Sie?
 Ein Tisch (6 bis 12 Personen)
@@ -6892,6 +6938,7 @@ Leitfaden · Remote- und Hybrid-Teams · Zoom, Teams, Meet
 Online-Krimidinner mit dem Remote-Team (Zoom, Teams)
 Kurz gesagt: Für ein Online-Krimidinner schicken Sie jeder verdächtigen Person vorab per E-Mail ein privates Rollenheft. Im Videocall bleiben die Verdächtigen im Hauptraum, Ermittlerteams arbeiten in Breakout-Räumen. Zu Beginn jeder Runde teilen Sie ein Hinweisblatt am Bildschirm und sammeln die Anklagen im Chat ein. 60 bis 90 Minuten genügen, und mit Ermittlerteams bedient eine kleine Besetzung auch einen großen Call.
 Von Midwinter Mysteries · Veröffentlicht am 5. Dezember 2026 · Etwa 9 Minuten Lesezeit · English
+Jetzt auch auf Deutsch: Das Mistelzweig-Memo , die deutsche Ausgabe des Firmen-Krimis mit Videocall-Modus und Ermittlerteams bis 60 Personen (12 €, Gratis-Leseprobe).
 1. Das passende Format wählen
 Format So funktioniert es Stärke Schwäche
 Gebuchtes Live-Event Eine Moderation des Anbieters führt das Spiel in Ihrem Call Kaum Vorbereitung für Sie Preis pro Person oder Gruppe; Buchung im Voraus
