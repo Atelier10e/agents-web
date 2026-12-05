@@ -6162,15 +6162,16 @@ Shop: Carnet Micro
 Indy, Abby, Freebe ou tableur : quel outil en micro (2027) ?
 Indy, Abby, Freebe, Henrri ou un tableur : quel outil pour un micro-entrepreneur en 2027 ?
 Micro-entrepreneurs · tarifs relevés le 5 décembre 2026 sur les pages officielles
-En bref : pour facturer , un outil gratuit suffit (Henrri, Abby Basique, Indy Essentiel). Pour que la déclaration URSSAF soit préparée à votre place, il faut payer : 9 € HT/mois chez Abby (Start) , 12,50 € HT/mois chez Freebe (tout inclus), ou l'offre Autonomie d'Indy. Si vous émettez quelques factures par mois, un tableur fait le livre des recettes, le calcul des cotisations et le suivi des seuils pour un prix unique. Tarifs relevés sur les pages officielles le 5 décembre 2026.
+En bref : pour facturer , un outil gratuit suffit (Henrri, Abby Basique, Indy Essentiel). Pour que la déclaration URSSAF soit préparée à votre place, il faut payer : 9 € HT/mois chez Abby (Start) , 150 € TTC/an chez Freebe (tout inclus), ou 15 € HT/mois chez Indy (Autonomie) . Si vous émettez quelques factures par mois, un tableur fait le livre des recettes, le calcul des cotisations et le suivi des seuils pour un prix unique. Tarifs relevés sur les pages officielles le 5 décembre 2026.
 Comparatif des offres (décembre 2026)
 Outil Prix Ce qui est inclus Limites pour un micro
 Henrri Gratuit Devis et factures illimités, relances, suivi des paiements, facture électronique (émission et réception) Pas de déclaration URSSAF, pas de synchro bancaire
 Abby Basique 0 € Facture électronique, devis et factures illimités, livre des recettes, estimation des cotisations Pas de déclaration URSSAF ni de connexion bancaire
 Abby Start 9 € HT/mois + déclaration URSSAF, paiement par carte Relances et connexion bancaire dans Plus (15 € HT/mois)
-Indy Essentiel 0 € Facture électronique, devis et factures illimités, catégorisation, compte pro Pas d'URSSAF ni de relances
-Indy Plus 9 € HT/mois (108 € HT/an) + relances, factures récurrentes, signature électronique URSSAF automatisée dans l'offre Autonomie (prix selon le statut)
-Freebe 12,50 € HT/mois ou 150 € TTC/an Tout inclus : factures, synchro bancaire, déclaration URSSAF pré-remplie, livre des recettes ; essai 30 jours Pas d'offre gratuite durable
+Indy Essentiel 0 € Facture électronique, devis et factures illimités, catégorisation, compte pro Pas de livre des recettes ni d'URSSAF
+Indy Plus 9 € HT/mois (108 € HT/an) + relances, factures récurrentes, signature électronique Pas d'URSSAF (12 € HT/mois sans engagement annuel)
+Indy Autonomie 15 € HT/mois (180 € HT/an) + livre des recettes, déclaration URSSAF générée et télétransmise 19 € HT/mois sans engagement annuel
+Freebe 150 € TTC/an (12,50 €/mois) Tout inclus : factures, synchro bancaire, déclaration URSSAF pré-remplie, livre des recettes ; essai 30 jours Pas d'offre gratuite durable
 Tableur Carnet Micro 5 € une fois Livre des recettes, registre des achats, cotisations du mois, alerte seuils TVA, échéances 2027 Pas de synchro bancaire ni de facture électronique ; vous saisissez vous-même
 Sources : abby.fr/tarifs , indy.fr/tarifs , freebe.me/tarifs , henrri.com , lus le 5 décembre 2026. Les prix changent souvent : vérifiez avant de souscrire. Transparence : Carnet Micro édite le tableur de la dernière ligne.
 Combien ça coûte sur un an
@@ -6179,6 +6180,7 @@ Outil gratuit + déclaration URSSAF faite vous-même 0 €
 Abby Start 108 € HT
 Freebe (annuel) 150 € TTC
 Abby Plus 180 € HT
+Indy Autonomie (annuel) 180 € HT
 Tableur 5 € (une fois)
 Quel choix selon votre situation
 Moins de 5 factures par mois — un outil de facturation gratuit + un tableur pour le livre des recettes et les cotisations. La déclaration URSSAF se fait en 5 minutes à partir du total du mois.
@@ -6200,7 +6202,7 @@ Simulateur URSSAF gratuit
 Information générale, pas un conseil. Tarifs hors promotions, relevés le 5 décembre 2026.
 Questions fréquentes
 Quel logiciel gratuit pour un micro-entrepreneur ? Pour facturer : Henrri, Abby Basique et Indy Essentiel sont gratuits (devis et factures illimités, facture électronique annoncée). Aucun de ces gratuits ne fait la déclaration URSSAF à votre place : elle reste à saisir sur autoentrepreneur.urssaf.fr, ce qui prend quelques minutes.
-Combien coûte la déclaration URSSAF automatique ? Au 5 décembre 2026 : 9 € HT par mois avec Abby Start, 12,50 € HT par mois (ou 150 € TTC par an) avec Freebe, et l'offre Autonomie d'Indy, dont le prix affiché varie selon le statut (voir sa page tarifs).
+Combien coûte la déclaration URSSAF automatique ? Au 5 décembre 2026 : 9 € HT par mois avec Abby Start, 150 € TTC par an (12,50 € par mois) avec Freebe, et 15 € HT par mois avec Indy Autonomie (engagement annuel, 19 € sans engagement).
 Un tableur suffit-il en micro-entreprise ? Oui si vous émettez peu de factures : la loi demande un livre des recettes (et un registre des achats pour la vente), pas un logiciel. Un tableur calcule aussi les cotisations et surveille les seuils. Il ne remplace pas une plateforme agréée pour la facture électronique quand elle deviendra obligatoire pour vous (émission au 1er septembre 2027 pour les micro-entreprises).
 Faut-il un logiciel pour la facture électronique ? Toutes les entreprises doivent pouvoir recevoir des factures électroniques à partir du 1er septembre 2026 et les micro-entreprises devront les émettre à partir du 1er septembre 2027, via une plateforme agréée. Les offres gratuites d'Indy, Abby et Henrri annoncent cette fonction.
 
