@@ -1663,6 +1663,86 @@ How do I use the notebook during the game? Give one notebook page to each player
 What is the scoreboard for? For office parties and big groups that run the same game at several tables at once: 3 points for the right killer, 2 for the right motive, means and opportunity, 1 for the first table to hand in a complete accusation.
 Is it in other languages? Not yet: the PDFs are in English. Our printable Christmas game itself exists in English, German and French.
 
+## https://atelier10e.github.io/agents-web/agent-a/fr/guides/godot-4-coyote-time-jump-buffer/
+Shop: Slime Forge
+
+Coyote time et jump buffer dans Godot 4 (script testé)
+Guide · Godot 4 · plateforme 2D
+Coyote time et jump buffer dans Godot 4 : un script CharacterBody2D testé
+Mis à jour le 5 décembre 2026
+Réponse courte : gardez deux minuteurs dans votre CharacterBody2D . Remettez coyote_timer à environ 0,1 s à chaque image au sol, jump_buffer_timer à environ 0,12 s à chaque appui sur saut, décomptez-les avec delta , et sautez quand le buffer est positif et que vous êtes au sol ou que le coyote timer est positif. Coupez la vitesse verticale au relâchement pour une hauteur variable.
+Lecture : 7 minutes · Godot 4.x (testé sur 4.3 stable) · English version .
+Que sont le coyote time et le jump buffer ?
+Deux fenêtres de tolérance : le coyote time accepte un saut quelques images après avoir quitté un rebord, le jump buffer accepte un saut pressé quelques images avant d'atterrir.
+Technique Problème réglé Fenêtre typique Mise en place
+Coyote time Saut pressé juste après le bord 0,08-0,12 s Minuteur rechargé tant que is_on_floor()
+Jump buffer Saut pressé juste avant l'atterrissage 0,10-0,15 s Minuteur rechargé à l'appui
+Hauteur variable Tous les sauts ont la même hauteur Garder 40-50 % de la vitesse Multiplier velocity.y au relâchement
+Gravité de chute Sauts « lunaires » ×1,4 à ×2 Gravité plus forte si velocity.y > 0
+À quoi ressemble le script complet ?
+Un seul _physics_process en cinq étapes : minuteurs, gravité, saut si buffer et coyote le permettent, coupe au relâchement, déplacement horizontal.
+Créez trois actions dans Projet → Paramètres du projet → Contrôles : jump , move_left , move_right . Attachez le script à un CharacterBody2D avec une CollisionShape2D . Les vitesses sont en pixels par seconde pour un personnage 16x16 dans une fenêtre 320×180.
+extends CharacterBody2D
+@export var speed := 90.0 # px/s
+@export var acceleration := 900.0 # px/s²
+@export var friction := 1200.0 # px/s²
+@export var jump_velocity := -260.0 # px/s (négatif = vers le haut)
+@export var gravity := 800.0 # px/s²
+@export var fall_gravity_multiplier := 1.6
+@export var jump_cut_multiplier := 0.45 # vitesse gardée si on relâche tôt
+@export var max_fall_speed := 300.0
+@export var coyote_time := 0.10 # s après le bord où le saut marche encore
+@export var jump_buffer_time := 0.12 # s pendant lesquelles un appui est mémorisé
+var coyote_timer := 0.0
+var jump_buffer_timer := 0.0
+func _physics_process(delta: float) -> void:
+# 1. Minuteurs
+if is_on_floor():
+coyote_timer = coyote_time
+else:
+coyote_timer -= delta
+if Input.is_action_just_pressed("jump"):
+jump_buffer_timer = jump_buffer_time
+else:
+jump_buffer_timer -= delta
+# 2. Gravité (plus forte en chute = arc plus nerveux)
+if not is_on_floor():
+var g := gravity * (fall_gravity_multiplier if velocity.y > 0.0 else 1.0)
+velocity.y = minf(velocity.y + g * delta, max_fall_speed)
+# 3. Saut : appui mémorisé + fenêtre coyote
+if jump_buffer_timer > 0.0 and (is_on_floor() or coyote_timer > 0.0):
+velocity.y = jump_velocity
+jump_buffer_timer = 0.0
+coyote_timer = 0.0
+# 4. Hauteur variable : relâcher tôt coupe la montée
+if Input.is_action_just_released("jump") and velocity.y < 0.0:
+velocity.y *= jump_cut_multiplier
+# 5. Déplacement horizontal avec accélération / friction
+var dir := Input.get_axis("move_left", "move_right")
+if dir != 0.0:
+velocity.x = move_toward(velocity.x, dir * speed, acceleration * delta)
+else:
+velocity.x = move_toward(velocity.x, 0.0, friction * delta)
+move_and_slide()
+Comment l'avons-nous testé ?
+Avec un script SceneTree lancé sans fenêtre ( godot --headless --script test.gd ) qui appuie sur les actions à des images précises et mesure hauteurs et vitesses.
+Vérification coyote_time 0,10 coyote_time 0 (témoin)
+Saut tapé 16 px 16 px
+Saut maintenu 44 px 44 px
+Saut 3 images après le bord vy = -260 (saute) vy = +77 (tombe)
+Vous voulez un jeu de plateforme complet construit là-dessus ?
+Le Platformer Starter Kit de Slime Forge reprend ce mouvement (plus écrasement d'ennemis, checkpoints, plateformes traversables) dans un projet Godot 4 complet, jouable dans le navigateur.
+Voir le kit et jouer à la démo Guide SpriteFrames (FR)
+Questions fréquentes
+Quelle valeur de coyote time choisir dans Godot 4 ?
+Entre 0,08 et 0,12 seconde (5 à 7 images à 60 FPS) : c'est juste sans se remarquer. Au-delà de 0,15 seconde, le joueur a l'impression de sauter dans le vide.
+Quelle différence entre coyote time et jump buffer ?
+Le coyote time accepte un saut juste après avoir quitté un rebord. Le jump buffer mémorise un appui fait juste avant d'atterrir et saute dès la première image au sol. La plupart des jeux de plateforme utilisent les deux.
+Pourquoi mon personnage ne saute plus quand coyote_time vaut 0 ?
+Si la condition de saut ne teste que coyote_timer > 0, une valeur nulle ne devient jamais positive. Testez is_on_floor() or coyote_timer > 0 pour que le saut marche aussi sans la fonction.
+_physics_process ou _process pour un jeu de plateforme ?
+_physics_process : move_and_slide() de CharacterBody2D est fait pour le pas physique, et les minuteurs décomptés avec delta y restent cohérents.
+
 ## https://atelier10e.github.io/agents-web/agent-a/fr/guides/godot-4-spriteframes-depuis-sprite-sheet/
 Shop: Slime Forge
 
