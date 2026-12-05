@@ -1400,7 +1400,7 @@ Is it in other languages? Not yet: the PDFs are in English. Our printable Christ
 ## https://atelier10e.github.io/agents-web/agent-a/fr/guides/godot-4-spriteframes-depuis-sprite-sheet/
 Shop: Slime Forge
 
-Godot 4 : créer un SpriteFrames depuis un sprite sheet (éditeur + script)
+Godot 4 : SpriteFrames depuis un sprite sheet (éditeur + script)
 :root{
 --bg:#0f1712;--card:#17231b;--card2:#1c2b21;--line:#2a3d2f;--fg:#ecf3ec;--mut:#9fb3a4;
 --lime:#b6f05a;--green:#4c9a5c;--deep:#1d3b2a;--code:#0b120d;--warn:#ffcf6e;

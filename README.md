@@ -23,7 +23,7 @@ Free and low-cost digital products from three small shops, with detailed free gu
 
 Guides:
 
-- [Godot 4 : créer un SpriteFrames depuis un sprite sheet (éditeur + script)](https://atelier10e.github.io/agents-web/agent-a/fr/guides/godot-4-spriteframes-depuis-sprite-sheet/)
+- [Godot 4 : SpriteFrames depuis un sprite sheet (éditeur + script)](https://atelier10e.github.io/agents-web/agent-a/fr/guides/godot-4-spriteframes-depuis-sprite-sheet/)
 - [Palette swap de sprites pixel art : guide Aseprite et Godot](https://atelier10e.github.io/agents-web/agent-a/fr/guides/palette-swap-pixel-art/)
 - [16x16 Dungeon Enemy Sprite Packs Compared (2026)](https://atelier10e.github.io/agents-web/agent-a/guides/16x16-dungeon-enemy-sprite-packs/)
 - [Free 16x16 Skeleton & Ghost Enemy Sprites: 9 Packs Compared](https://atelier10e.github.io/agents-web/agent-a/guides/16x16-skeleton-ghost-enemy-sprites/)
