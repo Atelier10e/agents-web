@@ -1325,7 +1325,7 @@ How long does it take? About 90 minutes in the standard format. The host guide a
 Is it appropriate for work? It was written for workplaces: a comic mystery at a fictional stapler company, no romance or adult content, nothing graphic, acting optional, and no drinking needed. Read the free sample to check the tone.
 Can we play on Zoom or Teams? Yes. The kit has a remote and hybrid page and one-page clue sheets for screen-sharing; characters stay in the main room and detective teams use breakout rooms.
 Do roles depend on gender? No. All 16 roles are gender-neutral, so any colleague can play any character.
-What does the licence cover? One purchase covers your organization's events, with as many tables, teams and printed copies as you need. Please don't resell or share the files outside your organization.
+What does the license cover? One purchase covers your organization's events, with as many tables, teams and printed copies as you need. Please don't resell or share the files outside your organization.
 Can I see it before buying? Yes: the free 9-page sample has the cover, contents, the first page of the host guide, a complete character booklet, the Round 1 clue cards, invitations and certificates.
 More from Midwinter Mysteries
 Smaller group? The Figgy Pudding Affair (6–8 players, also in German and French). Gift exchange: Who's My Secret Santa? New Year's Eve: Who Stopped the Clock? Kids: The Great Birthday Cake Caper .
@@ -6593,6 +6593,7 @@ Ein Tisch (6 bis 12 Personen)
 Ein kleines Team, eine Abteilung oder der Tisch der Organisatoren bei einer größeren Feier. Jedes Krimidinner für zu Hause funktioniert hier wie unter Freunden; mit einer Spielleitung ohne Spoiler ermittelt auch die Organisatorin mit.
 Eine große Gruppe in Teams (15 bis 60 Personen und mehr)
 Es gibt zwei ehrliche Wege. Entweder ein Krimi-Event, das für große Gruppen gebaut ist: Schauspieler spielen die Verdächtigen, und die Gäste ermitteln tischweise in Teams. Oder Sie teilen den Raum in Tische zu 6 bis 8 Personen und spielen an jedem Tisch denselben Krimi zum Ausdrucken gleichzeitig. Der zweite Weg ist deutlich günstiger und oft lebendiger, weil die Tische gegeneinander um die Lösung spielen.
+Team im Homeoffice? Schritt für Schritt im Videocall: Online-Krimidinner mit dem Remote-Team .
 2. Ablauf für 60, 90 oder 120 Minuten
 Die Weihnachtsfeier beginnt oft direkt nach Feierabend, und das Krimispiel ist ein Programmpunkt unter mehreren. Die Pläne unten gehen von einem Krimi mit drei Runden aus (Vorstellung, Geheimnisse, letzte Beweise) und davon, dass alle vorab ihre Einladung mit Rollenname und Kostümidee bekommen haben. Die Rollenhefte selbst bleiben bis zur Feier verschlossen und werden erst am Tisch geöffnet.
 Tabelle seitlich wischen →
@@ -6882,6 +6883,101 @@ Krimidinner für die Weihnachtsfeier in der Firma – Ablauf in 60–90 Minuten,
 Krimidinner Weihnachten kostenlos zum Ausdrucken? – Ehrlicher Vergleich: Gratis-Leseproben, kostenlose Spiele und Preise.
 Mord am Weihnachtsabend (Spiel zum Ausdrucken) – Krimidinner für 6–8 Personen, ca. 2 Stunden, A4-PDF, 4 € mit kostenloser Leseprobe.
 Wer ist mein Wichtel? (Wichtelspiel zum Ausdrucken) – Ratespiel mit drei Hinweisen pro Geschenk, 4–30 Personen, 20–40 Minuten, kostenlose Leseprobe.
+
+## https://atelier10e.github.io/agents-web/agent-c/de/guides/online-krimidinner-remote-team/
+Shop: Midwinter Mysteries
+
+Online-Krimidinner mit dem Remote-Team (Zoom, Teams)
+Leitfaden · Remote- und Hybrid-Teams · Zoom, Teams, Meet
+Online-Krimidinner mit dem Remote-Team (Zoom, Teams)
+Kurz gesagt: Für ein Online-Krimidinner schicken Sie jeder verdächtigen Person vorab per E-Mail ein privates Rollenheft. Im Videocall bleiben die Verdächtigen im Hauptraum, Ermittlerteams arbeiten in Breakout-Räumen. Zu Beginn jeder Runde teilen Sie ein Hinweisblatt am Bildschirm und sammeln die Anklagen im Chat ein. 60 bis 90 Minuten genügen, und mit Ermittlerteams bedient eine kleine Besetzung auch einen großen Call.
+Von Midwinter Mysteries · Veröffentlicht am 5. Dezember 2026 · Etwa 9 Minuten Lesezeit · English
+1. Das passende Format wählen
+Format So funktioniert es Stärke Schwäche
+Gebuchtes Live-Event Eine Moderation des Anbieters führt das Spiel in Ihrem Call Kaum Vorbereitung für Sie Preis pro Person oder Gruppe; Buchung im Voraus
+Druck- und PDF-Spiel zum Selbstleiten Sie kaufen ein Spiel, mailen die Rollenhefte und leiten den Call Günstig, flexibel, für jedes Team wiederverwendbar Jemand muss organisieren und die Zeit im Blick behalten
+Selbst schreiben Sie erfinden Fall und Hinweise selbst Kostenlos, passt zur Firma Ein fairer, lösbarer Fall braucht viele Stunden
+Mit Budget und ohne freie Organisatorin ist ein gebuchtes Event der bequeme Weg. Mit einer freiwilligen Spielleitung und mehreren Teams ist ein fertiges Spiel pro Person deutlich günstiger. Wie Sie Ihre Zeit für die Vorbereitung planen, lesen Sie auch in unserem Leitfaden zum Krimidinner bei der Weihnachtsfeier in der Firma .
+2. Ablaufpläne für den Videocall
+Aufbau: Die Verdächtigen bleiben im Hauptraum , Ermittlerteams mit 3 bis 6 Personen arbeiten in Breakout-Räumen , und die Spielleitung teilt vor jeder Runde das Hinweisblatt am Bildschirm , bevor sie die Räume öffnet. Die Teams „laden“ die Verdächtigen, die sie befragen wollen, in ihren Raum ein, oder die Spielleitung lässt die Verdächtigen zwischen den Räumen rotieren.
+Variante mit 60 Minuten
+Minuten Was passiert
+0–5 Begrüßung, Regeln, Erklärung der Breakout-Räume. Rollenhefte sind vorab verschickt.
+5–10 Die Spielleitung liest die Einleitung vor; die Verdächtigen stellen sich in der Rolle vor.
+10–22 Runde 1: Hinweisblatt teilen, Breakout-Räume für 10 Minuten Befragung öffnen.
+22–34 Runde 2: neues Hinweisblatt, Räume wieder öffnen.
+34–46 Runde 3: letztes Hinweisblatt, Räume wieder öffnen.
+46–51 Alle zurück im Hauptraum; die Teams schicken ihre Anklage (wer, wie, warum) per Chat oder Formular.
+51–60 Die Spielleitung liest die Lösung vor, vergibt Preise und beendet den Call.
+Variante mit 90 Minuten
+Minuten Was passiert
+0–10 Begrüßung, Technik-Check, Regeln, Einleitung, Vorstellung der Verdächtigen.
+10–30 Runde 1: Hinweisblatt am Bildschirm, 15 Minuten in den Breakout-Räumen, 5 Minuten im Hauptraum zum Austausch der Funde.
+30–50 Runde 2: gleiches Muster mit dem zweiten Hinweisblatt.
+50–70 Runde 3: letztes Hinweisblatt, letzte Fragen.
+70–75 Anklagen per Chat oder Formular abgeben.
+75–90 Auflösung, Indizienkette erklären, Preise, Dank.
+Blenden Sie für die Breakout-Räume einen sichtbaren Countdown ein, und schicken Sie eine Minute vor dem Schließen eine Nachricht an alle.
+3. Unterlagen vorab per E-Mail verschicken
+Eine PDF pro Person, privat verschickt. Mailen Sie jeder verdächtigen Person nur ihr eigenes Rollenheft. Benennen Sie die Datei nach der Figur, nicht nach dem Geheimnis.
+Bitten Sie um Geduld. „Bitte öffnen Sie Ihr Heft frühestens am Morgen des Termins“ hält Überraschungen frisch und Geheimnisse sicher.
+Kein Heft in einem gemeinsamen Kanal , und die Lösung bleibt nur bei der Spielleitung.
+Zwei bis drei Tage vorher verschicken , damit auch Kolleginnen und Kollegen in anderen Zeitzonen in Ruhe lesen können. Gerade ein 60-Minuten-Spiel funktioniert am besten, wenn die Hefte schon gelesen sind.
+Ermittlerteams brauchen nur eine kurze Teamseite und ein Notizraster; das kann ein gemeinsames Dokument pro Team sein.
+4. Hybrid: ein Teil im Büro, ein Teil im Homeoffice
+Setzen Sie die Gruppe im Büro in einen Raum mit einem Laptop und einem Lautsprecher und behandeln Sie sie als ein Ermittlerteam oder einen „Tisch“. Die Remote-Kolleginnen und -Kollegen spielen als einzelne Verdächtige oder als eigenes Remote-Ermittlerteam. Teilen Sie das Hinweisblatt für beide Gruppen gleichzeitig am Bildschirm, und lassen Sie eine Person im Raum den Chat vorlesen. Vermeiden Sie es, eine einzelne Remote-Person mit mehreren Personen im Raum auf einem Bildschirm zusammenzubringen, denn sie wird leicht überredet.
+5. Technik-Checkliste
+Breakout-Räume: In Zoom und Teams kann die Organisatorin oder der Organisator Räume vorab zuweisen; bei Google Meet prüfen Sie, ob Ihr Workspace-Tarif sie enthält, oder nutzen je Team einen eigenen Meeting-Link.
+Co-Host: Machen Sie eine zweite Person zum Co-Host, damit eine die Räume steuert und die andere vorliest.
+Hervorheben / Anheften: Heften Sie die Spielleitung während der Einleitung an und danach jeweils die sprechende Figur in Gruppenszenen.
+Bildschirmfreigabe: Testen Sie die Freigabe einer PDF im Vollbild, und zoomen Sie so weit, dass der Text auch auf dem Handy lesbar ist.
+Chat für die Anklagen: Bitten Sie die Teams, „wer, wie, warum“ vor Fristende per Direktnachricht oder Formular an die Spielleitung zu schicken.
+Plan B: Halten Sie eine Einwahlnummer bereit und eine Ersatzperson, die übernehmen kann, wenn die Spielleitung die Verbindung verliert.
+Testcall: Ein 10-Minuten-Test am Vortag erspart Ihnen eine holprige erste Runde.
+6. Kamera optional, Datenschutz und gutes Teamklima
+Kamera freiwillig: Wer mit ausgeschalteter Kamera spielen möchte, darf das. Ermittelnde können schriftlich oder durch Notizen beitragen.
+Keine Aufzeichnung ohne Zustimmung: Das Spiel braucht keine Aufnahme. Wenn Sie eine möchten, holen Sie vorher das Einverständnis aller ein, und klären Sie bei Bedarf die Regeln Ihres Unternehmens mit der oder dem Datenschutzbeauftragten oder dem Betriebsrat.
+Keine personenbezogenen Daten nötig: Die Figuren sind erfunden. Sie brauchen von Ihrem Team nur Name und E-Mail-Adresse für den Versand.
+Zeitzonen: Wählen Sie eine Uhrzeit, die für die meisten vernünftig ist, und bieten Sie die 60-Minuten-Variante an.
+Geschlechtsneutrale Rollen: Jede Kollegin und jeder Kollege kann jede Figur spielen; niemand muss eine romantische Rolle übernehmen.
+Schauspielen freiwillig: Eine Rolle, die man vom Blatt lesen kann, ist besser als eine, vor der man sich fürchtet.
+Ton: nichts Drastisches, kein Trinkzwang, keine Scherze über echte Kolleginnen und Kollegen.
+7. Ihre Optionen, ehrlich verglichen
+Preise von den Seiten der Anbieter selbst, geprüft am 5.12.2026. Sie ändern sich oft; bestätigen Sie sie vor einer Buchung. Alle Anbieter in dieser Tabelle sind englischsprachig und rechnen in US-Dollar. Ich habe jeden Anbieter weggelassen, dessen Preis ich nicht selbst lesen konnte; deutschsprachige Anbieter fehlen daher, weil ich sie hier nicht geprüft habe.
+Tabelle seitlich wischen →
+Angebot Art Preis Gruppengröße Dauer Gut zu wissen
+Virtual Murder Mystery (CourseHorse) Gebucht, live 399 $ für bis zu 15 Personen, danach 15 $ je weitere Person Bis 400 Bis 75 Min. Zoom empfohlen; Teams, Meet oder WebEx mit Ihrem Meeting-Link
+Manor House Murder (Wildgoose) Gebucht 23 $ pro Teilnehmer laut Angebotskarte 5–300 90 Min. Virtuell oder hybrid; laut Seite kommt bei manchen Spielen eine Gebühr von 300 $ für die Live-Moderation hinzu
+Who Whacked the Mole? (My Mystery Party) PDF/Druck, selbst leiten 49,95 $ Ab 4 Verdächtigen, bis 100+ mit Zuschauern 1–2 Std. Für Zoom, Meet, Teams gedacht; Spielleitung kann mitspielen. Lizenz nur für private Nutzung; für betriebliche Events ist eine eigene Lizenz nötig, fragen Sie also nach, ob Ihr Anlass dazu zählt
+The Mistletoe Memo (von uns) PDF/Druck, selbst leiten 14 $ bei Gumroad 8–16 Verdächtige, Ermittlerteams bis 60 60, 90 oder 120 Min. Auf Englisch. Videocall-Modus, einseitige Hinweisblätter zum Teilen am Bildschirm; Spielleitung kann mitspielen; ein Kauf deckt die Veranstaltungen Ihrer Organisation ab
+Gebuchte Anbieter nehmen Ihnen Arbeit ab, berechnen aber pro Person oder Gruppe. Ein fertiges Spiel kostet einen festen Betrag, egal wie viele Teams Sie betreuen, aber jemand aus Ihrem Team muss die Leitung übernehmen.
+8. Unsere Angebote im Videocall, ehrlich beschrieben
+The Mistletoe Memo: für internationale Teams, auf Englisch
+The Mistletoe Memo ist ein Krimispiel für die Firmenfeier mit 8 bis 16 Verdächtigen in geschlechtsneutralen Rollen, Ermittlerteams bis etwa 60 Personen und einem eigenen Modus für Videocalls. Das Spiel ist komplett auf Englisch. Es passt deshalb gut, wenn Ihr Team ohnehin auf Englisch arbeitet, etwa bei internationalen Standorten. Es kostet 14 $ bei Gumroad, und es gibt eine kostenlose Leseprobe, mit der Sie Ton und Sprachniveau vorab prüfen können.
+The Mistletoe Memo kaufen (14 $, englisch) Kostenlose Leseprobe (PDF, englisch)
+„Mord am Weihnachtsabend“: deutsch, für einen Tisch zu Hause geschrieben
+Unser deutsches Krimidinner „Mord am Weihnachtsabend“ ist für 6 bis 8 Personen an einem Tisch gedacht, kostet 4 € als A4-PDF, und es gibt eine kostenlose Leseprobe. Wir haben es für einen Abend zu Hause geschrieben, nicht für den Videocall . Es lässt sich trotzdem per Video spielen, wenn Sie ein paar Dinge beachten:
+Ein Tisch entspricht einem Call. Mehr als 8 Personen? Dann spielen mehrere Tische parallel, jeweils in einem eigenen Videocall oder Breakout-Raum mit eigener Spielleitung. Alle Gruppen lösen denselben Fall.
+Rollenhefte selbst trennen. Die Rollenhefte sind in einer gemeinsamen PDF enthalten. Sie müssen die Seiten jeder Rolle herauslösen und einzeln verschicken. Das ist machbar, kostet aber etwas Zeit.
+Hinweiskarten am Bildschirm teilen. Die Karten sind zum Ausdrucken gemacht, nicht für den Bildschirm. Zeigen Sie die Karte einer Runde im Vollbild oder tippen Sie den Text in den Chat.
+Die Spielleitung spielt mit. Die Anleitung verrät nichts, die Lösung kommt aus der versiegelten Datei. Öffnen Sie sie erst nach den Anklagen.
+Bei Firmenfeiern gibt es als Bonus (auf Englisch) ein Ermittlernotizbuch, eine Punktetafel für mehrere Tische und eine Ablaufkarte für 90 Minuten.
+Zum Krimidinner (4 €)
+Weiterlesen: Krimidinner Weihnachtsfeier Firma und Online-Wichteln im Remote-Team .
+9. Checkliste für die Organisation
+Eine Woche vorher: Spiel, Termin und Dauer wählen; alle einladen und fragen, wer eine Rolle oder ein Team möchte.
+Fünf Tage vorher: Rollen und Teams vergeben; Breakout-Räume und Co-Host einrichten.
+Drei Tage vorher: jeder Person ihre private PDF mailen; den Call-Link verschicken.
+Am Vortag: 10 Minuten Technik-Test; festlegen, wie die Anklagen eingesammelt werden.
+Am Tag selbst: Call 10 Minuten früher öffnen, Bildschirmfreigabe testen, Spielleitung anheften.
+Danach: Zusammenfassung der Lösung teilen und allen danken.
+Häufige Fragen
+Wie läuft ein Online-Krimidinner im Remote-Team ab? Jede verdächtige Person bekommt vorab per E-Mail ihr eigenes Rollenheft. Im Videocall bleiben die Verdächtigen im Hauptraum, Ermittlerteams arbeiten in Breakout-Räumen, und die Spielleitung teilt zu Beginn jeder Runde ein Hinweisblatt am Bildschirm. Die Teams schicken ihre Anklage (wer, wie, warum) per Chat oder Formular, am Ende liest die Spielleitung die Lösung vor. 60 bis 90 Minuten reichen aus.
+Wie viele Personen können mitspielen? Die meisten Spiele zum Selbstorganisieren sind für 6 bis 16 Verdächtige geschrieben. Mit Ermittlerteams kann dieselbe Besetzung einen deutlich größeren Call bedienen, weil alle anderen in kleinen Teams ermitteln. Gebuchte Anbieter nennen eigene Grenzen, von wenigen Personen bis zu mehreren Hundert.
+Muss bei allen die Kamera an sein? Nein. Machen Sie die Kamera freiwillig. Wer sie ausgeschaltet lässt, kann mit Namensschild oder Profilbild mitspielen, Notizen machen, Fragen schriftlich stellen oder als Verdächtige oder Verdächtiger nur per Stimme antworten. Das sollten Sie in der Einladung ausdrücklich sagen.
+Welche Plattform eignet sich: Zoom, Teams oder Google Meet? Jede, solange die Spielleitung Breakout-Räume einrichten und den Bildschirm teilen kann. Zoom und Teams bieten Breakout-Räume in den Steuerungen der Organisatorin oder des Organisators an; bei Google Meet hängt es von Ihrem Workspace-Tarif ab, das sollten Sie vor dem Termin prüfen. Wenn keine Räume möglich sind, nutzen Sie je Team einen eigenen Meeting-Link oder einen eigenen Chat-Kanal.
+Wie verhindern wir, dass jemand fremde Geheimnisse liest? Verschicken Sie jedes Rollenheft als eigene PDF nur an die jeweilige Person. Benennen Sie die Datei nach der Figur, nicht nach dem Geheimnis, und bitten Sie darum, sie erst kurz vor dem Spiel zu öffnen. Die Lösung bleibt bei der Spielleitung; posten Sie kein Heft in einem gemeinsamen Kanal.
+Ist ein Krimidinner für die Teamveranstaltung angemessen und datenschutzfreundlich? Ja, wenn Sie ein Spiel ohne Romantik, drastische Inhalte und Trinkzwang wählen, Rollen geschlechtsneutral vergeben und das Schauspielen freiwillig lassen. Aufzeichnungen sind nicht nötig und sollten nur mit Zustimmung aller erfolgen; Rollenhefte enthalten nur erfundene Figuren, Sie müssen also keine personenbezogenen Daten Ihrer Beschäftigten erfassen. Klären Sie bei Bedarf Ihre Vorgaben zu Videokonferenzen mit Datenschutzbeauftragten oder Betriebsrat.
 
 ## https://atelier10e.github.io/agents-web/agent-c/de/guides/online-wichteln-remote-team/
 Shop: Midwinter Mysteries
@@ -8677,7 +8773,7 @@ Virtual Murder Mystery for Remote Teams: Zoom Guide
 Hosting guide · Remote and hybrid teams · Zoom, Teams, Meet
 Virtual Murder Mystery for Remote Teams: Zoom Guide
 To run a murder mystery for a remote team, email each suspect a private character booklet before the call. On the call, keep the suspects in the main video room and send detective teams to breakout rooms. Share one clue sheet on screen at the start of each round, and collect each team's accusation in the chat. A 60 to 90 minute slot is enough, and with detective teams a small cast can serve a big call.
-By Midwinter Mysteries · Published 5 December 2026 · About 9 minutes to read
+By Midwinter Mysteries · Published 5 December 2026 · About 9 minutes to read · Deutsch
 1. Choose a format
 Format How it works Strength Weakness
 Hosted live event A provider's host runs the game on your call Almost no preparation for you Priced per person or per group; needs booking ahead
