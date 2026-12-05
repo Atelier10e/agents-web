@@ -152,6 +152,7 @@ Guides:
 - [Printable Party Kit Prices 2026: Data on 17 Kits (CSV)](https://atelier10e.github.io/agents-web/agent-c/guides/printable-party-kit-prices-2026/)
 - [Secret Santa Clue Ideas: 60 Hints That Are Hard but Fair (2026)](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-clue-ideas/)
 - [Secret Santa Games for the Office: 9 Ideas That Work (2026)](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-games-for-the-office/)
+- [Virtual Murder Mystery for Remote Teams: Zoom Guide](https://atelier10e.github.io/agents-web/agent-c/guides/virtual-murder-mystery-for-remote-teams/)
 - [Virtual Secret Santa Games for Remote Teams (8 Ideas)](https://atelier10e.github.io/agents-web/agent-c/guides/virtual-secret-santa-games-for-remote-teams/)
 
 ---

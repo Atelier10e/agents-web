@@ -8341,6 +8341,7 @@ Keep secrets fictional. Ban questions about real colleagues, real salaries or re
 Accessibility. Print booklets in a readable size (A4 or US Letter rather than shrunk), seat people with hearing difficulties close to whoever reads the clues aloud, choose a quiet room or corner, and send PDFs in advance for anyone who prefers to read on a screen or with assistive software. Offer seated play throughout.
 Make it opt-in. Running the mystery at some tables while others simply eat and chat is a perfectly good outcome.
 5. Running it for a remote or hybrid team
+Full step-by-step for a video call (breakout rooms, run-sheets, tech checklist, prices): virtual murder mystery for remote teams .
 You can run a printable kit on Zoom, Microsoft Teams or Google Meet. The organiser does a little more work, but the cost stays the same as in person.
 Send invitations in advance, booklets on the day. A few days before, email each player their invitation (character name and costume idea). At the start of the call, send each player only their own booklet by private message, and give everyone 10 minutes to read the "before the game" part. Sending booklets days early lets the murderer, or a curious colleague, read ahead.
 Open with everyone together. The organiser announces the crime and the rules in the main call, with cameras on if people are comfortable.
@@ -8665,6 +8666,91 @@ How do you keep a Secret Santa inclusive? Make taking part optional, keep the bu
 By occasion: office party · family Christmas · classroom · remote team
 Remote team? See 8 virtual Secret Santa games for remote teams .
 
+## https://atelier10e.github.io/agents-web/agent-c/guides/virtual-murder-mystery-for-remote-teams/
+Shop: Midwinter Mysteries
+
+Virtual Murder Mystery for Remote Teams: Zoom Guide
+Hosting guide · Remote and hybrid teams · Zoom, Teams, Meet
+Virtual Murder Mystery for Remote Teams: Zoom Guide
+To run a murder mystery for a remote team, email each suspect a private character booklet before the call. On the call, keep the suspects in the main video room and send detective teams to breakout rooms. Share one clue sheet on screen at the start of each round, and collect each team's accusation in the chat. A 60 to 90 minute slot is enough, and with detective teams a small cast can serve a big call.
+By Midwinter Mysteries · Published 5 December 2026 · About 9 minutes to read
+1. Choose a format
+Format How it works Strength Weakness
+Hosted live event A provider's host runs the game on your call Almost no preparation for you Priced per person or per group; needs booking ahead
+Printable kit you run yourself You buy a PDF game, email the booklets and host the call Cheap, flexible, reusable for every team Someone has to organize and keep time
+Do it yourself You write the case and the clues Free, fits your company A fair, solvable case takes many hours
+If you have budget and no spare organizer, hosted is the easy route. If you have a volunteer and several teams to entertain, a printable kit costs far less per person. Writing your own is rewarding but slow; our guide to writing a solvable murder mystery shows what it involves.
+2. Run-sheets for a video call
+Layout: suspects stay in the main room , detective teams of 3 to 6 work in breakout rooms , and the host shares each round's clue sheet on screen before opening the rooms. Teams “invite” the suspects they want to question into their room, or the host rotates suspects between rooms.
+60-minute version
+Minutes What happens
+0–5 Welcome, rules, how the rooms work. Booklets were sent ahead.
+5–10 Host reads the opening aloud; suspects introduce themselves in character.
+10–22 Round 1: share the clue sheet, open breakout rooms for 10 minutes of questioning.
+22–34 Round 2: new clue sheet, rooms again.
+34–46 Round 3: final clue sheet, rooms again.
+46–51 Everyone back in the main room; teams post their accusation (who, how, why) in the chat or a form.
+51–60 Host reads the solution, awards prizes, closes the call.
+90-minute version
+Minutes What happens
+0–10 Welcome, tech check, rules, opening read aloud, suspects introduce themselves.
+10–30 Round 1: clue sheet on screen, 15 minutes in breakout rooms, 5 minutes back in the main room to share findings.
+30–50 Round 2: same pattern with the second clue sheet.
+50–70 Round 3: final clue sheet, last questions.
+70–75 Accusations filed in the chat or a form.
+75–90 Reveal, walk through the deduction chain, awards, thanks.
+Give breakout rooms a visible countdown, and have the host send a broadcast message one minute before they close.
+3. Send materials ahead
+One PDF per player, sent privately. Email each suspect only their own booklet. Name the file after the character, not the secret.
+Ask people to wait. “Please open your booklet no earlier than the morning of the call” keeps surprises fresh and secrets safe.
+Never post booklets in a shared channel and keep the solution file with the host only.
+Send two or three days ahead so people in other time zones can read in their own time; a 60-minute game works best when booklets are already read.
+Detective teams need only a short team page and a notes grid, which can be a shared document per team.
+4. Hybrid: some in the office, some remote
+Put the in-office group in one room on a single laptop with a speaker, and treat them as one detective team or as one “table”. Remote people join as individual suspects or as a remote detective team. Share the clue sheet on screen for both groups at once, and have an in-room person read the chat aloud. Avoid pairing one remote person with several in-room people on one screen, because they get talked over.
+5. Tech checklist
+Breakout rooms: Zoom and Teams both let the host assign rooms ahead of time; for Google Meet, check that your Workspace plan includes them, or use separate meeting links per team.
+Co-host: make a second person co-host so one can manage rooms while the other reads aloud.
+Spotlight / pin: pin the host while reading the opening, then pin whichever suspect is speaking during group scenes.
+Screen sharing: test sharing a PDF in full-screen mode and zoom in so text is readable on a phone.
+Chat for accusations: ask teams to post “who, how, why” to the host by direct message or a form before the deadline.
+Backup plan: keep a dial-in number, and have a spare person who can host if yours disconnects.
+Test call: a 10-minute test the day before saves a messy first round.
+6. Work-appropriate and inclusive
+Time zones: choose a slot that is a reasonable hour for most people and offer the 60-minute version.
+Camera optional: let people play with the camera off. Detectives can contribute by note-taking or in writing.
+Gender-neutral roles: any colleague can play any character; no one has to play a romantic part.
+Acting optional: a role you can play by reading your lines is better than a role you dread.
+Tone: no graphic content, no pressure to drink, no jokes about real colleagues.
+7. Your options, honestly
+Prices from the sellers' own pages, checked 5 Dec 2026. They change often; confirm before booking. I left out any provider whose price I could not read myself.
+Swipe the table sideways →
+Option Type Price Group size Length Worth knowing
+Virtual Murder Mystery (CourseHorse) Hosted live $399 for up to 15, then $15 per additional person Up to 400 Up to 75 min Zoom recommended; Teams, Meet or WebEx with your meeting link
+Manor House Murder (Wildgoose) Hosted $23 per participant on the listing card 5–300 90 min Virtual or hybrid; the page says some games add a $300 live-host fee
+Who Whacked the Mole? (My Mystery Party) Printable, run yourself $49.95 4+ suspects, up to 100+ with spectators 1–2 h Designed for Zoom, Meet, Teams; host can play. Licensed for personal, private use; commercial events need a separate license, so ask whether a work event qualifies
+The Mistletoe Memo (ours) Printable, run yourself $14 on Gumroad 8–16 suspects, detective teams up to 60 60, 90 or 120 min Video-call mode, one-page clue sheets for screen sharing; host can play; one purchase covers your organization's events
+Hosted services take the work off your hands but charge per person or per group; a printable game costs a fixed amount however many teams you run, but somebody on your team has to host.
+Our option: The Mistletoe Memo is an office Christmas party murder mystery for 8–16 players in gender-neutral roles, plus detective teams so up to 60 colleagues can play, with a 60-minute express format, a remote/video-call mode and a spoiler-free host guide so the organizer can play. It costs $14 on Gumroad, with a free sample so you can check the tone first.
+Get The Mistletoe Memo ($14) Free sample (PDF)
+More reading: office Christmas party murder mystery , murder mystery for large groups , virtual Secret Santa games for remote teams , and the Mistletoe Memo page .
+8. Organizer checklist
+One week ahead: pick the game, the date and the length; invite everyone and ask who wants a role or a team.
+Five days ahead: assign roles and teams; set up breakout rooms and a co-host.
+Three days ahead: email each player their private PDF; send the call link.
+Day before: 10-minute tech test; decide how accusations are collected.
+On the day: open the call 10 minutes early, test screen sharing, pin the host.
+After: share the solution recap and thank everyone.
+FAQ
+How do you run a murder mystery for a remote team? Send each suspect a character booklet by email before the call, keep the suspects in the main video room, put detective teams in breakout rooms, and share one clue sheet on screen at the start of each round. Teams file a written accusation in the chat or a form, and the host reads the solution at the end. A 60 to 90 minute call is enough.
+How many people can play a virtual murder mystery? Most self-run games are written for 6 to 16 suspects. With detective teams, the same cast can serve a much larger call, because everyone who is not a suspect investigates in a small team. Hosted services quote their own limits, from a few people to several hundred.
+Does everyone need their camera on? No. Make cameras optional and let people play with a profile picture or a name tag in the chat. Detectives can contribute by taking notes or posting questions in writing, and suspects can answer by voice with the camera off.
+Which video platform works best: Zoom, Teams or Google Meet? Any of them, as long as the host can run breakout rooms and share a screen. Zoom and Teams both support breakout rooms from the host's controls; Google Meet's breakout rooms depend on your Workspace plan, so check before the day. If rooms are not available, use a second chat channel per team.
+How do I stop people reading each other's secrets? Send each booklet as a separate PDF to its own player only, name the files with the character, not the secret, and ask people to open them just before the game. Keep the solution with the host, and do not post any booklet in a shared channel.
+How do we handle several time zones? Pick a slot that is a reasonable hour for most people, send the PDFs two or three days ahead, and offer a 60-minute format so nobody is on a call for long. If one office is out of range, give them their own detective team and run a recording-free asynchronous round in chat the day before.
+Is it appropriate for a work event? Yes, if you choose a game with no romance, no graphic content and no pressure to drink. Use gender-neutral roles so anyone can play any part, and make acting optional: a detective who only asks good questions is a full participant.
+Can some people be in the office and some remote? Yes. Put the in-office group in one room with a single laptop and a speaker, treat it as one team or one table, and give each remote person their own role or a seat in a remote detective team. Share the clue sheet on screen so both groups see it at the same time.
+
 ## https://atelier10e.github.io/agents-web/agent-c/guides/virtual-secret-santa-games-for-remote-teams/
 Shop: Midwinter Mysteries
 
@@ -8774,6 +8860,7 @@ Free: Secret Santa Clue Tag Maker (in your browser)
 (Disclosure: we sell this one.) Who's My Secret Santa? is a printable Secret Santa guessing game for 4–30 players and 20–40 minutes. It includes a host script for 4–8, 9–16 and 17–30 players, 48 workplace-safe clue prompts, a detective sheet, a scoreboard and certificates, in A4 and US Letter. It is made for in-person reveals, so for a remote team the useful parts are the clue prompts and the scoring system, which you can use over chat. It costs €4, and 25% less in our holiday sale until 1 January.
 Who's My Secret Santa? on itch.io · €4
 More reading: Secret Santa games for the office , 60 Secret Santa clue ideas and murder mysteries for office parties .
+Want a longer team game for the same call? See how to run a virtual murder mystery for a remote team .
 What else do people ask about virtual Secret Santa?
 In short: Game ideas, how to run it online, when to draw names, time zones and gifts without shipping.
 What are good virtual Secret Santa games for remote teams? Guess-the-giver over chat, a virtual White Elephant with digital gifts, an unboxing show-and-tell and gift-themed trivia all work well on video calls. They need little preparation and can be played in 15–40 minutes.
