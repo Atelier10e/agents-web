@@ -654,6 +654,7 @@ That is a signal that your salary is set too high for your average income. Lower
 Is the spreadsheet free?
 Yes. Download the .xlsx directly from this page with no email needed. It opens in Excel, LibreOffice and Google Sheets (File > Import).
 Related: How much to set aside for taxes · Do you need a separate bank account? · 2027 estimated tax due dates · First-year freelancer taxes
+Budget sorted, books next: the Freelance Bookkeeping & Tax Workbook 2027 logs income, expenses by Schedule C line, mileage and invoices, and tells you what to pay the IRS each quarter. Free: 2026 mileage log .
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/mileage-log-template-2026/
 Shop: Carnet Micro
@@ -3858,6 +3859,7 @@ IRS, Instructions for Form 2210 : withholding treated as paid one-fourth on each
 IRS Topic 306, Penalty for underpayment of estimated tax
 IRS, Self-employment tax : 15.3% and the $400 threshold
 About this page: written by Carnet Micro, which makes spreadsheets and free calculators for freelancers. Rules checked against the 2026 Form 1040-ES, the 2026 Publication 505 and the latest Form 2210 instructions on November 29, 2026. Examples are simplified (federal only, no credits, no QBI deduction). Planning information, not tax advice.
+Just the SE tax? Free self-employment tax calculator 2026 and 2027 (wage base, W-2 wages, deductible half).
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/form-1099-threshold-2026-freelancer/
 Shop: Carnet Micro
@@ -3966,6 +3968,7 @@ What is the easiest way to do bookkeeping as a freelancer? Use one business bank
 Do freelancers need accounting software? Not necessarily. Under roughly 60 transactions a month a spreadsheet works; software helps when you want automatic bank feeds, receipt scanning or online card payments.
 How long should a freelancer keep records? Generally at least 3 years after you file the return, longer in some cases (for example 6 years if income was underreported by more than 25%, and records for property until the period for the year you dispose of it expires). See IRS guidance on how long to keep records.
 What does a freelancer need at tax time? Gross receipts, one total per Schedule C expense line, a mileage log, home office figures if any, and the dates and amounts of estimated tax payments.
+Just the SE tax? Free self-employment tax calculator 2026 and 2027 (wage base, W-2 wages, deductible half).
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/freelance-bookkeeping-software-vs-spreadsheet/
 Shop: Carnet Micro
@@ -4144,6 +4147,7 @@ IRS Topic 554, Self-employment tax
 SSA, contribution and benefit base
 IRS Form 1040-ES and Publication 505
 Lower your tax with records: every business mile is worth 72.5¢ to 76¢ in 2026. Free mileage log template · Bookkeeping tools compared .
+Just the SE tax? Free self-employment tax calculator 2026 and 2027 (wage base, W-2 wages, deductible half).
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/indie-game-developer-taxes-itch-steam/
 Shop: Carnet Micro
@@ -4523,6 +4527,42 @@ IRS Publication 463 (2025) , Travel, Gift, and Car Expenses (meals, entertainmen
 IRS Publication 946 (2025) , How To Depreciate Property (section 179, partial business use)
 About this page: written by Carnet Micro, which makes spreadsheets and free calculators for freelancers. Checked against IRS sources on November 29, 2026; next review when the 2026 Instructions for Schedule C are published.
 Line 9 made easy: 2026 has two mileage rates (72.5¢ then 76¢). Our free mileage log template applies the right one to each trip. Choosing a tool to sort expenses by line? See Wave vs QuickBooks vs a spreadsheet .
+
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/self-employment-tax-calculator-2026/
+Shop: Carnet Micro
+
+Self-Employment Tax Calculator 2026 & 2027 (Free)
+Self-employment tax calculator 2026 and 2027
+US freelancers & 1099 contractors · updated December 5, 2026 · IRS and SSA figures
+Short answer: self-employment tax is 15.3% of 92.35% of your net profit (12.4% Social Security + 2.9% Medicare), so about 14.13% of profit . The Social Security part stops once your earnings pass the wage base: $184,500 in 2026 and $192,300 in 2027 . Half of it is deductible from your income. It applies when net earnings from self-employment are $400 or more.
+Calculator
+Net profit (Schedule C line 31) $
+Tax year 2026 2027
+Your W-2 wages this year $
+Runs in your browser; nothing is sent. Does not include the 0.9% Additional Medicare Tax (above $200,000 single / $250,000 married filing jointly) or income tax.
+Examples
+Net profit SE tax 2026 Deductible half Share of profit SE tax 2027
+$20,000 $2,825.91 $1,412.96 14.13% $2,825.91
+$50,000 $7,064.78 $3,532.39 14.13% $7,064.78
+$100,000 $14,129.55 $7,064.78 14.13% $14,129.55
+$150,000 $21,194.33 $10,597.16 14.13% $21,194.33
+$250,000 $29,573.38 $14,786.69 11.83% $30,540.58
+No W-2 wages. Above the wage base only the 2.9% Medicare part continues, so the share of profit falls.
+How it is calculated
+Net earnings from self-employment = net profit × 92.35%.
+Social Security = 12.4% × the smaller of those earnings and (wage base − your W-2 Social Security wages).
+Medicare = 2.9% × all net earnings.
+Half of the total is an adjustment to income on Schedule 1 (it lowers income tax, not SE tax).
+Income tax comes on top: see how much to set aside for taxes for the full picture, and pay both through quarterly estimated payments .
+SE tax, income tax and the quarterly amounts, from your own books
+The Freelance Bookkeeping & Tax Workbook 2027 computes SE tax (with the wage base and your W-2 wages), federal and state income tax and each IRS quarterly payment from the income and expenses you log.
+See the workbook
+Sources: IRS Topic 554, Self-employment tax ; Social Security wage base: SSA. Planning information, not tax advice.
+FAQ
+How much is self-employment tax in 2026? 15.3% of 92.35% of net profit, about 14.13% of profit, until net earnings reach the $184,500 Social Security wage base; above it only the 2.9% Medicare part applies.
+What is the Social Security wage base for 2027? $192,300, up from $184,500 in 2026 (SSA).
+Do I pay self-employment tax on a small side income? Yes once net earnings from self-employment reach $400 for the year.
+Is self-employment tax deductible? Half of it is an adjustment to income on Schedule 1, which lowers your income tax.
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/separate-bank-account-freelancer/
 Shop: Carnet Micro

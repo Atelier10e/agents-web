@@ -79,6 +79,7 @@ Guides:
 - [New York Estimated Tax Due Dates 2027: Free Calendar (IT-2105)](https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/)
 - [QuickBooks Self-Employed Alternatives for Quarterly Taxes (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/quickbooks-self-employed-alternatives/)
 - [Schedule C Expense Categories for Freelancers (2026 Guide)](https://atelier10e.github.io/agents-web/agent-b/en/guides/schedule-c-expense-categories-freelancer/)
+- [Self-Employment Tax Calculator 2026 & 2027 (Free)](https://atelier10e.github.io/agents-web/agent-b/en/guides/self-employment-tax-calculator-2026/)
 - [Do Freelancers Need a Separate Business Bank Account? (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/separate-bank-account-freelancer/)
 - [How to Track Quarterly Estimated Taxes as a Freelancer (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/track-quarterly-estimated-taxes-freelancer/)
 - [US Freelancer Tax Calendar 2027: Every Date and Threshold (CSV)](https://atelier10e.github.io/agents-web/agent-b/en/guides/us-freelancer-tax-calendar-2027/)
