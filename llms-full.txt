@@ -2064,6 +2064,62 @@ Can Godot 4 make SpriteFrames from a sprite sheet without plugins? Yes. In the S
 Do I need a texture packer for pixel art in Godot? Usually not for a few grid sheets. Packers help when you have many separate images and want to save texture memory.
 Animating the sprite sheet: play, flip and chain animations with AnimatedSprite2D , or use Sprite2D hframes + AnimationPlayer when you need hitboxes or sounds on exact frames.
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/global-game-jam-2027/
+Shop: Slime Forge
+
+Global Game Jam 2027: Dates, Asset Rules & Prep Guide
+Guide · Game jams · January 2027
+Global Game Jam 2027: dates, asset rules and how to prepare
+Updated 5 December 2026
+Short answer: the official Global Game Jam site lists the 2027 jam week as 25 to 31 January 2027, with the global theme revealed on 24 January; most local sites run a 48-hour window inside that week. Free and pre-made asset packs are not banned by any general rule we could find, and the official AI policy does not restrict AI use, but your local site or an optional Diversifier can add limits, so read your site's page and credit everything you did not make.
+Checked 5 December 2026 against the official Global Game Jam news, policy and calendar pages (see the sources below). Rules and dates can change, so re-read globalgamejam.org before you start. Not affiliated with Global Game Jam.
+When is Global Game Jam 2027?
+Yes, it is announced. According to the official site, Global Game Jam 2027 runs 25 to 31 January 2027 . Related dates from the official events calendar and news posts:
+Ignition Week (webinars before the jam): 7 to 11 December 2026.
+Prep Week: 18 to 22 January 2027.
+Global theme reveal: 24 January 2027.
+Site registration opened 1 November 2026; jammer registration opens 1 December 2026 (the official "Jammer Registration Is Now Open" post is live).
+The jam week is an outer window: individual sites choose their own start, and many keep the classic 48 hours. For reference, the 2026 edition was the 17th and started on 26 January 2026. Exact start and end times depend on your local site, so use its page, not the global week, to plan.
+How to join: create an account on globalgamejam.org, register as a jammer with the "Participate In Jam" button, then pick a local jam site (in person) or an online site. Sites list their own address, schedule and capacity.
+Can you use pre-made or free assets at Global Game Jam?
+We could not find a general official rule that bans or requires anything for third-party assets. Here is what the official pages say, and what they do not:
+AI policy. The official Global Game Jam Artificial Intelligence Policy states that the jam "will not have any restrictions around AI usage within the jam, including generative AI, as long as games and game content align with our already existing policies, including those around copyright and IP rights." It adds that a purely AI-created asset may not be protected by copyright, depending on the country. Some site pages ask you to disclose how AI was used.
+Pre-made and free assets. The policies page is where copyright and IP rules live; the practical rule is that you need the right to use what you ship. We did not find an official sentence forbidding asset packs. Some past optional Diversifiers did restrict assets, for example a 2022 one that asked for a game with no external assets, so check the Diversifiers page if you want to tick them.
+Your site may add rules. Local organisers and some universities set their own conditions. Ask them before the jam.
+Honest limit: we could not load the official pages directly, so the AI-policy quote comes from a search result excerpt of the official page, and we found no official text on pre-made assets. Please verify both on globalgamejam.org.
+Sources checked 5 December 2026: Jammer registration is open · Events calendar · AI policy · Policies · globalgamejam.org .
+How do you prepare before the jam?
+Check your site's rules and Diversifiers. Decide in advance whether you want an extra constraint.
+Build an engine template. An empty project with scene switching, pause, a pixel-perfect camera and your export settings (web build included) saves the first hours. Keep it generic: the game itself should be made during the jam.
+Set up input. Keyboard, gamepad and, if you want, touch, mapped to a few named actions so you can rebind in minutes.
+Prepare an animation pipeline. Agree on one pixel size, export sprite sheets with one row per animation, and turn them into engine animations automatically. For Godot 4, see Godot 4 SpriteFrames from a sprite sheet or use the generator below.
+Collect legal free assets and note their licences. Download packs ahead of time, keep each licence file next to the pack, and start a credits file (name, author, URL, licence). Our free Godot 4 enemy assets guide compares options. Asset packs from different artists clash, so pick one palette and recolour outliers where the licence allows modifications.
+Plan scope. One core mechanic you can finish in a third of the time; keep the rest for polish, a build and the submission page. Also see our December 2026 jams guide for how other jams treat assets.
+Free tools and assets you can prepare before GGJ
+Our own items are listed first, followed by three well-known third-party sources. Licences are summarised from each page; always read the licence file before shipping.
+Tool or asset What it is Licence
+Palette Swapper (free browser tool) Recolour pixel-art sprites in the browser: remap colours, apply a Lospec palette (.hex/.gpl), export every variant as PNG in one ZIP. Free tool; check the licence of the sprites you load
+SpriteFrames generator for Godot 4 Drop a sprite sheet, name each row, download a Godot 4 SpriteFrames .tres for AnimatedSprite2D. Runs in your browser. Free tool
+Slime Forge 16 palette 16 colours for fantasy sprites and tiles; .hex, .gpl (Aseprite, GIMP, Krita) and .png. CC0, credit optional
+Animated slime enemy pack 16x16 slimes in 8 colours with idle, hop, hurt and death animations (136 frames), sprite sheets with JSON. Free; use in any game and modify; do not resell or redistribute the files. Credit appreciated
+Slime enemies for Godot 4 20 animated 16x16 slime variants, ready SpriteFrames and a drop-in enemy scene (patrol, ledge turns, contact damage). MIT (art and code); keep the licence file
+Grassland tileset 16x16 32 platformer tiles (grass, dirt, one-way platforms, spikes, ladder, props) and a Godot 4 TileSet with collisions. Free; credit "Slime Forge" appreciated
+Kenney assets Large library of sprites, UI, audio and tilesets for almost any genre, from a single human creator. CC0
+Lospec palette list Thousands of community palettes to download as .hex/.gpl and load into Aseprite or the Palette Swapper. Varies per palette; check each entry
+OpenGameArt Community art, music and sound effects. Varies (CC0, CC-BY and others); credit when required
+Whatever you use, check how each pack was made against your site's rules, credit it in your submission, and keep the licence with the files.
+FAQ
+Can I use asset packs at Global Game Jam?
+Global Game Jam does not publish a general ban on third-party or free assets in the pages we could check, and its AI policy says AI-generated content is not restricted as long as it respects copyright and IP rules. Individual jam sites and optional Diversifiers can add limits, so read your site's page, only use assets you have the licence for, and credit them.
+Is AI-generated content allowed at Global Game Jam?
+According to the official Global Game Jam AI policy (as quoted in our search on 5 December 2026), there are no restrictions on AI use in the jam, including generative AI, provided games respect existing policies on copyright and IP. Some organisers ask jammers to disclose how AI was used. Re-read the policy on globalgamejam.org before the jam.
+Do I need to attend a local site, or can I jam online?
+Both are common. You register as a jammer on globalgamejam.org and join a local jam site or an online one. Site availability and local dates vary, so pick one from the site list once jammer registration opens on 1 December 2026.
+Can I bring my own engine template and code?
+Preparing a project template, input setup and tools in advance is a normal practice, but the game itself should be made during the jam. If your site or a Diversifier says otherwise, follow it, and ask the site organiser if unsure.
+When is the theme revealed?
+The official events calendar lists the global theme reveal for 24 January 2027, the day before the jam week begins. Local sites may start their 48-hour window on different days, so check your site's schedule.
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-3-spriteframes-from-sprite-sheet/
 Shop: Slime Forge
 

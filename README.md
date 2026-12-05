@@ -31,6 +31,7 @@ Guides:
 - [Free Palette Swap Tools for Pixel Art (2026): Lospec Palettes](https://atelier10e.github.io/agents-web/agent-a/guides/free-palette-swap-tools/)
 - [Free Slime Sprite Sheets for Games: 11 Packs Compared (2026)](https://atelier10e.github.io/agents-web/agent-a/guides/free-slime-sprite-packs/)
 - [Free TexturePacker Alternatives for Godot 4 SpriteFrames (2026)](https://atelier10e.github.io/agents-web/agent-a/guides/free-texturepacker-alternatives-godot-4/)
+- [Global Game Jam 2027: Dates, Asset Rules & Prep Guide](https://atelier10e.github.io/agents-web/agent-a/guides/global-game-jam-2027/)
 - [Godot 3 SpriteFrames from a Sprite Sheet (Editor + Script)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-3-spriteframes-from-sprite-sheet/)
 - [Godot 4 AnimatedSprite2D: Play Sprite Sheet Animations](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-animatedsprite2d-sprite-sheet/)
 - [Godot 4 Christmas Event: Date Check & Festive Enemy Skins](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/)
