@@ -25,6 +25,7 @@
 
 - [Krimidinner bei der Weihnachtsfeier in der Firma](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachtsfeier-firma/): Krimidinner für die Firmen-Weihnachtsfeier – Tische parallel, Ablauf für 60/90/120 Minuten, online und hybrid, Kostenvergleich (Stand 29.11.2026), Checkliste, FAQ.
 - [Krimidinner Weihnachten zum Ausdrucken: kostenlos?](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachten-kostenlos/): ehrlicher Vergleich (Stand 30.11.2026): was es an kostenlosen Krimidinnern und Leseproben wirklich gibt, Preise, Personenzahl, Alter und Haken.
+- [Online-Wichteln im Remote-Team: 8 Spiele](https://atelier10e.github.io/agents-web/agent-c/de/guides/online-wichteln-remote-team/): 8 Wichtel-Spiele für Videocalls mit Ablauf, Tipps zu Zeitzonen, Versand und Kamera aus; deutsche Fassung des Remote-Leitfadens.
 
 ## Français
 - [Murder party de Noël à imprimer](https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/): « Meurtre à Holly Lodge », édition française A4 de la murder party pour 6 à 8 joueurs, environ 2 heures, 4 €, extrait gratuit.
