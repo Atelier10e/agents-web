@@ -107,6 +107,7 @@ Guides:
 - [Krimidinner Weihnachten zum Ausdrucken: kostenlos?](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachten-kostenlos/)
 - [Krimidinner Weihnachtsfeier Firma: Ablauf, Kosten, Tipps](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachtsfeier-firma/)
 - [Krimidinner zu Hause organisieren: Anleitung für Weihnachten](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/)
+- [Online-Wichteln im Remote-Team: 8 Spiele für den Videocall](https://atelier10e.github.io/agents-web/agent-c/de/guides/online-wichteln-remote-team/)
 - [Murder party de Noël gratuite à imprimer : comparatif](https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-noel-gratuite/)
 - [Organiser une murder party de Noël : guide complet à imprimer](https://atelier10e.github.io/agents-web/agent-c/fr/guides/organiser-une-murder-party-de-noel/)
 - [Christmas Murder Mystery for 6 Players: Printable Kits Compared](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-for-6-players/)
