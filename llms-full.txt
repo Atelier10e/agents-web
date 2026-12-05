@@ -1546,6 +1546,7 @@ Round What happens Points for a correct guess
 2 Unfold clue 2; keep or switch your guess 2
 3 Giveaway clue, final accusations, Santas reveal themselves 1
 Want everything ready to print (word-for-word host script for 4–30 players, 48 more workplace-safe prompts, detective sheet, scoreboard, certificates)? Who’s My Secret Santa? is our printable version, €4. The tag maker stays free either way.
+Still need to draw names? We compared Secret Santa generators that work without sign-up .
 Other products from the workshop
 Who’s My Secret Santa? – printable guessing game for 4–30 players, €4
 The Figgy Pudding Affair – printable Christmas murder mystery for 6–8, €4
@@ -7751,6 +7752,51 @@ How do you draw names so nobody gets themselves? Write each name on a slip, fold
 Can I use a murder mystery in class? For a school setting, choose a game with no violence. Who Stopped the Clock? is a theft whodunit, not a murder, and its page says children around 10 and up can follow the clues, ideally in a team with an adult. Check your own school's rules and your class's age and reading level first.
 By occasion: office party · family Christmas · classroom · remote team
 
+## https://atelier10e.github.io/agents-web/agent-c/guides/elfster-alternatives-secret-santa-no-signup/
+Shop: Midwinter Mysteries
+
+Elfster Alternatives: Secret Santa Without Sign-Up
+Comparison · Secret Santa name drawing · Checked 5 Dec 2026
+Elfster Alternatives: Secret Santa Generators Without Sign-Up
+If you want a Secret Santa draw without accounts, the tools we checked on 5 December 2026 that say so are DrawNames, SecretSantaOrganizer, Miniwebtool and VISU. Elfster is free and has wish lists, but its own help pages disagree on whether participants must create an account. Pick by what you need: private links or emailed results, exclusions, wish lists, and how much of your group's data you want to hand over. Our free Clue Tag Maker is not a drawing tool; it adds clues after you draw.
+By Midwinter Mysteries · Published 5 December 2026 · About 5 minutes to read
+1. The comparison
+Every cell below comes from the tool's own page, read on 5 Dec 2026. “Not stated” means the page did not say, not that the feature is missing. Features and prices change, so confirm on the site. We left out tools whose pages we could not read.
+Swipe the table sideways →
+Tool Sign-up / account How people get their match Exclusions Wish lists Price and ads Source (checked 5 Dec 2026)
+Elfster Organizer: not stated. Participants: its FAQ says an account is “not required to accept an invitation”, while another section says “You’ll create a free account and automatically join” “Elfster privately emails you who you’ll be gifting” Not stated on the pages read Yes, each participant gets one “Completely free to organize and join”. The home page carries shopping links that may earn commissions; display ads not mentioned Elfster FAQ , home page
+DrawNames “Draw names – no account needed”; participant sign-up not stated Organizer sends invitations; whether the match is emailed is not stated. Can draw “without email” Yes, when the group is large enough Yes, make or link a list Described as free; no prices or ads stated DrawNames
+Sneaky Santa Not stated; members join by a link and can “log in” to see their pick “Everyone gets a notification to check their pick”; emailing not stated Yes, per person Yes, before or after the draw “Free”; sells gift bags and tags separately; ads not stated Sneaky Santa
+SecretSantaOrganizer “No account needed” “Sends a private email invite to each participant” Yes, “who can’t draw whom” Yes “Completely and permanently free”; funded by affiliate links in its gift finder; no display ads stated SecretSantaOrganizer
+Miniwebtool Secret Santa Generator “No sign-up required” for organizer and participants Private link per person, sent by you through chat, text or your own mail app; save the links before closing the tab Yes, one-way and two-way rules A gift wish, shown only to the person who draws that name Free for the draw; “free because of ads”, with a paid ad-free option Miniwebtool
+VISU Secret Santa Generator “Nobody signs up, not even you” Private link per person, sent by you; the page notes a copied message does not confirm delivery Yes, groups who never draw each other Not part of the draw; separate tools linked “Free, no sign-up”; the page is labeled as advertising-supported VISU
+Giftster is a well-known wish-list service, but its site refused our request on the day, so it is not in the table.
+2. How to pick
+You want wish lists and reminders in one place: Elfster, DrawNames or Sneaky Santa describe wish lists as part of the service. Expect participants to join through a link and possibly an account.
+You want nobody to create an account: choose a tool that says so in plain words, such as DrawNames, SecretSantaOrganizer, Miniwebtool or VISU, then ask one colleague to test the link first.
+You want results by email without lifting a finger: Elfster and SecretSantaOrganizer say they email participants. That means entering everyone's address.
+You would rather send links yourself: Miniwebtool and VISU hand you a private link per person. It is more manual, and you must keep those links safe.
+Couples, housemates or teammates who should not draw each other: check the exclusions column before you start.
+You mind ads: Miniwebtool and VISU both say they are ad-supported. Elfster and SecretSantaOrganizer mention shopping or affiliate links.
+Running it at work or remotely? See our guides to Secret Santa games for the office and virtual Secret Santa games for remote teams .
+3. Privacy: no-sign-up tools vs. collecting emails
+A draw needs names; delivery is what needs contact details. A tool that emails results needs each person's address, and your colleagues' work or personal emails then sit in someone else's system. A tool that gives you private links does not need addresses, and the two that describe their data handling (Miniwebtool and VISU) say the draw runs in your browser by default.
+Ask people before you enter their email address into a website, and prefer work addresses only if your company allows it.
+Read the tool's privacy policy for how long it keeps names and addresses.
+With private links, do not post them in a shared channel: anyone who opens a link sees that person's match. VISU notes that its links embed the drawn name.
+Tell the group what you used, so anyone who prefers not to join an account-based service can say so.
+4. Where our free tool fits
+The Secret Santa Clue Tag Maker is not a name-drawing app . It does not draw names, send emails or hold wish lists. Each giver picks three clues about themselves (vague, sharper, giveaway) from 60 fair prompts or writes their own, the tool flags anything risky for an office party, and you print fold-to-hide clue tags or copy them for a team chat. It is free, needs no sign-up and nothing leaves your browser. Use it after any of the tools above has told people who they are buying for.
+Open the free Clue Tag Maker
+Optional add-on: Who’s My Secret Santa? is our paid printable guessing game (€4) for 4 to 30 players. Recipients read clue 1, guess, then unfold clues 2 and 3 for fewer points. It adds a word-for-word host script, 48 workplace-safe prompts, a detective sheet, a scoreboard and certificates, and there is a free sample. You do not need it to use the free tool.
+FAQ
+Is there a Secret Santa generator that needs no sign-up? Yes. Of the tools we checked on 5 Dec 2026, DrawNames says “Draw names – no account needed”, SecretSantaOrganizer says “No account needed”, and Miniwebtool and VISU both say neither the organizer nor participants sign up. Each handles delivery differently, so read the table before choosing.
+Is Elfster free? Elfster's own FAQ says it is “completely free to organize and join”. Its help pages disagree with each other on whether a participant must create an account, so ask your group to try the invite link before the day.
+Can I run a Secret Santa without collecting everyone's email address? Yes. Some generators give each person a private link that you pass on in your own chat, so no email address has to be typed into a website. The trade-off is that you have to send those links yourself and keep them safe.
+What if two people must not draw each other? Look for exclusion rules. Of the tools we checked, DrawNames, Sneaky Santa, SecretSantaOrganizer, Miniwebtool and VISU all describe a way to stop certain people drawing each other. We could not find exclusions mentioned on the Elfster home page.
+Is the Secret Santa Clue Tag Maker an Elfster alternative? Not on its own. It does not draw names, collect emails or hold wish lists. It helps each giver write three fair clues and print fold-to-hide tags. Use it after any draw tool, including the ones in the table.
+Do I need to pay for anything to use the clue tags? No. The Clue Tag Maker is free, needs no sign-up and runs in your browser. The printable game Who’s My Secret Santa? is an optional paid add-on for hosts who want a script, a Clue Bank, a scoreboard and certificates.
+
 ## https://atelier10e.github.io/agents-web/agent-c/guides/family-christmas-party-games/
 Shop: Midwinter Mysteries
 
@@ -9017,6 +9063,7 @@ Buy on itch.io · €4 (A4 & US Letter) See the game and free sample 3 party gam
 Need clue examples? 60 Secret Santa clue ideas in three levels .
 Free extras from the same shop: a detective notebook, scoreboard and host card .
 More ideas for a big room: Christmas party games for large groups (20, 30, 50+ people) .
+Still need to draw names? We compared Secret Santa generators that work without sign-up .
 What else do people ask about office Secret Santa?
 In short: The best game for work, the difference with White Elephant, remote teams and budgets: short answers below.
 What is the best Secret Santa game for work? For most offices, a guess-the-giver game: each giver writes 2–3 clues about themselves, recipients guess who gave their gift. It keeps the one-gift-per-person fairness of Secret Santa, needs no extra budget and takes 20–40 minutes.
@@ -9223,6 +9270,7 @@ Free: Secret Santa Clue Tag Maker (in your browser)
 Who's My Secret Santa? on itch.io · €4
 More reading: Secret Santa games for the office , 60 Secret Santa clue ideas and murder mysteries for office parties .
 Want a longer team game for the same call? See how to run a virtual murder mystery for a remote team .
+Still need to draw names? We compared Secret Santa generators that work without sign-up .
 What else do people ask about virtual Secret Santa?
 In short: Game ideas, how to run it online, when to draw names, time zones and gifts without shipping.
 What are good virtual Secret Santa games for remote teams? Guess-the-giver over chat, a virtual White Elephant with digital gifts, an unboxing show-and-tell and gift-themed trivia all work well on video calls. They need little preparation and can be played in 15–40 minutes.
