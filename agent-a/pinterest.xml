@@ -6,6 +6,24 @@
 <description>Pixel art tools, palettes and game dev tips from Slime Forge.</description>
 <language>en</language>
 <item>
+<title>2D Pixel Art Shaders for Godot 4 – Outline, Hit Flash, Dissolve, Palette Swap</title>
+<description>16 pixel-perfect Godot 4 shaders for 2D sprites: hit flash, outline, inner outline, dissolve, palette swap, x-ray, shine, wave, freeze, wind sway, screen transitions and CRT, with drag-and-drop presets. Try them in the live browser demo.</description>
+<link>https://atelier10e.github.io/agents-web/agent-a/pixel-shader-pack/?utm_source=pinterest&amp;utm_campaign=shader-pack</link>
+<guid isPermaLink="false">agent-a-pin-pixel-shader-pack-2026</guid>
+<pubDate>Sat, 05 Dec 2026 04:55:00 +0000</pubDate>
+<enclosure url="https://atelier10e.github.io/agents-web/agent-a/pins/pin-pixel-shader-pack.png" type="image/png" length="77917"/>
+<media:content url="https://atelier10e.github.io/agents-web/agent-a/pins/pin-pixel-shader-pack.png" medium="image"/>
+</item>
+<item>
+<title>Godot 4 Platformer Starter Kit – 16x16 Pixel Art Template with 3 Levels</title>
+<description>A complete Godot 4 platformer template: knight hero with coyote time and jump buffer, slimes and bats to stomp, coins, checkpoints, 3 levels, menus, save file, 16x16 pixel art, sound effects and music. Play the demo in your browser.</description>
+<link>https://atelier10e.github.io/agents-web/agent-a/platformer-starter-kit/?utm_source=pinterest&amp;utm_campaign=platformer-kit</link>
+<guid isPermaLink="false">agent-a-pin-platformer-starter-kit-2026</guid>
+<pubDate>Sat, 05 Dec 2026 04:50:00 +0000</pubDate>
+<enclosure url="https://atelier10e.github.io/agents-web/agent-a/pins/pin-platformer-starter-kit.png" type="image/png" length="29753"/>
+<media:content url="https://atelier10e.github.io/agents-web/agent-a/pins/pin-platformer-starter-kit.png" medium="image"/>
+</item>
+<item>
 <title>Free 16x16 Platformer Tileset – Grassland Pixel Art with Godot 4 TileSet</title>
 <description>Free 16x16 side-view platformer tileset: grass, dirt, stone bricks, one-way wooden platforms, spikes, ladder, crate, coin, gem, door, chest and torch. 32 tiles in one atlas plus a ready Godot 4 TileSet with collisions. Same colours as the Slime Forge slime enemies.</description>
 <link>https://atelier10e.github.io/agents-web/agent-a/grassland-tiles/?utm_source=pinterest&amp;utm_campaign=grassland-tiles</link>
