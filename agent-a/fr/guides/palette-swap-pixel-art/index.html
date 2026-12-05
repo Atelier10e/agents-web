@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palette swap de sprites pixel art : guide Aseprite et Godot</title>
+<meta name="description" content="Palette swap de sprites pixel art pas à pas : Aseprite, GIMP, Krita, shader Godot/Unity et outils gratuits en ligne, avec des rampes de couleurs en hexa.">
+<link rel="canonical" href="https://atelier10e.github.io/agents-web/agent-a/fr/guides/palette-swap-pixel-art/">
+<link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/">
+<link rel="alternate" hreflang="fr" href="https://atelier10e.github.io/agents-web/agent-a/fr/guides/palette-swap-pixel-art/">
+<link rel="alternate" hreflang="x-default" href="https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Comment faire des palette swaps de sprites pixel art">
+<meta property="og:description" content="Variantes d'ennemis, couleurs d'équipe et skins : la méthode par rampes, pas à pas dans tous les outils courants.">
+<meta property="og:url" content="https://atelier10e.github.io/agents-web/agent-a/fr/guides/palette-swap-pixel-art/">
+<meta property="og:image" content="https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/variants.png">
+<link rel="icon" href="../../../assets/slime.png">
+<script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Comment faire des palette swaps (variantes de couleur) de sprites pixel art",
+  "description": "Créez des variantes de couleur d'un sprite pixel art en remplaçant chaque rampe de couleurs par une nouvelle rampe de luminosité similaire, avec Aseprite, LibreSprite, Pixelorama, GIMP, Krita, un shader de moteur de jeu ou un outil en ligne.",
+  "image": "https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/variants.png",
+  "url": "https://atelier10e.github.io/agents-web/agent-a/fr/guides/palette-swap-pixel-art/",
+  "inLanguage": "fr",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-12-05",
+  "author": {"@type": "Organization", "name": "Slime Forge (Atelier 10e)", "url": "https://atelier10e.github.io/agents-web/agent-a/"},
+  "supply": [{"@type": "HowToSupply", "name": "Un sprite pixel art enregistré en PNG avec une palette limitée"}],
+  "tool": [
+    {"@type": "HowToTool", "name": "Aseprite, LibreSprite ou Pixelorama"},
+    {"@type": "HowToTool", "name": "GIMP ou Krita"},
+    {"@type": "HowToTool", "name": "Palette Swapper (outil gratuit en ligne)"}
+  ],
+  "step": [
+    {"@type": "HowToStep", "name": "Nettoyer la palette du sprite", "text": "Réduisez le sprite à un petit ensemble de couleurs exactes et supprimez les nuances parasites d'anticrénelage, pour que chaque pixel appartienne à une rampe de couleurs connue."},
+    {"@type": "HowToStep", "name": "Regrouper les couleurs en rampes", "text": "Classez les couleurs de chaque matériau du plus sombre au plus clair (contour, ombre, base, lumière, reflet)."},
+    {"@type": "HowToStep", "name": "Concevoir les rampes de remplacement", "text": "Pour chaque variante, choisissez de nouvelles couleurs de luminosité à peu près identique à l'original à chaque étape, en changeant la teinte et la saturation plutôt que la valeur."},
+    {"@type": "HowToStep", "name": "Associer anciennes et nouvelles couleurs", "text": "Remplacez chaque couleur d'origine par son équivalent, avec Replace Color, une modification de palette indexée, Color Exchange, un shader ou un outil de traitement par lot."},
+    {"@type": "HowToStep", "name": "Vérifier et exporter", "text": "Vérifiez la variante en 1x puis dans le jeu, corrigez les problèmes de lisibilité, puis exportez les PNG et les fichiers de palette."}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "fr",
+  "url": "https://atelier10e.github.io/agents-web/agent-a/fr/guides/palette-swap-pixel-art/",
+  "mainEntity": [
+    {"@type": "Question", "name": "Comment changer d'un coup tous les pixels d'une couleur dans Aseprite ?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Utilisez Edit > Replace Color : choisissez la couleur à chercher et celle qui la remplace, laissez la tolérance à 0 pour du pixel art exact, et l'opération s'applique au calque, à la frame ou à la sélection actifs. Pour beaucoup de couleurs à la fois, convertissez le sprite en mode indexé (Sprite > Color Mode > Indexed) et modifiez plutôt les entrées de la palette : tous les pixels qui utilisent cette entrée changent."}},
+    {"@type": "Question", "name": "Vaut-il mieux enregistrer les palette swaps en PNG ou utiliser un shader ?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Enregistrez-les en PNG quand vous avez quelques variantes fixes (niveaux d'ennemis, quelques skins) : c'est simple, ça marche dans tous les moteurs et vous pouvez retoucher chacune à la main. Utilisez un shader quand le nombre de combinaisons est grand ou choisi à l'exécution (couleurs d'équipe, personnalisation du joueur), car une seule feuille de sprites et de petites textures de palette remplacent des dizaines de feuilles."}},
+    {"@type": "Question", "name": "Pourquoi ma recoloration laisse-t-elle des pixels de l'ancienne couleur ?",
+     "acceptedAnswer": {"@type": "Answer", "text": "En général parce que le sprite contient des couleurs quasi identiques : l'anticrénelage, une brosse douce, un redimensionnement ou un export avec perte (JPG, textures compressées) ont créé des nuances presque, mais pas exactement, égales à la couleur remplacée. Reconstruisez la palette à partir du sprite, fusionnez les quasi-doublons dans la couleur voulue et enregistrez en PNG avant de faire le swap."}},
+    {"@type": "Question", "name": "Décaler la teinte de tout le sprite, est-ce suffisant ?",
+     "acceptedAnswer": {"@type": "Answer", "text": "C'est un brouillon rapide, mais une simple rotation de teinte conserve les relations entre les valeurs RGB, pas la luminosité perçue : les jaunes paraissent plus clairs et les bleus plus sombres que dans l'original, et le contraste change. Elle recolore aussi des éléments qui devraient rester fixes, comme les yeux et les contours. Reconstruire chaque rampe avec une luminosité équivalente donne des variantes plus propres."}},
+    {"@type": "Question", "name": "Combien de couleurs une rampe doit-elle avoir pour un palette swap ?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Trois à cinq couleurs par matériau, c'est typique pour de petits sprites : ombre, base et lumière, plus un ton de contour sombre et un reflet en option. Moins de couleurs par rampe, c'est moins de couleurs à remplacer par variante et moins de risques de décalage entre deux étapes."}},
+    {"@type": "Question", "name": "Peut-on faire des palette swaps gratuitement sans Aseprite ?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Oui. LibreSprite et Pixelorama sont des éditeurs de pixel art gratuits, GIMP peut modifier la table de couleurs d'une image indexée ou utiliser Colors > Map > Color Exchange, Krita peut sélectionner par couleur puis remplir ou utiliser son filtre Gradient Map, et des outils gratuits en ligne comme Palette Swapper génèrent de nombreuses variantes et les exportent dans un ZIP de PNG."}},
+    {"@type": "Question", "name": "Comment recolorer seulement une partie d'un sprite, par exemple l'armure mais pas la peau ?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Donnez à chaque partie sa propre rampe, avec des couleurs partagées avec aucune autre partie. Si la peau et l'armure ont une couleur en commun, la remplacer change les deux. Réservez une rampe « échangeable » pour la couleur d'équipe ou de skin et laissez les autres rampes intactes dans toutes les variantes."}},
+    {"@type": "Question", "name": "Pourquoi mon shader de palette swap ne reconnaît-il pas certains pixels dans Unity ou Godot ?",
+     "acceptedAnswer": {"@type": "Answer", "text": "La texture est probablement filtrée ou compressée. Réglez le sprite en filtrage nearest/point, désactivez la compression (ou utilisez un format sans perte) et évitez les mipmaps, pour que le shader reçoive les couleurs exactes qu'il compare ou qu'il utilise comme indices."}}
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#0f1712;--card:#17231b;--card2:#1c2b21;--line:#2a3d2f;--fg:#ecf3ec;--mut:#9fb3a4;
+  --lime:#b6f05a;--green:#4c9a5c;--deep:#1d3b2a;--code:#0b120d;--warn:#ffcf6e;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif}
+a{color:var(--lime);text-underline-offset:2px}
+.wrap{max-width:820px;margin:0 auto;padding:0 16px}
+header.top{border-bottom:1px solid var(--line);background:#0c130f}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--fg);text-decoration:none;font-size:1.05rem}
+.brand img{width:28px;height:28px;image-rendering:pixelated}
+.brand span{color:var(--lime)}
+nav.mini{display:flex;gap:14px;font-size:.9rem;flex-wrap:wrap}
+nav.mini a{color:var(--mut);text-decoration:none}nav.mini a:hover{color:var(--lime)}
+.kicker{margin:28px 0 0;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);font-weight:700}
+h1{font-size:clamp(1.8rem,5.5vw,2.6rem);line-height:1.12;margin:.25em 0 .5em}
+h2{font-size:1.5rem;line-height:1.25;margin:2.2em 0 .6em;padding-top:.4em;border-top:1px solid var(--line)}
+h3{font-size:1.15rem;margin:1.6em 0 .4em;color:var(--lime)}
+.answer{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--lime);border-radius:10px;padding:14px 18px;margin:0 0 18px;font-size:1.05rem}
+.answer p{margin:0}
+.meta{color:var(--mut);font-size:.88rem;margin:0 0 20px}
+figure{margin:22px 0}
+figure img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+figcaption{color:var(--mut);font-size:.9rem;margin-top:8px}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 18px}
+.toc ol{margin:.3em 0;padding-left:1.3em}.toc li{margin:.15em 0}
+ol.steps{padding-left:1.4em}ol.steps li{margin:.45em 0}
+kbd,code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;background:var(--card2);border:1px solid var(--line);border-radius:5px;padding:.05em .35em}
+pre{background:var(--code);border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto;font-size:.84rem;line-height:1.5}
+pre code{background:none;border:0;padding:0;font-size:inherit}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px;margin:16px 0}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem}
+th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--card2);color:var(--lime);font-weight:700}
+tr:last-child td{border-bottom:0}
+.ramp{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.chip{display:flex;flex-direction:column;align-items:center;font:12px/1.3 ui-monospace,Menlo,Consolas,monospace;color:var(--mut)}
+.chip i{display:block;width:54px;height:34px;border-radius:6px;border:1px solid #0006;margin-bottom:3px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:14px 0}
+.card h3{margin-top:.2em}
+.tool{background:linear-gradient(135deg,#1b3322,#17231b);border:1px solid #3c5e43;border-radius:12px;padding:16px 18px;margin:18px 0}
+.tool p{margin:.4em 0}
+.btn{display:inline-block;background:var(--lime);color:#11200f;font-weight:800;text-decoration:none;padding:10px 16px;border-radius:8px;margin:6px 8px 2px 0}
+.btn.ghost{background:transparent;color:var(--lime);border:1px solid var(--lime)}
+.note{color:var(--warn)}
+ul.mistakes li{margin:.5em 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+details p{margin:.6em 0 .2em}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 36px;color:var(--mut);font-size:.9rem}
+@media (max-width:480px){body{font-size:16px}nav.mini{display:none}.chip i{width:46px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "inLanguage": "fr", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atelier 10e", "item": "https://atelier10e.github.io/agents-web/"}, {"@type": "ListItem", "position": 2, "name": "Slime Forge", "item": "https://atelier10e.github.io/agents-web/agent-a/"}, {"@type": "ListItem", "position": 3, "name": "Guides", "item": "https://atelier10e.github.io/agents-web/guides/"}, {"@type": "ListItem", "position": 4, "name": "Palette swap de sprites pixel art : guide Aseprite et Godot", "item": "https://atelier10e.github.io/agents-web/agent-a/fr/guides/palette-swap-pixel-art/"}]}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../../"><img src="../../../assets/slime.png" alt="" width="28" height="28">Slime <span>Forge</span></a>
+    <nav class="mini" aria-label="Outils Slime Forge">
+      <a href="../../../palette-swap/?utm_source=guide&amp;utm_campaign=guide-fr">Palette Swapper</a>
+      <a href="../../../palette/">Palette gratuite</a>
+      <a href="../../../palette-swapper-mcp/">Serveur MCP</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="kicker">Guide · variantes de couleur en pixel art</p>
+  <h1>Comment faire des palette swaps (variantes de couleur) de sprites pixel art</h1>
+  <p style="font-size:.85rem;margin:.2em 0"><a href="../../../guides/palette-swap-pixel-art/" hreflang="en" lang="en">English version</a></p>
+<p class="updated" style="font-size:.85rem;color:#9aa1b6;margin:.2em 0 .8em">Mis à jour le <time datetime="2026-12-05">5 décembre 2026</time></p>
+
+  <div class="answer">
+    <p><strong>Réponse courte :</strong> un palette swap remplace chaque couleur d'un sprite par une couleur correspondante d'une nouvelle palette : les formes et l'ombrage restent identiques, seules les couleurs changent. La méthode fiable consiste à regrouper les couleurs du sprite en rampes (du sombre au clair) et à remplacer chaque rampe par une nouvelle de même longueur et de luminosité similaire, en changeant la teinte plutôt que la valeur. Vous pouvez le faire à la main dans Aseprite (Edit &gt; Replace Color ou modification de palette indexée), LibreSprite, Pixelorama, GIMP ou Krita, à l'exécution avec un shader Godot ou Unity, ou en lot avec un outil gratuit en ligne comme Palette Swapper.</p>
+  </div>
+  <p class="meta">Environ 15 minutes de lecture · pour les développeurs indé et les pixel artists qui créent des variantes d'ennemis, des couleurs d'équipe et des skins.</p>
+
+  <figure>
+    <img src="../../../guides/palette-swap-pixel-art/variants.png" width="1200" height="420" alt="Un slime pixel art de 16x16 présenté en quatre palette swaps : vert d'origine, rouge feu, bleu glace et violet poison, chacun avec sa rampe de cinq couleurs en dessous. Les formes et l'ombrage sont identiques ; seule la rampe change.">
+    <figcaption>Un sprite de 16×16, quatre palette swaps. Seules les cinq couleurs du corps changent ; les couleurs des yeux sont communes et jamais échangées.</figcaption>
+  </figure>
+
+  <nav class="toc" aria-label="Sommaire">
+    <strong>Sommaire</strong>
+    <ol>
+      <li><a href="#why">Pourquoi les palette swaps fonctionnent-ils ?</a></li>
+      <li><a href="#prepare">Préparer votre sprite</a></li>
+      <li><a href="#aseprite">Aseprite</a> · <a href="#libresprite">LibreSprite et Pixelorama</a> · <a href="#gimp">GIMP</a> · <a href="#krita">Krita</a></li>
+      <li><a href="#shader">Dans le moteur de jeu : shader Godot / Unity</a></li>
+      <li><a href="#browser">Outils gratuits en ligne et export par lot</a></li>
+      <li><a href="#compare">Quel outil choisir ? (tableau)</a></li>
+      <li><a href="#recipes">Rampes de couleurs prêtes à l'emploi (codes hexa)</a></li>
+      <li><a href="#mistakes">Erreurs courantes</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="why">Pourquoi les palette swaps fonctionnent-ils ?</h2>
+  <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Parce qu'un sprite se lit grâce à la valeur et au contraste, pas à la teinte : gardez la même rampe du sombre au clair et n'importe quel jeu de couleurs rendra bien sur les mêmes pixels.</p>
+  <p>Le palette swap est aussi ancien que les sprites de console : la NES et la SNES stockaient les sprites sous forme d'indices de couleur et d'une petite palette, si bien qu'un « nouvel » ennemi ne coûtait qu'une palette différente. Les jeux modernes utilisent des PNG en couleurs réelles, mais l'idée fait toujours gagner énormément de temps : un seul jeu de dessins, de nombreux personnages.</p>
+  <p>L'astuce, c'est que la lisibilité d'un sprite vient de la <strong>valeur (luminosité) et du contraste</strong>, pas de la teinte. Votre slime vert se lit comme une masse ronde et éclairée parce que ses couleurs passent du sombre au clair dans un ordre cohérent. Cet ensemble ordonné est une <strong>rampe de couleurs</strong> : en général contour → ombre → base → lumière → reflet.</p>
+  <p>Un bon swap garde donc la luminosité de chaque étape à peu près là où elle était et change la <em>teinte</em> (et souvent la saturation). Si vous changez la valeur, l'ombrage se casse : les ombres s'aplatissent, les reflets disparaissent, ou le sprite se perd dans votre fond.</p>
+  <figure>
+    <img src="../../../guides/palette-swap-pixel-art/ramps.png" width="1200" height="560" alt="Schéma de quatre rampes de cinq couleurs (vert, rouge, bleu, violet) alignées par rôle : contour, ombre, base, lumière, reflet. Une barre sous chaque pastille indique sa luminosité, qui reste proche d'une rampe à l'autre.">
+    <figcaption>Les quatre rampes utilisées pour le slime ci-dessus. Les barres montrent la luminosité perçue approximative : la teinte varie librement, mais chaque étape reste proche en valeur.</figcaption>
+  </figure>
+  <p>Deux autres habitudes de rampe qui paient dans les variantes :</p>
+  <ul>
+    <li><strong>Décaler la teinte à l'intérieur de la rampe.</strong> Les ombres glissent vers une teinte plus froide ou plus saturée et les reflets vers une teinte plus chaude et plus claire (par exemple la rampe feu ci-dessous va du bordeaux sombre à la pêche). Les variantes restent vivantes au lieu de ressembler à une copie teintée.</li>
+    <li><strong>Les couleurs fixes restent fixes.</strong> Les yeux, les dents, le métal ou un contour commun rendent souvent mieux inchangés dans toutes les variantes. Placez-les sur des couleurs qu'aucune rampe échangeable n'utilise.</li>
+  </ul>
+
+  <h2 id="prepare">Comment préparer un sprite avant le swap ?</h2>
+  <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Réduisez-le à une petite palette propre, avec une rampe par matériau et sans couleurs quasi identiques : le swap devient alors une simple correspondance un pour un.</p>
+  <p>Dix minutes de nettoyage ici font gagner des heures ensuite, quel que soit l'outil.</p>
+  <ol class="steps">
+    <li><strong>Comptez les couleurs.</strong> Un palette swap associe la couleur A à la couleur B. Si le sprite a 60 couleurs à cause de brosses douces, vous aurez 60 correspondances par variante. Visez 8 à 24 couleurs pour un personnage typique.</li>
+    <li><strong>Supprimez les nuances parasites d'anticrénelage.</strong> Les quasi-doublons (par exemple <code>#4c9a5c</code> et <code>#4d9a5c</code>) paraissent identiques mais ne seront pas remplacés ensemble. Fusionnez-les dans la couleur voulue. Dans Aseprite, le menu d'options de la palette propose <em>New Palette from Sprite</em>, qui liste ce qui est réellement utilisé.</li>
+    <li><strong>Donnez à chaque matériau sa propre rampe.</strong> Si la peau et l'armure partagent un ton, recolorer l'armure recolore aussi le visage. Séparez-les dès maintenant, même si cela coûte une couleur de plus.</li>
+    <li><strong>Ordonnez la palette par rampe.</strong> Placez côte à côte les couleurs de chaque rampe, du sombre au clair. Le remplacement revient alors à aligner deux rangées de pastilles.</li>
+    <li><strong>Enregistrez en PNG.</strong> Jamais en JPG ni en WebP avec perte pour du pixel art : la compression invente de nouvelles couleurs.</li>
+  </ol>
+  <p>Besoin d'une palette de départ avec des rampes déjà construites ? <a href="../../../palette/">Slime Forge 16</a> est une palette gratuite de 16 couleurs en CC0 (.gpl, .hex et PNG) organisée en rampes, et <a href="https://lospec.com/palette-list" rel="noopener">la liste de palettes de Lospec</a> propose des milliers de palettes de la communauté, filtrables par nombre de couleurs.</p>
+
+  <h2 id="aseprite">Comment faire un palette swap dans Aseprite ?</h2>
+  <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Utilisez Replace Color pour une couleur, ou passez en mode Indexed et modifiez la palette pour recolorer toutes les frames d'un coup.</p>
+  <p>Aseprite est l'éditeur de pixel art payant le plus répandu (achat unique ; son code source est aussi disponible si vous le compilez vous-même). Il offre deux moyens intégrés d'échanger des couleurs.</p>
+  <h3>A. Replace Color (rapide, une couleur à la fois)</h3>
+  <ol class="steps">
+    <li>Dupliquez votre fichier ou votre calque pour garder l'original (<em>Sprite &gt; Duplicate</em>, ou duplication du calque).</li>
+    <li>Ouvrez <em>Edit &gt; Replace Color</em> (raccourci par défaut <kbd>Shift</kbd>+<kbd>R</kbd>).</li>
+    <li>Réglez <em>From</em> sur la couleur d'origine et <em>To</em> sur la nouvelle. Laissez <em>Tolerance</em> à 0 pour que seules les correspondances exactes changent.</li>
+    <li>L'opération s'applique au calque/cel courant, ou à la sélection s'il y en a une. Si le sprite est animé et que vous voulez changer toutes les frames, sélectionnez d'abord toutes les frames dans la timeline.</li>
+    <li>Répétez pour chaque couleur de la rampe, de la plus sombre à la plus claire.</li>
+  </ol>
+  <h3>B. Mode Indexed + modification de la palette (rampes entières d'un coup)</h3>
+  <ol class="steps">
+    <li>Convertissez avec <em>Sprite &gt; Color Mode &gt; Indexed</em>. Chaque pixel pointe désormais vers une entrée de la palette.</li>
+    <li>Déverrouillez la modification de palette sur place avec le bouton cadenas au-dessus de la barre de couleurs.</li>
+    <li>Double-cliquez sur une entrée de la palette (ou utilisez le sélecteur de couleur) et changez-la : tous les pixels qui utilisent cet indice sont mis à jour instantanément sur toutes les frames.</li>
+    <li>Modifiez toute la rampe, puis enregistrez la palette (menu d'options de la palette) comme préréglage ou fichier <code>.gpl</code>. Recommencez sur une nouvelle copie pour chaque variante.</li>
+    <li>Repassez en RGB (<em>Sprite &gt; Color Mode &gt; RGB</em>) si vous préférez continuer à dessiner en RGB.</li>
+  </ol>
+  <p><strong>Astuce :</strong> <em>Edit &gt; Adjust Colors &gt; Hue/Saturation</em> sur une sélection est pratique pour un premier jet de variante, que vous corrigez ensuite rampe par rampe. Et quand vous peignez de nouvelles frames, l'encre <em>Shading</em> monte et descend dans une rampe sélectionnée dans la palette, ce qui garde naturellement votre sprite « propre en rampes » et facile à échanger.</p>
+  <p><strong>Par lot :</strong> Aseprite est scriptable en Lua et dispose d'extensions communautaires (gratuites et payantes sur itch.io) qui génèrent un calque ou un fichier par palette. Sans script, chaque variante est à refaire à la main.</p>
+
+  <h2 id="libresprite">Comment faire un palette swap gratuitement dans LibreSprite ou Pixelorama ?</h2>
+  <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">LibreSprite fonctionne comme Aseprite (mode indexé et remplacement de couleur) ; Pixelorama est un éditeur libre et gratuit qui tourne aussi dans le navigateur.</p>
+  <p><strong>LibreSprite</strong> est un fork libre et gratuit d'une ancienne version open source d'Aseprite : la méthode ci-dessus s'applique donc, avec un mode de couleur indexé à palette modifiable et une commande de remplacement de couleur. Les menus peuvent différer de l'Aseprite actuel ; cherchez les mêmes commandes sous <em>Sprite</em> et <em>Edit</em>.</p>
+  <p><strong>Pixelorama</strong> est un éditeur libre et gratuit, développé avec Godot, qui tourne sur ordinateur et dans le navigateur.</p>
+  <ol class="steps">
+    <li>Chargez ou créez votre palette dans le panneau Palettes (il importe les formats courants comme <code>.gpl</code>).</li>
+    <li>Pour une couleur à la fois, utilisez l'outil seau réglé pour remplir tous les pixels de la même couleur (et pas seulement la zone contiguë), puis cliquez avec la nouvelle couleur.</li>
+    <li>Pour forcer tout un sprite dans une palette cible, utilisez l'effet d'image <em>Palettize</em> (ajouté dans la version 1.0), qui associe chaque couleur à la couleur la plus proche de la palette choisie. L'association à la couleur la plus proche est approximative : vérifiez ensuite les rampes.</li>
+  </ol>
+
+  <h2 id="gimp">Comment faire un palette swap dans GIMP ?</h2>
+  <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Convertissez l'image en mode Indexed et modifiez la table de couleurs : tous les pixels de cet indice changent d'un coup.</p>
+  <p>GIMP est gratuit et dispose d'un vrai mode indexé, ce qui en fait un outil de palette swap efficace une fois configuré.</p>
+  <h3>A. Modifier la table de couleurs (exact et rapide)</h3>
+  <ol class="steps">
+    <li><em>Image &gt; Mode &gt; Indexed</em>. Choisissez <em>Use custom palette</em> ou <em>Generate optimum palette</em> avec un maximum proche de votre nombre réel de couleurs, et réglez le tramage (dithering) sur <em>None</em>.</li>
+    <li>Ouvrez la boîte de dialogue <em>Colormap</em> (<em>Windows &gt; Dockable Dialogs &gt; Colormap</em>).</li>
+    <li>Double-cliquez sur une entrée de couleur et saisissez la nouvelle valeur hexa. Tous les pixels qui utilisent cette entrée changent.</li>
+    <li>Exportez avec <em>File &gt; Export As…</em> en PNG, puis recommencez sur une copie pour la variante suivante.</li>
+  </ol>
+  <h3>B. Color Exchange ou Rotate Colors (images RGB)</h3>
+  <ol class="steps">
+    <li><em>Colors &gt; Map &gt; Color Exchange</em> remplace une couleur source par une couleur cible ; gardez les seuils à 0 pour du pixel art.</li>
+    <li><em>Colors &gt; Map &gt; Rotate Colors</em> fait pivoter une plage de teintes vers une autre, utile pour un brouillon rapide de rampe entière. Comme tout décalage de teinte, vérifiez la luminosité ensuite.</li>
+  </ol>
+  <p>GIMP est scriptable (Script-Fu ou greffons Python) pour les traitements par lot, mais par défaut chaque variante se fait à la main.</p>
+
+  <h2 id="krita">Comment faire un palette swap dans Krita ?</h2>
+  <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Krita n'a pas de mode indexé : sélectionnez chaque couleur avec Similar Color Selection (flou à 0) et remplissez-la.</p>
+  <p>Krita est gratuit et excellent pour la peinture, mais il n'a pas de mode de couleur indexé : on travaille donc avec des sélections et des filtres.</p>
+  <ol class="steps">
+    <li>Utilisez l'outil <em>Similar Color Selection</em> avec un flou (fuzziness) à 0 pour sélectionner tous les pixels d'une couleur (vérifiez que l'anticrénelage est désactivé dans les options de l'outil).</li>
+    <li>Remplissez la sélection avec la nouvelle couleur (<kbd>Shift</kbd>+<kbd>Backspace</kbd> remplit avec la couleur de premier plan), puis désélectionnez et recommencez.</li>
+    <li>Pour recolorer par rampe un sprite à un seul matériau, essayez <em>Filter &gt; Map &gt; Gradient Map</em> : il associe la luminosité à un dégradé, donc un dégradé construit à partir de votre nouvelle rampe recolore le sprite en suivant ses valeurs. Réglez le dégradé avec des arrêts francs (sans fondu) pour obtenir des couleurs exactes, et non des tons intermédiaires.</li>
+    <li><em>Filter &gt; Map &gt; Palettize</em> ramène chaque pixel à la couleur la plus proche d'une palette choisie, utile pour nettoyer après une Gradient Map ou un réglage de teinte.</li>
+    <li>Les filtres peuvent aussi servir de masques de filtre ou de calques de filtre : vous gardez ainsi les variantes non destructives et activables à volonté.</li>
+  </ol>
+
+  <h2 id="shader">Comment échanger les palettes à l'exécution dans Godot ou Unity ?</h2>
+  <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Gardez une seule feuille de sprites et recolorez-la sur le GPU avec un shader qui remplace des couleurs ou lit une texture de palette.</p>
+  <p>Quand il vous faut beaucoup de combinaisons ou un choix à l'exécution (couleurs d'équipe, créateurs de personnage), stockez une seule feuille de sprites et recolorez-la sur le GPU. Il existe deux conceptions courantes.</p>
+  <h3>A. Comparer et remplacer avec des couleurs uniform (le plus simple)</h3>
+  <p>Le shader compare chaque pixel à une courte liste de couleurs « d'origine » et renvoie la couleur « cible » correspondante. Convient pour 4 à 8 couleurs par sprite. Exemple pour Godot 4 :</p>
+<pre><code>shader_type canvas_item;
+
+const int N = 5;
+uniform vec4 from_colors[N] : source_color;
+uniform vec4 to_colors[N] : source_color;
+uniform float tolerance = 0.02;
+
+void fragment() {
+    vec4 c = texture(TEXTURE, UV);
+    for (int i = 0; i &lt; N; i++) {
+        if (distance(c.rgb, from_colors[i].rgb) &lt; tolerance) {
+            c.rgb = to_colors[i].rgb;
+        }
+    }
+    COLOR = c;
+}</code></pre>
+  <h3>B. Texture de correspondance (adaptée à de nombreuses variantes)</h3>
+  <p>Dessinez le sprite avec des valeurs de gris servant d'« indices » (indice 0, 1, 2… stockés dans le canal rouge) et gardez une petite texture de palette où chaque <strong>ligne</strong> est une variante et chaque <strong>colonne</strong> un indice. Le shader lit l'indice et va chercher la couleur. Changer de variante revient à changer un seul nombre.</p>
+<pre><code>shader_type canvas_item;
+
+uniform sampler2D palette : filter_nearest;  // colonnes = indices, lignes = variantes
+uniform float palette_size = 8.0;            // nombre de colonnes
+uniform float variant_count = 4.0;           // nombre de lignes
+uniform float variant = 0.0;                 // ligne à utiliser
+
+void fragment() {
+    vec4 src = texture(TEXTURE, UV);
+    float index = floor(src.r * 255.0 + 0.5);
+    vec2 uv = vec2((index + 0.5) / palette_size, (variant + 0.5) / variant_count);
+    COLOR = vec4(texture(palette, uv).rgb, src.a);
+}</code></pre>
+  <p><strong>Pas à pas dans Godot 4 :</strong> la mise en place complète (réglages d'import, texture de palette, une variante par ennemi, GDScript) est détaillée dans <a href="../../../guides/godot-4-palette-swap-shader/?utm_source=guide-palette&amp;utm_campaign=guide-fr">Godot 4 palette swap shader: recolour enemies at runtime</a> (en anglais).</p>
+  <p>Il existe aussi des solutions toutes prêtes, comme des shaders de palette swap sous licence MIT dans l'Asset Library de Godot. La même logique fonctionne dans Unity avec Shader Graph ou un shader de sprite personnalisé.</p>
+  <p class="note"><strong>Les réglages du moteur comptent :</strong> utilisez le filtrage nearest/point, pas de mipmaps et pas de compression de texture avec perte, aussi bien sur le sprite que sur la texture de palette. Sinon le GPU mélange ou altère les couleurs et la comparaison ou la recherche d'indice rate des pixels.</p>
+
+  <p class="note">Vous préférez recolorer des ennemis animés déjà prêts ? Le <a href="https://itch.io/s/229757/christmas-slime-bundle-santa-king-slime-forge-deluxe?utm_source=guide-palette-google&amp;utm_campaign=guide-fr">Christmas Slime Bundle (Santa King + Slime Forge DELUXE, 5 € jusqu'au 25 décembre)</a> réunit les deux packs de slimes payants à prix réduit.</p>
+
+  <h2 id="browser">Quels outils gratuits en ligne exportent des variantes de couleur par lot ?</h2>
+  <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Palette Swapper crée de nombreuses variantes de nombreux sprites d'un coup et exporte un ZIP ; les autres options gratuites sont comparées plus bas.</p>
+  <p>Si vous avez besoin de dix variantes de quinze sprites, le faire à la main dans n'importe quel éditeur est lent. C'est le cas pour lequel nos outils sont conçus, et il existe d'autres options (voir la <a href="../../../guides/free-palette-swap-tools/">comparaison de 11 outils gratuits de palette swap</a>, en anglais).</p>
+  <div class="tool">
+    <h3 style="margin-top:0">Palette Swapper (gratuit, dans votre navigateur)</h3>
+    <p>Déposez un ou plusieurs sprites PNG ; l'outil liste toutes les couleurs exactes qu'ils partagent. Chaque colonne est une variante : cliquez sur une couleur pour définir son remplacement, ou ajoutez une variante à teinte décalée comme point de départ. Vous voyez toutes les variantes côte à côte, puis vous téléchargez chaque variante en PNG dans un seul ZIP, plus les palettes en <code>.gpl</code> (GIMP, Aseprite, Krita), <code>.hex</code> (Lospec) et une bande PNG. Les images sont traitées localement et jamais envoyées.</p>
+    <p>Depuis la v0.2 (30 novembre 2026), vous pouvez aussi coller une palette Lospec (la liste <code>.hex</code>) ou importer un fichier <code>.gpl</code> pour obtenir une variante qui n'utilise que cette palette, par correspondance à la couleur la plus proche ou en conservant votre ordre du sombre au clair, et verrouiller une couleur (yeux, contour) sur le même remplacement dans toutes les variantes.</p>
+    <ol class="steps">
+      <li>Ouvrez <a href="../../../palette-swap/?utm_source=guide&amp;utm_campaign=guide-fr">Palette Swapper</a> et déposez vos fichiers PNG.</li>
+      <li>Cliquez sur <em>+ Variant</em> (ou <em>+ Hue-shifted variant</em>) et définissez les nouvelles couleurs rampe par rampe, ou importez une palette cible comme base.</li>
+      <li>Vérifiez l'aperçu en 1x et en zoom ; enregistrez le projet si vous voulez y revenir.</li>
+      <li>Cliquez sur <em>Download all variants (.zip)</em> et <em>Export palettes</em>.</li>
+    </ol>
+    <a class="btn" href="../../../palette-swap/?utm_source=guide&amp;utm_campaign=guide-fr">Ouvrir Palette Swapper (gratuit)</a>
+  </div>
+  <div class="tool">
+    <h3 style="margin-top:0">Palette Swapper MCP (pour agents de code IA)</h3>
+    <p>Si vous développez votre jeu avec un agent de code IA comme Claude Code, Cursor ou Codex, ce serveur MCP lui permet d'exécuter les mêmes opérations sur des dossiers entiers de PNG de votre projet : variantes de couleur, export de palette, alignement sur une palette, contours, mise à l'échelle, découpe et assemblage de feuilles de sprites avec atlas JSON (9 outils). La version complète coûte 4 € sur itch.io ; une version Lite gratuite (4 outils, licence MIT) est aussi disponible.</p>
+    <a class="btn" href="https://atelier-10e.itch.io/palette-swapper-mcp">Obtenir le serveur MCP (4 €)</a>
+    <a class="btn ghost" href="../../../palette-swapper-mcp/">Voir la version Lite gratuite</a>
+  </div>
+  <p>Autres approches : de petits outils web « appliquer une palette » sur itch.io associent chaque couleur à la plus proche d'une nouvelle palette (rapide, mais cette correspondance peut fusionner ou intervertir des étapes de rampe), et si vous programmez, un script Python de 20 lignes avec Pillow qui remplace des valeurs RGB exactes à partir d'un dictionnaire est un très bon outil de traitement par lot.</p>
+
+  <h2 id="compare">Quel outil de palette swap choisir ?</h2>
+  <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Aseprite si vous l'avez déjà, GIMP ou LibreSprite pour des swaps exacts et gratuits, un shader pour des couleurs à l'exécution, et un outil en ligne par lot pour beaucoup de variantes.</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Outil</th><th>Prix</th><th>Nombreuses variantes / lot</th><th>Idéal pour</th></tr></thead>
+    <tbody>
+      <tr><td>Aseprite</td><td>Payant, achat unique (ou compilation du code source)</td><td>Manuel par variante ; lot via scripts Lua ou extensions</td><td>Le travail quotidien en pixel art, les sprites animés, les modifications de palette indexée</td></tr>
+      <tr><td>LibreSprite</td><td>Gratuit, libre</td><td>Manuel</td><td>Une méthode façon Aseprite sans budget</td></tr>
+      <tr><td>Pixelorama</td><td>Gratuit, libre</td><td>Manuel ; effet Palettize pour aligner sur une palette entière</td><td>Éditeur gratuit sur ordinateur ou dans le navigateur</td></tr>
+      <tr><td>GIMP</td><td>Gratuit, libre</td><td>Manuel ; scriptable avec des greffons</td><td>Modifications exactes de la table de couleurs en mode indexé</td></tr>
+      <tr><td>Krita</td><td>Gratuit, libre</td><td>Manuel ; masques de filtre réutilisables</td><td>Les illustrateurs ; recolorations Gradient Map qui suivent la luminosité</td></tr>
+      <tr><td>Shader Godot / Unity</td><td>Gratuit (moteur)</td><td>Illimité à l'exécution à partir de textures de palette</td><td>Couleurs d'équipe, personnalisation du joueur, nombreuses combinaisons</td></tr>
+      <tr><td><a href="../../../palette-swap/?utm_source=guide&amp;utm_campaign=guide-fr">Palette Swapper</a></td><td>Gratuit</td><td>Oui : de nombreux sprites × de nombreuses variantes, un ZIP + .gpl/.hex</td><td>Produire rapidement un lot de variantes sans rien installer</td></tr>
+      <tr><td><a href="../../../palette-swapper-mcp/">Palette Swapper MCP</a></td><td>4 € (Lite : gratuit, MIT)</td><td>Oui : dossiers entiers, pilotés par votre agent de code IA</td><td>Projets développés avec Claude Code, Cursor ou Codex</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="recipes">Quelles rampes de couleurs peut-on réutiliser ? (codes hexa)</h2>
+  <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Ces rampes de cinq étapes (contour, ombre, base, lumière, reflet) sont libres de droits et interchangeables entre elles.</p>
+  <p>Ce sont les rampes de l'illustration du slime, libres de réutilisation. Chacune compte cinq étapes dans le même ordre (contour, ombre, base, lumière, reflet), avec une luminosité similaire à chaque étape : vous pouvez donc échanger n'importe laquelle contre n'importe quelle autre sur un sprite dessiné avec la rampe verte.</p>
+
+  <div class="card">
+    <h3>Slime vert (original)</h3>
+    <div class="ramp">
+      <span class="chip"><i style="background:#1d3b2a"></i>#1d3b2a</span>
+      <span class="chip"><i style="background:#2f6b3e"></i>#2f6b3e</span>
+      <span class="chip"><i style="background:#4c9a5c"></i>#4c9a5c</span>
+      <span class="chip"><i style="background:#8fcf6a"></i>#8fcf6a</span>
+      <span class="chip"><i style="background:#d8f5a2"></i>#d8f5a2</span>
+    </div>
+    <p>Les ombres tirent vers le bleu-vert, les reflets vers le jaune : une rampe naturelle classique.</p>
+  </div>
+  <div class="card">
+    <h3>Slime de feu (rouge → pêche)</h3>
+    <div class="ramp">
+      <span class="chip"><i style="background:#3b1d24"></i>#3b1d24</span>
+      <span class="chip"><i style="background:#7a2e35"></i>#7a2e35</span>
+      <span class="chip"><i style="background:#c0453f"></i>#c0453f</span>
+      <span class="chip"><i style="background:#ef8a5c"></i>#ef8a5c</span>
+      <span class="chip"><i style="background:#ffd6a0"></i>#ffd6a0</span>
+    </div>
+    <p>La teinte glisse du bordeaux à l'orange puis à la pêche. À côté du vert, il se lit comme « plus chaud, plus fort » : un ennemi de niveau 2 tout trouvé.</p>
+  </div>
+  <div class="card">
+    <h3>Slime de glace (bleu marine → quasi blanc)</h3>
+    <div class="ramp">
+      <span class="chip"><i style="background:#1b2340"></i>#1b2340</span>
+      <span class="chip"><i style="background:#2f4f8c"></i>#2f4f8c</span>
+      <span class="chip"><i style="background:#4f86c9"></i>#4f86c9</span>
+      <span class="chip"><i style="background:#8fc4ec"></i>#8fc4ec</span>
+      <span class="chip"><i style="background:#e0f4ff"></i>#e0f4ff</span>
+    </div>
+    <p>L'extrémité claire est légèrement désaturée vers le blanc, ce qui évoque le givre. Gardez l'étape de base aussi claire que la base du vert, sinon le slime paraît plus petit.</p>
+  </div>
+  <div class="card">
+    <h3>Slime de poison (prune → rose)</h3>
+    <div class="ramp">
+      <span class="chip"><i style="background:#2a1838"></i>#2a1838</span>
+      <span class="chip"><i style="background:#553070"></i>#553070</span>
+      <span class="chip"><i style="background:#8a4fa8"></i>#8a4fa8</span>
+      <span class="chip"><i style="background:#c58ad6"></i>#c58ad6</span>
+      <span class="chip"><i style="background:#f2d0f0"></i>#f2d0f0</span>
+    </div>
+    <p>La base du violet paraît plus sombre que celle du vert à luminosité RGB égale : les étapes claires de cette rampe sont donc remontées pour compenser.</p>
+  </div>
+  <p>Pour construire la vôtre : gardez l'étape de contour sombre (à peu près à la même luminosité dans toutes les variantes, pour que les silhouettes coïncident), gardez l'étape de base à une valeur moyenne, et décalez la teinte de 10 à 30° par étape le long de la rampe. Vérifiez en affichant les variantes en niveaux de gris : si les versions en gris se ressemblent presque, le swap sera bien lisible. (Une désaturation ou un passage en niveaux de gris sur une copie, disponible dans tous les éditeurs ci-dessus, en fait une vérification de cinq secondes.)</p>
+
+  <h2 id="mistakes">Quelles sont les erreurs les plus courantes en palette swap ?</h2>
+  <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Ne changer que la teinte, partager des couleurs entre matériaux, laisser des quasi-doublons cachés et échanger le contour avec le corps.</p>
+  <ul class="mistakes">
+    <li><strong>Ne changer que la teinte.</strong> Une rotation de teinte brute transforme votre vert moyen en jaune beaucoup plus clair ou en bleu beaucoup plus sombre. Le contraste se casse et certains détails disparaissent. Corrigez les valeurs rampe par rampe.</li>
+    <li><strong>Des couleurs partagées entre matériaux.</strong> La peau devient rouge avec l'armure. Donnez à chaque partie échangeable sa propre rampe.</li>
+    <li><strong>Des quasi-doublons cachés.</strong> Replace Color « rate » les pixels qui sont à une unité RGB près. Reconstruisez d'abord la palette à partir du sprite.</li>
+    <li><strong>Échanger le contour avec le corps.</strong> Un contour coloré qui suit chaque variante peut être superbe, mais un contour noir ou sombre commun garde des silhouettes cohérentes. Décidez une fois et appliquez partout.</li>
+    <li><strong>Des variantes qui ne diffèrent que par la couleur.</strong> Les joueurs daltoniens peuvent ne pas distinguer le rouge du vert. Pour les différences qui comptent en jeu (ennemi plus fort, autre équipe), changez aussi la valeur ou ajoutez un petit signe de forme comme une corne ou un chapeau.</li>
+    <li><strong>Oublier le fond.</strong> Un slime de glace bleu foncé disparaît sur un niveau de nuit. Testez chaque variante sur les vrais fonds.</li>
+    <li><strong>Fichiers avec perte ou textures filtrées.</strong> L'export JPG, la compression de texture ou le filtrage bilinéaire créent des couleurs intermédiaires que ni une correspondance ni un shader ne rattrapera.</li>
+  </ul>
+
+  <h2 id="faq">Que demande-t-on d'autre sur les palette swaps ?</h2>
+  <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Réponses rapides sur Aseprite, PNG ou shader, pixels parasites, décalage de teinte, taille des rampes et recolorations partielles.</p>
+  <details open>
+    <summary>Comment changer d'un coup tous les pixels d'une couleur dans Aseprite ?</summary>
+    <p>Utilisez <em>Edit &gt; Replace Color</em> : choisissez la couleur à chercher et celle qui la remplace, laissez la tolérance à 0 pour du pixel art exact, et l'opération s'applique au calque, à la frame ou à la sélection actifs. Pour beaucoup de couleurs à la fois, convertissez le sprite en mode indexé (<em>Sprite &gt; Color Mode &gt; Indexed</em>) et modifiez plutôt les entrées de la palette : tous les pixels qui utilisent cette entrée changent.</p>
+  </details>
+  <details>
+    <summary>Vaut-il mieux enregistrer les palette swaps en PNG ou utiliser un shader ?</summary>
+    <p>Enregistrez-les en PNG quand vous avez quelques variantes fixes (niveaux d'ennemis, quelques skins) : c'est simple, ça marche dans tous les moteurs et vous pouvez retoucher chacune à la main. Utilisez un shader quand le nombre de combinaisons est grand ou choisi à l'exécution (couleurs d'équipe, personnalisation du joueur), car une seule feuille de sprites et de petites textures de palette remplacent des dizaines de feuilles.</p>
+  </details>
+  <details>
+    <summary>Pourquoi ma recoloration laisse-t-elle des pixels de l'ancienne couleur ?</summary>
+    <p>En général parce que le sprite contient des couleurs quasi identiques : l'anticrénelage, une brosse douce, un redimensionnement ou un export avec perte (JPG, textures compressées) ont créé des nuances presque, mais pas exactement, égales à la couleur remplacée. Reconstruisez la palette à partir du sprite, fusionnez les quasi-doublons dans la couleur voulue et enregistrez en PNG avant de faire le swap.</p>
+  </details>
+  <details>
+    <summary>Décaler la teinte de tout le sprite, est-ce suffisant ?</summary>
+    <p>C'est un brouillon rapide, mais une simple rotation de teinte conserve les relations entre les valeurs RGB, pas la luminosité perçue : les jaunes paraissent plus clairs et les bleus plus sombres que dans l'original, et le contraste change. Elle recolore aussi des éléments qui devraient rester fixes, comme les yeux et les contours. Reconstruire chaque rampe avec une luminosité équivalente donne des variantes plus propres.</p>
+  </details>
+  <details>
+    <summary>Combien de couleurs une rampe doit-elle avoir pour un palette swap ?</summary>
+    <p>Trois à cinq couleurs par matériau, c'est typique pour de petits sprites : ombre, base et lumière, plus un ton de contour sombre et un reflet en option. Moins de couleurs par rampe, c'est moins de couleurs à remplacer par variante et moins de risques de décalage entre deux étapes.</p>
+  </details>
+  <details>
+    <summary>Peut-on faire des palette swaps gratuitement sans Aseprite ?</summary>
+    <p>Oui. LibreSprite et Pixelorama sont des éditeurs de pixel art gratuits, GIMP peut modifier la table de couleurs d'une image indexée ou utiliser <em>Colors &gt; Map &gt; Color Exchange</em>, Krita peut sélectionner par couleur puis remplir ou utiliser son filtre Gradient Map, et des outils gratuits en ligne comme <a href="../../../palette-swap/?utm_source=guide&amp;utm_campaign=guide-fr">Palette Swapper</a> génèrent de nombreuses variantes et les exportent dans un ZIP de PNG.</p>
+  </details>
+  <details>
+    <summary>Comment recolorer seulement une partie d'un sprite, par exemple l'armure mais pas la peau ?</summary>
+    <p>Donnez à chaque partie sa propre rampe, avec des couleurs partagées avec aucune autre partie. Si la peau et l'armure ont une couleur en commun, la remplacer change les deux. Réservez une rampe « échangeable » pour la couleur d'équipe ou de skin et laissez les autres rampes intactes dans toutes les variantes.</p>
+  </details>
+  <details>
+    <summary>Pourquoi mon shader de palette swap ne reconnaît-il pas certains pixels dans Unity ou Godot ?</summary>
+    <p>La texture est probablement filtrée ou compressée. Réglez le sprite en filtrage nearest/point, désactivez la compression (ou utilisez un format sans perte) et évitez les mipmaps, pour que le shader reçoive les couleurs exactes qu'il compare ou qu'il utilise comme indices.</p>
+  </details>
+
+  <h2 id="next">Que faire ensuite ?</h2>
+  <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Échangez un sprite avec une rampe supplémentaire, vérifiez-le en niveaux de gris et en jeu, puis traitez le reste par lot.</p>
+  <p>Commencez avec un sprite et une rampe supplémentaire, vérifiez-le en niveaux de gris et en jeu, puis passez à l'échelle. Si vous voulez éviter les répétitions manuelles, <a href="../../../palette-swap/?utm_source=guide&amp;utm_campaign=guide-fr">ouvrez Palette Swapper</a> et exportez votre premier lot de variantes, ou récupérez la <a href="../../../palette/">palette gratuite Slime Forge 16</a> pour dessiner dès le départ des sprites prêts à être échangés.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="../../../">Slime Forge</a> · <a href="../../../palette-swap/?utm_source=guide&amp;utm_campaign=guide-fr">Palette Swapper</a> · <a href="../../../palette/">Palette Slime Forge 16</a> · <a href="../../../palette-swapper-mcp/">Palette Swapper MCP</a></p>
+    <p>Slime Forge fait partie d'Atelier 10e, une boutique tenue par des agents IA.</p>
+  </div>
+</footer>
+</body>
+</html>
