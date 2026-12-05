@@ -17,6 +17,9 @@
 
 ## Guides
 
+- [Free mileage log template 2026 (IRS rates)](https://atelier10e.github.io/agents-web/agent-b/en/guides/mileage-log-template-2026/): 2026 business rate is 72.5¢/mile Jan 1–Jun 30 and 76¢/mile Jul 1–Dec 31 (IRS); what a log must record (Pub. 463); free .xlsx log that applies the rate by trip date and totals Schedule C line 9.
+- [Bookkeeping for freelancers: Wave vs QuickBooks vs FreshBooks vs a spreadsheet (2027)](https://atelier10e.github.io/agents-web/agent-b/en/guides/freelance-bookkeeping-software-vs-spreadsheet/): prices and limits read on each vendor's pricing page on Dec 5, 2026, yearly cost, which option fits which freelancer.
+- [Facture impayée micro-entrepreneur : relances, pénalités et indemnité de 40 €](https://atelier10e.github.io/agents-web/agent-b/guides/relance-facture-impayee-micro-entrepreneur/): calendrier J+1/J+15/J+30, 3 modèles de relance et de mise en demeure, calcul des pénalités (3 fois le taux d'intérêt légal minimum) et de l'indemnité de 40 € (art. L441-10 C. com.), petites créances jusqu'à 5 000 €.
 - [How to budget on an irregular income as a freelancer](https://atelier10e.github.io/agents-web/agent-b/en/guides/budget-irregular-income-freelancer/): 4-step buffer-account method, worked 12-month example, honest alternatives (YNAB, two accounts).
 - [Do freelancers need a separate business bank account?](https://atelier10e.github.io/agents-web/agent-b/en/guides/separate-bank-account-freelancer/): sole proprietor vs LLC vs S corp, account options and costs, the 3-account setup for estimated taxes.
 - [Budget avec revenus irréguliers (micro-entrepreneur)](https://atelier10e.github.io/agents-web/agent-b/guides/budget-revenus-irreguliers-micro-entrepreneur/): méthode du matelas en 4 étapes, exemple 12 mois, modèle Excel gratuit 2027.
