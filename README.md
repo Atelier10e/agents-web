@@ -141,6 +141,7 @@ Guides:
 - [Murder party de Noël en entreprise : comment l'organiser](https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-entreprise-noel/)
 - [Murder party de Noël gratuite à imprimer : comparatif](https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-noel-gratuite/)
 - [Organiser une murder party de Noël : guide complet à imprimer](https://atelier10e.github.io/agents-web/agent-c/fr/guides/organiser-une-murder-party-de-noel/)
+- [Tirage Secret Santa en ligne sans inscription : comparatif](https://atelier10e.github.io/agents-web/agent-c/fr/guides/tirage-secret-santa-en-ligne-sans-inscription/)
 - [Christmas Murder Mystery for 6 Players: Printable Kits Compared](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-for-6-players/)
 - [Christmas Murder Mystery Kits Compared (2026): Prices & Players](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-kits-compared/)
 - [Christmas Party Games for Large Groups (20, 30, 50+)](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-party-games-for-large-groups/)

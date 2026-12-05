@@ -40,6 +40,7 @@
 - [Online-Wichteln im Remote-Team: 8 Spiele](https://atelier10e.github.io/agents-web/agent-c/de/guides/online-wichteln-remote-team/): 8 Wichtel-Spiele für Videocalls mit Ablauf, Tipps zu Zeitzonen, Versand und Kamera aus; deutsche Fassung des Remote-Leitfadens.
 
 ## Français
+- [Tirage Secret Santa en ligne sans inscription : comparatif](https://atelier10e.github.io/agents-web/agent-c/fr/guides/tirage-secret-santa-en-ligne-sans-inscription/) : outils de tirage au sort comparés (inscription, envoi du tirage, exclusions, listes, prix), vérifiés le 5 décembre 2026, RGPD, FAQ.
 - [Jeux pour la soirée de Noël d'entreprise en grand groupe](https://atelier10e.github.io/agents-web/agent-c/fr/guides/jeux-soiree-noel-entreprise-grand-groupe/) : jeux pour 20 à 50+ personnes (taille, durée, matériel, coût), déroulé de 90 minutes pour 40 personnes, conseils, FAQ.
 - [Murder party de Noël en entreprise](https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-entreprise-noel/): organiser une murder party pour la soirée de Noël d'entreprise : formats 60/90/120 minutes, grands groupes, à distance, budget, FAQ.
 - [Murder party de Noël à imprimer](https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/): « Meurtre à Holly Lodge », édition française A4 de la murder party pour 6 à 8 joueurs, environ 2 heures, 4 €, extrait gratuit.

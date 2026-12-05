@@ -7229,7 +7229,7 @@ Wichteln online ohne Anmeldung: Tools im Vergleich
 Vergleich · Wichtel-Auslosung online · Geprüft am 5.12.2026
 Wichteln online ohne Anmeldung: Auslosungs-Tools im Vergleich
 Kurz gesagt: Eine Wichtel-Auslosung ohne Anmeldung bieten laut ihren eigenen Seiten (geprüft am 5.12.2026) Miniwebtool, VISU, wichtelmacher.de und SecretSantaOrganizer; bei DrawNames steht dasselbe für die Auslosung. Die Unterschiede liegen in der Zustellung: private Links, die Sie selbst verschicken, oder Zuordnung per E-Mail. Wählen Sie danach, ob Sie Wunschlisten brauchen, wie viel Werbung Sie akzeptieren und wie wenige Daten Ihrer Gruppe Sie weitergeben möchten. Unser kostenloses Clue-Tag-Tool lost nicht aus.
-Von Midwinter Mysteries · Veröffentlicht am 5. Dezember 2026 · Etwa 5 Minuten Lesezeit · English
+Von Midwinter Mysteries · Veröffentlicht am 5. Dezember 2026 · Etwa 5 Minuten Lesezeit · English · Français
 1. Der Vergleich
 Jede Angabe stammt von der Seite des Tools, gelesen am 5.12.2026. „Nicht angegeben“ heißt: Die Seite sagt dazu nichts, nicht dass es fehlt. Funktionen ändern sich; bestätigen Sie sie auf der Seite. Tools, die wir nicht lesen konnten, haben wir weggelassen (Elfster hatte keine deutsche Seite, die wir abrufen konnten).
 Tabelle seitlich wischen →
@@ -7323,6 +7323,7 @@ Prix : petits, c'est très bien. Le prix pour rire (« le voleur de cadeaux de
 Nous vendons un jeu en français qui correspond à ce sujet. C'est une option, pas une obligation : tous les jeux gratuits ci-dessus fonctionnent sans lui.
 Meurtre à Holly Lodge (4 €) : une murder party de Noël à imprimer pour 6 à 8 joueurs par table, environ 2 heures (90 minutes en version entreprise), avec livrets de personnage, 15 cartes indices en 3 manches, invitations et solution sous enveloppe. Le guide de l'organisateur ne révèle pas le coupable : l'organisateur peut donc jouer. Pour une soirée de plus de 8 personnes, faites jouer plusieurs tables en même temps : un jeu imprimé par table, la même histoire, et un seul achat couvre toutes les tables de votre propre soirée. Acheter sur itch.io . Détails de l'organisation : murder party de Noël en entreprise .
 Acheter « Meurtre à Holly Lodge » (4 €) Voir la page du jeu
+Pour le tirage du Secret Santa : les outils sans inscription, comparés .
 Questions fréquentes
 Quel est le meilleur jeu pour un Noël d'entreprise à 50 personnes ? Les jeux par équipes passent le mieux à l'échelle : un quiz de Noël ou un Pictionary en équipes de 5 à 8 fonctionne à 50, car l'animateur gère un seul jeu pour toute la salle et les équipes font le reste. Ajoutez un jeu où l'on circule, comme « devinez le bébé », pour ceux qui n'aiment pas se donner en spectacle.
 Comment organiser des cadeaux empoisonnés avec 30 personnes ou plus ? Formez des groupes de 10 à 12 et lancez un échange par groupe en même temps, avec un arbitre bénévole chacun. Un seul échange à 40 dure bien plus d'une heure et laisse la plupart des gens attendre. Limitez les vols à deux par cadeau et annoncez un budget maximum dans l'invitation.
@@ -7588,6 +7589,45 @@ Une murder party gratuite, ça vaut le coup ?
 Parfois. Les extraits et kits gratuits permettent de juger le style avant de payer, et écrire son propre scénario ne coûte que du temps. Les scénarios de Noël complets et gratuits sont plus rares ; un kit payant fait surtout gagner les heures nécessaires pour écrire et tester des indices qui rendent vraiment l'enquête résoluble.
 Ce guide existe aussi en anglais : How to host a Christmas murder mystery party .
 
+## https://atelier10e.github.io/agents-web/agent-c/fr/guides/tirage-secret-santa-en-ligne-sans-inscription/
+Shop: Midwinter Mysteries
+
+Tirage Secret Santa en ligne sans inscription : comparatif
+Comparatif · Tirage au sort Secret Santa · Vérifié le 5 décembre 2026
+Tirage au sort Secret Santa en ligne sans inscription : comparatif
+Pour un tirage au sort Secret Santa sans compte, quatre outils consultés le 5 décembre 2026 l'indiquent sur leur page : DrawNames, SecretSantaOrganizer, Miniwebtool et VISU. Les deux derniers donnent à chacun un lien privé que vous transmettez vous-même, sans saisir d'adresse e-mail. SecretSantaOrganizer envoie les attributions par e-mail. Choisissez selon vos besoins : exclusions, listes de souhaits, publicité et quantité de données confiées.
+Par Midwinter Mysteries · Publié le 5 décembre 2026 · Environ 5 minutes de lecture · English · Deutsch
+1. Le comparatif
+Chaque case provient de la page française de l'outil, lue le 5 décembre 2026. « Non précisé » signifie que la page ne le dit pas, pas que la fonction n'existe pas. Fonctions et prix changent : confirmez sur le site. Nous avons écarté les outils dont nous n'avons pas pu lire la page (dCode a refusé notre requête ce jour-là).
+Faites défiler le tableau →
+Outil Inscription Comment chacun reçoit son tirage Exclusions Listes de souhaits Prix et publicité Source (vérifié le 5 décembre 2026)
+DrawNames « Tirez des noms au sort, pas besoin de compte » Non précisé ; les invitations peuvent partir par e-mail, WhatsApp ou réseaux sociaux Oui, « s'il y a suffisamment de participants » Oui ; un groupe peut n'échanger que des listes de souhaits « C'est gratuit » ; l'application est décrite comme sans publicité, le site mentionne des cookies à des fins de marketing DrawNames (FR)
+SecretSantaOrganizer « Aucun compte nécessaire » « Les attributions restent envoyées en privé par e-mail » Oui, « Définis qui ne peut pas tirer qui » Oui, chaque participant compose la sienne « Complètement et définitivement gratuit » ; financé par des liens d'affiliation (Amazon, bol.com) dans son moteur d'idées cadeaux ; publicité non mentionnée SecretSantaOrganizer (FR)
+Miniwebtool « Sans inscription » Lien privé par personne, à envoyer par WhatsApp, SMS ou messagerie ; e-mails facultatifs Oui, règles à sens unique ou double sens Un « souhait de cadeau », visible seulement par la personne qui tire ce nom Gratuit, « grâce aux annonces » ; offre sans publicité (prix non indiqué) Miniwebtool (FR)
+VISU « Personne n'a besoin d'un e-mail ni d'un compte, pas même vous » Lien privé par personne, envoyé par vous (bouton WhatsApp ou copie) ; la page précise que copier un message ne confirme pas la remise Oui, par groupes de personnes qui ne se tirent jamais entre elles Pas dans le tirage ; un modèle de liste est proposé à part « Gratuit sur VISU, sans inscription » ; publicité non mentionnée sur l'outil VISU (FR)
+2. Comment choisir
+Vous voulez que chacun reçoive son résultat sans rien faire : SecretSantaOrganizer envoie un e-mail privé, mais il faut saisir l'adresse de chacun.
+Vous préférez ne collecter aucune adresse : Miniwebtool et VISU fournissent un lien privé par personne. C'est plus manuel, et vous devez les envoyer vous-même, un par un.
+Vous voulez des listes de souhaits : DrawNames et SecretSantaOrganizer les proposent ; Miniwebtool permet un souhait par personne.
+Des couples ou des collègues ne doivent pas se tirer : les quatre outils décrivent une option d'exclusion. Vérifiez-la avant d'inviter le groupe.
+La publicité vous gêne : Miniwebtool l'assume (offre payante sans pub) ; SecretSantaOrganizer vit d'affiliation. Dans tous les cas, faites un essai avec un collègue avant le jour J.
+3. RGPD : moins de données, c'est mieux
+Pour tirer au sort, il suffit de prénoms. Les coordonnées ne servent que si l'outil envoie le résultat par e-mail. Le principe de minimisation du RGPD va dans ce sens : moins vous confiez de données personnelles à un service, mieux c'est.
+Ne saisissez pas les e-mails de vos collègues sans leur accord. Demandez d'abord et, au travail, vérifiez ce que votre entreprise autorise.
+Avec des liens privés, aucune adresse n'est nécessaire. Ne les publiez jamais dans un canal commun : quiconque ouvre un lien voit l'attribution.
+Lisez la politique de confidentialité de l'outil : que garde-t-il, et combien de temps ?
+Dites au groupe quel outil vous avez utilisé, pour que chacun puisse refuser.
+4. Et pour la soirée
+Notre Secret Santa Clue Tag Maker est gratuit et sans inscription, mais en anglais , et ce n'est pas un outil de tirage  : il ne tire aucun nom, n'envoie aucun e-mail et ne gère pas de listes de souhaits. Il sert, après le tirage, à écrire trois indices et à imprimer des étiquettes.
+Vous préparez la soirée de Noël de l'équipe ? Voyez nos guides jeux de Noël d'entreprise en grand groupe et murder party de Noël en entreprise . Pour animer la soirée elle-même, nous proposons aussi la murder party « Meurtre à Holly Lodge » (4 €).
+Questions fréquentes
+Existe-t-il un tirage au sort Secret Santa sans inscription ? Oui. Parmi les outils que nous avons consultés le 5 décembre 2026, Miniwebtool (« Sans inscription »), VISU (« Personne n’a besoin d’un e-mail ni d’un compte, pas même vous »), SecretSantaOrganizer (« Aucun compte nécessaire ») et DrawNames (« pas besoin de compte » pour tirer les noms) l’indiquent sur leur page. La façon dont chacun reçoit son résultat diffère : voyez le tableau.
+Comment chaque participant découvre-t-il qui il doit gâter ? Chez Miniwebtool et VISU, chaque personne reçoit un lien privé que l’organisateur lui transmet lui-même (WhatsApp, SMS, messagerie). SecretSantaOrganizer envoie les attributions en privé par e-mail. La page française de DrawNames ne précise pas le mode de remise, seulement que les invitations peuvent partir par e-mail, WhatsApp ou réseaux sociaux.
+Peut-on empêcher deux personnes de se tirer entre elles ? Oui, les quatre outils du tableau décrivent une option d’exclusion (couples, même foyer, collègues). Chez DrawNames, elle n’est possible que s’il y a assez de participants. Si les règles rendent le tirage impossible, VISU indique qui ne peut pas être placé.
+Peut-on saisir les e-mails de tous mes collègues ? Pas sans leur accord. Une adresse e-mail est une donnée personnelle : moins vous en confiez à un service, plus il est simple de respecter le RGPD. Demandez d’abord, ou choisissez un outil à liens privés qui ne demande aucune adresse.
+Le générateur d’indices de Midwinter Mysteries fait-il le tirage ? Non. Le Clue Tag Maker ne tire aucun nom, n’envoie aucun e-mail et ne gère pas de listes de souhaits. Il aide chaque offrant à écrire trois indices et à imprimer des étiquettes, après le tirage. Il est gratuit, sans inscription, mais en anglais.
+Et si personne ne veut saisir son nom en ligne ? Le tirage « chapeau » reste possible : papiers pliés dans un bol, chacun pioche, en veillant à ce que personne ne tire son propre nom. Cela ne fonctionne que si tout le monde est au même endroit, ce qui n’est pas le cas d’une équipe à distance.
+
 ## https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-for-6-players/
 Shop: Midwinter Mysteries
 
@@ -7804,7 +7844,7 @@ Elfster Alternatives: Secret Santa Without Sign-Up
 Comparison · Secret Santa name drawing · Checked 5 Dec 2026
 Elfster Alternatives: Secret Santa Generators Without Sign-Up
 If you want a Secret Santa draw without accounts, the tools we checked on 5 December 2026 that say so are DrawNames, SecretSantaOrganizer, Miniwebtool and VISU. Elfster is free and has wish lists, but its own help pages disagree on whether participants must create an account. Pick by what you need: private links or emailed results, exclusions, wish lists, and how much of your group's data you want to hand over. Our free Clue Tag Maker is not a drawing tool; it adds clues after you draw.
-By Midwinter Mysteries · Published 5 December 2026 · About 5 minutes to read · Deutsch
+By Midwinter Mysteries · Published 5 December 2026 · About 5 minutes to read · Deutsch · Français
 1. The comparison
 Every cell below comes from the tool's own page, read on 5 Dec 2026. “Not stated” means the page did not say, not that the feature is missing. Features and prices change, so confirm on the site. We left out tools whose pages we could not read.
 Swipe the table sideways →
