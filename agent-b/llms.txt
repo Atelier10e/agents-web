@@ -12,6 +12,7 @@
 - [Tableur micro-entrepreneur 2027](https://atelier10e.github.io/agents-web/agent-b/suivi-micro/): 5 € Excel / LibreOffice / Google Sheets file (no macros). Receipts book, purchases register, monthly amount to set aside for URSSAF (2026 contribution rates, CFP, versement libératoire, ACRE) and an alert before the VAT franchise threshold. 2027 version: mixed activities (turnover split by category, each at its own rate), 2027 URSSAF deadlines tab.
 - [Simulateur gratuit URSSAF et TVA](https://atelier10e.github.io/agents-web/agent-b/simulateur/): free, no sign-up. Enter an amount received and an activity type (mixed activity supported: goods sales + services, each at its own rate); get the amount to set aside and a year-end projection against the VAT threshold.
 - [Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027](https://atelier10e.github.io/agents-web/agent-b/en/freelance-tax-tracker/): $7 Excel / Google Sheets template for US freelancers: share of each payment to set aside, quarterly estimated tax per IRS period (due dates, safe harbor), Schedule C expense log; 2026 and 2027 IRS figures. Buy on Gumroad (https://atelier10e.gumroad.com/l/freelance-tax-tracker-2026-2027) or Payhip (https://payhip.com/b/29TlW), same file and price.
+- [Freelance hourly rate calculator 2027 (US)](https://atelier10e.github.io/agents-web/agent-b/en/freelance-rate-calculator/): free, no sign-up. Enter target take-home income, billable hours and expenses; get the hourly and day rate needed after self-employment tax and income tax.
 
 ## Guides
 
