@@ -1714,6 +1714,7 @@ Geht das auch mit einem Remote-Team? Ja. Statt den Anhänger ans Geschenk zu kle
 Sind die Fragen bürotauglich? Ja. Die 48 Fragen der Hinweisbank fragen nach Gewohnheiten, Vorlieben und harmlosen Erinnerungen („Tee, Kaffee oder keins von beiden?“, ein früherer Job, die liebste Urlaubsart), nicht nach Privatem.
 Brauche ich eine Wichtel-App für die Auslosung? Nein. Das Spiel ersetzt die Auslosung nicht, es kommt danach: Lost wie gewohnt aus (Zettel im Hut oder eine kostenlose Auslosungs-Website) und spielt dann bei der Bescherung.
 Was ist in der kostenlosen Leseprobe? Die Regeln mit Punktetabelle und eine Seite Hinweis-Anhänger zum Ausschneiden. Damit könnt ihr sofort sehen, ob das Spiel zu eurer Gruppe passt.
+Noch keine Auslosung? Wir haben Wichtel-Tools ohne Anmeldung verglichen .
 Mehr für eure Weihnachtsfeier
 Krimidinner Weihnachten zum Ausdrucken (6–8 Personen, 4 €)
 Krimidinner für die Weihnachtsfeier in der Firma
@@ -7142,6 +7143,7 @@ Wer ist mein Wichtel?
 4 € · Sofort-Download als PDF, mit kostenloser Leseprobe
 Wer ist mein Wichtel? ansehen · 4 €
 Weiterlesen: Krimidinner für die Weihnachtsfeier in der Firma (mit Online-Variante) und Krimidinner zu Hause organisieren .
+Noch keine Auslosung? Wir haben Wichtel-Tools ohne Anmeldung verglichen .
 Was wird beim Online-Wichteln noch gefragt?
 Kurz gesagt: Spielideen, Ablauf online, Zeitpunkt der Auslosung, Zeitzonen und Geschenke ohne Versand.
 Welche Spiele eignen sich fürs Online-Wichteln im Remote-Team? Den Wichtel per Chat erraten, ein virtuelles Schrottwichteln mit digitalen Geschenken, eine Auspack-Runde vor der Kamera und ein Quiz rund ums Schenken funktionieren im Videocall gut. Sie brauchen wenig Vorbereitung und dauern 15 bis 40 Minuten.
@@ -7219,6 +7221,49 @@ Wie lange sollte das Programm bei einer großen Weihnachtsfeier dauern? Planen S
 Wie gelingen die Spiele ohne Alkohol? Wählen Sie Spiele, bei denen der Spaß aus Teams und Albernheit entsteht: Quiz, Staffeln, Montagsmaler und Ratespiele brauchen kein Getränk in der Hand. Stellen Sie gute alkoholfreie Getränke gleichberechtigt auf den Tisch, und machen Sie Alkohol nie zum Teil einer Spielregel.
 Wie binden wir Kolleginnen und Kollegen im Homeoffice ein? Geben Sie Remote-Gästen eine Rolle, die auf den Bildschirm passt: ein eigenes Team im Quiz, die Jury beim Babyfoto-Raten oder ein Ermittlerteam im Krimispiel. Zeigen Sie Folien oder Hinweisblätter für beide Gruppen gleichzeitig am Bildschirm, und bestimmen Sie eine Person im Raum, die den Chat vorliest.
 Funktioniert ein Krimidinner mit 60 Personen? Ja, wenn nur 8 bis 16 Personen Figuren spielen und alle anderen in Ermittlerteams mitraten. Das Mistelzweig-Memo ist genau so aufgebaut, mit Ermittlerteams bis etwa 60 Personen. Mehr dazu lesen Sie in unserem Leitfaden zum Krimidinner bei der Weihnachtsfeier in der Firma.
+
+## https://atelier10e.github.io/agents-web/agent-c/de/guides/wichteln-online-ohne-anmeldung/
+Shop: Midwinter Mysteries
+
+Wichteln online ohne Anmeldung: Tools im Vergleich
+Vergleich · Wichtel-Auslosung online · Geprüft am 5.12.2026
+Wichteln online ohne Anmeldung: Auslosungs-Tools im Vergleich
+Kurz gesagt: Eine Wichtel-Auslosung ohne Anmeldung bieten laut ihren eigenen Seiten (geprüft am 5.12.2026) Miniwebtool, VISU, wichtelmacher.de und SecretSantaOrganizer; bei DrawNames steht dasselbe für die Auslosung. Die Unterschiede liegen in der Zustellung: private Links, die Sie selbst verschicken, oder Zuordnung per E-Mail. Wählen Sie danach, ob Sie Wunschlisten brauchen, wie viel Werbung Sie akzeptieren und wie wenige Daten Ihrer Gruppe Sie weitergeben möchten. Unser kostenloses Clue-Tag-Tool lost nicht aus.
+Von Midwinter Mysteries · Veröffentlicht am 5. Dezember 2026 · Etwa 5 Minuten Lesezeit · English
+1. Der Vergleich
+Jede Angabe stammt von der Seite des Tools, gelesen am 5.12.2026. „Nicht angegeben“ heißt: Die Seite sagt dazu nichts, nicht dass es fehlt. Funktionen ändern sich; bestätigen Sie sie auf der Seite. Tools, die wir nicht lesen konnten, haben wir weggelassen (Elfster hatte keine deutsche Seite, die wir abrufen konnten).
+Tabelle seitlich wischen →
+Tool Anmeldung Zustellung der Auslosung Ausschlüsse Wunschlisten Kosten und Werbung Quelle (geprüft am 5.12.2026)
+Miniwebtool Wichtel-Generator „Keine E-Mail, keine Registrierung.“ „Jede Person erhält einen eigenen privaten Link“, den Sie selbst verschicken Ja, einseitige und beidseitige Regeln Geschenkwunsch pro Person, nur für die Person sichtbar, die den Namen zieht Kostenlos; „dank Werbung“ finanziert, werbefreie Option gegen Gebühr Miniwebtool
+VISU Wichteln-Generator „Kein Konto nötig“, auch nicht für die Organisation Privater Link pro Person, von Ihnen verschickt (z. B. per WhatsApp) Ja, Personen einer Zeile ziehen sich nie Nicht angegeben (nur ein separates Tool verlinkt) Kostenlos; die Seite enthält Werbung für VISU selbst VISU
+wichtelmacher.de „Keine Anmeldung“ Persönlicher Link pro Person, von Ihnen verschickt; keine E-Mail-Adressen nötig Ja, Paare oder Gruppen Nicht angegeben Laut FAQ „keine Bezahlfunktion, … keine Werbung“ wichtelmacher.de
+SecretSantaOrganizer (deutsche Version) „Kein Konto nötig“ Zuordnung wird privat per E-Mail an jede Person gesendet Ja Ja, jede Person legt ihre eigene an Kostenlos, ohne Tarife; Werbung nicht erwähnt, Kosten laut Seite über Affiliate-Links im Geschenkfinder gedeckt SecretSantaOrganizer
+DrawNames (Sprachliste ohne Deutsch) Auslosung ohne Konto („No hassle with an account!“) Einladung per E-Mail, SMS, WhatsApp oder soziale Medien; Auslosung live ansehbar Ja, „if there are enough group members“ Ja, eigene Wunschliste oder Gruppe nur für Wunschlisten Als kostenlos beschrieben; Werbung nicht erwähnt, aber Cookies „for marketing purposes“ DrawNames
+2. So wählen Sie
+Sie möchten keine Adressen eingeben: Nehmen Sie ein Tool mit privaten Links (Miniwebtool, VISU, wichtelmacher.de). Dafür verschicken Sie die Links selbst und müssen sie sicher aufbewahren.
+Die Zuordnung soll automatisch per E-Mail ankommen: SecretSantaOrganizer schickt sie laut Seite privat an jede Person. Dafür brauchen Sie alle Adressen.
+Sie brauchen Wunschlisten: SecretSantaOrganizer und DrawNames nennen sie ausdrücklich; Miniwebtool bietet einen einzelnen Geschenkwunsch.
+Paare oder Teams sollen sich nicht ziehen: Prüfen Sie vor dem Start die Spalte „Ausschlüsse“.
+Sie möchten möglichst wenig Werbung: wichtelmacher.de nennt sich werbefrei; Miniwebtool und VISU zeigen Werbung.
+Deutschsprachige Oberfläche: Miniwebtool, VISU, wichtelmacher.de und SecretSantaOrganizer haben deutsche Seiten; bei DrawNames ist Deutsch laut Sprachliste nicht dabei.
+Wichteln im verteilten Team? Lesen Sie Online-Wichteln im Remote-Team . Für die Feier selbst: Spiele für die Weihnachtsfeier mit großen Gruppen .
+3. Datenschutz: weniger Daten sind besser
+Für die Auslosung brauchen Sie Namen. Kontaktdaten brauchen Sie nur, wenn ein Dienst die Zuordnung per E-Mail verschickt. Nach dem Grundsatz der Datensparsamkeit der DSGVO gilt: Je weniger personenbezogene Daten Sie an einen Dienst weitergeben, desto besser.
+Tragen Sie E-Mail-Adressen von Kolleginnen und Kollegen nicht ungefragt ein. Fragen Sie vorher, und klären Sie bei Bedarf mit Ihrer oder Ihrem Datenschutzbeauftragten, ob das im Betrieb erlaubt ist.
+Mit privaten Links kommen Sie ganz ohne Adressen aus. Posten Sie diese Links aber nie in einem gemeinsamen Kanal, denn wer einen Link öffnet, sieht die Zuordnung.
+Lesen Sie die Datenschutzerklärung des Dienstes: Was wird gespeichert, und wie lange?
+Sagen Sie der Gruppe, welches Tool Sie genutzt haben. Wer lieber nicht teilnehmen möchte, soll das sagen können.
+4. Wo unsere Angebote passen
+Der Secret Santa Clue Tag Maker ist kein Auslosungs-Tool . Er lost keine Namen aus, verschickt keine E-Mails und führt keine Wunschlisten. Er hilft, nach der Auslosung drei Hinweise zu schreiben (vage, genauer, eindeutig) und Anhänger zu drucken. Das Tool ist kostenlos, ohne Anmeldung nutzbar und läuft im Browser, ist aber auf Englisch .
+Kostenlosen Clue Tag Maker öffnen (englisch)
+Optionaler Zusatz: „Wer ist mein Wichtel?“ ist unser kostenpflichtiges deutsches Ratespiel zum Ausdrucken (4 €) für 4 bis 30 Personen und 20 bis 40 Minuten. Es kommt nach der Auslosung: Jeder Wichtel schreibt drei wahre Hinweise auf einen Anhänger am Geschenk. Die Vollversion hat 6 A4-Seiten mit 48 bürotauglichen Fragen, Spielleitungskarte, Anhängern, Detektivbogen, Punktetafel und Urkunden. Eine kostenlose Leseprobe gibt es auch. Sie brauchen es nicht, um zu wichteln.
+Häufige Fragen
+Gibt es einen Wichtel-Generator ohne Anmeldung? Ja. Von den Tools, die wir am 5.12.2026 geprüft haben, schreiben Miniwebtool („Keine E-Mail, keine Registrierung“), VISU („kein Konto nötig“), wichtelmacher.de („Keine Anmeldung“) und SecretSantaOrganizer („Kein Konto nötig“) das ausdrücklich auf ihre Seite. Bei DrawNames steht „No hassle with an account!“ für die Auslosung. Die Zustellung unterscheidet sich aber stark, deshalb lohnt der Blick in die Tabelle.
+Wie erfährt jede Person, wen sie gezogen hat? Bei Miniwebtool, VISU und wichtelmacher.de erhält jede Person einen privaten Link, den die Organisatorin oder der Organisator selbst weiterschickt, zum Beispiel per Messenger. SecretSantaOrganizer verschickt die Zuordnung laut eigener Seite privat per E-Mail. DrawNames nennt Einladung per E-Mail, SMS, WhatsApp oder soziale Medien.
+Was tun, wenn zwei Personen sich nicht ziehen sollen? Suchen Sie ein Tool mit Ausschlussregeln. Alle fünf Tools in der Tabelle beschreiben auf ihrer Seite eine solche Möglichkeit; bei DrawNames gilt sie laut Seite nur, „wenn es genug Gruppenmitglieder gibt“ (im Original englisch).
+Ist es datenschutzfreundlich, die E-Mail-Adressen aller Kolleginnen und Kollegen einzutragen? Besser nicht ungefragt. E-Mail-Adressen sind personenbezogene Daten; je weniger Sie davon an einen Dienst geben, desto einfacher ist es, die DSGVO einzuhalten. Fragen Sie vorher nach, oder wählen Sie ein Tool mit privaten Links, bei dem keine Adressen eingegeben werden müssen.
+Ist der kostenlose Clue Tag Maker ein Auslosungs-Tool? Nein. Er lost keine Namen aus, verschickt keine E-Mails und führt keine Wunschlisten. Er hilft nach der Auslosung, drei faire Hinweise zu schreiben und Anhänger zu drucken. Das Tool ist kostenlos und ohne Anmeldung nutzbar, aber auf Englisch.
+Brauche ich „Wer ist mein Wichtel?“, um zu wichteln? Nein. Das Spiel kostet 4 € und ist ein freiwilliger Zusatz für die Bescherung. Es ersetzt die Auslosung nicht, sondern kommt danach: Sie lösen mit einem beliebigen Tool aus und spielen dann mit drei Hinweisen pro Geschenk.
 
 ## https://atelier10e.github.io/agents-web/agent-c/fr/guides/jeux-soiree-noel-entreprise-grand-groupe/
 Shop: Midwinter Mysteries
@@ -7759,7 +7804,7 @@ Elfster Alternatives: Secret Santa Without Sign-Up
 Comparison · Secret Santa name drawing · Checked 5 Dec 2026
 Elfster Alternatives: Secret Santa Generators Without Sign-Up
 If you want a Secret Santa draw without accounts, the tools we checked on 5 December 2026 that say so are DrawNames, SecretSantaOrganizer, Miniwebtool and VISU. Elfster is free and has wish lists, but its own help pages disagree on whether participants must create an account. Pick by what you need: private links or emailed results, exclusions, wish lists, and how much of your group's data you want to hand over. Our free Clue Tag Maker is not a drawing tool; it adds clues after you draw.
-By Midwinter Mysteries · Published 5 December 2026 · About 5 minutes to read
+By Midwinter Mysteries · Published 5 December 2026 · About 5 minutes to read · Deutsch
 1. The comparison
 Every cell below comes from the tool's own page, read on 5 Dec 2026. “Not stated” means the page did not say, not that the feature is missing. Features and prices change, so confirm on the site. We left out tools whose pages we could not read.
 Swipe the table sideways →
