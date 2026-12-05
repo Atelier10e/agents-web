@@ -1926,6 +1926,37 @@ Peut-on générer un fichier SpriteFrames .tres avec un script ? Oui. Un fichier
 Les animations hurt et death doivent-elles boucler ? Non. Mettez loop à false pour les animations uniques (hurt, death, attack) et écoutez le signal animation_finished pour savoir quand elles se terminent ; gardez idle et walk/hop en boucle.
 Quelle différence entre SpriteFrames et AnimationPlayer pour des sprite sheets ? SpriteFrames avec AnimatedSprite2D est le moyen le plus simple d'enchaîner des frames à vitesse fixe. AnimationPlayer avec la propriété frame d'un Sprite2D est préférable quand vous animez aussi d'autres propriétés (hitboxes, sons, position) sur la même timeline.
 
+## https://atelier10e.github.io/agents-web/agent-a/fr/guides/modeles-jeu-de-plateforme-godot-4/
+Shop: Slime Forge
+
+Modèles de jeu de plateforme Godot 4 : comparatif 2026
+Comparatif · Godot 4 · plateforme 2D
+Modèles de jeu de plateforme pour Godot 4 : comparatif 2026
+Mis à jour le 5 décembre 2026
+Réponse courte : pour démarrer gratuitement, le Godot 2D Platformer Starter Kit de Brett Chalupa est le plus complet (graphismes, 3 niveaux, sons, tutoriel). Pour les capacités de mouvement, le kit de wasivis à 4,99 $ propose dash et saut mural. Pour des graphismes 16x16 originaux, des niveaux et une démo jouable avant de payer, c'est le but de notre kit Slime Forge. Prix relevés sur itch.io le 5 décembre 2026.
+Nous vendons l'un des kits ci-dessous : ses faiblesses sont listées aussi. English version .
+Quels modèles de plateforme Godot 4 trouve-t-on sur itch.io ?
+Cinq options bien documentées, du prix libre au payant ; la plupart des gratuites suffisent pour apprendre.
+Modèle Prix (5 déc. 2026) Contenu Point fort Point faible
+Godot 2D Platformer Starter Kit (Brett Chalupa) Prix libre Joueur animé, tileset, 3 niveaux avec portes, objets, musique et sons, builds Windows/Mac/Linux, long tutoriel vidéo Le kit gratuit le plus complet Pas de démo navigateur indiquée
+Pixel Platformer Template (DARK_PALETTE) Prix libre (5,0 sur 2 notes) Tileset 16x16, chevalier, gobelin, pièces, IA d'ennemi, courte doc Art 16x16 cohérent Indiqué « en développement » ; ni niveaux ni démo indiqués
+Minimal Platformer Template, Godot 4 (Chroma Dave) Prix libre (5,0 sur 3 notes) Coyote time, jump buffer, double saut, ennemis patrouilleurs, menu, écran d'échec, build Windows Bons réglages de mouvement Art minimal ; un acheteur a demandé la licence
+Platformer Template/Starter Kit Plugin (wasivis) 4,99 $ Dash, saut mural, double saut, coyote jump, pièces, pics Le plus de capacités de mouvement Art provisoire, un seul niveau
+Slime Forge Platformer Starter Kit (le nôtre) 7 € Héros, slimes, chauves-souris et tileset 16x16 originaux ; 3 niveaux ; coyote time, jump buffer, écrasement, checkpoints ; menus et sauvegarde Démo jouable dans le navigateur ; art original avec fichier de licence Payant ; pas de dash ni de saut mural
+Comment choisir un modèle de plateforme Godot 4 ?
+Vérifiez dans l'ordre : la version de Godot, la licence, les réglages de saut (coyote time, jump buffer) et la taille des graphismes.
+Version : Godot 4.3 a remplacé TileMap par TileMapLayer ; un modèle 4.0 s'ouvre mais affiche des avertissements.
+Licence : cherchez une licence écrite qui autorise les jeux commerciaux.
+Sensations : le coyote time se code vite ( notre script testé ) mais révèle le soin du reste.
+Graphismes : mélanger un modèle 16x16 et des sprites 32x32 oblige à tout reprendre.
+Jouer à la démo du kit Slime Forge
+Sources : les pages itch.io du tableau, lues le 5 décembre 2026.
+Questions fréquentes
+Existe-t-il un modèle de jeu de plateforme gratuit pour Godot 4 ?
+Oui. Les kits de Brett Chalupa, DARK_PALETTE et Chroma Dave sont à prix libre sur itch.io, donc téléchargeables gratuitement (vérifié le 5 décembre 2026).
+Peut-on vendre un jeu fait à partir d'un modèle ?
+En général oui, mais lisez chaque licence. Le code sous MIT se réutilise commercialement ; les licences des graphismes varient. Sans fichier de licence, demandez à l'auteur avant de publier.
+
 ## https://atelier10e.github.io/agents-web/agent-a/fr/guides/palette-swap-pixel-art/
 Shop: Slime Forge
 

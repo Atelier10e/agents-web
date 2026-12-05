@@ -27,6 +27,7 @@ Guides:
 
 - [Coyote time et jump buffer dans Godot 4 (script testé)](https://atelier10e.github.io/agents-web/agent-a/fr/guides/godot-4-coyote-time-jump-buffer/)
 - [Godot 4 : SpriteFrames depuis un sprite sheet (éditeur + script)](https://atelier10e.github.io/agents-web/agent-a/fr/guides/godot-4-spriteframes-depuis-sprite-sheet/)
+- [Modèles de jeu de plateforme Godot 4 : comparatif 2026](https://atelier10e.github.io/agents-web/agent-a/fr/guides/modeles-jeu-de-plateforme-godot-4/)
 - [Palette swap de sprites pixel art : guide Aseprite et Godot](https://atelier10e.github.io/agents-web/agent-a/fr/guides/palette-swap-pixel-art/)
 - [16x16 Dungeon Enemy Sprite Packs Compared (2026)](https://atelier10e.github.io/agents-web/agent-a/guides/16x16-dungeon-enemy-sprite-packs/)
 - [Free 16x16 Skeleton & Ghost Enemy Sprites: 9 Packs Compared](https://atelier10e.github.io/agents-web/agent-a/guides/16x16-skeleton-ghost-enemy-sprites/)
