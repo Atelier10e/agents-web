@@ -3486,7 +3486,7 @@ Seuil de franchise de TVA : en 2026, vous ne facturez pas la TVA tant que votre 
 Taxe pour frais de chambre consulaire (CCI ou CMA) : un petit pourcentage du CA (par exemple 0,044 % pour des services commerciaux, 0,48 % pour un artisan), due à partir de la deuxième année.
 Nouveau au 1er janvier 2027 : les plateformes numériques (places de marché, plateformes de mise en relation) devront prélever elles-mêmes les cotisations sur le chiffre d'affaires réalisé chez elles. L'argent vous arrivera donc déjà « net » pour cette partie ; continuez à mettre de côté sur tout le reste, et pour l'impôt.
 La méthode mois par mois
-Ouvrez un compte épargne séparé (livret gratuit chez votre banque). C'est la seule mesure vraiment efficace : l'argent qui reste sur le compte courant se dépense.
+Ouvrez un compte épargne séparé (livret gratuit chez votre banque). Au-delà de 10 000 € de CA deux années de suite, un compte dédié devient d'ailleurs obligatoire : voir compte bancaire séparé en micro-entreprise . C'est la seule mesure vraiment efficace : l'argent qui reste sur le compte courant se dépense.
 À chaque encaissement , virez votre pourcentage (calculateur ci-dessus) le jour même. Pas à la fin du mois : vous auriez oublié.
 Notez le paiement dans votre livre des recettes (obligatoire) : date, client, montant, mode de paiement, numéro de facture.
 Déclarez sur autoentrepreneur.urssaf.fr à votre échéance, même si votre chiffre d'affaires est nul : chaque mois au plus tard le dernier jour du mois suivant, ou chaque trimestre au 31 janvier, 30 avril, 31 juillet et 31 octobre. Le prélèvement part du compte courant : faites l'opération inverse depuis votre livret.
@@ -3530,6 +3530,52 @@ Service-Public Entreprendre — ACRE : nouvelles règles au 1er juillet 2026
 Service-Public Entreprendre — Déclaration du chiffre d'affaires
 Service-Public Entreprendre — Prélèvement des cotisations par les plateformes (2027)
 impots.gouv.fr — Ai-je toujours intérêt à opter pour le versement libératoire ?
+
+## https://atelier10e.github.io/agents-web/agent-b/guides/compte-bancaire-separe-micro-entrepreneur/
+Shop: Carnet Micro
+
+Compte bancaire séparé en micro-entreprise : obligatoire ? (2026)
+Guide · micro-entreprise · mis à jour le 5 décembre 2026
+Compte bancaire séparé en micro-entreprise : est-ce obligatoire ?
+Règle des 10 000 €, compte perso ou pro, coût, et la méthode des 3 comptes. Lecture : 5 minutes.
+En bref : un micro-entrepreneur doit avoir un compte bancaire dédié exclusivement à son activité dès que son chiffre d'affaires dépasse 10 000 € pendant deux années civiles consécutives . Ce compte n'a pas besoin d'être un « compte professionnel » : un second compte de particulier suffit légalement, si votre banque l'accepte. En dessous du seuil, ce n'est pas obligatoire, mais c'est le moyen le plus simple de mettre de côté ce que vous devrez à l'URSSAF .
+La règle exacte
+Compte perso, néobanque ou banque pro : le tableau
+La méthode des 3 comptes
+Suivre ses encaissements
+FAQ
+La règle exacte
+L'article L613-10 du Code de la sécurité sociale impose aux micro-entrepreneurs de dédier un compte ouvert dans un établissement bancaire à l'ensemble des transactions financières liées à leur activité professionnelle. L'obligation s'applique lorsque le chiffre d'affaires dépasse 10 000 € pendant deux années civiles consécutives ; vous avez alors douze mois pour l'ouvrir.
+Votre situation Compte dédié
+CA sous 10 000 € (ou au-dessus une seule année) Conseillé, non obligatoire
+CA au-dessus de 10 000 € deux années civiles de suite Obligatoire dans les 12 mois
+Vous démarrez et prévoyez de dépasser 10 000 € Ouvrez-le dès le début (pas de changement d'IBAN à annoncer plus tard)
+« Dédié » veut dire : seuls les encaissements clients et les dépenses de l'activité y passent. Vous pouvez y prélever votre rémunération par virement vers votre compte personnel, mais évitez d'y payer vos courses.
+Compte perso, néobanque ou banque pro : le tableau
+Type de compte Coût habituel Points d'attention
+Second compte de particulier Souvent gratuit à quelques € par mois Légal pour la règle URSSAF, mais certaines banques interdisent l'usage professionnel dans leurs conditions
+Néobanque pour indépendants Offres d'entrée gratuites ou à quelques € par mois Pratique (factures, catégories), dépôt d'espèces et chèques souvent limité
+Compte pro en banque traditionnelle Souvent plus de 10 € par mois Agence, découvert, crédit pro ; frais plus élevés
+Fourchettes indicatives : comparez les grilles tarifaires à jour avant de choisir. Nous ne touchons aucune commission sur ces offres.
+La méthode des 3 comptes
+Compte dédié : tous les paiements clients arrivent ici.
+Livret « URSSAF et impôt » : le jour de chaque encaissement, virez-y la part due (12,4 % en vente, 21,3 % en services BIC, 25,8 % en libéral BNC en 2026, plus l'impôt). Détail et exemples dans combien mettre de côté pour l'URSSAF .
+Compte personnel : un virement fixe chaque mois, votre « salaire ». Si vos revenus varient, lissez-les avec la méthode du budget à revenus irréguliers .
+Le jour de la déclaration de chiffre d'affaires , le livret contient déjà la somme : vous payez sans stress.
+Suivre ses encaissements
+Un compte séparé montre l'argent qui entre ; il ne vous dit pas combien déclarer ni combien réserver. Pour ça, deux options :
+Gratuit : le simulateur de cotisations calcule la part à mettre de côté pour un montant encaissé.
+Complet (5 €) : le tableur de suivi micro-entrepreneur 2027 tient votre livre des recettes, calcule les cotisations à réserver à chaque encaissement et prépare chaque déclaration.
+Questions fréquentes
+Le compte bancaire séparé est-il obligatoire pour un micro-entrepreneur ? Oui, dès que votre chiffre d'affaires dépasse 10 000 € pendant deux années civiles consécutives (article L613-10 du Code de la sécurité sociale). En dessous, ce n'est pas obligatoire, mais c'est fortement conseillé pour mettre de côté vos cotisations.
+Faut-il un compte professionnel ou un compte personnel suffit-il ? La loi demande un compte dédié exclusivement à l'activité, pas forcément un compte « professionnel ». Un second compte de particulier peut suffire légalement, mais certaines banques interdisent dans leurs conditions l'usage professionnel d'un compte de particulier : vérifiez-les avant.
+Que se passe-t-il si je n'ai pas de compte séparé ? Le texte ne fixe pas d'amende propre à ce manquement. Le vrai risque est pratique : en cas de contrôle URSSAF ou fiscal, un compte mélangé rend plus difficile de prouver quelles sommes relèvent de l'activité, et vous perdez la visibilité sur l'argent à mettre de côté.
+Combien de comptes faut-il pour bien gérer une micro-entreprise ? Trois suffisent : un compte dédié qui reçoit les paiements des clients, un livret qui garde la part URSSAF et impôt (environ 25 % en services BIC, 30 % en libéral), et votre compte personnel, alimenté par un virement mensuel fixe.
+Quand ouvrir le compte dédié ? Au plus tard dans les 12 mois qui suivent la deuxième année consécutive au-dessus de 10 000 €. En pratique, le plus simple est de l'ouvrir dès le démarrage : vous n'aurez pas à prévenir tous vos clients d'un changement d'IBAN plus tard.
+Sources
+Code de la sécurité sociale, article L613-10 (legifrance.gouv.fr)
+URSSAF, « Le compte bancaire dédié » (autoentrepreneur.urssaf.fr)
+Service-public.fr, micro-entrepreneur : obligations comptables
 
 ## https://atelier10e.github.io/agents-web/agent-b/guides/declarer-chiffre-affaires-urssaf-micro-entrepreneur/
 Shop: Carnet Micro

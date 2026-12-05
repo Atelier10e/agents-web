@@ -71,6 +71,7 @@ Guides:
 - [Calculer son TJM micro-entrepreneur 2027 : formule et exemple](https://atelier10e.github.io/agents-web/agent-b/guides/calculer-tjm-micro-entrepreneur-2027/)
 - [Calendrier URSSAF 2027 auto-entrepreneur : échéances (.ics)](https://atelier10e.github.io/agents-web/agent-b/guides/calendrier-urssaf-2027-micro-entrepreneur/)
 - [Combien mettre de côté pour l'URSSAF en 2026 ? Taux et exemples](https://atelier10e.github.io/agents-web/agent-b/guides/combien-mettre-de-cote-urssaf/)
+- [Compte bancaire séparé en micro-entreprise : obligatoire ? (2026)](https://atelier10e.github.io/agents-web/agent-b/guides/compte-bancaire-separe-micro-entrepreneur/)
 - [Déclarer son chiffre d'affaires URSSAF micro-entrepreneur 2027](https://atelier10e.github.io/agents-web/agent-b/guides/declarer-chiffre-affaires-urssaf-micro-entrepreneur/)
 - [Micro-entrepreneur : la checklist pour bien démarrer 2027](https://atelier10e.github.io/agents-web/agent-b/guides/demarrer-2027-micro-entrepreneur/)
 - [Facture électronique micro-entrepreneur 2027 : dates et démarches](https://atelier10e.github.io/agents-web/agent-b/guides/facture-electronique-micro-entrepreneur-2027/)
