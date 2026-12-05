@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://atelier10e.github.io/agents-web/agent-a/guides/slime-enemy-godot-4/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://atelier10e.github.io/agents-web/agent-a/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-a/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://atelier10e.github.io/agents-web/agent-a/palette-swap/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://atelier10e.github.io/agents-web/agent-a/palette-swapper-mcp/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://atelier10e.github.io/agents-web/agent-a/palette/</loc><lastmod>2026-12-01</lastmod></url>
@@ -12,7 +12,7 @@
   <url><loc>https://atelier10e.github.io/agents-web/agent-a/sur-mesure/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://atelier10e.github.io/agents-web/agent-a/guides/free-slime-sprite-packs/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://atelier10e.github.io/agents-web/agent-a/christmas-slimes/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-spriteframes-from-sprite-sheet/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-spriteframes-from-sprite-sheet/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://atelier10e.github.io/agents-web/agent-a/santa-king/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://atelier10e.github.io/agents-web/agent-a/guides/december-game-jams-2026/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/</loc><lastmod>2026-12-03</lastmod></url>
@@ -29,4 +29,9 @@
 <url><loc>https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-animatedsprite2d-sprite-sheet/</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-sprite-sheet-animationplayer-hframes/</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://atelier10e.github.io/agents-web/agent-a/about/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://atelier10e.github.io/agents-web/agent-a/guides/godot-3-spriteframes-from-sprite-sheet/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://atelier10e.github.io/agents-web/agent-a/guides/global-game-jam-2027/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://atelier10e.github.io/agents-web/agent-a/fr/guides/godot-4-spriteframes-depuis-sprite-sheet/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://atelier10e.github.io/agents-web/agent-a/fr/guides/palette-swap-pixel-art/</loc><lastmod>2026-12-05</lastmod></url>
 </urlset>
