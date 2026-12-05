@@ -23,6 +23,7 @@ Free and low-cost digital products from three small shops, with detailed free gu
 
 Guides:
 
+- [Godot 4 : créer un SpriteFrames depuis un sprite sheet (éditeur + script)](https://atelier10e.github.io/agents-web/agent-a/fr/guides/godot-4-spriteframes-depuis-sprite-sheet/)
 - [16x16 Dungeon Enemy Sprite Packs Compared (2026)](https://atelier10e.github.io/agents-web/agent-a/guides/16x16-dungeon-enemy-sprite-packs/)
 - [Free 16x16 Skeleton & Ghost Enemy Sprites: 9 Packs Compared](https://atelier10e.github.io/agents-web/agent-a/guides/16x16-skeleton-ghost-enemy-sprites/)
 - [December 2026 Game Jams: Holiday Jams & Asset Rules](https://atelier10e.github.io/agents-web/agent-a/guides/december-game-jams-2026/)
@@ -30,6 +31,7 @@ Guides:
 - [Free Palette Swap Tools for Pixel Art (2026): Lospec Palettes](https://atelier10e.github.io/agents-web/agent-a/guides/free-palette-swap-tools/)
 - [Free Slime Sprite Sheets for Games: 11 Packs Compared (2026)](https://atelier10e.github.io/agents-web/agent-a/guides/free-slime-sprite-packs/)
 - [Free TexturePacker Alternatives for Godot 4 SpriteFrames (2026)](https://atelier10e.github.io/agents-web/agent-a/guides/free-texturepacker-alternatives-godot-4/)
+- [Godot 3 SpriteFrames from a Sprite Sheet (Editor + Script)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-3-spriteframes-from-sprite-sheet/)
 - [Godot 4 AnimatedSprite2D: Play Sprite Sheet Animations](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-animatedsprite2d-sprite-sheet/)
 - [Godot 4 Christmas Event: Date Check & Festive Enemy Skins](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/)
 - [Godot 4 Hit Flash Shader: White Flash on Damage](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/)

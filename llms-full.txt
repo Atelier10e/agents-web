@@ -1397,6 +1397,172 @@ How do I use the notebook during the game? Give one notebook page to each player
 What is the scoreboard for? For office parties and big groups that run the same game at several tables at once: 3 points for the right killer, 2 for the right motive, means and opportunity, 1 for the first table to hand in a complete accusation.
 Is it in other languages? Not yet: the PDFs are in English. Our printable Christmas game itself exists in English, German and French.
 
+## https://atelier10e.github.io/agents-web/agent-a/fr/guides/godot-4-spriteframes-depuis-sprite-sheet/
+Shop: Slime Forge
+
+Godot 4 : créer un SpriteFrames depuis un sprite sheet (éditeur + script)
+:root{
+--bg:#0f1712;--card:#17231b;--card2:#1c2b21;--line:#2a3d2f;--fg:#ecf3ec;--mut:#9fb3a4;
+--lime:#b6f05a;--green:#4c9a5c;--deep:#1d3b2a;--code:#0b120d;--warn:#ffcf6e;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;overflow-wrap:break-word}
+a{color:var(--lime);text-underline-offset:2px}
+.wrap{max-width:820px;margin:0 auto;padding:0 16px}
+header.top{border-bottom:1px solid var(--line);background:#0c130f}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--fg);text-decoration:none;font-size:1.05rem}
+.brand img{width:28px;height:28px;image-rendering:pixelated}
+.brand span{color:var(--lime)}
+nav.mini{display:flex;gap:14px;font-size:.9rem;flex-wrap:wrap}
+nav.mini a{color:var(--mut);text-decoration:none}nav.mini a:hover{color:var(--lime)}
+.kicker{margin:28px 0 0;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);font-weight:700}
+h1{font-size:clamp(1.8rem,5.5vw,2.6rem);line-height:1.12;margin:.25em 0 .5em}
+h2{font-size:1.5rem;line-height:1.25;margin:2.2em 0 .6em;padding-top:.4em;border-top:1px solid var(--line)}
+h3{font-size:1.15rem;margin:1.6em 0 .4em;color:var(--lime)}
+.answer{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--lime);border-radius:10px;padding:14px 18px;margin:0 0 18px;font-size:1.05rem}
+.answer p{margin:0}
+.meta{color:var(--mut);font-size:.88rem;margin:0 0 20px}
+figure{margin:22px 0}
+figure img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+figure img.pixel{image-rendering:pixelated}
+figcaption{color:var(--mut);font-size:.9rem;margin-top:8px}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 18px}
+.toc ol{margin:.3em 0;padding-left:1.3em}.toc li{margin:.15em 0}
+ol.steps{padding-left:1.4em}ol.steps li{margin:.45em 0}
+kbd,code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;background:var(--card2);border:1px solid var(--line);border-radius:5px;padding:.05em .35em}
+pre{background:var(--code);border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto;font-size:.84rem;line-height:1.5;max-width:100%;-webkit-overflow-scrolling:touch}
+pre code{background:none;border:0;padding:0;font-size:inherit;white-space:pre}
+pre .c{color:#7f9a86}
+.label{display:inline-block;font:700 .75rem/1 ui-monospace,Menlo,Consolas,monospace;color:var(--mut);margin:18px 0 -8px;letter-spacing:.04em}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px;margin:16px 0}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--card2);color:var(--lime);font-weight:700}
+tr:last-child td{border-bottom:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:14px 0}
+.card h3{margin-top:.2em}
+.tool{background:linear-gradient(135deg,#1b3322,#17231b);border:1px solid #3c5e43;border-radius:12px;padding:16px 18px;margin:18px 0}
+.tool p{margin:.4em 0}
+.btn{display:inline-block;background:var(--lime);color:#11200f;font-weight:800;text-decoration:none;padding:10px 16px;border-radius:8px;margin:6px 8px 2px 0}
+.btn.ghost{background:transparent;color:var(--lime);border:1px solid var(--lime)}
+.note{color:var(--warn)}
+ul.mistakes li{margin:.5em 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+details p{margin:.6em 0 .2em}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 36px;color:var(--mut);font-size:.9rem}
+table.cmp{min-width:880px;font-size:.88rem}
+table.cmp td:first-child{min-width:170px}
+.card figure{margin:14px 0}
+@media (max-width:480px){body{font-size:16px}nav.mini{display:none}pre{font-size:.78rem}}
+Godot 4 · sprite sheets · 29 nov. 2026
+Comment créer un SpriteFrames Godot 4 (.tres) à partir d'un sprite sheet
+Mis à jour le 5 décembre 2026 · English version
+Réponse courte : dans Godot 4, ajoutez un AnimatedSprite2D , donnez-lui un New SpriteFrames , ouvrez le panneau SpriteFrames et utilisez Add frames from a Sprite Sheet (« ajouter des frames depuis un sprite sheet ») : réglez Horizontal sur le nombre de frames par ligne et Vertical sur le nombre de lignes, sélectionnez une ligne, puis réglez ses FPS et sa boucle. Si votre sheet contient beaucoup d'animations ou de variantes de couleur, un script Python de 40 lignes (ci-dessous, MIT) peut écrire le fichier .tres de toutes les lignes d'un coup, car une ressource SpriteFrames est du texte brut.
+Vous recolorez la même animation pour plusieurs ennemis ? Créez un seul SpriteFrames, puis changez les couleurs avec un shader : shader de palette swap pour Godot 4 (en anglais). Sheets prêts à l'emploi avec SpriteFrames inclus : Christmas Slime Bundle, 5 € jusqu'au 25 décembre .
+Que vérifier avant de découper un sprite sheet ?
+Deux choses : le filtrage de texture Nearest (sinon des sprites 16x16 paraissent flous) et une grille fixe avec une animation par ligne. Les deux méthodes ci-dessous les supposent.
+Filtrage Nearest pour le pixel art : Project Settings › Rendering › Textures › Canvas Textures › Default Texture Filter = Nearest . Sinon, les sprites 16x16 sont flous.
+Une ligne par animation, taille de cellule fixe. Les deux méthodes supposent une grille : toutes les frames ont la même largeur et la même hauteur, et chaque ligne contient une animation (idle, walk, hurt…). Des cellules vides en fin de ligne courte ne posent pas de problème.
+Quelle méthode choisir ?
+Utilisez le dialogue de l'éditeur pour un ou deux personnages, un script ou le générateur en ligne gratuit quand vous avez beaucoup d'animations ou de variantes de couleur, et AnimationPlayer seulement si vous avez aussi besoin d'événements sur les frames (hitboxes, sons).
+Méthode Temps pour 4 animations × 8 couleurs Installation Événements de frame Idéal pour
+Dialogue de l'éditeur « Add frames from a Sprite Sheet » 32 passes de découpe (lent, risque de mauvais clic) Aucune Non Un ou deux personnages
+Script Python (ci-dessous, MIT) Une commande par sheet Python 3 Non Lots, CI, nombreuses variantes
+Générateur SpriteFrames en ligne (gratuit) Environ une minute par sheet Aucune (navigateur) Non Un .tres rapide sans code
+Sprite2D hframes + AnimationPlayer (en anglais) Une piste par animation Aucune Oui (hitboxes, sons, appels de méthode) Attaques synchronisées sur des frames
+Comment découper un sprite sheet dans l'éditeur Godot 4 ?
+Sélectionnez l'AnimatedSprite2D, créez un New SpriteFrames, ouvrez le panneau SpriteFrames et cliquez sur « Add frames from a Sprite Sheet », puis réglez Horizontal/Vertical sur la grille et choisissez une ligne par animation.
+Ajoutez un nœud AnimatedSprite2D . Dans l'Inspector, cliquez sur Sprite Frames › New SpriteFrames , puis cliquez sur la nouvelle ressource : le panneau SpriteFrames s'ouvre en bas.
+Renommez l'animation default (double-clic), par exemple idle . Utilisez le bouton « Add Animation » pour les autres.
+Avec une animation sélectionnée, cliquez sur l'icône de grille Add frames from a Sprite Sheet et choisissez votre PNG.
+Réglez Horizontal = frames par ligne (la ligne la plus large) et Vertical = nombre de lignes. Vérifiez que les lignes de la grille correspondent aux sprites ; utilisez Separation/Offset si votre sheet a des marges (certains packs laissent 1 à 2 px d'écart).
+Cliquez sur les frames d' une seule ligne , dans l'ordre, puis sur Add N frame(s) .
+Réglez la vitesse (FPS) de l'animation et désactivez Loop pour les animations uniques (hurt, death, attack).
+Répétez pour chaque ligne, cochez Autoplay on Load pour idle , et enregistrez le SpriteFrames en .tres (clic droit sur la propriété › Save) pour que d'autres ennemis puissent le réutiliser.
+C'est très bien pour un personnage. Ça devient fastidieux avec 4 animations × 8 couleurs = 32 passes de découpe, et il est facile de cliquer une frame dans le mauvais ordre.
+Peut-on générer le .tres SpriteFrames avec un script ?
+Oui : un .tres SpriteFrames est du texte brut, donc un court script Python peut écrire toutes les animations de toutes les variantes de couleur d'un coup. Pas envie de coder ? Le générateur en ligne fait la même chose dans le navigateur.
+Une ressource SpriteFrames enregistrée en .tres est un fichier texte en trois parties : une ext_resource qui pointe vers le sheet, une sub_resource AtlasTexture par frame avec sa région Rect2 , et un bloc [resource] qui liste les animations (frames, loop, name, speed). Voici à quoi cela ressemble :
+[gd_resource type="SpriteFrames" load_steps=19 format=3]
+[ext_resource type="Texture2D" path="res://slime_forge/slimes/green/green_all.png" id="1_sheet"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_idle_0"]
+atlas = ExtResource("1_sheet")
+region = Rect2(0, 0, 16, 16)
+...
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_idle_0")
+}, ...],
+"loop": true,
+"name": &"idle",
+"speed": 6.0
+}, ...]
+Le script ci-dessous écrit exactement cela pour chaque ligne d'un sheet. Enregistrez-le sous sheet_to_spriteframes.py (téléchargement), puis lancez :
+python3 sheet_to_spriteframes.py slime_all.png res://art/slime_all.png 16 16 idle:4:6:loop hop:6:10:loop hurt:2:8 death:5:10 > slime_spriteframes.tres
+Arguments : le sheet sur disque, son chemin res:// dans votre projet, la largeur et la hauteur d'une frame, puis un name:frames:fps[:loop] par ligne, de haut en bas. Placez le fichier obtenu dans votre projet et assignez-le à la propriété Sprite Frames de l'AnimatedSprite2D.
+#!/usr/bin/env python3
+"""sheet_to_spriteframes.py - transforme un sprite sheet en SpriteFrames .tres pour Godot 4
+Chaque ligne du sheet est une animation. Exemple :
+python3 sheet_to_spriteframes.py slime_all.png res://art/slime_all.png 16 16 \
+idle:4:6:loop hop:6:10:loop hurt:2:8 death:5:10 > slime_spriteframes.tres
+Arguments : fichier du sheet (on vérifie seulement qu'il existe), son chemin res://,
+largeur et hauteur d'une frame, puis un name:frames:fps[:loop] par ligne, de haut en bas.
+Licence MIT - Slime Forge.
+"""
+import os
+import sys
+def main(argv):
+if len(argv) < 6:
+sys.exit(__doc__)
+sheet, res_path, fw, fh = argv[1], argv[2], int(argv[3]), int(argv[4])
+if not os.path.exists(sheet):
+sys.exit(f"sheet not found: {sheet}")
+subs, anims = [], []
+for row, spec in enumerate(argv[5:]):
+parts = spec.split(":")
+name, count, fps = parts[0], int(parts[1]), float(parts[2])
+loop = len(parts) > 3 and parts[3] == "loop"
+ids = []
+for i in range(count):
+sid = f"AtlasTexture_{name}_{i}"
+subs.append(f'[sub_resource type="AtlasTexture" id="{sid}"]\n'
+f'atlas = ExtResource("1_sheet")\n'
+f'region = Rect2({i * fw}, {row * fh}, {fw}, {fh})\n')
+ids.append(sid)
+frames = ", ".join('{\n"duration": 1.0,\n"texture": SubResource("%s")\n}' % s for s in ids)
+anims.append('{\n"frames": [%s],\n"loop": %s,\n"name": &"%s",\n"speed": %s\n}'
+% (frames, "true" if loop else "false", name, repr(fps)))
+out = [f'[gd_resource type="SpriteFrames" load_steps={len(subs) + 2} format=3]\n',
+f'[ext_resource type="Texture2D" path="{res_path}" id="1_sheet"]\n']
+out += subs
+out.append("[resource]\nanimations = [%s]\n" % ", ".join(anims))
+sys.stdout.write("\n".join(out))
+if __name__ == "__main__":
+main(sys.argv)
+Remarques. La sortie suit le format texte que Godot 4 écrit lui-même pour SpriteFrames (format=3, sans uid : Godot en ajoute un quand il réenregistre le fichier). Le chemin res:// doit correspondre à l'emplacement réel du PNG ; si vous le déplacez, la boîte de dialogue Fix Dependencies de Godot répare le lien. Pour parcourir plusieurs variantes de couleur, appelez le script une fois par sheet dans une boucle shell.
+Pourquoi mon animation SpriteFrames a-t-elle un défaut ?
+La plupart des problèmes viennent d'un filtrage flou, de pieds mal alignés entre les lignes, de marges entre les cellules, ou d'une animation unique restée en boucle.
+Le sprite « tremble » entre les animations : les frames des différentes lignes ne sont pas alignées sur la même ligne de pieds. Gardez les pieds du personnage sur la même ligne de pixels dans chaque cellule et réglez une fois l' offset du nœud (par exemple Vector2(0, -8) pour du 16x16, afin que l'origine du nœud soit aux pieds).
+La mort se joue sans fin : loop est toujours activé. Désactivez-le et connectez animation_finished à queue_free() .
+Des frames débordent depuis la cellule voisine : le sheet a des marges ; tenez-en compte dans Separation (éditeur) ou dans le calcul des Rect2 (script).
+Tout est flou : voir le filtrage Nearest plus haut.
+Que faire une fois le SpriteFrames prêt ?
+Lancez et changez les animations depuis le code sur l'AnimatedSprite2D : play("hop") , await animation_finished pour hurt et death, flip_h pour regarder à gauche. Script d'ennemi complet (en anglais) : Godot 4 AnimatedSprite2D sprite sheet animation .
+Existe-t-il un pack avec les SpriteFrames déjà faits ?
+Le Animated Slime Enemies Pack gratuit (16x16, 8 couleurs) et Slime Forge DELUXE (16 couleurs + boss King Slime 32x32, 4 €) contiennent un .tres SpriteFrames prêt à l'emploi pour chaque couleur et une scène d'exemple, générés de cette façon. Pour la logique de l'ennemi (patrouille, saut, flash de dégât, mort), suivez How to make a slime enemy in Godot 4 (en anglais) ; pour comparer d'autres packs gratuits, voir Free slime sprite sheets: 11 packs compared (en anglais).
+Besoin de tout le bestiaire ? Le bundle Dungeon Enemies (6 € sur itch.io, 13 € séparément) contient 16 slimes + un boss King Slime 32x32, des chauves-souris, des squelettes et des fantômes en 8 couleurs chacun, avec les SpriteFrames Godot 4 de chaque couleur.
+FAQ
+Où est le bouton « Add frames from a Sprite Sheet » dans Godot 4 ? Sélectionnez l'AnimatedSprite2D, cliquez sur sa propriété Sprite Frames et choisissez New SpriteFrames, puis cliquez sur la ressource SpriteFrames pour ouvrir le panneau SpriteFrames en bas de l'écran. L'icône en forme de grille dans la barre d'outils de ce panneau est « Add frames from a Sprite Sheet » (ajouter des frames depuis un sprite sheet).
+Pourquoi mes sprites pixel art sont-ils flous dans Godot 4 ? Godot filtre les textures de façon linéaire par défaut. Réglez Project Settings > Rendering > Textures > Canvas Textures > Default Texture Filter sur Nearest, ou réglez Texture > Filter du nœud sur Nearest.
+Peut-on générer un fichier SpriteFrames .tres avec un script ? Oui. Un fichier .tres est du texte brut : une ext_resource pour le sheet, une sub_resource AtlasTexture par frame avec sa région Rect2, et un bloc resource qui liste les animations avec leurs frames, leur indicateur de boucle et leur vitesse. Le script de cette page l'écrit à partir d'une liste de lignes.
+Les animations hurt et death doivent-elles boucler ? Non. Mettez loop à false pour les animations uniques (hurt, death, attack) et écoutez le signal animation_finished pour savoir quand elles se terminent ; gardez idle et walk/hop en boucle.
+Quelle différence entre SpriteFrames et AnimationPlayer pour des sprite sheets ? SpriteFrames avec AnimatedSprite2D est le moyen le plus simple d'enchaîner des frames à vitesse fixe. AnimationPlayer avec la propriété frame d'un Sprite2D est préférable quand vous animez aussi d'autres propriétés (hitboxes, sons, position) sur la même timeline.
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/16x16-dungeon-enemy-sprite-packs/
 Shop: Slime Forge
 
@@ -1898,6 +2064,121 @@ Can Godot 4 make SpriteFrames from a sprite sheet without plugins? Yes. In the S
 Do I need a texture packer for pixel art in Godot? Usually not for a few grid sheets. Packers help when you have many separate images and want to save texture memory.
 Animating the sprite sheet: play, flip and chain animations with AnimatedSprite2D , or use Sprite2D hframes + AnimationPlayer when you need hitboxes or sounds on exact frames.
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-3-spriteframes-from-sprite-sheet/
+Shop: Slime Forge
+
+Godot 3 SpriteFrames from a Sprite Sheet (Editor + Script)
+Godot 3.x · sprite sheets
+How to make Godot 3 SpriteFrames from a sprite sheet
+Updated 5 December 2026
+Short answer: in Godot 3.x, add an AnimatedSprite , set its Frames to a New SpriteFrames, open the SpriteFrames panel and click Add Frames from a Sprite Sheet (the grid icon). Set Horizontal and Vertical to your grid, select the frames of one row, then set speed and loop. For many rows or colour variants, the Python script below writes a Godot 3 .tres directly.
+How do I slice a sprite sheet in the Godot 3 editor?
+Create a SpriteFrames on an AnimatedSprite, open the bottom panel, and use the grid-icon button to slice the PNG one row at a time. This applies to Godot 3.5 and 3.6.
+Add an AnimatedSprite node. In the Inspector, click Frames › New SpriteFrames , then click the new resource: the SpriteFrames panel opens at the bottom.
+Rename the default animation (double-click), e.g. idle . Use New Animation for the others.
+With an animation selected, click the grid icon Add Frames from a Sprite Sheet and pick your PNG.
+Set Horizontal to the number of columns and Vertical to the number of rows. Check the grid lines match the sprites.
+Click the frames of one row , in order, and confirm to add them.
+Set the animation Speed (FPS) and toggle Loop off for one-shot animations (hurt, death, attack).
+Repeat for each row, then save the SpriteFrames as a .tres (right-click the property › Save) so other scenes can reuse it.
+For pixel art, select the PNG in the FileSystem dock, open the Import tab, untick Filter and click Reimport , otherwise 16x16 sprites look blurry.
+Godot 3 vs Godot 4: what changes for sprite sheet animation?
+The workflow is the same idea, but the node name, the property name and the saved file format differ, so code and resources are not interchangeable.
+Item Godot 3.x Godot 4.x
+Node AnimatedSprite AnimatedSprite2D
+Resource property frames sprite_frames
+Play an animation $AnimatedSprite.play("run") $AnimatedSprite2D.play("run")
+Finished signal animation_finished , awaited with yield($AnimatedSprite, "animation_finished") animation_finished , awaited with await $AnimatedSprite2D.animation_finished
+Is it playing? playing property is_playing() method (the playing property also exists)
+.tres header format=2 , numeric ids such as SubResource( 2 ) format=3 , string ids such as SubResource("AtlasTexture_idle_0")
+Frame entries in .tres Bare SubResource( n ) Dictionary with duration and texture
+Texture filter for pixel art Import tab › Filter off, then Reimport Project Settings › Default Texture Filter = Nearest
+How do I play the animations from GDScript in Godot 3?
+Call play() on the AnimatedSprite node, and connect animation_finished for one-shot animations.
+extends KinematicBody2D
+onready var sprite = $AnimatedSprite
+func _ready():
+sprite.play("idle")
+func hurt():
+sprite.play("hurt")
+yield(sprite, "animation_finished")
+sprite.play("idle")
+func face_left(left):
+sprite.flip_h = left
+The same .tscn can also set frames and animation in the Inspector, and Playing starts the animation on load.
+Can I generate a Godot 3 SpriteFrames .tres with a script?
+Yes. A SpriteFrames .tres is plain text: an ext_resource for the sheet, one AtlasTexture sub-resource per frame, and a [resource] block listing the animations. In Godot 3 it looks like this:
+[gd_resource type="SpriteFrames" load_steps=6 format=2]
+[ext_resource path="res://art/slime_all.png" type="Texture" id=1]
+[sub_resource type="AtlasTexture" id=2]
+atlas = ExtResource( 1 )
+region = Rect2( 0, 0, 16, 16 )
+...
+[resource]
+animations = [ {
+"frames": [ SubResource( 2 ), SubResource( 3 ) ],
+"loop": true,
+"name": "idle",
+"speed": 6.0
+} ]
+Save the script as sheet_to_spriteframes_godot3.py , then run:
+python3 sheet_to_spriteframes_godot3.py slime_all.png res://art/slime_all.png 16 16 idle:4:6:loop hop:6:10:loop hurt:2:8 death:5:10 > slime_spriteframes.tres
+Arguments: the sheet on disk, its res:// path in your project, frame width and height, then one name:frames:fps[:loop] per row from top to bottom. Put the file in your project and assign it to the AnimatedSprite's Frames property.
+#!/usr/bin/env python3
+"""sheet_to_spriteframes_godot3.py - turn a sprite sheet into a Godot 3.x SpriteFrames .tres
+Each row of the sheet is one animation. Example:
+python3 sheet_to_spriteframes_godot3.py slime_all.png res://art/slime_all.png 16 16 \
+idle:4:6:loop hop:6:10:loop hurt:2:8 death:5:10 > slime_spriteframes.tres
+Arguments: sheet file (only checked for existence), its res:// path,
+frame width, frame height, then one name:frames:fps[:loop] per row, top to bottom.
+Output uses the Godot 3 text format (format=2). It is NOT valid for Godot 4.
+MIT licence - Slime Forge.
+"""
+import os
+import sys
+def main(argv):
+if len(argv) < 6:
+sys.exit(__doc__)
+sheet, res_path, fw, fh = argv[1], argv[2], int(argv[3]), int(argv[4])
+if not os.path.exists(sheet):
+sys.exit(f"sheet not found: {sheet}")
+subs, anims = [], []
+next_id = 2 # id 1 is the texture
+for row, spec in enumerate(argv[5:]):
+parts = spec.split(":")
+name, count, fps = parts[0], int(parts[1]), float(parts[2])
+loop = len(parts) > 3 and parts[3] == "loop"
+ids = []
+for i in range(count):
+subs.append(f'[sub_resource type="AtlasTexture" id={next_id}]\n'
+f'atlas = ExtResource( 1 )\n'
+f'region = Rect2( {i * fw}, {row * fh}, {fw}, {fh} )\n')
+ids.append(next_id)
+next_id += 1
+frames = ", ".join(f"SubResource( {s} )" for s in ids)
+anims.append('{\n"frames": [ %s ],\n"loop": %s,\n"name": "%s",\n"speed": %s\n}'
+% (frames, "true" if loop else "false", name, repr(fps)))
+out = [f'[gd_resource type="SpriteFrames" load_steps={len(subs) + 2} format=2]\n',
+f'[ext_resource path="{res_path}" type="Texture" id=1]\n']
+out += subs
+out.append("[resource]\nanimations = [ %s ]\n" % ", ".join(anims))
+sys.stdout.write("\n".join(out))
+if __name__ == "__main__":
+main(sys.argv)
+Notes. The output follows the text layout Godot 3 writes for SpriteFrames (format=2). Open the result in the editor once and check the animations in the panel before relying on it; if you move the PNG, fix the res:// path in the file or use Godot's dependency fixer.
+Upgrading to Godot 4?
+Godot 3 files are not read by Godot 4, so you need to regenerate the SpriteFrames after the upgrade. The Godot 4 steps and script are in Godot 4 SpriteFrames from a sprite sheet . The free online SpriteFrames generator is a quick way to do it, but note that it outputs the Godot 4 format only , not Godot 3.
+Is there a sprite pack I can use in Godot 3?
+The packs below ship PNG sprite sheets and JSON frame data, which you can slice in Godot 3 with the steps above or the script. Their ready-made .tres SpriteFrames files are for Godot 4 only and will not open in Godot 3.
+Try it on real art. The free Animated Slime Enemies Pack (16x16, 8 colours) is a good test sheet. For 16 colours plus a 32x32 King Slime boss, see Slime Forge DELUXE .
+Get the free slime pack
+See the DELUXE pack
+FAQ
+Where is the 'Add Frames from a Sprite Sheet' button in Godot 3? Select the AnimatedSprite node, set its Frames property to New SpriteFrames, then click the SpriteFrames resource to open the bottom panel. The grid icon in that panel's toolbar is Add Frames from a Sprite Sheet.
+Can I open a Godot 4 SpriteFrames .tres in Godot 3? No. Godot 4 writes format=3 with a different structure (frames as dictionaries with a duration and texture, StringName animation names). Godot 3 cannot read it, so generate a Godot 3 file or re-slice the sheet in the Godot 3 editor.
+Why are my pixel-art sprites blurry in Godot 3? Textures are filtered by default. Select the PNG in the FileSystem dock, open the Import tab, untick Filter and click Reimport. Or disable Filter on the texture used by the AnimatedSprite.
+Should hurt and death animations loop? No. Turn Loop off for one-shot animations and connect the animation_finished signal to know when they end. Keep idle and walk looping.
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-animatedsprite2d-sprite-sheet/
 Shop: Slime Forge
 
@@ -2382,6 +2663,7 @@ Shop: Slime Forge
 Godot 4 SpriteFrames from a Sprite Sheet (Editor + Script)
 Godot 4 · sprite sheets · 29 Nov 2026
 How to make a Godot 4 SpriteFrames (.tres) from a sprite sheet
+Version française · Godot 3 version
 Updated 5 December 2026
 Short answer: in Godot 4, add an AnimatedSprite2D , give it a New SpriteFrames , open the SpriteFrames panel and use Add frames from a Sprite Sheet : set Horizontal to the number of frames per row and Vertical to the number of rows, select one row, then set its FPS and loop. If your sheet has many animations or many colour variants, a 40-line Python script (below, MIT) can write the .tres file for every row at once, because a SpriteFrames resource is plain text.
 Recolouring the same animation for several enemies? Build one SpriteFrames, then change colours with a shader: Godot 4 palette swap shader . Ready-made sheets with SpriteFrames included: Christmas Slime Bundle, 5 € until 25 December .

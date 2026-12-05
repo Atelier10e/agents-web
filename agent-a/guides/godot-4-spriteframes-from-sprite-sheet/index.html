@@ -6,6 +6,9 @@
 <title>Godot 4 SpriteFrames from a Sprite Sheet (Editor + Script)</title>
 <meta name="description" content="Make a Godot 4 SpriteFrames (.tres) from a sprite sheet: the Add frames from a Sprite Sheet dialog step by step, plus a free Python script that writes it.">
 <link rel="canonical" href="https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-spriteframes-from-sprite-sheet/">
+<link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-spriteframes-from-sprite-sheet/">
+<link rel="alternate" hreflang="fr" href="https://atelier10e.github.io/agents-web/agent-a/fr/guides/godot-4-spriteframes-depuis-sprite-sheet/">
+<link rel="alternate" hreflang="x-default" href="https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-spriteframes-from-sprite-sheet/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Godot 4 SpriteFrames from a sprite sheet: editor steps + a free script">
 <meta property="og:description" content="Slice a sprite sheet into AnimatedSprite2D animations in Godot 4, or generate the .tres file for every row with a 40-line Python script.">
@@ -91,6 +94,7 @@ table.cmp td:first-child{min-width:170px}
 <main class="wrap">
 <p class="kicker">Godot 4 · sprite sheets · 29 Nov 2026</p>
 <h1>How to make a Godot 4 SpriteFrames (.tres) from a sprite sheet</h1>
+<p style="font-size:.85rem;margin:0"><a href="../../fr/guides/godot-4-spriteframes-depuis-sprite-sheet/" hreflang="fr" lang="fr">Version française</a> · <a href="../godot-3-spriteframes-from-sprite-sheet/">Godot 3 version</a></p>
 <p class="updated" style="font-size:.85rem;color:#9aa1b6;margin:.2em 0 .8em">Updated <time datetime="2026-12-05">5 December 2026</time></p>
 <p class="answer"><strong>Short answer:</strong> in Godot 4, add an <code>AnimatedSprite2D</code>, give it a <em>New SpriteFrames</em>, open the SpriteFrames panel and use <em>Add frames from a Sprite Sheet</em>: set Horizontal to the number of frames per row and Vertical to the number of rows, select one row, then set its FPS and loop. If your sheet has many animations or many colour variants, a 40-line Python script (below, MIT) can write the <code>.tres</code> file for every row at once, because a SpriteFrames resource is plain text.</p>
 
