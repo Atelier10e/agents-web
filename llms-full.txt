@@ -2432,6 +2432,7 @@ Often yes, even when the asset's licence (like CC0) doesn't require it: GameDev.
 What is a good scope for a holiday game jam?
 One core mechanic you can finish in a third of the time, then polish. Assume you'll have fewer hours than the jam length suggests, and prefer a small finished game to a big unfinished one.
 Where to go next?
+Godot 4 web export to itch.io : the HTML5 checklist for browser jams (renderer, threads, embed size, fixes).
 Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
 Platformer Starter Kit : a complete Godot 4 platformer with Slime Forge sprites, playable in the browser.
 2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
@@ -3938,6 +3939,80 @@ Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
 Godot 4 pixel-perfect outline shader : copy-paste canvas_item code.
 Platformer Starter Kit : a complete Godot 4 platformer with these sprites, playable in the browser.
 2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
+
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-web-export-itch-io/
+Shop: Slime Forge
+
+Godot 4 Web Export to itch.io: HTML5 Checklist and Fixes
+Guide · Godot 4 · Web export · Game jams
+Godot 4 web export to itch.io: the HTML5 checklist for game jams
+Updated 5 December 2026
+Short answer: switch the project to the Compatibility renderer, install the export templates for your exact Godot version, add a Web export preset with Thread Support unchecked (Godot 4.3+), export to a file named index.html , zip the folder, upload the zip to itch.io and tick This file will be played in the browser . If you keep threads on, you must also tick itch.io's SharedArrayBuffer support option, and some browsers will still refuse to run it.
+About 6 minutes to read · Godot 4.3 and later · GDScript projects. Most browser jams (AI Browser Game Jam, Mauspi Lab, GMTK web builds) need exactly this.
+On this page
+Step by step
+Threads or no threads?
+itch.io embed settings
+Pixel art, audio and input in the browser
+Black screen and other fixes
+FAQ
+How do you export a Godot 4 game to HTML5 for itch.io?
+Six steps, about 20 minutes the first time and 2 minutes after that.
+Switch to the Compatibility renderer. Project Settings, Rendering, Renderer: Compatibility. The web export does not run Forward+ or Mobile.
+Install the export templates. Editor, Manage Export Templates, Download and Install, for your exact Godot version.
+Add a Web export preset. Project, Export, Add, Web. Leave Thread Support unchecked for the widest compatibility.
+Export to index.html. Export Project into an empty folder and name the file index.html.
+Zip and upload to itch.io. Zip the folder contents, upload the zip on your itch.io project, tick This file will be played in the browser, set the viewport size, then save.
+Test the page. Open the itch.io page in a private window and on a phone, check the console for errors, sound after a click and full screen.
+For repeated uploads during a jam, push the folder with itch.io's command-line tool butler instead of re-zipping: butler push build/web yourname/your-game:html5 . Only changed files are sent, and the channel stays marked as playable in the browser.
+Should you export with Thread Support on or off?
+Off, unless your game really needs threads: single-threaded builds run without special server headers, so they work on itch.io, GitHub Pages, Safari and phones.
+Thread Support off Thread Support on
+Needs SharedArrayBuffer (COOP/COEP headers) No Yes
+itch.io option to tick None SharedArrayBuffer support (experimental)
+Works on GitHub Pages as is Yes No (no custom headers)
+Audio Can crackle on heavy frames; raise the audio buffer if so Smoother
+Good for Jam games, 2D, pixel art Heavier games that use threads
+Which itch.io settings matter for a Godot web build?
+Kind of project: HTML; the upload ticked as played in the browser; a viewport size that is a whole multiple of your base resolution; the full-screen button on.
+Kind of project: HTML (top of the Edit game page).
+Viewport dimensions: 960 × 540 for a 320 × 180 or 480 × 270 base resolution keeps pixels square.
+Mobile friendly: tick it only if you added touch controls.
+Fullscreen button: on. Players in jams often play full screen.
+Click to launch in fullscreen: leave off for jams; it hides the page and the description.
+Jam rule check: many browser jams require a free game playable with no download; keep the downloadable builds as extra files, never instead of the web one.
+How do you keep pixel art, audio and input right in the browser?
+Nearest filtering and integer scaling for sprites, start audio after the first click, and do not rely on keys the browser keeps for itself.
+Setting Where Value for 16x16 pixel art
+Default Texture Filter Rendering › Textures › Canvas Textures Nearest
+Stretch Mode Display › Window › Stretch viewport (or canvas_items)
+Stretch Scale Mode Display › Window › Stretch integer
+Snap 2D transforms to pixel Rendering › 2D On
+Focus Your title screen "Click to start" so the canvas gets keyboard focus and audio is unlocked
+Avoid binding Esc (leaves full screen), Ctrl+W, F5 or Tab as gameplay keys: the browser catches them first. Use P or Enter for pause.
+Why does my Godot 4 web game not start on itch.io?
+Open the browser console (F12): the first red line almost always matches one of these.
+Black screen, renderer error: the project still uses Forward+ or Mobile. Switch to Compatibility and re-export.
+"SharedArrayBuffer is not defined" / cross-origin isolation: you exported with threads. Untick Thread Support, or tick itch.io's SharedArrayBuffer option.
+404 or a file list instead of the game: the HTML is not named index.html , or the zip contains a parent folder. Zip the files, not the folder.
+"No export template found": templates missing or for another version (4.3 templates do not export a 4.4 project).
+Very long loading bar: large uncompressed audio or textures. Use Ogg Vorbis for music and remove unused assets from the export filter.
+Save data lost: user:// works in the browser (IndexedDB) but is per domain; a new itch.io upload keeps it, a different host does not.
+Need a jam-ready base? The Slime Forge Platformer Starter Kit for Godot 4 is set up for the Compatibility renderer, 16x16 pixel art and integer scaling, with three levels, enemies, HUD, menus and saves. Its demo runs in the browser, so you can check the web build before buying.
+Play the demo Free tileset
+Related guides: December 2026 game jams and their AI and asset rules , coyote time and jump buffer , Godot 4 platformer templates compared .
+Sources: Godot documentation, Exporting for the Web ; itch.io documentation, Uploading HTML5 games ; butler .
+What else do people ask?
+Why is my Godot 4 web game a black screen on itch.io?
+Usually one of three things: the project uses the Forward+ or Mobile renderer (the web only runs Compatibility), the exported HTML file is not named index.html, or the build needs SharedArrayBuffer (thread support on) and the itch.io SharedArrayBuffer option is not ticked. Open the browser console (F12) to see which.
+Do I need SharedArrayBuffer for a Godot 4 web export on itch.io?
+Only if you export with Thread Support enabled. Since Godot 4.3 you can export single-threaded by leaving Thread Support unchecked, which runs on itch.io without the SharedArrayBuffer option and works in more browsers, including Safari and mobile.
+Can I export a C# Godot 4 project to the web?
+Not with the standard Godot 4 .NET builds so far: web export is supported for GDScript projects. If a jam requires a browser build, use GDScript.
+Why is there no sound until I click in my Godot web game?
+Browsers block audio until the player interacts with the page. Start music after a click or key press, for example on a Press Start title screen.
+How do I keep pixel art sharp in a Godot 4 web build?
+Set Rendering > Textures > Default Texture Filter to Nearest, Display > Window > Stretch > Mode to viewport (or canvas_items) and Scale Mode to integer, and set the itch.io embed size to a multiple of your base resolution, for example 960x540 for 320x180.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/itch-pixel-art-asset-prices-2026/
 Shop: Slime Forge

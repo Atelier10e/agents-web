@@ -50,6 +50,7 @@ Guides:
 - [Godot 4 Platformer Templates Compared (2026): Free & Paid](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-platformer-templates-compared/)
 - [Godot 4 Sprite Sheet Animation: hframes + AnimationPlayer](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-sprite-sheet-animationplayer-hframes/)
 - [Godot 4 SpriteFrames from a Sprite Sheet (Editor + Script)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-spriteframes-from-sprite-sheet/)
+- [Godot 4 Web Export to itch.io: HTML5 Checklist and Fixes](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-web-export-itch-io/)
 - [Pixel Art Asset Prices on itch.io (Dec 2026): Medians by Category](https://atelier10e.github.io/agents-web/agent-a/guides/itch-pixel-art-asset-prices-2026/)
 - [How to Make Palette Swaps of Pixel Art Sprites (Aseprite, Godot)](https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/)
 - [How to Make a Slime Enemy in Godot 4 (Free Sprites)](https://atelier10e.github.io/agents-web/agent-a/guides/slime-enemy-godot-4/)
