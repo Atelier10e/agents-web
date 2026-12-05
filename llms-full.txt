@@ -99,6 +99,7 @@ if hp <= 0:
 await ShaderFX.dissolve_out($AnimatedSprite2D, 0.5).finished
 queue_free()
 How does it compare with free shaders and other packs?
+Full comparison of five options: Godot 4 2D shader packs compared .
 Free shaders on godotshaders.com cover single effects; this pack gives you 16 that share conventions, presets, a helper script and an automated render test. Prices below were checked on 5 December 2026.
 Option Price Strength Weakness
 godotshaders.com Free Huge choice, community-made Mixed quality and conventions; you assemble and test each one
@@ -2132,6 +2133,10 @@ Always check the licence on each page before shipping a commercial game. To load
 FAQ
 Is there a free 16x16 dungeon enemy pack with commercial use? Yes: cromx's 8bit RPG Enemies pack, and the free 1-colour Slime Forge samples.
 Which pack has slimes, bats, skeletons and ghosts in the same style? biscuitlocker's Pixel Dungeon Set and the Slime Forge bundle; Pixel Pajama has no ghost and Emberwild no skeleton.
+Where to go next?
+Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
+Platformer Starter Kit : a complete Godot 4 platformer with Slime Forge sprites, playable in the browser.
+2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/16x16-skeleton-ghost-enemy-sprites/
 Shop: Slime Forge
@@ -2188,6 +2193,10 @@ Free Godot 4 enemy assets compared
 Free slime sprite packs
 Matching 16x16 bat enemy
 Slime Forge DELUXE: 16 slimes + King Slime boss (€4)
+Where to go next?
+Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
+Platformer Starter Kit : a complete Godot 4 platformer with Slime Forge sprites, playable in the browser.
+2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/december-game-jams-2026/
 Shop: Slime Forge
@@ -2269,6 +2278,10 @@ Do I have to credit free assets in a game jam?
 Often yes, even when the asset's licence (like CC0) doesn't require it: GameDev.tv, Jame Gam, Cozy Winter Jam and MelonJam all ask you to list or credit assets you didn't make. Keep a credits file from the start.
 What is a good scope for a holiday game jam?
 One core mechanic you can finish in a third of the time, then polish. Assume you'll have fewer hours than the jam length suggests, and prefer a small finished game to a big unfinished one.
+Where to go next?
+Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
+Platformer Starter Kit : a complete Godot 4 platformer with Slime Forge sprites, playable in the browser.
+2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/free-godot-4-enemy-assets/
 Shop: Slime Forge
@@ -2389,6 +2402,10 @@ How to make a slime enemy in Godot 4 : patrol, hop, damage, death and ledge dete
 Godot 4 SpriteFrames from a sprite sheet : turn any PNG strip into an AnimatedSprite2D animation.
 Free slime sprite packs compared : licences, sizes and animations of free slime sprites.
 Animating the sprite sheet: play, flip and chain animations with AnimatedSprite2D , or use Sprite2D hframes + AnimationPlayer when you need hitboxes or sounds on exact frames.
+Where to go next?
+Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
+Platformer Starter Kit : a complete Godot 4 platformer with Slime Forge sprites, playable in the browser.
+2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/free-palette-swap-tools/
 Shop: Slime Forge
@@ -2478,6 +2495,10 @@ Why does my sprite look wrong after snapping it to a new palette?
 Nearest-colour mapping picks the closest colour for each original colour independently, so two neighbouring shades can land on the same palette entry (losing shading) or a dark shade can land on a colour of another hue. Map ramp by ramp instead: order both ramps from dark to light and pair them step by step, or fix the few wrong colours by hand after the automatic pass.
 Next steps
 Learn the ramp method that makes any of these tools give clean results in How to make palette swaps of pixel-art sprites , grab the free Slime Forge 16 palette , or try Palette Swapper on your own sprites.
+Where to go next?
+Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
+Platformer Starter Kit : a complete Godot 4 platformer with Slime Forge sprites, playable in the browser.
+2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/free-slime-sprite-packs/
 Shop: Slime Forge
@@ -2571,6 +2592,10 @@ How do I make more colour variants of a slime sprite?
 Use a palette swap: replace each colour of the original ramp with a matching colour of a new ramp, keeping the same number of shades from dark to light. A browser tool such as the free Palette Swapper recolours whole sprite sheets, or you can do it in Aseprite, or at runtime with a shader. Check the licence allows modification first.
 How do I use a slime sprite sheet in Godot 4?
 Set the project's Default Texture Filter to Nearest , add an AnimatedSprite2D , create a new SpriteFrames resource, and for each animation use Add frames from a Sprite Sheet with Horizontal set to the number of frames in the strip and Vertical set to the number of rows. Turn looping off for one-shot animations such as hurt and death. The Godot 4 slime tutorial has the full steps and script.
+Where to go next?
+Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
+Platformer Starter Kit : a complete Godot 4 platformer with Slime Forge sprites, playable in the browser.
+2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/free-texturepacker-alternatives-godot-4/
 Shop: Slime Forge
@@ -2609,6 +2634,10 @@ Is TexturePacker free? No. It has paid perpetual licences ($24.99 Indie or $49.9
 Can Godot 4 make SpriteFrames from a sprite sheet without plugins? Yes. In the SpriteFrames panel, the Add frames from a Sprite Sheet button slices a grid into frames for one animation.
 Do I need a texture packer for pixel art in Godot? Usually not for a few grid sheets. Packers help when you have many separate images and want to save texture memory.
 Animating the sprite sheet: play, flip and chain animations with AnimatedSprite2D , or use Sprite2D hframes + AnimationPlayer when you need hitboxes or sounds on exact frames.
+Where to go next?
+Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
+Platformer Starter Kit : a complete Godot 4 platformer with Slime Forge sprites, playable in the browser.
+2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/global-game-jam-2027/
 Shop: Slime Forge
@@ -2665,6 +2694,10 @@ Can I bring my own engine template and code?
 Preparing a project template, input setup and tools in advance is a normal practice, but the game itself should be made during the jam. If your site or a Diversifier says otherwise, follow it, and ask the site organiser if unsure.
 When is the theme revealed?
 The official events calendar lists the global theme reveal for 24 January 2027, the day before the jam week begins. Local sites may start their 48-hour window on different days, so check your site's schedule.
+Where to go next?
+Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
+Platformer Starter Kit : a complete Godot 4 platformer with Slime Forge sprites, playable in the browser.
+2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-3-spriteframes-from-sprite-sheet/
 Shop: Slime Forge
@@ -2780,6 +2813,50 @@ Where is the 'Add Frames from a Sprite Sheet' button in Godot 3? Select the Anim
 Can I open a Godot 4 SpriteFrames .tres in Godot 3? No. Godot 4 writes format=3 with a different structure (frames as dictionaries with a duration and texture, StringName animation names). Godot 3 cannot read it, so generate a Godot 3 file or re-slice the sheet in the Godot 3 editor.
 Why are my pixel-art sprites blurry in Godot 3? Textures are filtered by default. Select the PNG in the FileSystem dock, open the Import tab, untick Filter and click Reimport. Or disable Filter on the texture used by the AnimatedSprite.
 Should hurt and death animations loop? No. Turn Loop off for one-shot animations and connect the animation_finished signal to know when they end. Keep idle and walk looping.
+Where to go next?
+Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
+Platformer Starter Kit : a complete Godot 4 platformer with Slime Forge sprites, playable in the browser.
+2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
+
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-2d-shader-packs-compared/
+Shop: Slime Forge
+
+Godot 4 2D Shader Packs Compared (2026): Free & Paid
+Comparison · Godot 4 · 2D shaders
+Godot 4 2D shader packs compared (2026): free and paid
+Updated 5 December 2026
+Short answer: for single effects, start free with godotshaders.com or our tested guides. For transitions only, Binbun's pack is name-your-own-price. For a full set of pixel-art sprite effects, inkharbor's Pixel Sprite FX ($7, 24 shaders) has the most effects; our 2D Pixel Shader Pack (5 €, 16 shaders) works from Godot 4.3, includes a helper script and has a live demo. Prices checked on 5 December 2026.
+We sell one of the packs below and list its weaknesses too. Information comes from each product page; we did not buy the competing packs.
+Which 2D shader packs exist for Godot 4?
+Five options cover most needs: a free library, a free transitions pack, a $1 CC0 effects set and two paid pixel-art packs.
+Option Price (5 Dec 2026) What is included Strength Weakness
+godotshaders.com Free Community library of single shaders, many 2D (outline, dissolve, water...) Huge choice, free Mixed conventions and Godot versions; you test and assemble each one
+Godot Modular Transitions (Binbun) Name your own price (4.81 from 16 ratings) Gradient-texture screen transitions for Godot 4 Endless transition shapes from one shader Transitions only, no sprite effects
+Godot 2D VFX Visual Shaders (Dragonforge Development) $1 (5.0 from 1 rating) Hologram, reflective water, underwater and swaying tree, as visual shaders with materials, CC0 Cheap, CC0, visual shaders easy to edit 4 effects; no hit flash, outline or dissolve
+Pixel Sprite FX (inkharbor) $7 24 pixel shaders, 72 presets, demo, free Lite version Most effects in one pack Page lists Godot 4.4 or later
+Slime Forge 2D Pixel Shader Pack (ours) 5 € 16 pixel shaders, 18 presets, ShaderFX helper script, live web demo, render test Works from Godot 4.3, tested on Compatibility and Forward+, LUT palette swap Fewer shaders than inkharbor; outline, shadow and wave need padded frames
+How do you choose a 2D shader pack for pixel art?
+Check the Godot version, whether effects respect the pixel grid, whether they work on AnimatedSprite2D sprite sheets, and whether you can try a demo first.
+Godot version: a pack that requires 4.4 will not open cleanly in 4.3.
+Pixel grid: look for TEXTURE_PIXEL_SIZE and floor() in the code, or screenshots at integer zoom without blur.
+Sprite sheets: noise-based effects (dissolve, shine) should not jump when the animation frame changes.
+Per-instance materials: hit flash and dissolve need one material per enemy (Local to Scene).
+Which effects can you build yourself for free?
+The four most requested ones are in our free, tested guides.
+Hit flash shader
+Pixel-perfect outline shader
+Pixel dissolve shader
+Palette swap shader
+Try all 16 effects in your browser
+Open the live demo
+Sources: the pages linked in the table, read on 5 December 2026. Ratings are those displayed on the pages.
+What else do people ask?
+Are there free 2D shaders for Godot 4?
+Yes. godotshaders.com hosts hundreds of community shaders, and several itch.io packs are name-your-own-price, such as Binbun's Godot Modular Transitions. You can also copy tested shaders from our free guides for outline, dissolve, hit flash and palette swap.
+Do 2D shaders from Godot 3 work in Godot 4?
+Not directly. Godot 4 renamed several built-ins and hints (for example hint_color became source_color, and screen reading needs a hint_screen_texture sampler), so Godot 3 shaders need small edits.
+What makes a shader pixel-perfect?
+It samples and moves things on the texture's texel grid, using TEXTURE_PIXEL_SIZE and floor() on coordinates, so effects never create half pixels or blur. Combined with Nearest filtering, pixel art stays crisp.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-animatedsprite2d-sprite-sheet/
 Shop: Slime Forge
@@ -2968,6 +3045,10 @@ Keep one enemy scene and export two SpriteFrames resources, normal and festive. 
 Can players test the Christmas event outside December?
 Yes. Add a debug override, for example a command-line argument --xmas or a project setting, that forces the flag on. Check it before the date test.
 Related: December 2026 game jams and their asset rules · slime enemy AI in Godot 4
+Where to go next?
+Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
+Platformer Starter Kit : a complete Godot 4 platformer with Slime Forge sprites, playable in the browser.
+2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-coyote-time-jump-buffer/
 Shop: Slime Forge
@@ -3744,6 +3825,10 @@ What else do people ask?
 What is the average price of a pixel-art asset pack on itch.io? In our sample of top-selling paid pixel-art assets (4 December 2026), the median list price was $7.99, with half of the packs between $5.00 and $15.00.
 How much should I charge for a pixel-art enemy pack? Top-selling enemy packs had a median list price of $4.99; 52 % of paid ones cost under $5.
 Where does the data come from? From the public RSS feeds of itch.io's top-seller pages for game assets, collected on 4 December 2026. The CSV is downloadable on this page.
+Where to go next?
+Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
+Platformer Starter Kit : a complete Godot 4 platformer with Slime Forge sprites, playable in the browser.
+2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/
 Shop: Slime Forge
