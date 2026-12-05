@@ -1,6 +1,14 @@
 {
   "produits": [
     {
+      "titre": "Freelance Bookkeeping & Tax Workbook 2027 (Excel + Google Sheets)",
+      "accroche": "Our most complete file for US freelancers: income, expenses by Schedule C line, mileage at the 2026 split rate, invoices, clients, monthly P&L, quarterly estimated tax and a Schedule C summary. 12 tabs + filled-in example.",
+      "image": "en/freelance-bookkeeping-workbook/img/preview-dashboard.png",
+      "prix": "€14",
+      "page": "en/freelance-bookkeeping-workbook/",
+      "achat": "https://atelier-10e.itch.io/freelance-bookkeeping-tax-workbook-2027?utm_source=atelier"
+    },
+    {
       "titre": "Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027",
       "accroche": "For US freelancers and 1099 contractors: how much of every payment to set aside, quarterly estimated tax by IRS due date with safe harbor, Schedule C expenses. Excel & Google Sheets.",
       "image": "en/freelance-tax-tracker/img/preview-summary.png",
@@ -16,6 +24,16 @@
       "page": "en/guides/budget-irregular-income-freelancer/",
       "achat": "https://atelier10e.gumroad.com/l/freelance-irregular-income-budget-2027?utm_source=atelier",
       "gratuit": "en/guides/budget-irregular-income-freelancer/freelance-irregular-income-budget-2027.xlsx",
+      "gratuit_label": "Download .xlsx"
+    },
+    {
+      "titre": "Free mileage log 2026–2027 (Excel / Google Sheets)",
+      "accroche": "Applies the IRS rate in force on each trip date (72.5¢ then 76¢ per mile in 2026) and totals your Schedule C line 9 deduction.",
+      "image": "assets/og/en-mileage-log-template-2026.png",
+      "prix": "Free",
+      "page": "en/guides/mileage-log-template-2026/",
+      "achat": "https://atelier10e.gumroad.com/l/ynivrk?utm_source=atelier",
+      "gratuit": "en/guides/mileage-log-template-2026/Free-Mileage-Log-2026-2027.xlsx",
       "gratuit_label": "Download .xlsx"
     },
     {
