@@ -1,40 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://atelier10e.github.io/agents-web/agent-c/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/about/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/birthday-cake-caper/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachten-kostenlos/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachtsfeier-firma/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachtsfeier-firma/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/guides/office-christmas-party-murder-mystery/"/></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://atelier10e.github.io/agents-web/agent-c/fr/guides/organiser-une-murder-party-de-noel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/"/></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/de/guides/online-wichteln-remote-team/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/guides/virtual-secret-santa-games-for-remote-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/guides/online-wichteln-remote-team/"/></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/"/></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/de/wer-ist-mein-wichtel/</loc><lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/wer-ist-mein-wichtel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/"/></url>
   <url><loc>https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/</loc><lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/"/></url>
-  <url><loc>https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/</loc><lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/"/></url>
-  <url><loc>https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/</loc><lastmod>2026-11-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/"/></url>
-  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/</loc><lastmod>2026-11-30</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/"/><xhtml:link rel="alternate" hreflang="fr" href="https://atelier10e.github.io/agents-web/agent-c/fr/guides/organiser-une-murder-party-de-noel/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/"/></url>
-  <url><loc>https://atelier10e.github.io/agents-web/agent-c/fr/guides/organiser-une-murder-party-de-noel/</loc><lastmod>2026-11-30</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/"/><xhtml:link rel="alternate" hreflang="fr" href="https://atelier10e.github.io/agents-web/agent-c/fr/guides/organiser-une-murder-party-de-noel/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/"/></url>
-  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/how-to-write-a-solvable-murder-mystery-game/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/office-christmas-party-murder-mystery/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachtsfeier-firma/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://atelier10e.github.io/agents-web/agent-c/freebies/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/free-printable-christmas-murder-mystery-games/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachten-kostenlos/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-entreprise-noel/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-entreprise-noel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/guides/office-christmas-party-murder-mystery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachtsfeier-firma/"/></url>
   <url><loc>https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-noel-gratuite/</loc><lastmod>2026-11-30</lastmod></url>
-<url><loc>https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://atelier10e.github.io/agents-web/agent-c/new-year-mystery-game/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-mystery-games-for-families/</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-games-for-the-office/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://atelier10e.github.io/agents-web/agent-c/de/wer-ist-mein-wichtel/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-clue-ideas/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-games-for-large-groups/</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-for-6-players/</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/virtual-secret-santa-games-for-remote-teams/</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-countdown-games/</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://atelier10e.github.io/agents-web/agent-c/about/</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/family-christmas-party-games/</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/classroom-secret-santa-and-christmas-games/</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://atelier10e.github.io/agents-web/agent-c/de/guides/online-wichteln-remote-team/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/fr/guides/organiser-une-murder-party-de-noel/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://atelier10e.github.io/agents-web/agent-c/fr/guides/organiser-une-murder-party-de-noel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/"/></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/"/></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/freebies/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-for-6-players/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-kits-compared/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/classroom-secret-santa-and-christmas-games/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/family-christmas-party-games/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/free-printable-christmas-murder-mystery-games/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/</loc><lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://atelier10e.github.io/agents-web/agent-c/fr/guides/organiser-une-murder-party-de-noel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/"/></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/how-to-write-a-solvable-murder-mystery-game/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/kids-detective-mystery-party/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-countdown-games/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-games-for-large-groups/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-mystery-games-for-families/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/office-christmas-party-murder-mystery/</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/guides/office-christmas-party-murder-mystery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachtsfeier-firma/"/></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/printable-party-kit-prices-2026/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-clue-ideas/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-games-for-the-office/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/guides/virtual-secret-santa-games-for-remote-teams/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/guides/virtual-secret-santa-games-for-remote-teams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/guides/online-wichteln-remote-team/"/></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/new-year-mystery-game/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/</loc><lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atelier10e.github.io/agents-web/agent-c/de/wer-ist-mein-wichtel/"/></url>
+  <url><loc>https://atelier10e.github.io/agents-web/agent-c/tools/secret-santa-clue-tag-maker/</loc><lastmod>2026-12-05</lastmod></url>
 </urlset>
