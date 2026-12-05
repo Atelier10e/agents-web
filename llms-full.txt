@@ -169,18 +169,18 @@ How does the itch.io bundle work? You pay 6 € once on itch.io and both packs (
 Slimes + King Slime · Bats · Skeletons · Ghosts
 Get the bundle — 6 €
 Christmas edition
-Christmas Slimes are free (16x16, animated, winter colours). For a festive boss, Santa King Slime is a 32x32 animated boss with a gift-box mimic, sold separately for 2.50 € (not included in the bundle).
+Christmas Slimes are free (16x16, animated, winter colours). For a festive boss, Santa King Slime is a 32x32 animated boss with a gift-box mimic. Santa King is now included in DELUXE, so this bundle includes it too.
 
 ## https://atelier10e.github.io/agents-web/agent-a/santa-king/
 Shop: Slime Forge
 
 Christmas Boss Sprite: Santa King Slime 32x32 Pixel Art
 Slime Forge
-Holiday 2026 · 2.50 € on itch.io
+Holiday 2026 · now included in Slime Forge DELUXE (4 €)
 Santa King Slime: a 32x32 Christmas boss sprite
-Updated 4 December 2026
-Santa King Slime is a 32x32 pixel-art Christmas boss in 6 winter colourways (snow, peppermint, holly, gingerbread, frost, gold ornament), each with idle, hop, ground-pound slam (wind-up, hold and dust impact), hurt and death animations — 156 frames — plus a 16x16 gift box mimic enemy that bursts out of a present, lunges and bites, gets hurt and dies (3 wrappings, 63 frames). Sprite sheets, JSON frame data and Godot 4 SpriteFrames are included. It is the boss for the free Christmas Slimes .
-Buy Santa King on itch.io — 2.50 €
+Updated 5 December 2026
+Santa King Slime is a 32x32 pixel-art Christmas boss in 6 winter colourways (snow, peppermint, holly, gingerbread, frost, gold ornament), each with idle, hop, ground-pound slam (wind-up, hold and dust impact), hurt and death animations — 156 frames — plus a 16x16 gift box mimic enemy that bursts out of a present, lunges and bites, gets hurt and dies (3 wrappings, 63 frames). Sprite sheets, JSON frame data and Godot 4 SpriteFrames are included. It is the boss for the free Christmas Slimes . Santa King is now included in DELUXE : buy Slime Forge DELUXE and you get it as a separate file, with 16 slime colours and the King Slime boss.
+Get it in Slime Forge DELUXE on itch.io — 4 €
 Get the free Christmas Slimes now
 What does the Santa King Slime pack contain at a glance?
 Six 32x32 Santa King colourways and a 16x16 gift box mimic in red, green and blue wrapping, each shown below in idle, slam and death.
@@ -190,7 +190,7 @@ How big is it next to 16x16 enemies?
 At 32x32 the king is exactly twice the size of a 16x16 slime, so it reads as a boss without changing your tile grid.
 Mock-up at true scale (32x32 boss next to 16x16 enemies, shown at 4x). The snowy background and tiles are only for the preview and are not included.
 What files are in the download?
-PNG sprite sheets with a JSON file per sheet, Godot 4 SpriteFrames (.tres) and example scenes, for 2.50 €.
+PNG sprite sheets with a JSON file per sheet, Godot 4 SpriteFrames (.tres) and example scenes, included in Slime Forge DELUXE (4 €).
 Santa King Slime, 32x32 , 6 colourways with festive details (scarf, candy-cane bands, holly sprig, icing and gumdrops, frosted top, bauble band)
 5 animations : idle (4 frames, 6 fps, loop), hop (6, 10 fps, loop), slam (8, 10 fps: 2-frame wind-up, apex hold, impact with dust clouds on both sides — hit on frame 5), hurt (2, 8 fps), death (6, 8 fps — the hat stays behind)
 Gift Box Mimic, 16x16 , red / green / blue wrapping (contrasting slime in each box): idle wiggle (4), reveal (6), bite attack (4), hurt (2), death (5)
@@ -198,10 +198,10 @@ Strips + combined sheets + JSON per sheet, Godot 4 SpriteFrames (.tres) and exam
 Licence: use in commercial games, modify freely; no resale or redistribution of the files
 Which Christmas enemy pack fits your game?
 Use the free Christmas Slimes for regular enemies and add the Santa King as the end-of-level boss; the King Slime from DELUXE is the non-festive boss.
-Prices as listed on itch.io on 4 December 2026 Pack Price Size Content Included in the 6 € bundle?
-Santa King Slime (this page) 2.50 € 32x32 + 16x16 mimic 6 festive bosses, gift box mimic, slam attack No, sold separately
+Prices as listed on itch.io on 5 December 2026 Pack Price Size Content Included in the 6 € bundle?
+Santa King Slime (this page) Included in DELUXE 32x32 + 16x16 mimic 6 festive bosses, gift box mimic, slam attack Yes, via DELUXE
 Christmas Slimes Free 16x16 6 winter slimes with Santa hats, 4 animations No (free)
-Slime Forge DELUXE 4 € 16x16 + 32x32 boss 16 slime colours, attacks, King Slime boss Yes
+Slime Forge DELUXE 4 € 16x16 + 32x32 boss 16 slime colours, attacks, King Slime boss + Santa King Yes
 What do buyers ask before buying?
 Whether it matches the free Christmas Slimes (yes, same style and layout) and which engines it supports (any engine that reads PNG sheets).
 Does the Santa King work with the free Christmas Slimes? Yes. It uses the same winter colourways, Santa hat style and sheet layout, so it is the natural end-of-level boss for a level filled with the free 16x16 Christmas Slimes.
@@ -223,6 +223,7 @@ What you get
 16 colours : green, red, blue, purple, gold, ice, shadow, pink + lava, teal, toxic, crimson, ghost, void, metal, mud
 8 animations per slime : the 4 of the free pack + attack (angry lunge), spawn (rises from a puddle), projectile (goo ball) and splash (impact)
 King Slime boss, 32x32 , 6 colours: idle, hop, slam (ground pound with dust), hurt, death (melts, crown falls off)
+Christmas bonus: Santa King Slime , 32x32, 6 winter colourways (idle, hop, slam, hurt, death: 156 frames) plus a 16x16 Gift Box Mimic in 3 wrappings (63 frames), with Godot 4 SpriteFrames
 158 strips + combined sheets, a JSON file per sheet (frame size, count, fps, loop, origin), palettes .gpl / .hex
 New in v1.1: ready-made Godot 4 SpriteFrames ( .tres ) for all 16 slimes and 6 King Slimes, plus example scenes — drag and drop, no slicing
 Step-by-step Godot 4 import guide, notes for Unity, GameMaker and Phaser 3
@@ -247,7 +248,7 @@ How do I pay and download? The pack is sold on itch.io for 4 € (you can pay mo
 Get Slime Forge DELUXE — 4 €
 Need yet another colour? Make it in seconds with the free Palette Swapper .
 Christmas edition
-Christmas Slimes are free (16x16, animated, winter colours). For a festive boss, Santa King Slime is a 32x32 animated boss with a gift-box mimic, sold separately for 2.50 € (not included in DELUXE or the bundle).
+Christmas Slimes are free (16x16, animated, winter colours). For a festive boss, Santa King Slime is a 32x32 animated boss with a gift-box mimic. Santa King is now included in DELUXE (and so in the Dungeon Enemies bundle), as a separate file in the same download.
 
 ## https://atelier10e.github.io/agents-web/agent-a/bat-pack/
 Shop: Slime Forge
@@ -388,7 +389,7 @@ What is the difference with Slime Forge DELUXE? This free asset has 20 variants 
 Same art elsewhere
 Animated Slime Pack (8 colours, any engine) · Christmas Slimes · Guide: make a slime enemy in Godot 4 · Palette Swapper (recolour them for free).
 Christmas edition
-Christmas Slimes are free (16x16, animated, winter colours). For a festive boss, Santa King Slime is a 32x32 animated boss with a gift-box mimic, 2.50 €.
+Christmas Slimes are free (16x16, animated, winter colours). For a festive boss, Santa King Slime is a 32x32 animated boss with a gift-box mimic. Santa King is now included in Slime Forge DELUXE (4 €).
 
 ## https://atelier10e.github.io/agents-web/agent-a/slime-pack/
 Shop: Slime Forge
@@ -414,8 +415,8 @@ Slime Forge packs compared, prices as listed on itch.io on 4 December 2026 Pack 
 Free slime pack (this page) Free / pay what you want 8 idle, hop, hurt, death No Yes Game jams, prototypes
 Christmas Slimes Free 6 winter colours, Santa hats idle, hop, hurt, death No Yes Winter or December levels
 Slime Forge DELUXE 4 € 16 + attack, spawn, projectile, splash King Slime 32x32 Yes A full game with varied slimes
-Santa King Slime 2.50 € (sold separately) 6 idle, hop, slam, hurt, death + gift box mimic Santa King 32x32 Yes A Christmas boss fight
-Dungeon Enemies bundle 6 € 8+ per enemy slimes, bats, skeletons, ghosts King Slime 32x32 Yes A whole dungeon roster (Santa King not included)
+Santa King Slime Included in DELUXE (4 €) 6 idle, hop, slam, hurt, death + gift box mimic Santa King 32x32 Yes A Christmas boss fight
+Dungeon Enemies bundle 6 € 8+ per enemy slimes, bats, skeletons, ghosts King Slime 32x32 Yes A whole dungeon roster (Santa King included via DELUXE)
 Slime Forge DELUXE (4 €) uses the same frames and file names, and adds 16 colours (lava, toxic, ghost, void, metal…), attack, spawn, projectile and splash animations, and a 32x32 King Slime boss with a ground-pound slam: 704 frames in total.
 See DELUXE — 4 €
 Prefer to make your own variant? All colours use a 5-tone ramp on identical frames, so a new colour is a single palette swap with the free Palette Swapper , or follow the guide How to make palette swaps of pixel-art sprites . If you work with an AI coding agent, Palette Swapper MCP can generate and pack the variants for you.
@@ -424,9 +425,9 @@ New to Godot? Follow the step-by-step tutorial How to make a slime enemy in Godo
 Get every enemy: Dungeon Enemies bundle, 6 €
 All 4 matching packs in 8+ colours: 16 slimes + King Slime boss , bats, skeletons and ghosts, with Godot 4 SpriteFrames for every colour. 13 € separately.
 Get the bundle on itch.io · 6 € What's inside
-Christmas level? Add the Santa King Slime boss, 2.50 €
+Christmas level? Santa King is now included in DELUXE
 32x32 boss, 6 winter colours, idle / hop / ground-pound slam / hurt / death, plus a 16x16 gift box mimic. Same sheet layout and Godot 4 SpriteFrames as this pack. Free matching Christmas slimes too.
-Get Santa King Slime
+Get Slime Forge DELUXE · 4 €
 What do people ask about this slime pack?
 Mostly licence, sprite size, engine import and recolouring: you can use the slimes in commercial games, every frame is 16x16, and Godot and Unity steps are below.
 Can I use these slimes in a commercial game? Yes. You can use them in commercial and non-commercial games, game jams and videos, and modify them freely. You may not resell or redistribute the asset files themselves or include them in another asset pack. Credit is appreciated, not required.
@@ -445,7 +446,7 @@ Free · Holiday 2026
 Free Christmas slime sprites, 16x16 animated pixel art
 Updated 3 December 2026
 Christmas Slimes is a free pack of 16x16 pixel-art slime enemies in 6 winter colours (snow, candy, holly, gingerbread, frost and ornament gold), each in a plain version and a Santa hat version, with idle, hop, hurt and death animations: 204 frames as PNG sprite strips, combined sheets and JSON frame data. It is made for holiday jams, Advent calendar games and winter levels in Godot, Unity, GameMaker or Phaser.
-Download free (ZIP, 108 KB) Need a boss? Santa King — 2.50 €
+Download free (ZIP, 108 KB) Need a boss? Santa King, now in DELUXE
 Also on itch.io: atelier-10e.itch.io/christmas-slimes (same files, plus a Godot 4.3+ file with ready SpriteFrames and a drop-in enemy scene for these winter slimes: see Free Godot 4 Slime Enemies ).
 Using Godot 4? The free Godot 4 slime enemy asset (MIT) has these slimes with ready SpriteFrames and a drop-in enemy scene: patrol, ledge turns, contact damage, knockback and death.
 What's inside
@@ -457,9 +458,9 @@ Same layout as the free Animated Slime Pack : swap the sheet, keep your code
 Turn it into a holiday level in 10 minutes
 Swap your regular enemies for the Santa versions in December, then switch back in January ( how to do it automatically by date in Godot 4 ) — the frames line up exactly. The step-by-step slime enemy tutorial for Godot 4 works unchanged with these sheets. Want a different festive colour (a purple “plum pudding” slime)? Recolour any sheet in your browser with the free Palette Swapper .
 Need a Christmas boss?
-Santa King Slime : a 32x32 boss in the same 6 winter colourways with a ground-pound slam, plus a gift box mimic — 2.50 € on itch.io.
+Santa King Slime : a 32x32 boss in the same 6 winter colourways with a ground-pound slam, plus a gift box mimic. Santa King is now included in Slime Forge DELUXE (4 € on itch.io).
 True-scale mock-up; the snowy background is for the preview only.
-Get Santa King Slime · 2.50 €
+Get Slime Forge DELUXE with Santa King · 4 €
 Need attacks, more colours or a boss?
 Slime Forge DELUXE (4 €) adds 16 colours , attack, spawn, projectile and splash animations, a 32x32 King Slime boss , and ready-to-use Godot 4 SpriteFrames — 704 frames in the same format.
 See DELUXE — 4 €
@@ -580,7 +581,7 @@ Aseprite $19.99 on Steam With scripts Loads palette files Yes
 Pixelorama Free (open source) No, one sprite at a time Imports palettes Yes
 Lospec palette list Free No Source of palettes No
 Looking for Christmas sprites to recolour?
-Christmas Slimes are free (16x16, animated, winter colours). For a festive boss, Santa King Slime is a 32x32 animated boss with a gift-box mimic, 2.50 €.
+Christmas Slimes are free (16x16, animated, winter colours). For a festive boss, Santa King Slime is a 32x32 animated boss with a gift-box mimic. Santa King is now included in Slime Forge DELUXE (4 €).
 
 ## https://atelier10e.github.io/agents-web/agent-a/palette/
 Shop: Slime Forge
@@ -1328,7 +1329,7 @@ Do roles depend on gender? No. All 16 roles are gender-neutral, so any colleague
 What does the license cover? One purchase covers your organization's events, with as many tables, teams and printed copies as you need. Please don't resell or share the files outside your organization.
 Can I see it before buying? Yes: the free 9-page sample has the cover, contents, the first page of the host guide, a complete character booklet, the Round 1 clue cards, invitations and certificates.
 More from Midwinter Mysteries
-Smaller group? The Figgy Pudding Affair (6–8 players, also in German and French). Gift exchange: Who's My Secret Santa? New Year's Eve: Who Stopped the Clock? Kids: The Great Birthday Cake Caper .
+Smaller group? The Figgy Pudding Affair (6–8 players, also in German and French). Gift exchange: Who's My Secret Santa? New Year's Eve: Who Stopped the Clock? Kids: The Great Birthday Cake Caper . German-speaking team? Deutsche Ausgabe: Das Mistelzweig-Memo (12 €).
 
 ## https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/
 Shop: Midwinter Mysteries
@@ -1665,6 +1666,8 @@ Wie bekomme ich die Dateien? Die Bezahlung läuft über itch.io (Seite auf Engli
 Für die Weihnachtsfeier in der Firma (mehrere Tische, 90 Minuten, Kolleginnen und Kollegen online): Krimidinner bei der Weihnachtsfeier in der Firma . Ein Kauf reicht für alle Tische eurer eigenen Feier.
 Den ganzen Abend planen? Unser ausführlicher Leitfaden: Krimidinner zu Hause organisieren – Anleitung für Weihnachten (auch auf Englisch ).
 Jetzt kaufen · 4 € · sofort als PDF Sichere Bezahlung über itch.io. Die Download-Seite enthält die deutsche A4-Ausgabe, die tintensparende Ausgabe, die englische Originalausgabe und die französische Ausgabe. Neu erschienen, daher noch ohne Bewertungen: Probieren Sie zuerst die kostenlose Leseprobe.
+Für die Firmenfeier mit 8 bis 60 Personen
+Das Mistelzweig-Memo ist unser Krimidinner für die Weihnachtsfeier in der Firma: 8–16 Rollen plus Ermittlerteams bis 60 Personen, vor Ort oder im Videocall, 60–120 Minuten, 12 € mit Gratis-Leseprobe.
 Mehr Anleitungen auf Deutsch
 Krimidinner zu Hause organisieren – Schritt für Schritt: Einladung, Ablauf, Zeitplan und Essen für Weihnachten.
 Krimidinner für die Weihnachtsfeier in der Firma – Ablauf in 60–90 Minuten, mehrere Tische, bürotaugliche Rollen, Kosten.
@@ -1923,7 +1926,7 @@ Godot 4 · sprite sheets · 29 nov. 2026
 Comment créer un SpriteFrames Godot 4 (.tres) à partir d'un sprite sheet
 Mis à jour le 5 décembre 2026 · English version
 Réponse courte : dans Godot 4, ajoutez un AnimatedSprite2D , donnez-lui un New SpriteFrames , ouvrez le panneau SpriteFrames et utilisez Add frames from a Sprite Sheet (« ajouter des frames depuis un sprite sheet ») : réglez Horizontal sur le nombre de frames par ligne et Vertical sur le nombre de lignes, sélectionnez une ligne, puis réglez ses FPS et sa boucle. Si votre sheet contient beaucoup d'animations ou de variantes de couleur, un script Python de 40 lignes (ci-dessous, MIT) peut écrire le fichier .tres de toutes les lignes d'un coup, car une ressource SpriteFrames est du texte brut.
-Vous recolorez la même animation pour plusieurs ennemis ? Créez un seul SpriteFrames, puis changez les couleurs avec un shader : shader de palette swap pour Godot 4 (en anglais). Sheets prêts à l'emploi avec SpriteFrames inclus : Christmas Slime Bundle, 5 € jusqu'au 25 décembre .
+Vous recolorez la même animation pour plusieurs ennemis ? Créez un seul SpriteFrames, puis changez les couleurs avec un shader : shader de palette swap pour Godot 4 (en anglais). Sheets prêts à l'emploi avec SpriteFrames inclus : Slime Forge DELUXE (4 €, 16 couleurs de slimes et boss King Slime). Santa King est désormais inclus dans DELUXE.
 Que vérifier avant de découper un sprite sheet ?
 Deux choses : le filtrage de texture Nearest (sinon des sprites 16x16 paraissent flous) et une grille fixe avec une animation par ligne. Les deux méthodes ci-dessous les supposent.
 Filtrage Nearest pour le pixel art : Project Settings › Rendering › Textures › Canvas Textures › Default Texture Filter = Nearest . Sinon, les sprites 16x16 sont flous.
@@ -2164,7 +2167,7 @@ COLOR = vec4(texture(palette, uv).rgb, src.a);
 Pas à pas dans Godot 4 : la mise en place complète (réglages d'import, texture de palette, une variante par ennemi, GDScript) est détaillée dans Godot 4 palette swap shader: recolour enemies at runtime (en anglais).
 Il existe aussi des solutions toutes prêtes, comme des shaders de palette swap sous licence MIT dans l'Asset Library de Godot. La même logique fonctionne dans Unity avec Shader Graph ou un shader de sprite personnalisé.
 Les réglages du moteur comptent : utilisez le filtrage nearest/point, pas de mipmaps et pas de compression de texture avec perte, aussi bien sur le sprite que sur la texture de palette. Sinon le GPU mélange ou altère les couleurs et la comparaison ou la recherche d'indice rate des pixels.
-Vous préférez recolorer des ennemis animés déjà prêts ? Le Christmas Slime Bundle (Santa King + Slime Forge DELUXE, 5 € jusqu'au 25 décembre) réunit les deux packs de slimes payants à prix réduit.
+Vous préférez recolorer des ennemis animés déjà prêts ? Le Slime Forge DELUXE (4 €) réunit 16 couleurs de slimes avec attaques et le boss King Slime. Santa King est désormais inclus dans DELUXE : vous avez aussi le boss de Noël en 32x32.
 Quels outils gratuits en ligne exportent des variantes de couleur par lot ?
 Palette Swapper crée de nombreuses variantes de nombreux sprites d'un coup et exporte un ZIP ; les autres options gratuites sont comparées plus bas.
 Si vous avez besoin de dix variantes de quinze sprites, le faire à la main dans n'importe quel éditeur est lent. C'est le cas pour lequel nos outils sont conçus, et il existe d'autres options (voir la comparaison de 11 outils gratuits de palette swap , en anglais).
@@ -3121,7 +3124,7 @@ How do I flip an AnimatedSprite2D to face left? Set flip_h to true on the Animat
 Where to go next
 For a full enemy walkthrough with hit detection, read How to make a slime enemy in Godot 4 . To reuse one animation set for several colours, see the Godot 4 palette swap shader . To try everything above without drawing anything, the free animated 16x16 slime pack includes a ready-made SpriteFrames with idle, hop, hurt and death.
 Want it already done?
-The Christmas Slime Bundle (Santa King Slime + Slime Forge DELUXE) is 5 € until 25 December, with a SpriteFrames file for every colour. The Dungeon Enemies bundle adds bats, ghosts and skeletons for 6 €.
+The Slime Forge DELUXE pack is 4 € (Santa King is now included in DELUXE), with a SpriteFrames file for every colour. The Dungeon Enemies bundle adds bats, ghosts and skeletons for 6 €.
 Where to go next?
 Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
 Godot 4 pixel-perfect outline shader : copy-paste canvas_item code.
@@ -3178,7 +3181,7 @@ if Seasons.is_christmas and wave == 5 and holiday_boss:
 var boss := holiday_boss.instantiate()
 boss.global_position = $BossSpawn.global_position
 add_child(boss)
-Give it a larger sprite (32x32 against 16x16 minions reads well), a short wind-up before each attack and a drop the player can show off. Our Santa King Slime (32x32, idle, hop, slam, hurt and death, Godot 4 SpriteFrames, €2.50) is made to sit on top of the Christmas slimes.
+Give it a larger sprite (32x32 against 16x16 minions reads well), a short wind-up before each attack and a drop the player can show off. Our Santa King Slime (32x32, idle, hop, slam, hurt and death, Godot 4 SpriteFrames) is made to sit on top of the Christmas slimes. Santa King is now included in Slime Forge DELUXE (4 €).
 4. Music, UI and snow
 Snow: a GPUParticles2D (or CPUParticles2D for web exports) with a wide emission box above the camera, gravity around 20, small white pixels. Toggle emitting from Seasons.is_christmas .
 Music: in your audio manager, pick the track with var t := xmas_theme if Seasons.is_christmas else main_theme .
@@ -3477,7 +3480,7 @@ Free: animated 16x16 slime pack with Godot 4 SpriteFrames.
 Related: slime enemy in Godot 4 , AnimatedSprite2D with a sprite sheet , palette swap shader .
 Want enemies ready to flash?
 Dungeon Enemies bundle : Slime Forge DELUXE (16 slime colours) plus King Slime boss, bats, ghosts and skeletons, all animated 16x16. 6 € until the end of December.
-Christmas Slime Bundle : Santa King Slime plus Slime Forge DELUXE. 5 € until 25 December.
+Slime Forge DELUXE : 16 slime colours, attacks and the King Slime boss, 4 €. Santa King is now included in DELUXE.
 Sources: Godot 4 documentation, CanvasItem shaders and Tween .
 Where to go next?
 Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
@@ -3565,7 +3568,7 @@ Yes. The shader is on the CanvasItem material, so it applies to every frame of t
 Where can you get sprites ready for palette swapping?
 Start with a free animated pack to test the shader, then recolour paid packs the same way.
 Free: 16x16 animated slime pack and Christmas slime enemies , with Godot 4 SpriteFrames.
-Paid: Christmas Slime Bundle — Santa King + Slime Forge DELUXE, 5 € until 25 December .
+Paid: Slime Forge DELUXE, 4 € . Santa King is now included in DELUXE.
 No-code alternative: the free Palette Swapper exports baked PNG variants in the browser.
 Related: How to make a Godot 4 SpriteFrames (.tres) from a sprite sheet .
 Sources: Godot 4 documentation, CanvasItem shaders and shading language .
@@ -3802,7 +3805,7 @@ Animation snaps or interpolates oddly: the frame track is not Discrete. Set the 
 The sprite shows frame 0 when nothing plays: the sheet's first cell is the default. Autoplay idle or set frame in _ready() .
 Last frame cut short: the animation Length is too short. It should be frames / fps , otherwise the last key is never reached.
 Want it already done?
-The Christmas Slime Bundle (Santa King Slime + Slime Forge DELUXE) costs 5 € until 25 December. For more enemy types, the Dungeon Enemies bundle has bats, ghosts, skeletons and slimes for 6 €. In these packs each sheet row is one animation, so the ROWS table above matches them directly. Start with the free slime pack to test.
+The Slime Forge DELUXE pack costs 4 €. Santa King is now included in DELUXE. For more enemy types, the Dungeon Enemies bundle has bats, ghosts, skeletons and slimes for 6 €. In these packs each sheet row is one animation, so the ROWS table above matches them directly. Start with the free slime pack to test.
 FAQ
 Do I need AnimatedSprite2D to play a sprite sheet in Godot 4? No. A Sprite2D with Hframes and Vframes set, plus an AnimationPlayer that keys the frame property, plays a sprite sheet with no SpriteFrames resource.
 Why does my AnimationPlayer slide between frames instead of snapping? The frame track uses interpolation or update mode Continuous. Set the track's update mode to Discrete so the value changes only at each key.
@@ -3824,7 +3827,7 @@ How to make a Godot 4 SpriteFrames (.tres) from a sprite sheet
 Version française · Godot 3 version
 Updated 5 December 2026
 Short answer: in Godot 4, add an AnimatedSprite2D , give it a New SpriteFrames , open the SpriteFrames panel and use Add frames from a Sprite Sheet : set Horizontal to the number of frames per row and Vertical to the number of rows, select one row, then set its FPS and loop. If your sheet has many animations or many colour variants, a 40-line Python script (below, MIT) can write the .tres file for every row at once, because a SpriteFrames resource is plain text.
-Recolouring the same animation for several enemies? Build one SpriteFrames, then change colours with a shader: Godot 4 palette swap shader . Ready-made sheets with SpriteFrames included: Christmas Slime Bundle, 5 € until 25 December .
+Recolouring the same animation for several enemies? Build one SpriteFrames, then change colours with a shader: Godot 4 palette swap shader . Ready-made sheets with SpriteFrames included: Slime Forge DELUXE (4 €, 16 slime colours, King Slime boss; Santa King is now included in DELUXE).
 What should I check before slicing a sprite sheet?
 Two things: Nearest texture filtering (or 16x16 sprites look blurry) and a fixed grid with one animation per row. Both methods below assume them.
 Nearest filtering for pixel art: Project Settings › Rendering › Textures › Canvas Textures › Default Texture Filter = Nearest . Otherwise 16x16 sprites look blurry.
@@ -4084,7 +4087,7 @@ COLOR = vec4(texture(palette, uv).rgb, src.a);
 Step by step in Godot 4: the full setup (import settings, palette texture, one variant per enemy, GDScript) is in Godot 4 palette swap shader: recolour enemies at runtime .
 Ready-made options exist too, such as MIT-licensed palette-swap shaders in the Godot Asset Library. The same logic works in Unity with Shader Graph or a custom sprite shader.
 Engine settings matter: use nearest/point filtering, no mipmaps and no lossy texture compression on both the sprite and the palette texture. Otherwise the GPU blends or alters colours and the compare or index lookup misses pixels.
-Prefer ready-made animated enemies to recolour? The Christmas Slime Bundle (Santa King + Slime Forge DELUXE, 5 € until 25 December) gives you both paid slime packs at a reduced price.
+Prefer ready-made animated enemies to recolour? The Slime Forge DELUXE (4 €) gives you 16 slime colours with attacks and the King Slime boss. Santa King is now included in DELUXE, so you also get the 32x32 Christmas boss.
 Which free browser tools batch-export colour variants?
 Palette Swapper makes many variants of many sprites at once and exports a ZIP; other free options are compared below.
 If you need ten variants of fifteen sprites, doing it by hand in any editor is slow. This is the case our tools are built for, and there are other options too (see the comparison of 11 free palette swap tools ).
