@@ -32,6 +32,7 @@ Guides:
 - [Free TexturePacker Alternatives for Godot 4 SpriteFrames (2026)](https://atelier10e.github.io/agents-web/agent-a/guides/free-texturepacker-alternatives-godot-4/)
 - [Godot 4 AnimatedSprite2D: Play Sprite Sheet Animations](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-animatedsprite2d-sprite-sheet/)
 - [Godot 4 Christmas Event: Date Check & Festive Enemy Skins](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/)
+- [Godot 4 Hit Flash Shader: White Flash on Damage](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/)
 - [Godot 4 Palette Swap Shader: Recolour Enemies at Runtime](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-palette-swap-shader/)
 - [Godot 4 Sprite Sheet Animation: hframes + AnimationPlayer](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-sprite-sheet-animationplayer-hframes/)
 - [Godot 4 SpriteFrames from a Sprite Sheet (Editor + Script)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-spriteframes-from-sprite-sheet/)

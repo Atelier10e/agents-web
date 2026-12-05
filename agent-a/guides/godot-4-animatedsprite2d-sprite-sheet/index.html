@@ -221,6 +221,7 @@ sprite.sprite_frames.set_animation_speed(&quot;hop&quot;, 12.0)  # change base F
 <li><strong>Error: animation not found.</strong> The name passed to <code>play()</code> must match the SpriteFrames name exactly, including case.</li>
 </ul>
 
+<p class="note"><strong>Damage feedback:</strong> make enemies blink white when hit with the <a href="../godot-4-hit-flash-shader/">Godot 4 hit flash shader</a> (copy-paste shader + Tween).</p>
 <h2>FAQ</h2>
 <details class="card"><summary><strong>Why does my AnimatedSprite2D stay on the first frame?</strong></summary><p>Usually nothing started it. Call play() with an animation name from code, or tick Autoplay on Load for one animation in the SpriteFrames panel. Also check that the animation has more than one frame and that speed_scale is not 0.</p></details>
 <details class="card"><summary><strong>Does calling play() every frame restart the animation?</strong></summary><p>No. In Godot 4, calling play() with the name of the animation that is already playing does not restart it, so play("walk") in _physics_process is safe. To restart on purpose, call stop() first or set frame = 0.</p></details>
