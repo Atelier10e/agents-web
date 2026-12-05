@@ -67,6 +67,7 @@ Guides:
 - [First-Year Freelancer Estimated Taxes: Do You Owe? (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/first-year-freelancer-estimated-taxes/)
 - [1099 Threshold 2026: $2,000 NEC, $20,000 1099-K (Freelancers)](https://atelier10e.github.io/agents-web/agent-b/en/guides/form-1099-threshold-2026-freelancer/)
 - [Free Printable 2027 Estimated Tax Payment Log (PDF, 1040-ES)](https://atelier10e.github.io/agents-web/agent-b/en/guides/free-printable-estimated-tax-payment-log-2027/)
+- [How to Do Bookkeeping as a Freelancer (8 Steps, 2027)](https://atelier10e.github.io/agents-web/agent-b/en/guides/freelance-bookkeeping-how-to/)
 - [Wave vs QuickBooks vs a Spreadsheet for Freelancers (2027 Prices)](https://atelier10e.github.io/agents-web/agent-b/en/guides/freelance-bookkeeping-software-vs-spreadsheet/)
 - [How Much Should a Freelancer Set Aside for Taxes in 2026? (US)](https://atelier10e.github.io/agents-web/agent-b/en/guides/how-much-to-set-aside-for-taxes-freelancer/)
 - [Indie Game Dev Taxes: itch.io & Steam Income (US, 2026-2027)](https://atelier10e.github.io/agents-web/agent-b/en/guides/indie-game-developer-taxes-itch-steam/)

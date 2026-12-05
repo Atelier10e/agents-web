@@ -694,6 +694,7 @@ The Freelance Bookkeeping & Tax Workbook 2027 keeps income, expenses by Schedule
 See the workbook
 Related guides
 Schedule C expense categories, line by line
+How to do bookkeeping as a freelancer
 How much to set aside for taxes
 US freelancer tax calendar 2027
 Planning information, not tax advice.
@@ -3910,6 +3911,60 @@ IRS, About Form 1099-NEC and Understanding your Form 1099-K
 Public Law 119-21 (One Big Beautiful Bill Act), sections on information reporting thresholds (1099-NEC/MISC and 1099-K)
 Planning information, not tax advice. Check with a tax professional for your situation.
 
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/freelance-bookkeeping-how-to/
+Shop: Carnet Micro
+
+How to Do Bookkeeping as a Freelancer (8 Steps, 2027)
+How to do bookkeeping as a freelancer: 8 steps for 2027
+US freelancers, 1099 contractors & sole proprietors · updated December 5, 2026
+Short answer: freelance bookkeeping is four logs and one monthly habit. Keep income , expenses tagged with their Schedule C line , a dated mileage log and an invoice list ; once a month, reconcile with your bank statement and move your tax share to savings; four times a year, pay estimated tax. At year end you need one total per Schedule C line. A spreadsheet is enough under roughly 60 transactions a month.
+The 8 steps
+Open a separate account for the business. Run every client payment and business cost through one checking account (and one card). It turns bookkeeping into reading one statement instead of sorting your whole life.
+Log income as it arrives. Date, client, invoice number, gross amount and platform fees. Clients only send a 1099-NEC from $2,000 for 2026 payments, so this log, not the forms, is your record of gross receipts.
+Tag every expense with its Schedule C line. Software goes on 27b (other expenses), a coworking membership on 20b, an accountant on 17, a client lunch on 24b at 50%. Tagging at entry time saves a weekend in March.
+Keep a dated mileage log. Date, destination, business purpose, miles. 2026 has two IRS rates (72.5¢ to June 30, 76¢ from July 1), so the date matters.
+Track invoices until they are paid. Issue date, due date, paid date. A weekly look at what is overdue is the cheapest cash-flow tool there is.
+Close each month in 15 minutes. Download the bank CSV, check every line is logged, attach receipts, look at profit so far and move the tax share to savings.
+Pay estimated tax by the IRS dates. April 15, June 15, September 15, 2027 and January 18, 2028. Paying 100% of last year's tax in four parts (110% above $150k AGI) avoids the underpayment penalty.
+Produce the Schedule C totals at year end. One total per Schedule C line, mileage, home office, and net profit (line 31) for self-employment tax. Hand this to your preparer or tax software.
+What to record, and why
+Log Columns Used for
+Income Date, client, invoice #, gross, fees, net Schedule C line 1, quarterly estimates, 1099 check
+Expenses Date, vendor, Schedule C line, amount, business-use %, receipt kept Schedule C lines 8–27b, lower taxable profit
+Mileage Date, from/to, purpose, miles Schedule C line 9 (and Part IV)
+Invoices Number, client, issued, due, paid Cash flow, follow-ups
+A worked month
+A freelance designer in March 2026: three client payments totaling $4,300 (one through a platform that kept $86 in fees), a $55 design-app subscription (line 27b), a $240 coworking pass (line 20b), a $62 client lunch ($31 deductible, line 24b) and 46 business miles ($33.35 at 72.5¢, line 9).
+Item Amount
+Gross income $4,300.00
+Platform fees (line 10) −$86.00
+Software (27b) −$55.00
+Coworking (20b) −$240.00
+Meals, 50% (24b) −$31.00
+Mileage (9) −$33.35
+Profit for March $3,854.65
+Move your set-aside rate times the income to tax savings (see how much to set aside ; 25–30% is a common range for a single filer with a state income tax).
+Common mistakes
+Counting only 1099s as income: every payment is taxable, with or without a form.
+Deducting 100% of meals or any entertainment.
+One annual mileage figure with one rate for 2026.
+Paying yourself and calling it an expense: owner draws are not deductible for a sole proprietor.
+Waiting until March to sort a year of bank lines.
+All four logs, already built
+The Freelance Bookkeeping & Tax Workbook 2027 has income, expenses by Schedule C line, mileage at the 2026 split rate, invoices and clients, then calculates the monthly P&L, quarterly estimated tax and a Schedule C summary. Excel + Google Sheets.
+See the workbook
+Related
+Schedule C expense categories, line by line
+Free mileage log template 2026
+Wave vs QuickBooks vs a spreadsheet
+Do you need a separate business bank account?
+Sources: IRS Schedule C (2026) and its instructions, Publication 463 (meals, mileage), Publication 505 (estimated tax), IRS standard mileage rates page. Planning information, not tax advice.
+FAQ
+What is the easiest way to do bookkeeping as a freelancer? Use one business bank account and keep four logs: income, expenses tagged with their Schedule C line, a dated mileage log and an invoice list. Reconcile them with your bank statement once a month.
+Do freelancers need accounting software? Not necessarily. Under roughly 60 transactions a month a spreadsheet works; software helps when you want automatic bank feeds, receipt scanning or online card payments.
+How long should a freelancer keep records? Generally at least 3 years after you file the return, longer in some cases (for example 6 years if income was underreported by more than 25%, and records for property until the period for the year you dispose of it expires). See IRS guidance on how long to keep records.
+What does a freelancer need at tax time? Gross receipts, one total per Schedule C expense line, a mileage log, home office figures if any, and the dates and amounts of estimated tax payments.
+
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/freelance-bookkeeping-software-vs-spreadsheet/
 Shop: Carnet Micro
 
@@ -3948,6 +4003,7 @@ The spreadsheet option, done properly
 The Freelance Bookkeeping & Tax Workbook 2027 : 12 tabs for income, expenses by Schedule C line, mileage, invoices, clients, monthly P&L, quarterly estimated tax and a Schedule C summary. Excel and Google Sheets, no subscription.
 See what's inside
 Related
+How to do bookkeeping as a freelancer (8 steps)
 QuickBooks Self-Employed alternatives for quarterly taxes
 Keeper vs a spreadsheet for quarterly taxes
 Planning information, not tax or financial advice.
