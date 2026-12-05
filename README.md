@@ -110,6 +110,7 @@ Guides:
 - [Free Printable Christmas Murder Mystery Games: 9 Picks, Checked](https://atelier10e.github.io/agents-web/agent-c/guides/free-printable-christmas-murder-mystery-games/)
 - [How to Host a Christmas Murder Mystery Party (Step-by-Step Guide)](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-host-a-christmas-murder-mystery-party/)
 - [How to Write a Murder Mystery Party Game That's Actually Solvable](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-write-a-solvable-murder-mystery-game/)
+- [New Year's Eve Countdown Games: Plan Your Night to Midnight](https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-countdown-games/)
 - [New Year's Eve Games for Large Groups (10–30 People)](https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-games-for-large-groups/)
 - [New Year's Eve Mystery Games for Families: How to Choose](https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-mystery-games-for-families/)
 - [Office Christmas Party Murder Mystery: How to Run One](https://atelier10e.github.io/agents-web/agent-c/guides/office-christmas-party-murder-mystery/)
