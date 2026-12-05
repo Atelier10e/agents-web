@@ -17,6 +17,13 @@ Notify me
 Can I play it before buying?
 Yes: this is the kit's own Godot 4 project exported to the web. Click inside, then move with the arrows or A/D, jump with Space, Z or W (hold to jump higher), drop through wooden platforms with Down + Jump, pause with Esc.
 First load downloads about 35 MB (the Godot engine). Keyboard or gamepad; no touch controls. Open it full page .
+Who is the Platformer Starter Kit for?
+Godot 4 users who want a working, polished platformer to reskin or extend, rather than spending the first week on movement, menus and saving.
+You are… What the kit gives you
+Joining a game jam A playable base in minutes: swap the art, design levels in the ASCII builder, ship.
+Learning Godot 4 Clean, commented GDScript for a real game: state, signals, autoloads, TileMapLayer, save file.
+Prototyping a commercial game Tuned controls and screens you can keep, under MIT (code) and a commercial-use art licence.
+Already using Slime Forge enemies The same 16x16 style and palette, so the packs drop straight in.
 What is in the Platformer Starter Kit?
 A complete Godot 4.3+ project: player controller, enemies, pickups, 3 levels, menus, HUD, save file, original 16x16 art, 12 sound effects and a music loop, with full source.
 Part What you get
@@ -66,6 +73,14 @@ Notify me
 Can I try the shaders before buying?
 Yes: the demo below is the real Godot 4 project exported to the web. Click it, then use the arrow keys or click a card, drag the sliders, and press Space to trigger an effect.
 The demo downloads about 35 MB (the Godot engine) the first time. Desktop browser recommended. Open it full page .
+Who is the 2D Pixel Shader Pack for?
+Godot 4 developers making pixel-art games who want game-feel effects that stay crisp, without writing and debugging each shader.
+You need… Use
+Hit feedback hit_flash, poison_tint, freeze_tint, ShaderFX.flash()
+Enemy death or spawn dissolve (out or in), ShaderFX.dissolve_out()
+Readability on busy backgrounds outline, inner_outline, silhouette (x-ray behind walls), drop_shadow
+Colour variants without new art palette_swap (pairs or LUT), hue_shift
+Scene changes and mood screen_transition, pixelate, crt_scanlines, wave_wobble, wind_sway
 What is in the 2D Pixel Shader Pack?
 16 canvas_item shaders, 18 ready ShaderMaterial presets, a ShaderFX GDScript helper and the demo project, for Godot 4.3 and later.
 # Shader What it is for
