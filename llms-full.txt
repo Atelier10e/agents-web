@@ -1667,6 +1667,7 @@ Free 16x16 skeleton and ghost enemy sprites compared : 9 packs by animations and
 How to make a slime enemy in Godot 4 : patrol, hop, damage, death and ledge detection, step by step.
 Godot 4 SpriteFrames from a sprite sheet : turn any PNG strip into an AnimatedSprite2D animation.
 Free slime sprite packs compared : licences, sizes and animations of free slime sprites.
+Animating the sprite sheet: play, flip and chain animations with AnimatedSprite2D , or use Sprite2D hframes + AnimationPlayer when you need hitboxes or sounds on exact frames.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/free-palette-swap-tools/
 Shop: Slime Forge
@@ -1886,6 +1887,7 @@ What else do people ask?
 Is TexturePacker free? No. It has paid perpetual licences ($24.99 Indie or $49.99 Pro with one year of updates, checked on 4 December 2026). Its Godot importer plugin is free (MIT).
 Can Godot 4 make SpriteFrames from a sprite sheet without plugins? Yes. In the SpriteFrames panel, the Add frames from a Sprite Sheet button slices a grid into frames for one animation.
 Do I need a texture packer for pixel art in Godot? Usually not for a few grid sheets. Packers help when you have many separate images and want to save texture memory.
+Animating the sprite sheet: play, flip and chain animations with AnimatedSprite2D , or use Sprite2D hframes + AnimationPlayer when you need hitboxes or sounds on exact frames.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-animatedsprite2d-sprite-sheet/
 Shop: Slime Forge
@@ -2153,6 +2155,7 @@ Paid: Christmas Slime Bundle — Santa King + Slime Forge DELUXE, 5 € until 25
 No-code alternative: the free Palette Swapper exports baked PNG variants in the browser.
 Related: How to make a Godot 4 SpriteFrames (.tres) from a sprite sheet .
 Sources: Godot 4 documentation, CanvasItem shaders and shading language .
+Animating the sprite sheet: play, flip and chain animations with AnimatedSprite2D , or use Sprite2D hframes + AnimationPlayer when you need hitboxes or sounds on exact frames.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-sprite-sheet-animationplayer-hframes/
 Shop: Slime Forge
@@ -2920,6 +2923,7 @@ Free: Animated Slime Enemies Pack
 16×16 slimes in 8 colours with idle, hop, hurt and death animations, horizontal strips plus a combined sheet, frame data in JSON and Godot 4 import notes. Free for commercial games.
 Download the free pack
 View on itch.io
+Animating the sprite sheet: play, flip and chain animations with AnimatedSprite2D , or use Sprite2D hframes + AnimationPlayer when you need hitboxes or sounds on exact frames.
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/california-estimated-tax-2027/
 Shop: Carnet Micro
