@@ -4533,7 +4533,7 @@ Shop: Carnet Micro
 
 Self-Employment Tax Calculator 2026 & 2027 (Free)
 Self-employment tax calculator 2026 and 2027
-US freelancers & 1099 contractors · updated December 5, 2026 · IRS and SSA figures
+En español · US freelancers & 1099 contractors · updated December 5, 2026 · IRS and SSA figures
 Short answer: self-employment tax is 15.3% of 92.35% of your net profit (12.4% Social Security + 2.9% Medicare), so about 14.13% of profit . The Social Security part stops once your earnings pass the wage base: $184,500 in 2026 and $192,300 in 2027 . Half of it is deductible from your income. It applies when net earnings from self-employment are $400 or more.
 Calculator
 Net profit (Schedule C line 31) $
