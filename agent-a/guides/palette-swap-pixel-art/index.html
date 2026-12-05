@@ -22,7 +22,7 @@
   "image": "https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/variants.png",
   "inLanguage": "en",
   "datePublished": "2026-11-29",
-  "dateModified": "2026-12-04",
+  "dateModified": "2026-12-05",
   "author": {"@type": "Organization", "name": "Slime Forge (Atelier 10e)", "url": "https://atelier10e.github.io/agents-web/agent-a/"},
   "supply": [{"@type": "HowToSupply", "name": "A pixel-art sprite saved as PNG with a limited palette"}],
   "tool": [
@@ -135,12 +135,12 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 36px;colo
 <main class="wrap">
   <p class="kicker">Guide · pixel art colour variants</p>
   <h1>How to make palette swaps (colour variants) of pixel-art sprites</h1>
-<p class="updated" style="font-size:.85rem;color:#9aa1b6;margin:.2em 0 .8em">Updated <time datetime="2026-12-04">4 December 2026</time></p>
+<p class="updated" style="font-size:.85rem;color:#9aa1b6;margin:.2em 0 .8em">Updated <time datetime="2026-12-05">5 December 2026</time></p>
 
   <div class="answer">
     <p><strong>Short answer:</strong> a palette swap replaces each colour of a sprite with a matching colour from a new palette, so the shapes and shading stay identical while the colours change. The reliable method is to group the sprite's colours into ramps (dark to light) and replace every ramp with a new one of the same length and similar lightness, shifting hue rather than value. You can do it by hand in Aseprite (Edit &gt; Replace Color or an indexed palette edit), LibreSprite, Pixelorama, GIMP or Krita, at runtime with a Godot or Unity shader, or in bulk with a free browser tool such as Palette Swapper.</p>
   </div>
-  <p class="meta">Updated 29 November 2026 · about 15 minutes to read · for indie game devs and pixel artists making enemy recolours, team colours and skins.</p>
+  <p class="meta">About 15 minutes to read · for indie game devs and pixel artists making enemy recolours, team colours and skins.</p>
 
   <figure>
     <img src="variants.png" width="1200" height="420" alt="A 16x16 pixel-art slime shown in four palette swaps: original green, red fire, blue ice and purple poison, each with its five-colour ramp underneath. Shapes and shading are identical; only the ramp changes.">
@@ -285,8 +285,11 @@ void fragment() {
     vec2 uv = vec2((index + 0.5) / palette_size, (variant + 0.5) / variant_count);
     COLOR = vec4(texture(palette, uv).rgb, src.a);
 }</code></pre>
+  <p><strong>Step by step in Godot 4:</strong> the full setup (import settings, palette texture, one variant per enemy, GDScript) is in <a href="../godot-4-palette-swap-shader/?utm_source=guide-palette">Godot 4 palette swap shader: recolour enemies at runtime</a>.</p>
   <p>Ready-made options exist too, such as MIT-licensed palette-swap shaders in the Godot Asset Library. The same logic works in Unity with Shader Graph or a custom sprite shader.</p>
   <p class="note"><strong>Engine settings matter:</strong> use nearest/point filtering, no mipmaps and no lossy texture compression on both the sprite and the palette texture. Otherwise the GPU blends or alters colours and the compare or index lookup misses pixels.</p>
+
+  <p class="note">Prefer ready-made animated enemies to recolour? The <a href="https://itch.io/s/229757/christmas-slime-bundle-santa-king-slime-forge-deluxe?utm_source=guide-palette-google">Christmas Slime Bundle (Santa King + Slime Forge DELUXE, 5 € until 25 December)</a> gives you both paid slime packs at a reduced price.</p>
 
   <h2 id="browser">Which free browser tools batch-export colour variants?</h2>
   <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Palette Swapper makes many variants of many sprites at once and exports a ZIP; other free options are compared below.</p>

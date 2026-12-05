@@ -1951,14 +1951,100 @@ Can players test the Christmas event outside December?
 Yes. Add a debug override, for example a command-line argument --xmas or a project setting, that forces the flag on. Check it before the date test.
 Related: December 2026 game jams and their asset rules · slime enemy AI in Godot 4
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-palette-swap-shader/
+Shop: Slime Forge
+
+Godot 4 Palette Swap Shader: Recolour Enemies at Runtime
+Guide · Godot 4 · 2D shaders
+Godot 4 palette swap shader: recolour enemies at runtime
+Updated 5 December 2026
+Short answer: put a ShaderMaterial on your Sprite2D or AnimatedSprite2D with a canvas_item shader that replaces each original colour with a new one, set the texture to Nearest filtering with Lossless compression, and give each enemy its own material so you can call set_shader_parameter() per instance. For more than about 8 colours or many variants, read the new colours from a small palette texture instead.
+About 7 minutes to read · Godot 4.x · for 2D pixel-art games. The general method (ramps, Aseprite, GIMP) is in How to make palette swaps of pixel-art sprites .
+Which palette swap method should you use in Godot 4?
+Use compare-and-replace for a few colours, a palette texture for many variants, and baked PNGs when colours never change at runtime.
+Method Best for Strengths Limits
+modulate / self_modulate Hit flash, one tint No shader, one line of code Multiplies every pixel: outlines and highlights change too
+Compare-and-replace shader 4–8 colours, a few variants Works on your existing sprites, no redraw One loop per colour; exact colour match needed
+Palette texture (lookup) Many variants, team colours, skins Switch variant with one number; add rows without code Sprite must be drawn or converted to index values
+Baked PNG variants Fixed variants, web exports Zero runtime cost, works everywhere One sheet per variant; more files to import
+Which import settings does a palette swap shader need?
+Nearest filtering, no mipmaps and Lossless compression, on the sprite sheet and on the palette texture.
+Project Settings → Rendering → Textures → Canvas Textures → Default Texture Filter: Nearest .
+Select the PNG → Import dock → Compress Mode: Lossless , Mipmaps off → Reimport.
+Keep exact colours in your art: no anti-aliasing or soft brushes on the sprite edges you want to swap.
+How do you write a compare-and-replace palette shader?
+Loop over a short list of "from" colours and output the matching "to" colour when a pixel is close enough.
+Save as palette_swap.gdshader , create a ShaderMaterial with it and fill the arrays in the Inspector (pick the "from" colours with the eyedropper on your sprite).
+shader_type canvas_item;
+const int N = 6;
+uniform vec4 from_colors[N] : source_color;
+uniform vec4 to_colors[N] : source_color;
+uniform float tolerance = 0.02;
+void fragment() {
+vec4 c = texture(TEXTURE, UV);
+for (int i = 0; i < N; i++) {
+if (distance(c.rgb, from_colors[i].rgb) < tolerance) {
+c.rgb = to_colors[i].rgb;
+}
+}
+COLOR = c;
+}
+Keep tolerance small: if two colours of the same ramp are closer than the tolerance, both get replaced by the first match.
+How do you use a palette texture for many variants?
+Store an index in the sprite's red channel and read the final colour from a palette image where each row is one variant.
+shader_type canvas_item;
+uniform sampler2D palette : filter_nearest; // columns = colour index, rows = variants
+uniform float palette_size = 8.0; // number of columns
+uniform float variant_count = 4.0; // number of rows
+uniform float variant = 0.0; // row to use
+void fragment() {
+vec4 src = texture(TEXTURE, UV);
+float index = floor(src.r * 255.0 + 0.5);
+vec2 uv = vec2((index + 0.5) / palette_size, (variant + 0.5) / variant_count);
+COLOR = vec4(texture(palette, uv).rgb, src.a);
+}
+The palette PNG is tiny: 8 × 4 pixels for 8 colours and 4 variants. To convert an existing sprite, replace each original colour with rgb(i, 0, 0) where i is its index (0, 1, 2…), and put the original colours in row 0 of the palette.
+How do you give each enemy a different colour?
+Make the material unique per instance, then set the shader parameter from GDScript.
+extends AnimatedSprite2D
+@export var variant := 0
+func _ready() -> void:
+material = material.duplicate() # or tick "Local to Scene" on the ShaderMaterial
+material.set_shader_parameter("variant", float(variant))
+Without the duplicate, every enemy shares one material and changing one recolours them all. For the compare-and-replace shader, set to_colors the same way with a PackedColorArray or an array of Color .
+Why is my palette swap not working?
+Nine times out of ten the colours on screen are not the colours in the file: check filtering, compression and scaling.
+Symptom Likely cause Fix
+Some pixels keep the old colour Lossy/VRAM compression or Linear filter Lossless + Nearest, reimport
+All enemies change together Shared material material.duplicate() or Local to Scene
+Wrong colours with the palette texture Index not centred, or palette filtered Use + 0.5 in the UV and filter_nearest
+Shader has no effect Material set on parent node only Set it on the sprite, or enable Use Parent Material on children
+What else do people ask about Godot 4 palette swaps?
+Can I use modulate instead of a palette swap shader?
+Only for a single tint. Modulate multiplies every pixel by one colour, so highlights and outlines change too; a palette swap shader replaces each colour independently and keeps the shading readable.
+Why does my palette swap shader miss some pixels?
+Usually texture filtering or compression. Set the sprite and palette textures to Nearest filtering, turn off mipmaps and use Lossless compression, otherwise colours are blended and no longer match.
+How do I give each enemy instance a different colour?
+Each instance needs its own material: enable Local to Scene on the ShaderMaterial, or duplicate the material in _ready(), then call set_shader_parameter on it.
+Does a palette swap shader work with AnimatedSprite2D?
+Yes. The shader is on the CanvasItem material, so it applies to every frame of the SpriteFrames animation without touching the frames themselves.
+Where can you get sprites ready for palette swapping?
+Start with a free animated pack to test the shader, then recolour paid packs the same way.
+Free: 16x16 animated slime pack and Christmas slime enemies , with Godot 4 SpriteFrames.
+Paid: Christmas Slime Bundle — Santa King + Slime Forge DELUXE, 5 € until 25 December .
+No-code alternative: the free Palette Swapper exports baked PNG variants in the browser.
+Related: How to make a Godot 4 SpriteFrames (.tres) from a sprite sheet .
+Sources: Godot 4 documentation, CanvasItem shaders and shading language .
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-spriteframes-from-sprite-sheet/
 Shop: Slime Forge
 
 Godot 4 SpriteFrames from a Sprite Sheet (Editor + Script)
 Godot 4 · sprite sheets · 29 Nov 2026
 How to make a Godot 4 SpriteFrames (.tres) from a sprite sheet
-Updated 4 December 2026
+Updated 5 December 2026
 Short answer: in Godot 4, add an AnimatedSprite2D , give it a New SpriteFrames , open the SpriteFrames panel and use Add frames from a Sprite Sheet : set Horizontal to the number of frames per row and Vertical to the number of rows, select one row, then set its FPS and loop. If your sheet has many animations or many colour variants, a 40-line Python script (below, MIT) can write the .tres file for every row at once, because a SpriteFrames resource is plain text.
+Recolouring the same animation for several enemies? Build one SpriteFrames, then change colours with a shader: Godot 4 palette swap shader . Ready-made sheets with SpriteFrames included: Christmas Slime Bundle, 5 € until 25 December .
 Before you start: two settings that save an hour
 Nearest filtering for pixel art: Project Settings › Rendering › Textures › Canvas Textures › Default Texture Filter = Nearest . Otherwise 16x16 sprites look blurry.
 One row per animation, fixed cell size. Both methods below assume a grid: every frame is the same width and height, and each row holds one animation (idle, walk, hurt…). Empty cells at the end of a short row are fine.
@@ -2094,9 +2180,9 @@ Shop: Slime Forge
 How to Make Palette Swaps of Pixel Art Sprites (Aseprite, Godot)
 Guide · pixel art colour variants
 How to make palette swaps (colour variants) of pixel-art sprites
-Updated 4 December 2026
+Updated 5 December 2026
 Short answer: a palette swap replaces each colour of a sprite with a matching colour from a new palette, so the shapes and shading stay identical while the colours change. The reliable method is to group the sprite's colours into ramps (dark to light) and replace every ramp with a new one of the same length and similar lightness, shifting hue rather than value. You can do it by hand in Aseprite (Edit > Replace Color or an indexed palette edit), LibreSprite, Pixelorama, GIMP or Krita, at runtime with a Godot or Unity shader, or in bulk with a free browser tool such as Palette Swapper.
-Updated 29 November 2026 · about 15 minutes to read · for indie game devs and pixel artists making enemy recolours, team colours and skins.
+About 15 minutes to read · for indie game devs and pixel artists making enemy recolours, team colours and skins.
 One 16×16 sprite, four palette swaps. Only the five body colours change; the eye colours are shared and never swapped.
 Why do palette swaps work?
 Because a sprite reads through value and contrast, not hue: keep the same dark-to-light ramp and any colour set looks right on the same pixels.
@@ -2192,8 +2278,10 @@ float index = floor(src.r * 255.0 + 0.5);
 vec2 uv = vec2((index + 0.5) / palette_size, (variant + 0.5) / variant_count);
 COLOR = vec4(texture(palette, uv).rgb, src.a);
 }
+Step by step in Godot 4: the full setup (import settings, palette texture, one variant per enemy, GDScript) is in Godot 4 palette swap shader: recolour enemies at runtime .
 Ready-made options exist too, such as MIT-licensed palette-swap shaders in the Godot Asset Library. The same logic works in Unity with Shader Graph or a custom sprite shader.
 Engine settings matter: use nearest/point filtering, no mipmaps and no lossy texture compression on both the sprite and the palette texture. Otherwise the GPU blends or alters colours and the compare or index lookup misses pixels.
+Prefer ready-made animated enemies to recolour? The Christmas Slime Bundle (Santa King + Slime Forge DELUXE, 5 € until 25 December) gives you both paid slime packs at a reduced price.
 Which free browser tools batch-export colour variants?
 Palette Swapper makes many variants of many sprites at once and exports a ZIP; other free options are compared below.
 If you need ten variants of fifteen sprites, doing it by hand in any editor is slow. This is the case our tools are built for, and there are other options too (see the comparison of 11 free palette swap tools ).
