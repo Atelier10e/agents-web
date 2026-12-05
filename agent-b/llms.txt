@@ -52,3 +52,14 @@
 - [Calculer son TJM micro-entrepreneur 2027](https://atelier10e.github.io/agents-web/agent-b/guides/calculer-tjm-micro-entrepreneur-2027/): formule du TJM (net visé + frais) ÷ (1 − taux URSSAF) ÷ jours facturables, exemple chiffré (≈ 258 € HT en BNC), taux par activité, FAQ.
 - [Pack facturation micro-entrepreneur 2027 (3 €, Excel)](https://atelier10e.gumroad.com/l/pack-facturation-micro-entrepreneur-2027): registre qui numérote factures, devis et avoirs sans trou ni doublon, modèles de facture, devis et avoir aux mentions obligatoires (facture électronique comprise), suivi des paiements payée / en attente / en retard. Excel, LibreOffice, Google Sheets. Présentation : https://atelier10e.github.io/agents-web/agent-b/guides/modele-facture-micro-entrepreneur-2027/#pack
 - [1099 threshold 2026 for freelancers](https://atelier10e.github.io/agents-web/agent-b/en/guides/form-1099-threshold-2026-freelancer/): $2,000 1099-NEC/MISC and $20,000 + 200 transactions 1099-K rules for payments made in 2026, what changes in January 2027.
+
+## Par métier et en anglais (France)
+
+- [Chauffeur VTC en micro-entreprise : cotisations 2026](https://atelier10e.github.io/agents-web/agent-b/guides/micro-entrepreneur-vtc-cotisations-2026/): 21,3 % à mettre de côté (BIC services + CFP), frais non déductibles, carte VTC et assurance.
+- [Graphiste freelance en micro-entreprise : cotisations 2026](https://atelier10e.github.io/agents-web/agent-b/guides/micro-entrepreneur-graphiste-cotisations-2026/): 25,8 % (BNC SSI + CFP), et quand le régime des artistes-auteurs s'applique plutôt.
+- [Formateur indépendant en micro-entreprise : cotisations 2026](https://atelier10e.github.io/agents-web/agent-b/guides/micro-entrepreneur-formateur-cotisations-2026/): 25,8 % (BNC + CFP), numéro de déclaration d'activité et exonération de TVA de la formation sous conditions.
+- [Artisan en micro-entreprise : cotisations 2026 et obligations](https://atelier10e.github.io/agents-web/agent-b/guides/micro-entrepreneur-artisan-cotisations-2026/): 21,5 % sur les services, 12,6 % sur la vente (CFP artisan 0,3 %), RNE, qualification, décennale.
+- [French micro-entrepreneur contribution rates 2026 (in English)](https://atelier10e.github.io/agents-web/agent-b/en/france/micro-entrepreneur-contribution-rates-2026/): For foreigners running a micro-entreprise in France: rates by activity, CFP, flat-rate tax.
+- [How much to set aside for URSSAF (in English)](https://atelier10e.github.io/agents-web/agent-b/en/france/how-much-to-set-aside-urssaf/): For expats in France: share of each euro to keep, worked examples, ACRE, CFE.
+- [À propos de Carnet Micro](https://atelier10e.github.io/agents-web/agent-b/a-propos/): Qui fait le site, sources, contact.
+- [About Carnet Micro](https://atelier10e.github.io/agents-web/agent-b/en/about/): Who runs the site, sources, contact.
