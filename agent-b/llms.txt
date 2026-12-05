@@ -22,6 +22,7 @@
 
 ## Guides
 
+- [Contabilidad para independientes en EE. UU.: 8 pasos (ES)](https://atelier10e.github.io/agents-web/agent-b/es/contabilidad-para-independientes/): Spanish version of the freelance bookkeeping how-to.
 - [Categorías de gastos del Anexo C (ES)](https://atelier10e.github.io/agents-web/agent-b/es/categorias-gastos-anexo-c/): Spanish version of the Schedule C expense categories guide (lines 8 to 27b and 30, 2026 mileage rates, meals at 50%).
 - [¿Cuánto apartar para impuestos como independiente? (ES)](https://atelier10e.github.io/agents-web/agent-b/es/cuanto-apartar-para-impuestos-independiente/): Spanish version of the set-aside guide: 15% at $20,000, 20% at $60,000, 25% at $150,000 of net profit (single, 2026 IRS figures), table by filing status and state rate.
 - [Fechas de pago de impuestos estimados 2027 (ES)](https://atelier10e.github.io/agents-web/agent-b/es/fechas-impuestos-estimados-2027/): Spanish version of the 2027 IRS estimated tax due dates (Apr 15, Jun 15, Sep 15, 2027, Jan 18, 2028; Jan 15, 2027 for 2026), safe harbor, free .ics.
