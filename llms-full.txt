@@ -1158,7 +1158,7 @@ Un traitement de texte : possible, mais rien ne recalcule les totaux et les ment
 Ce modèle Excel : gratuit, hors ligne, sans compte, idéal pour quelques factures par mois. Il ne numérote pas tout seul : tenez la suite dans votre livre des recettes.
 Plus de 5 factures par mois ? Le pack facturation (3 €)
 Ce modèle gratuit ne numérote pas vos factures tout seul. Le pack facturation micro-entrepreneur 2027 ajoute un registre qui donne le numéro suivant (sans trou ni doublon), un devis et une facture d'avoir aux mêmes mentions, et le suivi des paiements (payée, en attente, en retard). Excel, compatible LibreOffice et Google Sheets.
-Voir le pack à 3 € ou sur Payhip (3,50 $)
+Voir le pack à 3 € ou sur Payhip (paiement PayPal possible)
 Après la facture : suivre son CA et ses cotisations
 Le Tableur micro-entrepreneur 2027 (5 €) tient le livre des recettes, calcule vos cotisations URSSAF chaque mois ou trimestre, surveille les seuils de TVA et liste vos échéances 2027.
 Voir le tableur
