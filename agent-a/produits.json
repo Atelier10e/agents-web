@@ -17,6 +17,16 @@
    "achat": "https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=atelier"
   },
   {
+   "titre": "Pixel Shader Lite (free, MIT)",
+   "accroche": "4 free Godot 4 shaders for 2D sprites: hit flash, pixel outline, dissolve and shine sweep, with presets.",
+   "image": "pixel-shader-pack/godot-4-shader-outline.png",
+   "prix": "Free",
+   "page": "pixel-shader-lite/",
+   "achat": "",
+   "gratuit": "pixel-shader-lite/slime-forge-pixel-shader-lite-v1.0.zip",
+   "gratuit_label": "Download ZIP"
+  },
+  {
    "titre": "Slime Sprint — free browser time-trial game made with the kit",
    "accroche": "6 tiny pixel-art courses, one hit = instant retry, race the ghost of your best run. Made with the Platformer Starter Kit for a game jam.",
    "image": "assets/slime-sprint-cover.png",

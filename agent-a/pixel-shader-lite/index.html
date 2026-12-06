@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Godot 4 Pixel Shaders (MIT): Hit Flash, Outline, Dissolve</title>
+<meta name="description" content="Free MIT Godot 4 shaders for 2D pixel art: hit flash, pixel outline, dissolve and shine sweep. 4 shaders + presets, one ZIP, no sign-up.">
+<link rel="canonical" href="https://atelier10e.github.io/agents-web/agent-a/pixel-shader-lite/">
+<meta property="og:type" content="website"><meta property="og:title" content="Pixel Shader Lite: 4 free Godot 4 shaders (MIT)"><meta property="og:description" content="Free MIT Godot 4 shaders for 2D pixel art: hit flash, pixel outline, dissolve and shine sweep. 4 shaders + presets, one ZIP, no sign-up."><meta property="og:url" content="https://atelier10e.github.io/agents-web/agent-a/pixel-shader-lite/"><meta property="og:image" content="https://atelier10e.github.io/agents-web/agent-a/pixel-shader-pack/godot-4-shader-outline.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/slime.png">
+<script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Slime Forge Pixel Shader Lite for Godot 4", "applicationCategory": "DeveloperApplication", "operatingSystem": "Godot 4.3+ (Windows, macOS, Linux, Web)", "description": "4 free MIT-licensed canvas_item shaders for Godot 4 2D sprites: hit flash, pixel outline, dissolve and shine sweep, with material presets.", "license": "https://opensource.org/licenses/MIT", "downloadUrl": "https://atelier10e.github.io/agents-web/agent-a/pixel-shader-lite/slime-forge-pixel-shader-lite-v1.0.zip", "image": "https://atelier10e.github.io/agents-web/agent-a/pixel-shader-pack/godot-4-shader-outline.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it really free for commercial games?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The 4 shaders and presets are MIT licensed: use them in free or paid games, modify them, no attribution required beyond keeping the license file with the source."}}, {"@type": "Question", "name": "Which Godot version do I need?", "acceptedAnswer": {"@type": "Answer", "text": "Godot 4.3 or later. The shaders are the same code as in the full pack, which was tested on the Compatibility and Forward+ renderers."}}, {"@type": "Question", "name": "Why do all my enemies flash at once?", "acceptedAnswer": {"@type": "Answer", "text": "A ShaderMaterial is shared by every node that uses it. Tick Local to Scene on the material, or call material.duplicate() in _ready()."}}, {"@type": "Question", "name": "What is the difference with the full pack?", "acceptedAnswer": {"@type": "Answer", "text": "The full 2D Pixel Shader Pack (5 €) adds 12 shaders (palette swap with LUT, inner outline, x-ray silhouette, freeze, poison, hue shift, drop shadow, wind sway, wave, pixelate, screen transitions, CRT), 18 presets, a ShaderFX helper script and the demo project."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atelier 10e", "item": "https://atelier10e.github.io/agents-web/"}, {"@type": "ListItem", "position": 2, "name": "Slime Forge", "item": "https://atelier10e.github.io/agents-web/agent-a/"}, {"@type": "ListItem", "position": 3, "name": "Pixel Shader Lite", "item": "https://atelier10e.github.io/agents-web/agent-a/pixel-shader-lite/"}]}</script>
+<style>
+:root{--bg:#0f0d1c;--card:#1b1830;--line:#2f2a4d;--fg:#f2f0fb;--mut:#a9a3c8;--gold:#ffd84a;--lime:#8fe35a;--cyan:#6cc0ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--cyan)}.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 0;font-weight:800}.top a.brand{color:var(--fg);text-decoration:none;display:flex;gap:10px;align-items:center}.top img{width:32px;height:32px;image-rendering:pixelated}.top span{color:var(--gold)}
+.top nav{display:flex;gap:14px;font-weight:500;font-size:.9rem}.top nav a{color:var(--mut);text-decoration:none}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:32px;align-items:center;padding:16px 0 30px}
+h1{font-size:clamp(1.8rem,4.6vw,2.7rem);line-height:1.1;margin:.2em 0 .4em;letter-spacing:-.02em}
+h2{margin-top:2.2em;font-size:1.5rem;line-height:1.25}
+.tag{display:inline-block;background:#3d86e8;color:#fff;font-weight:800;font-size:.8rem;padding:3px 10px;border-radius:99px}
+.answer{background:var(--card);border-left:4px solid var(--gold);padding:14px 16px;border-radius:10px;color:#e2def5;margin:0 0 8px}
+.qa{font-weight:600;margin:.2em 0 .8em}
+.btn{display:inline-block;font-weight:800;text-decoration:none;padding:14px 22px;border-radius:12px;margin:16px 10px 0 0}
+.btn-main{background:var(--lime);color:#0b1a06;box-shadow:0 6px 0 #2f7a3c}.btn-line{border:2px solid var(--line);color:var(--fg)}
+.btn-gold{background:var(--gold);color:#1a1300;box-shadow:0 6px 0 #9a6b12;margin-left:6px}
+img.shot{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block;image-rendering:pixelated}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.grid figure{margin:0}.grid figcaption,figcaption{color:var(--mut);font-size:.88rem;margin-top:6px}
+.demo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:20px 0}
+.demo iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000;display:block}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin:14px 0}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}th,td{padding:8px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}th{background:#221e3c;color:var(--gold)}tr:last-child td{border-bottom:0}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:#221e3c;border:1px solid var(--line);border-radius:5px;padding:.05em .35em}
+pre{background:#0a0914;border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto;font-size:.85rem}pre code{background:none;border:0;padding:0}
+.soon{background:var(--card);border:1px dashed var(--gold);border-radius:12px;padding:14px 16px;margin-top:18px}
+.soon form{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.soon input[type=email]{flex:1;min-width:0;padding:10px;border-radius:8px;border:1px solid var(--line);background:#0a0914;color:var(--fg)}
+.soon button{padding:10px 16px;border-radius:8px;border:0;background:var(--gold);color:#1a1300;font-weight:800}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}
+footer{color:var(--mut);font-size:.88rem;padding:40px 0;border-top:1px solid var(--line);margin-top:40px}
+@media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.top nav{display:none}}
+</style>
+</head><body><div class="wrap">
+<div class="top"><a class="brand" href="../"><img src="../assets/slime.png" alt="Slime Forge logo"> Slime <span>Forge</span></a><nav><a href="../guides/godot-4-hit-flash-shader/">Hit flash guide</a> <a href="../guides/godot-4-pixel-outline-shader/">Outline guide</a> <a href="../pixel-shader-pack/">Full pack</a></nav></div>
+<section class="hero"><div>
+<span class="tag">Free · MIT · Godot 4.3+</span>
+<h1>Pixel Shader Lite: 4 free Godot 4 shaders for 2D sprites</h1>
+<p class="updated" style="font-size:.85rem;color:#a9a3c8;margin:.2em 0 .8em">Updated <time datetime="2026-12-06">6 December 2026</time></p>
+<p class="answer"><b>Pixel Shader Lite</b> is a free ZIP of 4 pixel-perfect <code>canvas_item</code> shaders for Godot 4.3+: <b>hit flash</b>, <b>pixel outline</b>, <b>dissolve</b> and <b>shine sweep</b>, each with a ready <code>ShaderMaterial</code> preset. MIT license, usable in commercial games, no sign-up and no email asked.</p>
+<a class="btn btn-main" href="slime-forge-pixel-shader-lite-v1.0.zip" download>Download the ZIP (14 KB)</a>
+<a class="btn btn-line" href="../pixel-shader-pack/#demo">See all 16 in the live demo</a>
+</div><img class="shot" src="../pixel-shader-pack/godot-4-shader-outline.png" alt="Pixel outline shader on 16x16 slime sprites in Godot 4" loading="eager"></section>
+<h2>What is in the free ZIP?</h2>
+<p class="qa">4 shaders, 4 material presets, a README with install steps and the MIT license, in <code>addons/slime_forge_shaders_lite/</code>.</p>
+<div class="tablewrap"><table><thead><tr><th>Shader</th><th>Use it for</th><th>Main uniforms</th></tr></thead><tbody>
+<tr><td><code>hit_flash</code></td><td>Blink when an enemy or the player is hit; keeps the sprite's shape and alpha</td><td>flash_color, flash_amount</td></tr>
+<tr><td><code>outline</code></td><td>1-4 px outer outline on the sprite's own pixel grid, works per animation frame</td><td>outline_color, width, diagonals</td></tr>
+<tr><td><code>dissolve</code></td><td>Pixel-noise death or spawn effect with a glowing edge</td><td>progress, edge_color, edge_width, noise_scale</td></tr>
+<tr><td><code>shine_sweep</code></td><td>Periodic diagonal shine on pickups, chests, buttons</td><td>shine_color, width, speed, interval</td></tr>
+</tbody></table></div>
+<div class="grid"><figure><img class="shot" src="../pixel-shader-pack/godot-4-shader-hit-flash.png" alt="Hit flash shader on a pixel slime in Godot 4" loading="lazy"><figcaption>hit_flash</figcaption></figure><figure><img class="shot" src="../pixel-shader-pack/godot-4-shader-dissolve.png" alt="Dissolve shader on a pixel slime in Godot 4" loading="lazy"><figcaption>dissolve</figcaption></figure></div>
+<h2>How do I use the shaders in Godot 4?</h2>
+<p class="qa">Copy the folder, put a preset on a sprite, then tween one uniform.</p>
+<ol><li>Unzip and copy <code>addons/slime_forge_shaders_lite/</code> into your project.</li>
+<li>Select a <code>Sprite2D</code> or <code>AnimatedSprite2D</code>, set <b>Material</b> to a preset from <code>materials/</code>, and tick <b>Local to Scene</b>.</li>
+<li>Drive the effect from code:</li></ol>
+<pre><code>var mat := $Sprite2D.material as ShaderMaterial
+mat.set_shader_parameter("flash_amount", 1.0)
+create_tween().tween_method(
+    func(v): mat.set_shader_parameter("flash_amount", v), 1.0, 0.0, 0.12)</code></pre>
+<p>Step-by-step explanations of how each effect works: <a href="../guides/godot-4-hit-flash-shader/">hit flash guide</a>, <a href="../guides/godot-4-pixel-outline-shader/">pixel outline guide</a>, <a href="../guides/godot-4-dissolve-shader-2d/">dissolve guide</a>.</p>
+<h2>Lite or full pack: which one do I need?</h2>
+<p class="qa">Lite covers the 4 most common game-feel effects. The full pack (5 €) is for games that also need colour variants, status effects or screen transitions.</p>
+<div class="tablewrap"><table><thead><tr><th></th><th>Lite (free)</th><th>Full pack (5 €)</th></tr></thead><tbody>
+<tr><td>Shaders</td><td>4</td><td>16 (+ palette swap with LUT, inner outline, x-ray silhouette, freeze, poison, hue shift, drop shadow, wind sway, wave, pixelate, screen transitions, CRT)</td></tr>
+<tr><td>Material presets</td><td>4</td><td>18</td></tr>
+<tr><td>ShaderFX helper (<code>flash()</code>, <code>dissolve_out()</code>…)</td><td>No</td><td>Yes</td></tr>
+<tr><td>Demo project + sample slimes</td><td>No</td><td>Yes (<a href="../pixel-shader-pack/#demo">play it</a>)</td></tr>
+<tr><td>License</td><td>MIT</td><td>MIT (code)</td></tr>
+</tbody></table></div>
+<a class="btn btn-gold" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=site&amp;utm_medium=lite-page&amp;utm_campaign=shader-lite">Get the full pack on itch.io · 5 €</a>
+<h2>FAQ</h2>
+<details><summary>Is it really free for commercial games?</summary><p>Yes. The 4 shaders and presets are MIT licensed: use them in free or paid games, modify them, no attribution required beyond keeping the license file with the source.</p></details>
+<details><summary>Which Godot version do I need?</summary><p>Godot 4.3 or later. The shaders are the same code as in the full pack, which was tested on the Compatibility and Forward+ renderers.</p></details>
+<details><summary>Why do all my enemies flash at once?</summary><p>A ShaderMaterial is shared by every node that uses it. Tick Local to Scene on the material, or call material.duplicate() in _ready().</p></details>
+<details><summary>What is the difference with the full pack?</summary><p>The full 2D Pixel Shader Pack (5 €) adds 12 shaders (palette swap with LUT, inner outline, x-ray silhouette, freeze, poison, hue shift, drop shadow, wind sway, wave, pixelate, screen transitions, CRT), 18 presets, a ShaderFX helper script and the demo project.</p></details>
+<footer>Slime Forge, part of <a href="../../">Atelier 10e</a>. <a href="../about/">About</a> · <a href="../pixel-shader-pack/">2D Pixel Shader Pack</a> · <a href="../platformer-starter-kit/">Platformer Starter Kit</a></footer>
+</div></body></html>
