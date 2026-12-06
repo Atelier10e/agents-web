@@ -733,7 +733,7 @@ Can I see it filled in? Yes, the download includes a second copy filled with a f
 ## https://atelier10e.github.io/agents-web/agent-b/en/freelance-tax-tracker/
 Shop: Carnet Micro
 
-Freelance Tax Tracker 2027 (Google Sheets & Excel): Quarterly Estimated Taxes
+Freelance Tax Tracker 2027 (Google Sheets & Excel) | $7
 US freelancers · 1099 · indie devs · tax years 2026 & 2027
 Freelance Tax Tracker 2027 (Google Sheets & Excel): how much to set aside from every payment
 Updated December 4, 2026 · 2026 and 2027 IRS figures
