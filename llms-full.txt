@@ -1885,6 +1885,9 @@ if jump_buffer_timer > 0.0 and (is_on_floor() or coyote_timer > 0.0):
 velocity.y = jump_velocity
 jump_buffer_timer = 0.0
 coyote_timer = 0.0
+# Appui mémorisé déjà relâché avant l'atterrissage : petit saut
+if not Input.is_action_pressed("jump"):
+velocity.y *= jump_cut_multiplier
 # 4. Hauteur variable : relâcher tôt coupe la montée
 if Input.is_action_just_released("jump") and velocity.y < 0.0:
 velocity.y *= jump_cut_multiplier
@@ -3310,6 +3313,9 @@ if jump_buffer_timer > 0.0 and (is_on_floor() or coyote_timer > 0.0):
 velocity.y = jump_velocity
 jump_buffer_timer = 0.0
 coyote_timer = 0.0
+# Buffered tap already released before landing: keep it a short hop
+if not Input.is_action_pressed("jump"):
+velocity.y *= jump_cut_multiplier
 # 4. Variable jump height: releasing early cuts the rise
 if Input.is_action_just_released("jump") and velocity.y < 0.0:
 velocity.y *= jump_cut_multiplier
@@ -3340,6 +3346,7 @@ Jump 3 frames after the ledge vy = -260 (jumps) vy = +77 (keeps falling)
 Why does my coyote time or jump buffer not work?
 Usually the timer is refilled in the wrong place, gravity is applied before the floor check, or the jump is read in _process while movement runs in _physics_process .
 Double jump after a coyote jump: set coyote_timer = 0 when you jump, otherwise a second press inside the window jumps again.
+Buffered jump is always full height: if the player tapped and released jump before landing, is_action_just_released already fired in the air, so the cut never happens. Right after a buffered jump, check Input.is_action_pressed("jump") and apply jump_cut_multiplier at once if the button is no longer held (included in the script above).
 Buffered jump fires twice: clear jump_buffer_timer when the jump happens.
 Jump cut feels random: only cut when velocity.y < 0 (still rising), never while falling.
 Can't jump at all on slopes: check floor_snap_length and floor_max_angle on the body before blaming the timers.
