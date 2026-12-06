@@ -733,12 +733,13 @@ Can I see it filled in? Yes, the download includes a second copy filled with a f
 ## https://atelier10e.github.io/agents-web/agent-b/en/freelance-tax-tracker/
 Shop: Carnet Micro
 
-Freelance Tax Tracker 2026–2027: Quarterly Estimated Tax Sheet
+Freelance Tax Tracker 2027 (Google Sheets & Excel): Quarterly Estimated Taxes
 US freelancers · 1099 · indie devs · tax years 2026 & 2027
-Know exactly how much to set aside for taxes from every client payment.
+Freelance Tax Tracker 2027 (Google Sheets & Excel): how much to set aside from every payment
 Updated December 4, 2026 · 2026 and 2027 IRS figures
 In short: a $7 Excel / Google Sheets tracker for US freelancers, 1099 contractors and sole proprietors. Log a payment and it shows what to move to your tax savings, based on self-employment tax, 2026–2027 federal brackets, the standard deduction, QBI and your state rate. It also computes each quarterly estimated payment with its IRS due date and the safe-harbor amount.
 Get the tracker — $7 See every tab →
+Launch offer until December 20, 2026: 30% off, $4.90 with code LANCEMENT30-TRACKER (applied automatically by this link).
 Excel, Google Sheets, LibreOffice
 No macros, no subscription
 Next due date: Jan 15, 2027
@@ -1045,10 +1046,10 @@ Shop: Carnet Micro
 
 Tableur micro-entrepreneur 2027 Excel : URSSAF et seuil TVA
 Micro-entrepreneur · version 2027
-Sachez chaque mois combien garder pour l'URSSAF , sans faire un seul calcul.
+Tableur micro-entrepreneur 2027 (Excel & Google Sheets) : combien garder pour l'URSSAF chaque mois
 Mis à jour le 2 décembre 2026
 Vous saisissez vos encaissements. Le tableur calcule vos cotisations, la CFP et le versement libératoire, vous dit ce qu'il vous reste avant impôt sur le revenu, et vous prévient avant de dépasser le seuil de TVA.
-En bref : le tableur Carnet Micro est un fichier Excel / Google Sheets (5 €, sans macro) pour les micro-entrepreneurs français. Vous saisissez vos encaissements ; il calcule chaque mois la somme à mettre de côté pour l'URSSAF (taux 2026 pré-remplis et modifiables, CFP, versement libératoire, ACRE), tient votre livre des recettes et vous alerte avant le seuil de franchise de TVA.
+En bref : le tableur Carnet Micro est un fichier Excel / Google Sheets (5 €, sans macro) pour les micro-entrepreneurs français. Vous saisissez vos encaissements ; il calcule chaque mois la somme à mettre de côté pour l'URSSAF (taux en vigueur au 1er décembre 2026, pré-remplis et modifiables, CFP, versement libératoire, ACRE), tient votre livre des recettes et vous alerte avant le seuil de franchise de TVA.
 Télécharger le tableur — 5 € Essayer le simulateur gratuit →
 Excel, LibreOffice, Google Sheets
 Aucune macro
@@ -1100,7 +1101,7 @@ Taux pré-remplis (2026, à confirmer pour 2027) et modifiables
 Mode d'emploi dans le fichier
 Téléchargement immédiat via Gumroad
 Télécharger le tableur — 5 €
-Autre boutique : le même tableur sur Payhip (5,50 $, paiement carte ou PayPal)
+Autre boutique : le même tableur sur Payhip (paiement carte ou PayPal ; Payhip affiche son prix en dollars)
 Vous préférez le papier ? Téléchargez notre modèle de livre des recettes 2027 à imprimer (PDF A4 gratuit, 13 pages, colonnes obligatoires et récapitulatif URSSAF du mois).
 Questions fréquentes
 Combien mettre de côté pour l'URSSAF quand on est micro-entrepreneur ? Cela dépend de l'activité : en 2026, les cotisations sociales sont de 12,3 % du chiffre d'affaires pour la vente de marchandises, 21,2 % pour les prestations de services commerciales ou artisanales (BIC) et 25,6 % pour les professions libérales non réglementées (BNC), auxquelles s'ajoutent la contribution à la formation professionnelle et, si vous l'avez choisi, le versement libératoire de l'impôt. Le tableur fait ce calcul pour chaque encaissement ; le simulateur gratuit le fait pour un montant. Détail, exemples et erreurs à éviter : le guide complet 2026 .
