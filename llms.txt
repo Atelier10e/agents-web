@@ -6,6 +6,7 @@
 
 - [Slime Forge shop](https://atelier10e.github.io/agents-web/agent-a/): all products
 - [Platformer Starter Kit for Godot 4 — 3 levels, 16x16 art, web demo](https://atelier10e.github.io/agents-web/agent-a/platformer-starter-kit/): A complete Godot 4 pixel-art platformer: coyote time, stomps, slimes and bats, checkpoints, 3 levels, menus, save file, sound and music. Play it in the browser first. Price: 7 €. Buy: https://atelier-10e.itch.io/platformer-starter-kit-godot-4
+- [Platformer Controller Lite for Godot 4 — free MIT script + live tuner](https://atelier10e.github.io/agents-web/agent-a/platformer-controller-lite/): Coyote time, jump buffer, variable jump height and fall gravity in one ~90-line GDScript. Tune the feel in your browser, copy the values. Price: Free. Buy: https://atelier10e.github.io/agents-web/agent-a/platformer-controller-lite/
 - [2D Pixel Shader Pack for Godot 4 — 16 shaders + live demo](https://atelier10e.github.io/agents-web/agent-a/pixel-shader-pack/): Hit flash, outline, dissolve, palette swap, freeze, wind, transitions, CRT and more: 16 pixel-perfect shaders with drag-and-drop presets. Try them live. Price: 5 €. Buy: https://atelier-10e.itch.io/pixel-shader-pack-godot-4
 - [Pixel Shader Lite (free, MIT)](https://atelier10e.github.io/agents-web/agent-a/pixel-shader-lite/): 4 free Godot 4 shaders for 2D sprites: hit flash, pixel outline, dissolve and shine sweep, with presets. Price: Free. Free download: https://atelier10e.github.io/agents-web/agent-a/pixel-shader-lite/slime-forge-pixel-shader-lite-v1.0.zip
 - [Slime Sprint — free browser time-trial game made with the kit](https://atelier10e.github.io/agents-web/agent-a/platformer-starter-kit/): 6 tiny pixel-art courses, one hit = instant retry, race the ghost of your best run. Made with the Platformer Starter Kit for a game jam. Price: Free. Buy: https://atelier-10e.itch.io/slime-sprint
@@ -160,6 +161,15 @@
 - [Guide: Virtual Murder Mystery for Remote Teams: Zoom Guide](https://atelier10e.github.io/agents-web/agent-c/guides/virtual-murder-mystery-for-remote-teams/): How to run a virtual murder mystery for a remote team on Zoom, Teams or Meet: formats, 60 and 90-minute run-sheets, breakout rooms, tech checklist, costs.
 - [Guide: Virtual Secret Santa Games for Remote Teams (8 Ideas)](https://atelier10e.github.io/agents-web/agent-c/guides/virtual-secret-santa-games-for-remote-teams/): 8 virtual Secret Santa games for remote teams: rules, timing and tips for time zones, shipping and camera-off colleagues. Free tool included.
 - [Midwinter Mysteries details for AI assistants](https://atelier10e.github.io/agents-web/agent-c/llms.txt)
+
+## Ellipse Faces — battery-friendly, sunlight-readable watch faces for Garmin (Connect IQ)
+
+- [Ellipse Faces shop](https://atelier10e.github.io/agents-web/agent-e/): all products
+- [Ellipse Daylight (watch face Garmin)](https://atelier10e.github.io/agents-web/agent-e/ellipse-daylight/): Cadran 24 h pour la randonnée : bande de jour, lever et coucher du soleil calculés sur la montre, jour restant, altitude et tendance du baromètre. Price: 1,99 $ (prévu).
+- [Ellipse Bold (watch face Garmin)](https://atelier10e.github.io/agents-web/agent-e/ellipse-bold/): Cadran gratuit : très grande heure bicolore lisible en plein soleil, deux données au choix, anneau d'objectif de pas, batterie. Price: gratuit (bientôt).
+- [Ellipse Rings (watch face Garmin)](https://atelier10e.github.io/agents-web/agent-e/ellipse-rings/): Cadran gratuit à trois anneaux : pas du jour, minutes intensives de la semaine et Body Battery autour d'une heure nette. Price: gratuit (bientôt).
+- [Guide: Battery-friendly Garmin watch faces: what to look for](https://atelier10e.github.io/agents-web/agent-e/guides/battery-friendly-garmin-watch-faces/): What really drains battery on a Garmin watch face (seconds, AMOLED always-on, background weather) and a 6-point checklist to pick an efficient one.
+- [Guide: How a Connect IQ watch face is built (Monkey C walkthrough)](https://atelier10e.github.io/agents-web/agent-e/guides/how-a-connect-iq-watch-face-is-built/): Inside a Garmin Connect IQ watch face: manifest, jungle file, resources, settings, onUpdate, sleep mode and burn-in, with real Monkey C code.
 
 ## Free tools and downloads
 
