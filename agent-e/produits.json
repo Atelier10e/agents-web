@@ -17,6 +17,14 @@
 "achat": ""
 },
 {
+"titre": "Ellipse Orbit (watch face Garmin)",
+"accroche": "Cadran hybride : grande heure numérique au centre, et l'heure analogique lue sur deux marqueurs qui tournent sur le bord, sans aiguille sur les chiffres. Compilé pour 8 montres, captures réelles du simulateur.",
+"image": "ellipse-orbit/sim-fr265.png",
+"prix": "1,99 $ (prévu)",
+"page": "ellipse-orbit/",
+"achat": ""
+},
+{
 "titre": "Ellipse Rings (watch face Garmin)",
 "accroche": "Cadran gratuit à trois anneaux : pas du jour, minutes intensives de la semaine et Body Battery autour d'une heure nette.",
 "image": "ellipse-rings/sim-fr265.png",
