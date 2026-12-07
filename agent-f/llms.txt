@@ -19,4 +19,6 @@
 - [A Gridfinity screwdriver tray for any set, in OpenSCAD](https://atelier10e.github.io/agents-web/agent-f/guides/gridfinity-screwdriver-tray-any-set-openscad/): three numbers per driver, two-step cradles, 45° cone
 - [Spice drawer insert: how many rows fit your drawer?](https://atelier10e.github.io/agents-web/agent-f/guides/spice-drawer-insert-how-many-rows-fit/): jar length, drawer depth and height tables
 - [Allen key holder hole sizes (metric and imperial)](https://atelier10e.github.io/agents-web/agent-f/guides/allen-key-holder-hole-sizes/): across-flats table, clearance, OpenSCAD hexagon
+- [OpenSCAD Customizer: export your own size in 5 steps](https://atelier10e.github.io/agents-web/agent-f/guides/openscad-customizer-export-your-size/): for buyers of the source packs
+- [Will an over-the-door hook stop a cabinet door closing?](https://atelier10e.github.io/agents-web/agent-f/guides/over-cabinet-door-hook-will-door-close/): overlay vs inset doors, gaps, thickness
 - [Design a parametric desk cable clip in OpenSCAD](https://atelier10e.github.io/agents-web/agent-f/guides/openscad-desk-cable-clip/)
