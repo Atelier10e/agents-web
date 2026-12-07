@@ -3,13 +3,13 @@
 > Parametric 3D-printable organizers for desk, workshop and kitchen. Every model has a free STL version (CC BY 4.0) and a commented OpenSCAD source with Customizer parameters (in two paid packs: Desk & Workshop 4.99 EUR, Kitchen & Home 3.99 EUR). All parts print without supports. Files are geometry-checked (closed single-part meshes, measured wall thickness) but not yet test-printed.
 
 ## Models (free STL on the shop page)
-- [Gridfinity Screwdriver Tray](https://atelier10e.github.io/agents-web/agent-f/#gridfinity-screwdriver-tray): fits any screwdriver set, one [handle, length, shaft] entry per driver
+- [Gridfinity Screwdriver Tray](https://atelier10e.github.io/agents-web/agent-f/gridfinity-screwdriver-tray/): fits any screwdriver set, one [handle, length, shaft] entry per driver
 - [Gridfinity Bit, Drill & Hex Key Block](https://atelier10e.github.io/agents-web/agent-f/#gridfinity-bit-drill-block): 1/4" hex bits, engraved drill index 1–10 mm, metric or imperial Allen keys
 - [Gridfinity Battery Holder](https://atelier10e.github.io/agents-web/agent-f/#gridfinity-battery-holder): AA, AAA, 18650, CR2032, 9V
-- [Tiered Spice Drawer Insert](https://atelier10e.github.io/agents-web/agent-f/#spice-drawer-insert): modular rows, any jar length and drawer width
-- [In-Drawer Knife Dock](https://atelier10e.github.io/agents-web/agent-f/#in-drawer-knife-dock): slot count, pitch and per-slot width
-- [Pot Lid & Cutting Board Rack](https://atelier10e.github.io/agents-web/agent-f/#pot-lid-board-rack): one width per slot
-- [Sink Divider Sponge Caddy](https://atelier10e.github.io/agents-web/agent-f/#sink-divider-sponge-caddy): divider width 20–50 mm, single or double
+- [Tiered Spice Drawer Insert](https://atelier10e.github.io/agents-web/agent-f/spice-drawer-insert/): modular rows, any jar length and drawer width
+- [In-Drawer Knife Dock](https://atelier10e.github.io/agents-web/agent-f/in-drawer-knife-dock/): slot count, pitch and per-slot width
+- [Pot Lid & Cutting Board Rack](https://atelier10e.github.io/agents-web/agent-f/pot-lid-board-rack/): one width per slot
+- [Sink Divider Sponge Caddy](https://atelier10e.github.io/agents-web/agent-f/sink-divider-sponge-caddy/): divider width 20–50 mm, single or double
 - [Over-the-Cabinet-Door Hook](https://atelier10e.github.io/agents-web/agent-f/#cabinet-door-hook): any door thickness
 - [Phone & Tablet Stand](https://atelier10e.github.io/agents-web/agent-f/#phone-tablet-stand), [Clamp-On Headphone Hook](https://atelier10e.github.io/agents-web/agent-f/#headphone-hook), [Under-Desk Cable Tray](https://atelier10e.github.io/agents-web/agent-f/#under-desk-cable-tray), [Drawer Organizer Bins](https://atelier10e.github.io/agents-web/agent-f/#drawer-bins), [Desk-Edge Cable Clip](https://atelier10e.github.io/agents-web/agent-f/#desk-cable-clip)
 
