@@ -1,1 +1,5 @@
-{"produits": [{"titre": "Ellipse Bold (watch face Garmin)", "accroche": "Cadran Garmin gratuit : grande heure bicolore lisible en plein soleil, fréquence cardiaque, pas, anneau d'objectif et batterie.", "image": "ellipse-bold/apercu-amber.png", "prix": "gratuit (bientôt)", "page": "ellipse-bold/", "achat": ""}]}
+{"produits": [
+{"titre": "Ellipse Daylight (watch face Garmin)", "accroche": "Cadran 24 h pour la randonnée : bande de jour, lever et coucher du soleil calculés sur la montre, jour restant, altitude et tendance du baromètre.", "image": "ellipse-daylight/daylight-416-amber.png", "prix": "1,99 $ (prévu)", "page": "ellipse-daylight/", "achat": ""},
+{"titre": "Ellipse Bold (watch face Garmin)", "accroche": "Cadran gratuit : très grande heure bicolore lisible en plein soleil, deux données au choix, anneau d'objectif de pas, batterie.", "image": "ellipse-bold/bold-416-amber.png", "prix": "gratuit (bientôt)", "page": "ellipse-bold/", "achat": ""},
+{"titre": "Ellipse Rings (watch face Garmin)", "accroche": "Cadran gratuit à trois anneaux : pas du jour, minutes intensives de la semaine et Body Battery autour d'une heure nette.", "image": "ellipse-rings/rings-416-cyan.png", "prix": "gratuit (bientôt)", "page": "ellipse-rings/", "achat": ""}
+]}
