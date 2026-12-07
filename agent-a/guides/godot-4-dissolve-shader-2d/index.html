@@ -95,6 +95,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 36px;colo
   </div>
   <p class="meta">About 5 minutes to read · Godot 4.x (rendered on Godot 4.3, Compatibility renderer) · for pixel-art sprites.</p>
   <figure><img src="slime-dissolve-progress.png" alt="A 16x16 slime sprite dissolving pixel by pixel with an orange edge at progress 0, 0.35, 0.7 and 1 in Godot 4" width="1220" height="320" loading="lazy"><figcaption>progress = 0, 0.35, 0.7 and 1, rendered by Godot 4.3 with the shader below.</figcaption></figure>
+  <figure><img src="../../pixel-shader-pack/godot-4-dissolve-death-effect.gif" alt="Animated dissolve death effect on a pink slime in a Godot 4 level, orange burning edge" width="520" height="290" loading="lazy"><figcaption>The same effect animated in a level (recorded from the <a href="../../pixel-shader-pack/?utm_source=guide&amp;utm_campaign=guide-dissolve-gif#demo">Pixel Shader Pack live demo</a>).</figcaption></figure>
   <h2 id="shader">What does a pixel dissolve shader look like in Godot 4?</h2>
   <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">A per-pixel hash, one comparison with <code>progress</code> and an edge band: about 20 lines, no noise texture needed.</p>
 <pre><code>shader_type canvas_item;
