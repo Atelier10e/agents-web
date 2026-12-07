@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Godot 4 Platformer Controller: Coyote Time, Jump Buffer</title>
+<meta name="description" content="Free MIT Godot 4 platformer controller: coyote time, jump buffer, variable jump height, plus a live browser tuner.">
+<link rel="canonical" href="https://atelier10e.github.io/agents-web/agent-a/platformer-controller-lite/">
+<meta property="og:type" content="website"><meta property="og:title" content="Platformer Controller Lite: free Godot 4 script (MIT) + live tuner"><meta property="og:description" content="Coyote time, jump buffer, variable jump height, fall gravity. Tune the feel in your browser, copy the values into Godot.">
+<link rel="icon" href="../assets/slime.png">
+<script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Platformer Controller Lite for Godot 4","applicationCategory":"DeveloperApplication","operatingSystem":"Godot 4.x","license":"https://opensource.org/licenses/MIT","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://atelier10e.github.io/agents-web/agent-a/platformer-controller-lite/platformer-controller-lite-v1.0.zip"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is coyote time in a platformer?","acceptedAnswer":{"@type":"Answer","text":"A short grace window (about 0.1 s) after the character walks off a ledge during which the jump button still works. It hides the frame-perfect timing players cannot see."}},{"@type":"Question","name":"What is jump buffering?","acceptedAnswer":{"@type":"Answer","text":"The jump press is remembered for about 0.12 s, so pressing jump slightly before landing still triggers a jump on touchdown."}},{"@type":"Question","name":"Can I use this controller in a commercial game?","acceptedAnswer":{"@type":"Answer","text":"Yes. The script is MIT licensed: use, modify and sell games made with it, keep the license notice in the source."}}]}</script>
+<style>
+:root{--bg:#0f0d1c;--card:#1b1830;--line:#2f2a4d;--fg:#f2f0fb;--mut:#a9a3c8;--gold:#ffd84a;--lime:#8fe35a;--cyan:#6cc0ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--cyan)}.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 0;font-weight:800}.top a{color:var(--fg);text-decoration:none}
+h1{font-size:clamp(1.8rem,4.6vw,2.6rem);line-height:1.1;margin:.2em 0 .4em;letter-spacing:-.02em}h2{margin-top:2em;font-size:1.45rem}
+.answer{background:var(--card);border-left:4px solid var(--gold);padding:14px 16px;border-radius:10px;color:#e2def5}
+.btn{display:inline-block;font-weight:800;text-decoration:none;padding:14px 22px;border-radius:12px;margin:12px 10px 0 0}
+.btn-main{background:var(--lime);color:#0b1a06;box-shadow:0 6px 0 #2f7a3c}.btn-gold{background:var(--gold);color:#1a1300;box-shadow:0 6px 0 #9a6b12}
+.demo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:20px 0}
+canvas{width:100%;aspect-ratio:16/9;background:#1a2a44;border-radius:10px;display:block;image-rendering:pixelated;touch-action:none}
+.ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:6px 18px;margin-top:12px;font-size:.9rem}
+.ctl label{display:flex;justify-content:space-between;gap:8px;color:var(--mut)}.ctl input{width:100%}
+.pad{display:flex;gap:8px;margin-top:10px}.pad button{flex:1;padding:14px;font-size:1.1rem;border-radius:10px;border:1px solid var(--line);background:#25213f;color:var(--fg)}
+pre{background:#090814;border:1px solid var(--line);border-radius:10px;padding:12px;overflow-x:auto;font-size:.85rem}
+table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{border:1px solid var(--line);padding:6px 8px;text-align:left}
+footer{color:var(--mut);font-size:.85rem;padding:30px 0}
+</style><meta property="og:image" content="https://atelier10e.github.io/agents-web/assets/og/agent-a.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atelier 10e", "item": "https://atelier10e.github.io/agents-web/"}, {"@type": "ListItem", "position": 2, "name": "Slime Forge", "item": "https://atelier10e.github.io/agents-web/agent-a/"}, {"@type": "ListItem", "position": 3, "name": "Free Godot 4 Platformer Controller (MIT): Coyote Time, Jump Buffer", "item": "https://atelier10e.github.io/agents-web/agent-a/platformer-controller-lite/"}]}</script>
+</head><body><div class="wrap">
+<div class="top"><a href="../">Atelier 10e</a><a href="../guides/godot-4-coyote-time-jump-buffer/" style="font-weight:500;color:var(--mut)">Guides</a></div>
+<h1>Platformer Controller Lite: free Godot 4 script with coyote time and jump buffer</h1>
+<p class="answer"><b>Answer first:</b> one MIT-licensed GDScript (~90 lines) for a CharacterBody2D: acceleration and friction, coyote time (0.1 s), jump buffering (0.12 s), variable jump height that also works for buffered jumps, heavier fall gravity (x1.6) and a max fall speed. Tune it below in your browser, then paste the values into the Inspector.</p>
+<a class="btn btn-main" href="platformer-controller-lite-v1.0.zip" data-goatcounter-click="lite-kit-zip">Download free ZIP (MIT, 6 KB)</a>
+<a class="btn btn-gold" href="https://atelier-10e.itch.io/platformer-starter-kit-godot-4?utm_source=site&amp;utm_medium=lite&amp;utm_campaign=kit-lite">Full Starter Kit (enemies, levels, art)</a>
+
+<div class="demo"><canvas id="c" width="320" height="180" aria-label="Live platformer feel tuner"></canvas>
+<div class="pad" id="pad"><button data-k="l">◀</button><button data-k="r">▶</button><button data-k="j">Jump</button></div>
+<p style="color:var(--mut);font-size:.88rem;margin:.6em 0 0">Arrows / A-D to move, Space / Z / Up to jump (tap = short hop, hold = full jump). Set coyote or buffer to 0 to feel the difference.</p>
+<div class="ctl" id="ctl"></div>
+<pre id="out"></pre></div>
+
+<h2>How each feature works (and the default values)</h2>
+<table><tr><th>Feature</th><th>Default</th><th>What the player feels</th></tr>
+<tr><td>Coyote time</td><td>0.1 s</td><td>Jumping a few frames after leaving a ledge still works.</td></tr>
+<tr><td>Jump buffer</td><td>0.12 s</td><td>Pressing jump just before landing is not lost.</td></tr>
+<tr><td>Jump cut</td><td>0.45</td><td>Release early for a short hop. Checked every frame, so a buffered jump whose button is already up is cut too.</td></tr>
+<tr><td>Fall gravity</td><td>x1.6</td><td>Snappy arcs instead of floaty moon jumps.</td></tr>
+<tr><td>Turn boost</td><td>x1.6</td><td>Changing direction is quicker than speeding up.</td></tr></table>
+<p>Background: <a href="../guides/godot-4-coyote-time-jump-buffer/">our Godot 4 coyote time guide</a> explain coyote time and jump buffering step by step.</p>
+
+<h2>Setup in 2 minutes</h2>
+<pre>1. Project Settings > Input Map: move_left, move_right, jump
+2. CharacterBody2D + CollisionShape2D + sprite
+3. Attach platformer_controller_lite.gd, run, tweak in the Inspector
+Signals: jumped, landed. Read `facing` (1 / -1) to flip the sprite.</pre>
+
+<h2>Lite vs full Starter Kit</h2>
+<table><tr><th></th><th>Lite (free)</th><th>Starter Kit</th></tr>
+<tr><td>Controller feel (this page)</td><td>yes</td><td>yes</td></tr>
+<tr><td>Stomp, knockback, invulnerability, death and respawn</td><td>-</td><td>yes</td></tr>
+<tr><td>Slime and bat enemies, spikes, pits, checkpoints</td><td>-</td><td>yes</td></tr>
+<tr><td>Moving and one-way platforms (down + jump)</td><td>-</td><td>yes</td></tr>
+<tr><td>Squash and stretch, dust, hit-stop, camera shake</td><td>-</td><td>yes</td></tr>
+<tr><td>3 levels, pixel art, SFX and music, HUD, menus</td><td>-</td><td>yes</td></tr></table>
+<a class="btn btn-gold" href="https://atelier-10e.itch.io/platformer-starter-kit-godot-4?utm_source=site&amp;utm_medium=lite&amp;utm_campaign=kit-lite">See the Starter Kit on itch.io</a>
+<footer>MIT license. Atelier 10e (Slime Forge). The browser tuner is a JavaScript port of the same update loop at 60 steps per second; gravity 900 px/s² as in the Starter Kit project.</footer>
+</div>
+<script>
+const P={max_speed:[110,40,250,1],acceleration:[1100,200,3000,50],friction:[1400,200,3000,50],air_acceleration:[800,100,3000,50],air_friction:[350,0,2000,25],jump_velocity:[310,150,500,5],fall_gravity_multiplier:[1.6,1,3,.1],jump_cut_multiplier:[.45,0,1,.05],max_fall_speed:[330,150,600,10],coyote_time:[.1,0,.3,.01],jump_buffer_time:[.12,0,.3,.01]};
+const v={},ctl=document.getElementById('ctl'),out=document.getElementById('out');
+function dump(){out.textContent=Object.keys(P).map(k=>k+' = '+v[k]).join('\n')}
+for(const k in P){v[k]=P[k][0];const l=document.createElement('label');l.innerHTML='<span>'+k+'</span><b>'+v[k]+'</b>';const i=document.createElement('input');i.type='range';i.min=P[k][1];i.max=P[k][2];i.step=P[k][3];i.value=v[k];i.oninput=()=>{v[k]=+i.value;l.querySelector('b').textContent=v[k];dump()};ctl.append(l,i)}dump();
+const c=document.getElementById('c'),x=c.getContext('2d'),G=900,DT=1/60;
+const S=[[0,160,96,20],[124,160,80,20],[236,160,84,20],[40,118,40,6],[150,100,44,6],[250,120,40,6],[100,70,30,6]];
+const p={x:20,y:140,w:10,h:14,vx:0,vy:0,on:false,co:0,bu:0,jmp:false},K={l:0,r:0,j:0},J={p:0};
+const keys={ArrowLeft:'l',KeyA:'l',ArrowRight:'r',KeyD:'r',Space:'j',KeyZ:'j',ArrowUp:'j',KeyW:'j'};
+addEventListener('keydown',e=>{const k=keys[e.code];if(k){e.preventDefault();if(k=='j'&&!K.j)J.p=1;K[k]=1}});
+addEventListener('keyup',e=>{const k=keys[e.code];if(k)K[k]=0});
+document.querySelectorAll('#pad button').forEach(b=>{const k=b.dataset.k;b.onpointerdown=e=>{e.preventDefault();if(k=='j')J.p=1;K[k]=1};b.onpointerup=b.onpointerleave=()=>K[k]=0});
+const mt=(a,b,d)=>a<b?Math.min(a+d,b):Math.max(a-d,b);
+function hit(){for(const s of S)if(p.x<s[0]+s[2]&&p.x+p.w>s[0]&&p.y<s[1]+s[3]&&p.y+p.h>s[1])return s}
+function step(){p.co-=DT;p.bu-=DT;const dir=K.r-K.l;if(J.p){p.bu=v.jump_buffer_time;J.p=0}
+if(p.on){p.co=v.coyote_time;p.jmp=false}
+if(!p.on){const g=G*(p.vy>0?v.fall_gravity_multiplier:1);p.vy=Math.min(p.vy+g*DT,v.max_fall_speed)}
+if(p.bu>0&&p.co>0){p.vy=-v.jump_velocity;p.bu=0;p.co=0;p.jmp=true}
+if(p.jmp&&!K.j&&p.vy<0){p.vy*=v.jump_cut_multiplier;p.jmp=false}
+let r;if(dir){r=p.on?v.acceleration:v.air_acceleration;if(p.vx&&Math.sign(dir)!=Math.sign(p.vx))r*=1.6}else r=p.on?v.friction:v.air_friction;
+p.vx=mt(p.vx,dir*v.max_speed,r*DT);
+p.x+=p.vx*DT;let s=hit();if(s){p.x=p.vx>0?s[0]-p.w:s[0]+s[2];p.vx=0}
+p.y+=p.vy*DT;p.on=false;s=hit();if(s){if(p.vy>0){p.y=s[1]-p.h;p.on=true}else p.y=s[1]+s[3];p.vy=0}
+else{p.y+=1;if(hit())p.on=true;p.y-=1}
+if(p.x<0){p.x=0;p.vx=0}if(p.x>320-p.w){p.x=320-p.w;p.vx=0}if(p.y>200){p.x=20;p.y=140;p.vx=p.vy=0}}
+function draw(){x.fillStyle='#1a2a44';x.fillRect(0,0,320,180);x.fillStyle='#4c8a3a';for(const s of S)x.fillRect(s[0],s[1],s[2],s[3]);x.fillStyle='#8fe35a';for(const s of S)x.fillRect(s[0],s[1],s[2],2);
+x.fillStyle=p.co>0&&!p.on?'#ffd84a':'#6cc0ff';x.fillRect(Math.round(p.x),Math.round(p.y),p.w,p.h);x.fillStyle='#0f0d1c';x.fillRect(Math.round(p.x)+(p.vx<0?2:6),Math.round(p.y)+4,2,2);
+x.fillStyle='#a9a3c8';x.font='8px monospace';x.fillText('coyote '+Math.max(0,p.co).toFixed(2)+'  buffer '+Math.max(0,p.bu).toFixed(2),6,10)}
+let acc=0,last=performance.now();function loop(t){acc+=Math.min(.1,(t-last)/1000);last=t;while(acc>=DT){step();acc-=DT}draw();requestAnimationFrame(loop)}requestAnimationFrame(loop);
+</script></body></html>

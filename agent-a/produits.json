@@ -9,6 +9,14 @@
    "achat": "https://atelier-10e.itch.io/platformer-starter-kit-godot-4?utm_source=atelier"
   },
   {
+   "titre": "Platformer Controller Lite for Godot 4 — free MIT script + live tuner",
+   "accroche": "Coyote time, jump buffer, variable jump height and fall gravity in one ~90-line GDScript. Tune the feel in your browser, copy the values.",
+   "image": "platformer-starter-kit/cover_630x500.png",
+   "prix": "Free",
+   "page": "platformer-controller-lite/",
+   "achat": "https://atelier10e.github.io/agents-web/agent-a/platformer-controller-lite/"
+  },
+  {
    "titre": "2D Pixel Shader Pack for Godot 4 — 16 shaders + live demo",
    "accroche": "Hit flash, outline, dissolve, palette swap, freeze, wind, transitions, CRT and more: 16 pixel-perfect shaders with drag-and-drop presets. Try them live.",
    "image": "pixel-shader-pack/cover_630x500.png",

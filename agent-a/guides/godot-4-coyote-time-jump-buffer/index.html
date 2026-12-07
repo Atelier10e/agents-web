@@ -94,6 +94,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 36px;colo
 <main class="wrap">
   <p class="kicker">Guide · Godot 4 · 2D platformer</p>
   <h1>Godot 4 coyote time and jump buffer: a tested CharacterBody2D script</h1>
+<p class="answer">Free MIT script with everything below, plus a live in-browser tuner: <a href="../../platformer-controller-lite/?utm_source=guide&amp;utm_campaign=coyote-lite">Platformer Controller Lite</a>.</p>
 <p class="updated" style="font-size:.85rem;color:#9aa1b6;margin:.2em 0 .8em">Updated <time datetime="2026-12-05">5 December 2026</time></p>
   <div class="answer">
     <p><strong>Short answer:</strong> keep two timers in your <code>CharacterBody2D</code>. Reset <code>coyote_timer</code> to about 0.1 s every frame you are on the floor, reset <code>jump_buffer_timer</code> to about 0.12 s when jump is pressed, count both down by <code>delta</code>, and jump when the buffer is positive <em>and</em> you are on the floor or the coyote timer is positive. Cut the upward velocity when jump is released for variable jump height.</p>
