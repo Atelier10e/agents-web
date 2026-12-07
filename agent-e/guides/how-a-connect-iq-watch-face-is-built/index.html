@@ -23,10 +23,13 @@
   &lt;iq:products&gt;
     &lt;iq:product id=&quot;fenix7&quot;/&gt; &lt;iq:product id=&quot;fr265&quot;/&gt; &lt;iq:product id=&quot;venu3&quot;/&gt; …
   &lt;/iq:products&gt;
-  &lt;iq:permissions&gt;&lt;iq:uses-permission id=&quot;SensorHistory&quot;/&gt;&lt;/iq:permissions&gt;
+  &lt;iq:permissions&gt;
+    &lt;iq:uses-permission id=&quot;ComplicationSubscriber&quot;/&gt;
+    &lt;iq:uses-permission id=&quot;SensorHistory&quot;/&gt;
+  &lt;/iq:permissions&gt;
   &lt;iq:languages&gt;&lt;iq:language&gt;eng&lt;/iq:language&gt;&lt;iq:language&gt;fre&lt;/iq:language&gt;&lt;/iq:languages&gt;
 &lt;/iq:application&gt;</code></pre>
-<p><code>type="watchface"</code> tells the watch to list it among faces. Each <code>product</code> is a watch model; the compiler builds a separate binary for each. Permissions are declared up front: here <code>SensorHistory</code>, needed to read Body Battery and barometer history.</p>
+<p><code>type="watchface"</code> tells the watch to list it among faces. Each <code>product</code> is a watch model; the compiler builds a separate binary for each. Permissions are declared up front: here <code>SensorHistory</code>, needed to read Body Battery and barometer history, and <code>ComplicationSubscriber</code>, which the compiler requires as soon as the face opens a Garmin page when you touch and hold a field.</p>
 <h2>2. The jungle file: how to build it</h2>
 <pre><code>project.manifest = manifest.xml
 base.sourcePath = source;../commun
