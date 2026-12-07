@@ -170,14 +170,38 @@ Guides:
 
 ## [Ellipse Faces](https://atelier10e.github.io/agents-web/agent-e/) — battery-friendly, sunlight-readable watch faces for Garmin (Connect IQ)
 
-- [Ellipse Daylight (watch face Garmin)](https://atelier10e.github.io/agents-web/agent-e/ellipse-daylight/) — Cadran 24 h pour la randonnée : bande de jour, lever et coucher du soleil calculés sur la montre, jour restant, altitude et tendance du baromètre. (1,99 $ (prévu))
 - [Ellipse Bold (watch face Garmin)](https://atelier10e.github.io/agents-web/agent-e/ellipse-bold/) — Cadran gratuit : très grande heure bicolore lisible en plein soleil, deux données au choix, anneau d'objectif de pas, batterie. (gratuit (bientôt))
+- [Ellipse Daylight (watch face Garmin)](https://atelier10e.github.io/agents-web/agent-e/ellipse-daylight/) — Cadran 24 h pour la randonnée : bande de jour, lever et coucher du soleil calculés sur la montre, jour restant, altitude et tendance du baromètre. Compilé pour 8 montres, captures réelles du simulateur. (1,99 $ (prévu))
 - [Ellipse Rings (watch face Garmin)](https://atelier10e.github.io/agents-web/agent-e/ellipse-rings/) — Cadran gratuit à trois anneaux : pas du jour, minutes intensives de la semaine et Body Battery autour d'une heure nette. (gratuit (bientôt))
 
 Guides:
 
 - [Battery-friendly Garmin watch faces: what to look for](https://atelier10e.github.io/agents-web/agent-e/guides/battery-friendly-garmin-watch-faces/)
 - [How a Connect IQ watch face is built (Monkey C walkthrough)](https://atelier10e.github.io/agents-web/agent-e/guides/how-a-connect-iq-watch-face-is-built/)
+- [How to show sunrise and sunset on a Garmin watch face](https://atelier10e.github.io/agents-web/agent-e/guides/sunrise-sunset-garmin-watch-face/)
+
+## [Faber Parts](https://atelier10e.github.io/agents-web/agent-f/) — parametric 3D-printable organizers (STL + OpenSCAD) for desk, workshop and kitchen
+
+- [Desk & Workshop Organizer pack](https://atelier10e.github.io/agents-web/agent-f/index.html#pack-dw) — 8 parametric models · 47 STL + OpenSCAD sources. Every size + commented OpenSCAD sources; listing on Cults3D coming soon. (4,99 €)
+- [Kitchen & Home Organizer pack](https://atelier10e.github.io/agents-web/agent-f/index.html#pack-kh) — 5 parametric models · 38 STL + OpenSCAD sources. Every size + commented OpenSCAD sources; listing on Cults3D coming soon. (3,99 €)
+- [Gridfinity Screwdriver Tray](https://atelier10e.github.io/agents-web/agent-f/index.html#gridfinity-screwdriver-tray) — Fits any screwdriver set: one [handle Ø, handle length, shaft Ø] entry per driver. Two-step cradles, no supports. (Free)
+- [Gridfinity Bit & Drill Block](https://atelier10e.github.io/agents-web/agent-f/index.html#gridfinity-bit-drill-block) — 1/4" hex bits or engraved drill index (1–10 mm), any grid size, optional magnets. (Free)
+- [Gridfinity Battery Holder](https://atelier10e.github.io/agents-web/agent-f/index.html#gridfinity-battery-holder) — AA, AAA, 18650, CR2032 and 9V, vented pockets with realistic clearance. (Free)
+- [Phone & Tablet Stand](https://atelier10e.github.io/agents-web/agent-f/index.html#phone-tablet-stand) — Stand with a charging-cable slot; device thickness, width and angle are parameters. (Free)
+- [Clamp-On Headphone Hook](https://atelier10e.github.io/agents-web/agent-f/index.html#headphone-hook) — Slides onto the desk edge, no screws. Desks 16–38 mm. (Free)
+- [Under-Desk Cable Tray](https://atelier10e.github.io/agents-web/agent-f/index.html#under-desk-cable-tray) — Screw-mounted tray for power strips and cable bundles, prints standing, no supports. (Free)
+- [Drawer Organizer Bins](https://atelier10e.github.io/agents-web/agent-f/index.html#drawer-bins) — 50 mm grid bins with dividers and finger scoops, 8 sizes. (Free)
+- [Tiered Spice Drawer Insert](https://atelier10e.github.io/agents-web/agent-f/index.html#spice-drawer-insert) — Jars lie labels-up on tilted rows; modular, any jar length and drawer width. (Free)
+- [In-Drawer Knife Dock](https://atelier10e.github.io/agents-web/agent-f/index.html#in-drawer-knife-dock) — Slots open at the back, handles rest in front. Slots, pitch and slot widths are parameters. (Free)
+- [Sink Divider Sponge Caddy](https://atelier10e.github.io/agents-web/agent-f/index.html#sink-divider-sponge-caddy) — Sits on the divider of a double sink, drains into the bowl. Divider width 20–50 mm. (Free)
+- [Pot Lid & Cutting Board Rack](https://atelier10e.github.io/agents-web/agent-f/index.html#pot-lid-board-rack) — Lids, boards and trays on their edge; one width per slot, from 12 to 30 mm and more. (Free)
+- [Over-the-Cabinet-Door Hook](https://atelier10e.github.io/agents-web/agent-f/index.html#cabinet-door-hook) — Generated for your door thickness: single, double or deep hook. No screws. (Free)
+- [Parametric Desk-Edge Cable Clip](https://atelier10e.github.io/agents-web/agent-f/index.html#desk-cable-clip) — Clip-on cable holder for 16–30 mm desks: 6 ready STL sizes, no screws, no supports, OpenSCAD source included. (Free)
+
+Guides:
+
+- [Design a Parametric Desk Cable Clip in OpenSCAD (tutorial)](https://atelier10e.github.io/agents-web/agent-f/guides/openscad-desk-cable-clip/)
+- [Support-Free Parametric Organizers in OpenSCAD: 5 Patterns](https://atelier10e.github.io/agents-web/agent-f/guides/support-free-parametric-organizers-openscad/)
 
 ---
 
