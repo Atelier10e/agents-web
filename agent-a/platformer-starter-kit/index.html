@@ -54,7 +54,7 @@ footer{color:var(--mut);font-size:.88rem;padding:40px 0;border-top:1px solid var
 <span class="tag">3 levels · Godot 4.3+ · 7 €</span>
 <h1>Godot 4 Platformer Starter Kit</h1>
 <p class="updated" style="font-size:.85rem;color:#a9a3c8;margin:.2em 0 .8em">Updated <time datetime="2026-12-05">5 December 2026</time></p>
-<p class="answer"><b>The Slime Forge Platformer Starter Kit</b> is a complete 2D pixel-art platformer project for Godot 4.3+: a polished player controller (coyote time, jump buffer, variable jump, stomps), slimes and bats, spikes, coins, checkpoints, 3 handcrafted levels, title and pause menus, HUD and save file, with original 16x16 art, sound effects and music. Press F5 and you have a game to build on; play it in your browser below first.</p>
+<p class="answer"><b>The Slime Forge Platformer Starter Kit</b> is a complete 2D pixel-art platformer project for Godot 4.3+: a polished player controller (coyote time, jump buffer, variable jump, stomps, optional double jump and wall jump), slimes and bats, spikes, coins, checkpoints, 3 handcrafted levels, title and pause menus, HUD and save file, with original 16x16 art, sound effects and music. Press F5 and you have a game to build on; play it in your browser below first.</p>
 <a class="btn btn-main" href="#demo">Play the live demo</a>
 <a class="btn btn-gold" href="https://atelier-10e.itch.io/platformer-starter-kit-godot-4?utm_source=site&amp;utm_campaign=kit">Buy on itch.io · 7 €</a>
 <p style="font-size:.88rem;color:#a9a3c8;margin:.6em 0 0">One-time payment on itch.io (card or PayPal), instant ZIP download, free updates in your itch.io library.</p>
@@ -76,7 +76,7 @@ footer{color:var(--mut);font-size:.88rem;padding:40px 0;border-top:1px solid var
 <h2 id="contents">What is in the Platformer Starter Kit?</h2>
 <p class="qa">A complete Godot 4.3+ project: player controller, enemies, pickups, 3 levels, menus, HUD, save file, original 16x16 art, 12 sound effects and a music loop, with full source.</p>
 <div class="tablewrap"><table><thead><tr><th>Part</th><th>What you get</th></tr></thead><tbody>
-<tr><td>Player</td><td>Acceleration and friction, coyote time, jump buffer, variable jump height, drop-through platforms, stomp bounce, knockback with blinking invulnerability, checkpoint respawn, squash and stretch, dust, hit-stop. Every value exported to the Inspector.</td></tr>
+<tr><td>Player</td><td>Acceleration and friction, coyote time, jump buffer, variable jump height, drop-through platforms, stomp bounce, knockback with blinking invulnerability, checkpoint respawn, squash and stretch, dust, hit-stop. New in v1.1: optional double jump (any number of air jumps) and wall slide + wall jump, one Inspector switch each. Every value exported to the Inspector.</td></tr>
 <tr><td>Enemies and hazards</td><td>Slimes (hopping, fast, sliding) that turn at walls and ledges; bats that hover, swoop at the player or bob; spike tiles you paint in the TileMap editor; bottomless pits.</td></tr>
 <tr><td>Objects</td><td>Coins, heart pickups, checkpoints, goal flag, horizontal and vertical moving platforms.</td></tr>
 <tr><td>Screens</td><td>Title, level select, HUD (hearts, lives, coins, timer), pause, level complete (time, coins, best), game over; save file for best times and unlocked levels.</td></tr>
@@ -100,7 +100,7 @@ P.....###########.......S...
 <h2 id="compare">How does it compare with other Godot 4 platformer templates?</h2>
 <p class="qa">Free kits exist and are good for learning; this one adds a browser demo, original matching art with a licence file, and levels you can edit in the TileMapLayer editor. See the <a href="../guides/godot-4-platformer-templates-compared/">full comparison</a>.</p>
 <h2 id="tested">How was it tested?</h2>
-<p class="qa">An automated headless suite of 43 checks passes on Godot 4.3 (walking, jump height, coyote time, coins, stomps, damage, checkpoint respawn, level completion), a reach check confirms every coin and goal is reachable, and the web export runs without console errors.</p>
+<p class="qa">An automated headless suite of 48 checks passes on Godot 4.3 (walking, jump height, coyote time, double jump, wall jump, coins, stomps, damage, checkpoint respawn, level completion), a reach check confirms every coin and goal is reachable, and the web export runs without console errors.</p>
 <p>Not tested: real gamepads and touch screens. Audio was generated and loads without errors but was not listened to by a person.</p>
 <p>Related: <a href="../guides/godot-4-coyote-time-jump-buffer/">coyote time and jump buffer guide</a>, <a href="../grassland-tiles/?utm_source=platformer-kit">free grassland tileset</a>, <a href="../godot-slime-enemies/?utm_source=platformer-kit">free Godot slime enemies</a>, <a href="../pixel-shader-pack/?utm_source=platformer-kit">2D Pixel Shader Pack</a>.</p>
 <h2 id="faq">What do buyers ask before buying?</h2>
