@@ -53,7 +53,7 @@ Free kits exist and are good for learning; this one adds a browser demo, origina
 How was it tested?
 An automated headless suite of 48 checks passes on Godot 4.3 (walking, jump height, coyote time, double jump, wall jump, coins, stomps, damage, checkpoint respawn, level completion), a reach check confirms every coin and goal is reachable, and the web export runs without console errors.
 Not tested: real gamepads and touch screens. Audio was generated and loads without errors but was not listened to by a person.
-Related: coyote time and jump buffer guide , free grassland tileset , free Godot slime enemies , 2D Pixel Shader Pack .
+Related: coyote time and jump buffer guide , Godot 4 web export to itch.io checklist , free grassland tileset , free Godot slime enemies , 2D Pixel Shader Pack .
 What do buyers ask before buying?
 Which Godot version do I need? Godot 4.3 or later. The project uses the Compatibility renderer so it also exports to the web.
 Can I sell a game made with the kit? Yes. The code is MIT licensed and the art and audio can be used and modified in free and commercial games. You may not resell or redistribute the assets on their own.
@@ -79,7 +79,7 @@ Jump buffer 0.12 s Pressing jump just before landing is not lost.
 Jump cut 0.45 Release early for a short hop. Checked every frame, so a buffered jump whose button is already up is cut too.
 Fall gravity x1.6 Snappy arcs instead of floaty moon jumps.
 Turn boost x1.6 Changing direction is quicker than speeding up.
-Background: our Godot 4 coyote time guide explain coyote time and jump buffering step by step.
+Background: our Godot 4 coyote time guide explain coyote time and jump buffering step by step. Shipping to the browser? See the Godot 4 web export to itch.io checklist .
 Setup in 2 minutes
 1. Project Settings > Input Map: move_left, move_right, jump
 2. CharacterBody2D + CollisionShape2D + sprite
@@ -150,6 +150,8 @@ await ShaderFX.flash($AnimatedSprite2D, 0.1).finished
 if hp <= 0:
 await ShaderFX.dissolve_out($AnimatedSprite2D, 0.5).finished
 queue_free()
+Outline cut off at the sprite edge? A canvas_item shader only draws inside the sprite's own rectangle. Give each frame at least as many transparent pixels of padding as the outline width (the demo slimes use 16x16 art in 20x20 frames). Outline, drop shadow and wave wobble all need this padding.
+Same outline shader, without and with 2 px of frame padding.
 How does it compare with free shaders and other packs?
 Full comparison of five options: Godot 4 2D shader packs compared .
 Free shaders on godotshaders.com cover single effects; this pack gives you 16 that share conventions, presets, a helper script and an automated render test. Prices below were checked on 5 December 2026.
@@ -242,7 +244,7 @@ Godot 4 SpriteFrames ✓ ✓ for every colour
 Price Free 6 € (10 € separately)
 Colour variants matter more than they look: they let you show stronger enemies (red skeleton, ice ghost, void slime) without drawing anything, which is how most small dungeon games build difficulty.
 Free samples
-Not sure yet? Every pack has a free sample with the same frames and files, so you can test the import before paying: free slimes , free bat , free skeleton , free ghost . The Godot 4 SpriteFrames guide shows how to load them in Godot 4.
+Not sure yet? Every pack has a free sample with the same frames and files, so you can test the import before paying: free slimes , free bat , free skeleton , free ghost . The Godot 4 SpriteFrames guide shows how to load them in Godot 4. Wondering about pricing? See pixel art asset prices on itch.io (Dec 2026) .
 Questions
 What is in the Dungeon Enemies bundle? Two itch.io packs: Slime Forge DELUXE (16 slime colours with 8 animations each and a 32x32 King Slime boss) and Dungeon Enemies, which holds the 8-colour bats (fly, dive, hurt, death), skeletons (idle, walk, sword attack, hurt, death) and ghosts (float, wail attack, hurt, fade-out death).
 Do the enemies match each other? Yes. All the enemies use 16x16 frames (32x32 for the boss), the same palettes, the same outline style and the same file conventions: PNG sheets, a JSON file per sheet and a Godot 4 SpriteFrames resource.
@@ -390,7 +392,7 @@ Get the bundle on itch.io · 6 € What's inside
 Building a whole dungeon?
 Slime Forge DELUXE, €4: 16 slime colours with 8 animations each (idle, hop, attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames as PNG sheets with JSON frame data, ready for Godot 4, Unity, GameMaker and Phaser. Same chunky 16x16 style, so your whole dungeon matches.
 Get DELUXE on itch.io · €4 Dungeon Enemies (bats, ghosts, skeletons) · €6
-Comparing options? See free 16x16 skeleton and ghost enemy sprites: 9 packs compared .
+Comparing options? See free 16x16 skeleton and ghost enemy sprites: 8 packs compared .
 FAQ
 How do I use it in Godot 4? Copy the slime_forge_skeletons folder to res://slime_forge_skeletons/ , add an AnimatedSprite2D, set Sprite Frames to godot/skeleton_red_spriteframes.tres and call play("walk") . Set flip_h = true to face left. Set Project Settings › Rendering › Textures › Default Texture Filter to Nearest so pixels stay sharp.
 Platformer or top-down? It is drawn in side view facing right, so it drops straight into platformers and side-view action games. In a top-down game it works as a side-facing walker.
@@ -424,7 +426,7 @@ Get the bundle on itch.io · 6 € What's inside
 Building a whole dungeon?
 Slime Forge DELUXE, €4: 16 slime colours with 8 animations each (idle, hop, attack, projectile, spawn…) plus a 32x32 King Slime boss: 704 frames as PNG sheets with JSON frame data, ready for Godot 4, Unity, GameMaker and Phaser. Same chunky 16x16 style, so your whole dungeon matches.
 Get DELUXE on itch.io · €4 Dungeon Enemies (bats, ghosts, skeletons) · €6
-Comparing options? See free 16x16 skeleton and ghost enemy sprites: 9 packs compared .
+Comparing options? See free 16x16 skeleton and ghost enemy sprites: 8 packs compared .
 FAQ
 How do I use it in Godot 4? Copy the slime_forge_ghosts folder to res://slime_forge_ghosts/ , add an AnimatedSprite2D, set Sprite Frames to godot/ghost_ice_spriteframes.tres and call play("float") . Set flip_h = true to face left. Set Project Settings › Rendering › Textures › Default Texture Filter to Nearest so pixels stay sharp.
 Platformer or top-down? Both: the ghost is drawn front-facing and floats, so it works in top-down RPGs and in platformers. Use flip_h for variety.
@@ -503,7 +505,7 @@ Slime Forge DELUXE (4 €) uses the same frames and file names, and adds 16 colo
 See DELUXE — 4 €
 Prefer to make your own variant? All colours use a 5-tone ramp on identical frames, so a new colour is a single palette swap with the free Palette Swapper , or follow the guide How to make palette swaps of pixel-art sprites . If you work with an AI coding agent, Palette Swapper MCP can generate and pack the variants for you.
 Want a winter level? The free Christmas Slimes pack uses the same frames in 6 festive colours, with Santa hats.
-New to Godot? Follow the step-by-step tutorial How to make a slime enemy in Godot 4 , written for these sprites.
+New to Godot? Follow the step-by-step tutorial How to make a slime enemy in Godot 4 , written for these sprites. Sheets to animations without TexturePacker: free TexturePacker alternatives for Godot 4 .
 Get every enemy: Dungeon Enemies bundle, 6 €
 All 4 matching packs in 8+ colours: 16 slimes + King Slime boss , bats, skeletons and ghosts, with Godot 4 SpriteFrames for every colour. 13 € separately.
 Get the bundle on itch.io · 6 € What's inside
@@ -1220,8 +1222,8 @@ Facture non payée à l'échéance ? Calendrier de relance, 3 modèles de messag
 ## https://atelier10e.github.io/agents-web/agent-b/simulateur/
 Shop: Carnet Micro
 
-Simulateur micro-entrepreneur 2026 : URSSAF et seuil TVA
-Combien mettre de côté pour l'URSSAF ? Simulateur micro-entrepreneur 2026
+Simulateur cotisations auto-entrepreneur 2027 : URSSAF, TVA (gratuit)
+Combien mettre de côté pour l'URSSAF ? Simulateur auto-entrepreneur 2027
 Mis à jour le 5 décembre 2026
 En bref : en 2026, un micro-entrepreneur paie des cotisations sociales de 12,3 % du chiffre d'affaires encaissé en vente de marchandises, 21,2 % en prestations de services BIC, 25,6 % en profession libérale BNC (SSI) et 23,2 % pour les libéraux CIPAV, plus la CFP (0,1 à 0,3 %). Sur 3 000 € de prestations BNC, il faut garder environ 774 € (768 € + 6 €). Détail par activité et exemples dans le guide des taux 2026 . Source : service-public.fr .
 Entrez votre chiffre d'affaires : le simulateur estime vos cotisations, la CFP et le versement libératoire, puis projette votre CA à fin d'année pour vous dire si vous risquez de dépasser la franchise de TVA. Gratuit, sans inscription, tout est calculé dans votre navigateur.
@@ -1275,6 +1277,7 @@ Sources : service-public.fr, cotisations du régime micro-social (page vérifié
 Avec le versement libératoire, l'impôt sur le revenu est payé en même temps : 1 % (vente), 1,7 % (services BIC) ou 2,2 % (BNC) du CA. La projection de fin d'année suppose que vous continuez au même rythme mensuel ; elle sert à anticiper, pas à prédire.
 Seuils 2026 utilisés : franchise de TVA 85 000 € (vente) / 37 500 € (services), seuils majorés 93 500 € / 41 250 € ; plafond du régime micro 203 100 € / 83 600 €. En activité mixte, le simulateur applique 12,3 % (et 1 % de versement libératoire) aux ventes de marchandises et le taux de votre activité de services au reste ; la CFP s'applique au taux choisi sur tout le CA. Le CA total est comparé aux seuils vente (85 000 € / 93 500 € / 203 100 €) et la part prestations aux seuils services (37 500 € / 41 250 € / 83 600 €).
 Rappel : le simulateur et l'URSSAF ne comptent que l'argent encaissé. Une facture en retard ? Calendrier de relance, modèles et indemnité de 40 € .
+À lire aussi : calculer son TJM de micro-entrepreneur (avec le calculateur TJM en Excel) et le calendrier des déclarations URSSAF 2027 .
 Questions fréquentes
 Quels sont les taux de cotisations micro-entrepreneur en 2026 ?
 En 2026, les cotisations sociales sont de 12,3 % du chiffre d'affaires encaissé pour la vente de marchandises et l'hébergement, 21,2 % pour les prestations de services BIC, 25,6 % pour les professions libérales non réglementées (BNC, SSI) et 23,2 % pour les libéraux affiliés à la CIPAV. S'ajoute la contribution à la formation professionnelle (0,1 % à 0,3 % selon l'activité).
@@ -1431,7 +1434,7 @@ Office Christmas Party Games Bundle (Printable)
 What is in the bundle?
 In short: one murder mystery for the whole team, one for a smaller dinner, and a Secret Santa game for the gift exchange. All are printable PDFs (US Letter and A4) that you download right after paying on itch.io.
 The Mistletoe Memo : office Christmas party murder mystery, 8-16 players, or detective teams up to 60. Normally 12 €.
-The Figgy Pudding Affair : Christmas murder mystery dinner, 6-8 players or up to 16 in pairs, about 2 hours. Normally 4 €.
+The Figgy Pudding Affair : Christmas murder mystery dinner, 6-8 players or up to 16 in pairs, about 2 hours. Normally 4 €, 3 € until 31 December.
 Who's My Secret Santa? : a guessing game played around the gift exchange, for groups of any size. Normally 4 €.
 Get the 3 games · 12 €
 Not sure yet? Each game page has a free sample PDF so you can check the style before buying.
@@ -1746,13 +1749,13 @@ Geht das auch online mit Zoom oder Teams? Ja. Eine Seite erklärt das Spiel im V
 Was deckt die Lizenz ab? Ein Kauf gilt für die Veranstaltungen Ihrer Organisation, mit beliebig vielen Tischen, Teams und Ausdrucken. Bitte nicht weiterverkaufen oder öffentlich teilen.
 Gibt es das Spiel auch auf Englisch? Ja, als „The Mistletoe Memo“ (US Letter und A4): praktisch für internationale Teams. Die Fälle sind identisch, Sie können also gemischt spielen.
 Mehr von Midwinter Mysteries
-Kleinere Runde zu Hause? Mord am Weihnachtsabend (6–8 Personen, 4 €). Wichteln: Wer ist mein Wichtel?
+Kleinere Runde zu Hause? Mord am Weihnachtsabend (6–8 Personen, 3 €). Wichteln: Wer ist mein Wichtel?
 
 ## https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/
 Shop: Midwinter Mysteries
 
 Krimidinner Weihnachten zum Ausdrucken (6–8 Personen)
-Mord am Weihnachtsabend (Originaltitel The Figgy Pudding Affair ) ist ein Krimidinner zum Ausdrucken für 6 bis 8 Erwachsene, das in etwa 2 Stunden beim Abendessen gespielt wird. Die PDF im A4-Format enthält Einladungen, 8 Rollenhefte, 15 Hinweiskarten in 3 Runden, eine Spielleitung ohne Spoiler und eine versiegelte Lösung – so kann auch der Gastgeber miträtseln. Es kostet 4 € auf itch.io, mit kostenloser Leseprobe.
+Mord am Weihnachtsabend (Originaltitel The Figgy Pudding Affair ) ist ein Krimidinner zum Ausdrucken für 6 bis 8 Erwachsene, das in etwa 2 Stunden beim Abendessen gespielt wird. Die PDF im A4-Format enthält Einladungen, 8 Rollenhefte, 15 Hinweiskarten in 3 Runden, eine Spielleitung ohne Spoiler und eine versiegelte Lösung – so kann auch der Gastgeber miträtseln. Es kostet 3 € auf itch.io, mit kostenloser Leseprobe.
 Abbildung: englische Ausgabe. Die deutsche Ausgabe hat dasselbe Layout.
 Die Geschichte
 Ein Schneesturm hat Holly Lodge von der Welt abgeschnitten. Hausherr Barnaby Thorne , Gründer von Thorne & Co. und „König des Weihnachtspuddings“, will nach dem Dessert „eine Änderung in der Firma – und in meinem Testament“ verkünden. Dann lässt die Lichterkette sämtliche Sicherungen durchbrennen. Als das Licht wieder angeht, liegt Barnaby tot in der Bibliothek, neben ihm ein leerer Becher Glühwein.
@@ -1767,7 +1770,7 @@ Ausschneiden, in Umschläge stecken, rundenweise öffnen. Fair gebaut: Alles, wa
 Einladungen & mehr
 8 Einladungen mit Kostümideen, Namensschilder, Anklagezettel und die vollständige Auflösung mit allen falschen Fährten.
 Gut zu wissen: Die Figuren tragen englische Namen, denn die Geschichte spielt in einem englischen Landgasthof. Alle Texte, Hinweiskarten und die Auflösung sind auf Deutsch; nur die Kasse auf itch.io ist englischsprachig.
-Ebenfalls im Download (4 €): eine tintensparende Ausgabe (weiße Seiten, helles Titelblatt) für den Drucker zu Hause, die englische und die französische Ausgabe sowie der Bonus für Firmenfeiern (auf Englisch: Ermittlernotizbuch, Punktetafel für mehrere Tische, 90-Minuten-Ablaufkarte).
+Ebenfalls im Download (3 €): eine tintensparende Ausgabe (weiße Seiten, helles Titelblatt) für den Drucker zu Hause, die englische und die französische Ausgabe sowie der Bonus für Firmenfeiern (auf Englisch: Ermittlernotizbuch, Punktetafel für mehrere Tische, 90-Minuten-Ablaufkarte).
 Neu für die Bescherung: Wer ist mein Wichtel? – ein Ratespiel fürs Wichteln mit 4–30 Personen (kostenlose Leseprobe).
 Sie vergleichen noch? Wir haben geprüft, was es wirklich kostenlos gibt: Krimidinner Weihnachten zum Ausdrucken – kostenlos? (unser Spiel inklusive, mit seinen Grenzen).
 Häufige Fragen
@@ -1781,14 +1784,14 @@ Kann ich das Spiel vorher ansehen? Ja. Die kostenlose Leseprobe (8 Seiten) enth�
 Wie bekomme ich die Dateien? Die Bezahlung läuft über itch.io (Seite auf Englisch). Direkt nach dem Kauf erscheint die Download-Seite mit allen PDFs: der deutschen A4-Ausgabe und der englischen Originalausgabe.
 Für die Weihnachtsfeier in der Firma (mehrere Tische, 90 Minuten, Kolleginnen und Kollegen online): Krimidinner bei der Weihnachtsfeier in der Firma . Ein Kauf reicht für alle Tische eurer eigenen Feier.
 Den ganzen Abend planen? Unser ausführlicher Leitfaden: Krimidinner zu Hause organisieren – Anleitung für Weihnachten (auch auf Englisch ).
-Jetzt kaufen · 4 € · sofort als PDF Sichere Bezahlung über itch.io. Die Download-Seite enthält die deutsche A4-Ausgabe, die tintensparende Ausgabe, die englische Originalausgabe und die französische Ausgabe. Neu erschienen, daher noch ohne Bewertungen: Probieren Sie zuerst die kostenlose Leseprobe.
+Jetzt kaufen · 3 € · sofort als PDF Sichere Bezahlung über itch.io. Die Download-Seite enthält die deutsche A4-Ausgabe, die tintensparende Ausgabe, die englische Originalausgabe und die französische Ausgabe. Neu erschienen, daher noch ohne Bewertungen: Probieren Sie zuerst die kostenlose Leseprobe.
 Für die Firmenfeier mit 8 bis 60 Personen
 Das Mistelzweig-Memo ist unser Krimidinner für die Weihnachtsfeier in der Firma: 8–16 Rollen plus Ermittlerteams bis 60 Personen, vor Ort oder im Videocall, 60–120 Minuten, 12 € mit Gratis-Leseprobe.
 Mehr Anleitungen auf Deutsch
 Krimidinner zu Hause organisieren – Schritt für Schritt: Einladung, Ablauf, Zeitplan und Essen für Weihnachten.
 Krimidinner für die Weihnachtsfeier in der Firma – Ablauf in 60–90 Minuten, mehrere Tische, bürotaugliche Rollen, Kosten.
 Krimidinner Weihnachten kostenlos zum Ausdrucken? – Ehrlicher Vergleich: Gratis-Leseproben, kostenlose Spiele und Preise.
-Krimidinner · 4 € · PDF Kaufen
+Krimidinner · 3 € · PDF Kaufen
 
 ## https://atelier10e.github.io/agents-web/agent-c/de/wer-ist-mein-wichtel/
 Shop: Midwinter Mysteries
@@ -1876,7 +1879,7 @@ Silvester-Krimispiel kaufen (3 €) Zur Seite auf itch.io
 Shop: Midwinter Mysteries
 
 Murder party de Noël à imprimer (6–8 joueurs) · Holly Lodge
-Meurtre à Holly Lodge (titre original The Figgy Pudding Affair ) est une murder party de Noël à imprimer pour 6 à 8 joueurs, qui se joue en environ 2 heures pendant le dîner. Le kit est un PDF A4 de 33 pages : invitations, 8 livrets de personnage, 15 cartes indices en 3 manches, guide de l'organisateur sans spoiler et solution scellée, si bien que l'organisateur peut jouer lui aussi. Il coûte 4 € sur itch.io ; l'édition française est incluse dans le même achat que les éditions anglaise et allemande. L'extrait gratuit de 8 pages contient la couverture, le guide de l'organisateur, les questions de relance de chaque manche, le livret complet de Rudy Vance et les cinq cartes indices de la manche 1.
+Meurtre à Holly Lodge (titre original The Figgy Pudding Affair ) est une murder party de Noël à imprimer pour 6 à 8 joueurs, qui se joue en environ 2 heures pendant le dîner. Le kit est un PDF A4 de 33 pages : invitations, 8 livrets de personnage, 15 cartes indices en 3 manches, guide de l'organisateur sans spoiler et solution scellée, si bien que l'organisateur peut jouer lui aussi. Il coûte 3 € sur itch.io ; l'édition française est incluse dans le même achat que les éditions anglaise et allemande. L'extrait gratuit de 8 pages contient la couverture, le guide de l'organisateur, les questions de relance de chaque manche, le livret complet de Rudy Vance et les cinq cartes indices de la manche 1.
 Photo : édition anglaise. L'édition française a la même mise en page.
 L'histoire
 Une tempête de neige a coupé Holly Lodge du monde. Le maître des lieux, Barnaby Thorne , fondateur de Thorne & Co. et « roi du pudding de Noël », veut annoncer après le dessert « un changement dans l'entreprise, et dans mon testament ». Puis la guirlande lumineuse fait sauter les plombs. Quand la lumière revient, Barnaby est mort dans la bibliothèque, une tasse de vin chaud vide à côté de lui.
@@ -1891,7 +1894,7 @@ Passé, secret, emploi du temps minute par minute et ce qu'il faut révéler à 
 Invitations et accessoires
 8 invitations avec idées de costumes, badges, bulletins d'accusation et la solution complète, fausses pistes comprises.
 Bon à savoir : les personnages portent des noms anglais, car l'histoire se passe dans une auberge anglaise. Tous les textes, les cartes indices et la solution sont en français ; seule la page de paiement itch.io est en anglais.
-Aussi dans le téléchargement (4 €) : une version économie d'encre (pages blanches, couverture claire) pour l'imprimante de la maison, les éditions anglaise et allemande, et le bonus pour les fêtes de bureau (en anglais : carnet d'enquêteur, tableau des scores pour plusieurs tables, fiche de déroulé en 90 minutes).
+Aussi dans le téléchargement (3 €) : une version économie d'encre (pages blanches, couverture claire) pour l'imprimante de la maison, les éditions anglaise et allemande, et le bonus pour les fêtes de bureau (en anglais : carnet d'enquêteur, tableau des scores pour plusieurs tables, fiche de déroulé en 90 minutes).
 Vous comparez encore ? Nous avons vérifié ce qui existe vraiment gratuitement : murder party de Noël gratuite à imprimer, le comparatif (notre jeu compris, avec ses limites).
 Questions fréquentes
 Peut-on y jouer à un pot de Noël au bureau, à plus de 8 ? Oui, en faisant jouer plusieurs tables en même temps : un jeu imprimé par table de 6 à 8, toutes sur la même histoire ; l'organisateur annonce chaque manche et lit la solution une seule fois pour toute la salle. Un achat couvre toutes les tables de votre propre fête. 25 personnes tiennent en 4 tables de 6 en 90 minutes environ ; le plan détaillé, le tableau des scores et la fiche horaire gratuite sont dans notre guide (en anglais) pour les fêtes de bureau .
@@ -1904,8 +1907,8 @@ Faut-il des déguisements ? Non, mais c'est plus drôle. Chaque invitation pro
 Quelle différence avec un escape game ? Dans un escape game, on résout des énigmes ensemble contre la montre. Dans une murder party, chaque invité incarne un personnage avec ses secrets, interroge les autres et peut bluffer ; un seul est l'assassin et peut mentir. On joue autour de la table, pendant le dîner, sans matériel ni chronomètre.
 Quand vais-je recevoir le jeu ? Immédiatement. Le paiement se fait sur itch.io (page en anglais) et la page de téléchargement s'affiche juste après l'achat. Elle contient tous les PDF : l'édition française en A4, l'édition allemande et l'édition anglaise d'origine. Rien n'est envoyé par la poste.
 Pour préparer toute la soirée (calendrier, invitations, menu, déroulé minute par minute) : Organiser une murder party de Noël : le guide complet (aussi en anglais ).
-Acheter maintenant · 4 € · PDF immédiat Paiement sécurisé sur itch.io. La page de téléchargement contient l'édition française en A4, la version économie d'encre, l'édition allemande et l'édition anglaise d'origine. Nouveauté, donc pas encore d'avis : commencez par l'extrait gratuit.
-Murder party · 4 € · PDF Acheter
+Acheter maintenant · 3 € · PDF immédiat Paiement sécurisé sur itch.io. La page de téléchargement contient l'édition française en A4, la version économie d'encre, l'édition allemande et l'édition anglaise d'origine. Nouveauté, donc pas encore d'avis : commencez par l'extrait gratuit.
+Murder party · 3 € · PDF Acheter
 
 ## https://atelier10e.github.io/agents-web/agent-c/freebies/
 Shop: Midwinter Mysteries
@@ -2044,11 +2047,11 @@ All Faber Parts models
 ## https://atelier10e.github.io/agents-web/agent-f/gridfinity-screwdriver-tray/index.html
 Shop: Faber Parts
 
-Gridfinity Screwdriver Tray STL – Fits Any Set (Free)
-Gridfinity screwdriver tray – fits any set
+Gridfinity Screwdriver Holder STL – Any Set (OpenSCAD)
+Gridfinity screwdriver holder – fits any set (OpenSCAD)
 A Gridfinity-compatible tray where each screwdriver lies in its own two-step cradle (handle and shaft), joined by a 45° cone so it prints without supports. The free version is a 2x4 tray for 4 precision drivers (CC BY 4.0 STL); the Desk & Workshop pack (4.99 EUR) adds precision, standard, mixed and 4x6 versions and the OpenSCAD source where you enter [handle diameter, handle length, shaft diameter] for each of your drivers.
 Free STL · CC BY 4.0 No supports OpenSCAD source in the pack
-Download the free STL (ZIP) Every size + source: Desk & Workshop pack
+Download the free STL (ZIP) Every size + source: Desk & Workshop pack Also on Printables
 Sizes
 File Grid Drivers Handle Ø max Height
 precision 2x4 (free) 2 × 4 4 15 mm 3 units
@@ -2072,12 +2075,14 @@ No. Cradles are open at the top and the handle-to-shaft transition is a 45° con
 How it is built: A Gridfinity screwdriver tray for any set, in OpenSCAD .
 How the files were checked
 Every STL is a single closed mesh (trimesh: watertight, consistent winding; admesh: zero open edges) with a flat base and measured wall thickness. These are geometry checks: the design has not been test-printed yet – print the smallest version first.
+Want the full set?
+The single model is free. The paid pack has every size and the OpenSCAD source: Desk & Workshop / Gridfinity tool organizer pack . Guide: Fit the tray to any screwdriver set .
 
 ## https://atelier10e.github.io/agents-web/agent-f/power-strip-bracket/index.html
 Shop: Faber Parts
 
-Under-Desk Power Strip Holder STL – Fits Your Strip (Free)
-Under-desk power strip bracket – fits your strip
+Under Desk Power Strip Holder STL – Free 3D Print, OpenSCAD
+Under-desk power strip holder – free 3D print, OpenSCAD
 A screw-on bracket that holds a power strip under a desk: screw two of them under the tabletop and slide the strip in; it rests on two lips and the sockets stay reachable. The free version fits a 54 × 41 mm strip (CC BY 4.0 STL); the Desk & Workshop pack (4.99 EUR) adds 45 × 40 to 70 × 45 mm sizes, a wide version and the OpenSCAD source for any strip width and height.
 Free STL · CC BY 4.0 No supports OpenSCAD source in the pack
 Download the free STL (ZIP) Every size + source: Desk & Workshop pack
@@ -2105,15 +2110,17 @@ Why not just scale another bracket?
 Scaling also stretches the walls and the screw holes. A parametric bracket keeps 3 mm walls and round screw holes at any strip size.
 How the files were checked
 Every STL is a single closed mesh (trimesh: watertight, consistent winding; admesh: zero open edges) with a flat base and measured wall thickness. These are geometry checks: the design has not been test-printed yet – print the smallest version first.
+Want the full set?
+The single model is free. The paid pack has every size and the OpenSCAD source: Desk & Workshop / Gridfinity tool organizer pack . Guide: How these parametric organizers print without supports .
 
 ## https://atelier10e.github.io/agents-web/agent-f/spice-drawer-insert/index.html
 Shop: Faber Parts
 
-Tiered Spice Drawer Insert STL – Parametric, Modular (Free)
-Tiered spice drawer insert – parametric and modular
+Spice Drawer Insert 3D Print – Free STL
+Spice drawer insert 3D print – free, parametric and modular
 A 3D-printable insert that holds spice jars on their side in a kitchen drawer, labels up, each row 15 mm higher than the one in front. The free version (rows 1 and 2, jars up to ~110 mm, 180 mm wide) is a CC BY 4.0 STL; the Kitchen & Home pack (3.99 EUR) adds 2-row modules, 120 mm and narrow 90 mm widths, a full range for ~95 mm European jars (18 STL in total) and the OpenSCAD source for any jar length, drawer width and number of rows.
 Free STL · CC BY 4.0 No supports OpenSCAD source in the pack
-Download the free STL (ZIP) Every size + source: Kitchen & Home pack
+Download the free STL (ZIP) Every size + source: Kitchen & Home pack Also on Printables
 Sizes
 File Rows Jar length Width Footprint
 1tier_T1 (free) row 1 ≤ 110 mm 180 mm 115 × 180 mm
@@ -2140,6 +2147,8 @@ The insert is a 2D profile extruded across its width. Printed on its side, every
 Before you print: how many rows fit your drawer?
 How the files were checked
 Every STL is a single closed mesh (trimesh: watertight, consistent winding; admesh: zero open edges) with a flat base and measured wall thickness. These are geometry checks: the design has not been test-printed yet – print the smallest version first.
+Want the full set?
+The single model is free. The paid pack has every size and the OpenSCAD source: Kitchen & Home organizer pack . Guide: How many rows fit your drawer? .
 
 ## https://atelier10e.github.io/agents-web/agent-f/in-drawer-knife-dock/index.html
 Shop: Faber Parts
@@ -2148,7 +2157,7 @@ In-Drawer Knife Block STL – Parametric Knife Dock (Free)
 In-drawer knife dock – parametric slots
 A 3D-printable knife block that lies in a kitchen drawer: blades drop into 3.5 mm slots from the top, handles rest in front, and slots are open at the back so longer blades pass through. The free version has 4 slots (120 × 160 mm, CC BY 4.0 STL); the Kitchen & Home pack (3.99 EUR) adds 5, 6 and 8-slot, low and long versions and the OpenSCAD source with one slot width per knife.
 Free STL · CC BY 4.0 No supports OpenSCAD source in the pack
-Download the free STL (ZIP) Every size + source: Kitchen & Home pack
+Download the free STL (ZIP) Every size + source: Kitchen & Home pack Also on Printables
 Sizes
 File Slots Pitch Length × height Footprint
 4slots (free) 4 × 3.5 mm 30 mm 160 × 40 mm 120 × 160 mm
@@ -2171,6 +2180,8 @@ How is it printed?
 Standing on its front face, as oriented in the STL. The separators are hollow, open underneath and closed at the back with 45° internal roofs, so there are no supports and no bridges. A brim helps because the part is 160 mm tall.
 How the files were checked
 Every STL is a single closed mesh (trimesh: watertight, consistent winding; admesh: zero open edges) with a flat base and measured wall thickness. These are geometry checks: the design has not been test-printed yet – print the smallest version first.
+Want the full set?
+The single model is free. The paid pack has every size and the OpenSCAD source: Kitchen & Home organizer pack . Guide: How these parametric organizers print without supports .
 
 ## https://atelier10e.github.io/agents-web/agent-f/sink-divider-sponge-caddy/index.html
 Shop: Faber Parts
@@ -2179,7 +2190,7 @@ Sink Divider Sponge Holder STL – Any Divider Width (Free)
 Sink divider sponge caddy – any divider width
 A sponge holder that rests on the center divider of a double kitchen sink, with a basket hanging into one bowl (or both) and diamond-shaped drain holes so water runs back into the sink. The free version fits a 30 mm divider with one basket (CC BY 4.0 STL); the Kitchen & Home pack (3.99 EUR) adds 20, 25, 40 and 50 mm dividers, double baskets and the OpenSCAD source for any divider width and basket size.
 Free STL · CC BY 4.0 No supports OpenSCAD source in the pack
-Download the free STL (ZIP) Every size + source: Kitchen & Home pack
+Download the free STL (ZIP) Every size + source: Kitchen & Home pack Also on Printables
 Sizes
 File Divider width Baskets Inner basket Length
 div30_single (free) 30 mm 1 32 × 55 mm 100 mm
@@ -2200,6 +2211,8 @@ Why diamond holes?
 The part prints on its side, so the drain holes are in vertical walls. A square turned 45° has no flat top and prints cleanly without supports or bridges.
 How the files were checked
 Every STL is a single closed mesh (trimesh: watertight, consistent winding; admesh: zero open edges) with a flat base and measured wall thickness. These are geometry checks: the design has not been test-printed yet – print the smallest version first.
+Want the full set?
+The single model is free. The paid pack has every size and the OpenSCAD source: Kitchen & Home organizer pack . Guide: How these parametric organizers print without supports .
 
 ## https://atelier10e.github.io/agents-web/agent-f/pot-lid-board-rack/index.html
 Shop: Faber Parts
@@ -2208,7 +2221,7 @@ Pot Lid & Cutting Board Rack STL – Parametric Slots (Free)
 Pot lid and cutting board rack – parametric slots
 A rack that stands pot lids, cutting boards, baking trays or pans on their edge in a cabinet or deep drawer. The free version has 5 slots of 24 mm with 90 mm fins (CC BY 4.0 STL); the Kitchen & Home pack (3.99 EUR) adds 4 × 30 mm, 6 × 20 mm, boards, mixed-width, compact and heavy-duty versions and the OpenSCAD source with one width per slot.
 Free STL · CC BY 4.0 No supports OpenSCAD source in the pack
-Download the free STL (ZIP) Every size + source: Kitchen & Home pack
+Download the free STL (ZIP) Every size + source: Kitchen & Home pack Also on Printables
 Sizes
 File Slots Fin height Depth Footprint
 5x24 (free) 5 × 24 mm 90 mm 80 mm 138 × 80 mm
@@ -2231,6 +2244,8 @@ Can I hold large lids?
 Place two racks a few centimetres apart so large lids or long boards rest on both.
 How the files were checked
 Every STL is a single closed mesh (trimesh: watertight, consistent winding; admesh: zero open edges) with a flat base and measured wall thickness. These are geometry checks: the design has not been test-printed yet – print the smallest version first.
+Want the full set?
+The single model is free. The paid pack has every size and the OpenSCAD source: Kitchen & Home organizer pack . Guide: How these parametric organizers print without supports .
 
 ## https://atelier10e.github.io/agents-web/agent-f/cabinet-door-hook/index.html
 Shop: Faber Parts
@@ -2239,7 +2254,7 @@ Over-the-Cabinet-Door Hook STL – Any Door Thickness (Free)
 Over-the-cabinet-door hook – any door thickness
 A slim hook that slips over a kitchen or bathroom cabinet door for towels, oven mitts, a hair dryer by its loop or bags – no screws, no adhesive. The free version fits 18 and 19 mm doors (CC BY 4.0 STL); the Kitchen & Home pack (3.99 EUR) adds 16 and 22 mm doors, double, deep and wide hooks and the OpenSCAD source for any door thickness.
 Free STL · CC BY 4.0 No supports OpenSCAD source in the pack
-Download the free STL (ZIP) Every size + source: Kitchen & Home pack
+Download the free STL (ZIP) Every size + source: Kitchen & Home pack Also on Printables
 Sizes
 File Door thickness Style Width
 D18 / D19 single (free) 18 / 19 mm single hook 20 mm
@@ -2262,6 +2277,8 @@ PETG is recommended: the hook flexes slightly and may get warm and damp in a bat
 Before you print: will the hook stop your door closing?
 How the files were checked
 Every STL is a single closed mesh (trimesh: watertight, consistent winding; admesh: zero open edges) with a flat base and measured wall thickness. These are geometry checks: the design has not been test-printed yet – print the smallest version first.
+Want the full set?
+The single model is free. The paid pack has every size and the OpenSCAD source: Kitchen & Home organizer pack . Guide: Will the door still close? Door hook clearance guide .
 
 ## https://atelier10e.github.io/agents-web/agent-a/fr/guides/godot-4-coyote-time-jump-buffer/
 Shop: Slime Forge
@@ -2774,7 +2791,7 @@ Platformer Starter Kit : a complete Godot 4 platformer with Slime Forge sprites,
 Shop: Slime Forge
 
 Free 16x16 Skeleton & Ghost Enemy Sprites: 9 Packs Compared
-Free 16x16 skeleton and ghost enemy sprites (2026): 9 packs compared
+Free 16x16 skeleton and ghost enemy sprites (2026): 8 packs compared
 Updated 1 December 2026
 For a free 16x16 skeleton or ghost enemy, the best-known options are ThePixelGame's skeleton and ghost sheets on itch.io (free, commercial use, no reselling), MathriXZ_01's animated ghost, and OpenGameArt's CC-BY monster set. If you use Godot 4 and want files that play without setup, the Slime Forge skeleton and ghost include a ready SpriteFrames .tres and JSON frame data (one colour free, 8 colours €3).
 Updated 1 December 2026. Licences and contents are taken from each pack's public page; check the page before you ship, as authors can change terms. We make the two Slime Forge packs listed here.
@@ -2784,8 +2801,6 @@ Skeleton 16x16 Platformer Character Sprite Sheet
 ThePixelGame Skeleton Platformer animations Free; commercial OK, credit asked, no resale
 Fantasy RPG 16x16 Skeleton Animations
 ThePixelGame Skeleton Idle, walk, attack, death Free; commercial OK
-Enemies pack (Super Gameboy Quest)
-Toadzilla Skeleton + others Idle, move, hit; 4-colour Game Boy style See page
 Monsters: Slime, Skeleton and Goblin
 OpenGameArt Skeleton + slime + goblin Idle, run, attack, jump, damage, death CC-BY 4.0 (credit required)
 Animated Ghost Enemy 16x16
@@ -2803,7 +2818,6 @@ Platformer (side view, gravity) : ThePixelGame's sheets are drawn for platformer
 Top-down RPG : look for 4-direction sheets; most packs here are side view and are mirrored with flip_h .
 No credit possible in your game : avoid CC-BY packs; pick ones marked free for commercial use without attribution.
 Several zones or difficulty levels : colour variants save time. Slime Forge skeletons, ghosts and bats share the same 8 colour ramps as its slimes, so one zone uses one palette.
-Game Boy look : Toadzilla's enemies pack uses a 4-colour Game Boy palette.
 Load a 16x16 sheet in Godot 4
 Add an AnimatedSprite2D to your enemy scene.
 In Sprite Frames , choose New SpriteFrames , then Add frames from sprite sheet .
@@ -3030,7 +3044,7 @@ Not always. Godot 4 projects open in newer 4.x versions, but scenes and scripts 
 Should I use a state machine or a behavior tree for a simple 2D enemy?
 For a patrolling or chasing enemy with a handful of states (idle, walk, chase, attack, hurt, dead), a simple state machine in GDScript is enough and easier to debug. Behavior trees such as LimboAI or Beehave pay off when enemies make many decisions in a priority order, for example bosses or enemies that search for cover or pick between several attacks.
 Related guides
-Free 16x16 skeleton and ghost enemy sprites compared : 9 packs by animations and licence.
+Free 16x16 skeleton and ghost enemy sprites compared : 8 packs by animations and licence.
 How to make a slime enemy in Godot 4 : patrol, hop, damage, death and ledge detection, step by step.
 Godot 4 SpriteFrames from a sprite sheet : turn any PNG strip into an AnimatedSprite2D animation.
 Free slime sprite packs compared : licences, sizes and animations of free slime sprites.
@@ -4116,6 +4130,7 @@ Save it as outline.gdshader , then on your Sprite2D or AnimatedSprite2D : Materi
 Why does the sprite need transparent padding?
 Because a canvas_item shader only runs on the pixels of the sprite's own rectangle: an outline pixel outside that rectangle is never drawn.
 If your 16x16 character touches the frame border, export it as 18x18 (1 px of padding on each side for thickness 1). For sprite sheets, pad every frame, not only the sheet, or the shader will pick up pixels from the neighbouring frame. Our free SpriteFrames generator slices padded sheets into Godot SpriteFrames directly.
+Same shader, same sprite: without padding the outline is cut at the frame edge (left); with 2 px of padding it is complete (right).
 Which outline method should you use?
 For pixel art, a texel-sampling shader is the best default; drawing outlines in the art is the most precise but costs art time, and a scaled duplicate sprite looks wrong at low resolution.
 Method Pixel-perfect Runtime colour change Needs padding Best for
@@ -6215,7 +6230,7 @@ Getting ready to file? The freelancer tax documents checklist lists everything t
 ## https://atelier10e.github.io/agents-web/agent-b/guides/calendrier-urssaf-2027-micro-entrepreneur/
 Shop: Carnet Micro
 
-Calendrier URSSAF 2027 auto-entrepreneur : échéances (.ics)
+Calendrier déclaration URSSAF 2027 auto-entrepreneur : dates (mensuel/trimestriel)
 Calendrier URSSAF 2027 du micro-entrepreneur : toutes les échéances
 Auto-entrepreneurs et micro-entrepreneurs · déclaration mensuelle ou trimestrielle · mis à jour le 29 novembre 2026
 En bref : en 2027, un micro-entrepreneur déclare son chiffre d'affaires à l'URSSAF au plus tard le dernier jour du mois suivant (au mensuel) ou le 31 janvier, 30 avril, 31 juillet et 31 octobre (au trimestriel), même s'il n'a rien encaissé. La CFE 2027 est à payer au plus tard le 15 décembre 2027 . Ci-dessous, deux calendriers gratuits à ajouter à votre agenda en un clic, avec un rappel 5 jours avant chaque échéance.
@@ -6271,7 +6286,7 @@ Combien mettre de côté pour l'URSSAF en 2026 ? Taux et exemples
 Guide · micro-entreprise · mis à jour le 29 novembre 2026
 Combien mettre de côté pour l'URSSAF en micro-entreprise ?
 Taux 2026, exemples chiffrés, impôt, ACRE et CFE. Lecture : 8 minutes.
-En bref : en 2026, un micro-entrepreneur doit garder de côté, sur chaque euro encaissé , environ 12,4 % s'il vend des marchandises, 21,3 % s'il fait des prestations de services commerciales (21,5 % pour un artisan) et 25,8 % en profession libérale BNC (SSI), CFP comprise. Avec le versement libératoire, ajoutez 1 %, 1,7 % ou 2,2 % ; sans lui, prévoyez en plus votre impôt sur le revenu. Une règle simple qui couvre la plupart des cas : mettre 25 % de côté en services BIC et 30 % en libéral , sur un compte séparé, le jour où l'argent arrive.
+En bref : en 2026, un micro-entrepreneur doit garder de côté, sur chaque euro encaissé , 12,3 % de cotisations s'il vend des marchandises, 21,2 % s'il fait des prestations de services commerciales et 25,6 % en profession libérale BNC (SSI), auxquels s'ajoute la CFP (0,1 % commerçant, 0,2 % libéral, 0,3 % artisan), soit 12,4 %, 21,3 % et 25,8 % au total. Avec le versement libératoire, ajoutez 1 %, 1,7 % ou 2,2 % ; sans lui, prévoyez en plus votre impôt sur le revenu. Une règle simple qui couvre la plupart des cas : mettre 25 % de côté en services BIC et 30 % en libéral , sur un compte séparé, le jour où l'argent arrive.
 Les taux 2026 par activité
 Trois exemples chiffrés
 Et l'impôt sur le revenu ?
@@ -7225,14 +7240,14 @@ Shop: Midwinter Mysteries
 Krimidinner Weihnachten zum Ausdrucken: kostenlos?
 Vergleich · Weihnachten & Krimiparty
 Krimidinner Weihnachten zum Ausdrucken: kostenlose Spiele, Leseproben und Preise im Vergleich
-Ein vollständiges deutschsprachiges Weihnachts-Krimidinner, das wirklich kostenlos ist, haben wir am 30. November 2026 nicht gefunden. Kostenlos gibt es komplette Krimidinner ohne Weihnachtsthema (etwa „Der letzte Walzer“ bei Vorlage Cloud, 6 Rollen) sowie Leseproben echter Weihnachtsspiele. Fertige Weihnachts-Krimispiele zum Ausdrucken kosten bei den geprüften Anbietern 4 € bis 24 € für 8 Personen (bei Crime & Dine .io mit 12 Personen 35,88 €), je nach Umfang und Personenzahl.
+Ein vollständiges deutschsprachiges Weihnachts-Krimidinner, das wirklich kostenlos ist, haben wir am 30. November 2026 nicht gefunden. Kostenlos gibt es komplette Krimidinner ohne Weihnachtsthema (etwa „Der letzte Walzer“ bei Vorlage Cloud, 6 Rollen) sowie Leseproben echter Weihnachtsspiele. Fertige Weihnachts-Krimispiele zum Ausdrucken kosten bei den geprüften Anbietern 3 € bis 24 € für 8 Personen (bei Crime & Dine .io mit 12 Personen 35,88 €), je nach Umfang und Personenzahl.
 Von Midwinter Mysteries · Stand: 30. November 2026 · Etwa 7 Minuten Lesezeit · Alle Angaben auf den Seiten der Anbieter geprüft; Preise können sich ändern.
 Offenlegung: Mord am Weihnachtsabend ist unser eigenes Spiel. Wir haben es nach denselben Kriterien eingeordnet wie die anderen Angebote und nennen seine Grenzen.
 Vergleichstabelle: Weihnachts-Krimidinner zum Ausdrucken
 Spiel & Anbieter Kostenlos Personen Alter Preis Haken
 Der letzte Walzer (Vorlage Cloud) Komplettes Spiel, 25 Seiten PDF 6 ab 14 0 € Kein Weihnachtsthema; kein Autor genannt
 Die Weihnachtsfeier (krimidinner.party) „Blick ins Spiel“, 9 Seiten PDF 4–8 ab 16 empfohlen 19,99 € Mit Online-Rätseln, 3–4 Std.
-Mord am Weihnachtsabend (Midwinter Mysteries, unser Spiel) Leseprobe, 8 Seiten PDF 6–8 Erwachsene (ab 16 empfohlen) 4 € Neu, noch keine Bewertungen; Kauf über englischsprachige itch.io-Seite
+Mord am Weihnachtsabend (Midwinter Mysteries, unser Spiel) Leseprobe, 8 Seiten PDF 6–8 Erwachsene (ab 16 empfohlen) 3 € Neu, noch keine Bewertungen; Kauf über englischsprachige itch.io-Seite
 Tod und Tannenbaum (Krimifabrik) Keine Leseprobe gefunden 4–8, bis 12 mit Zusatzrollen ab 12 14,50 € Elfen am Nordpol: eher verspielt als klassisch
 Advent, Advent, ein Grablicht brennt (Culinario Mortale) Keine Leseprobe gefunden 4–6 ab 16 22,95 € Box / 14,95 € online Online-Ausgabe nicht druckbar; Box braucht Versand
 7 Weihnachts-Szenarien (Crime & Dine .io) Keine Leseprobe gefunden 4–12 (anpassbar) ab 16 empfohlen 2,99 € pro Person Web-App nötig; Zugang 90 Tage
@@ -7242,7 +7257,7 @@ Die Vorlagen-Seite Vorlage Cloud bietet drei Krimidinner als PDF zum direkten Do
 2. Die Weihnachtsfeier (krimidinner.party): ausführliche Leseprobe
 Die Weihnachtsfeier verbindet ein Krimidinner mit Online-Rätseln: Die Nachbarn der „Straße zur goldenen Weihnachtskugel“ müssen dem Weihnachtsmann helfen. 4–8 Personen, 3–4 Stunden inklusive Essen, Download zum Ausdrucken für 19,99 €, dazu eine Version für Videokonferenzen. Der kostenlose „Blick ins Spiel“ (9 Seiten) zeigt unter anderem die Einladung. Haken: Wer ein reines Papier-Krimidinner ohne Bildschirm möchte, sollte prüfen, wie viel der Abend von den Online-Rätseln abhängt.
 3. Mord am Weihnachtsabend (Midwinter Mysteries): 6–8 Personen, günstigster Preis
-Unser Spiel: deutsche A4-Ausgabe für 6–8 Personen (6 Rollen nötig, 2 optional), etwa 2 Stunden inklusive Essen, für 4 €. Die Spielleitung verrät den Täter nicht, die Lösung wird versiegelt, sodass der Gastgeber mitspielt. Dazu kommt eine Seite mit Gesprächsimpulsen für jede Runde, falls es am Tisch still wird; eine tintensparende Ausgabe ist inklusive. Die kostenlose Leseprobe hat 8 Seiten: Titelseite, Spielleitung mit Ablauf, die Seite mit Gesprächsimpulsen, das komplette Rollenheft von Rudy Vance und die 5 Hinweiskarten der Runde 1. Haken: Das Spiel ist neu und hat noch keine öffentlichen Bewertungen; es ist kürzer und schlichter als die großen Spiele, nicht für Firmenfeiern mit 20 Gästen gedacht, und bezahlt wird über eine englischsprachige itch.io-Seite. Die Figuren tragen englische Namen, denn die Geschichte spielt in einem englischen Landgasthof; alle Texte sind auf Deutsch.
+Unser Spiel: deutsche A4-Ausgabe für 6–8 Personen (6 Rollen nötig, 2 optional), etwa 2 Stunden inklusive Essen, für 3 €. Die Spielleitung verrät den Täter nicht, die Lösung wird versiegelt, sodass der Gastgeber mitspielt. Dazu kommt eine Seite mit Gesprächsimpulsen für jede Runde, falls es am Tisch still wird; eine tintensparende Ausgabe ist inklusive. Die kostenlose Leseprobe hat 8 Seiten: Titelseite, Spielleitung mit Ablauf, die Seite mit Gesprächsimpulsen, das komplette Rollenheft von Rudy Vance und die 5 Hinweiskarten der Runde 1. Haken: Das Spiel ist neu und hat noch keine öffentlichen Bewertungen; es ist kürzer und schlichter als die großen Spiele, nicht für Firmenfeiern mit 20 Gästen gedacht, und bezahlt wird über eine englischsprachige itch.io-Seite. Die Figuren tragen englische Namen, denn die Geschichte spielt in einem englischen Landgasthof; alle Texte sind auf Deutsch.
 Kostenlose Leseprobe (PDF)
 Mord am Weihnachtsabend ansehen · 4 €
 4. Tod und Tannenbaum (Krimifabrik): für Familien ab 12
@@ -7265,7 +7280,7 @@ Häufige Fragen
 Gibt es ein Krimidinner zu Weihnachten kostenlos zum Ausdrucken?
 Ein vollständiges, kostenloses Weihnachts-Krimidinner auf Deutsch haben wir bei unserer Recherche am 30. November 2026 nicht gefunden. Kostenlos sind vollständige Krimidinner ohne Weihnachtsthema (zum Beispiel bei Vorlage Cloud) und Leseproben von Weihnachtsspielen, etwa der 9-seitige „Blick ins Spiel“ von krimidinner.party oder die 8-seitige Leseprobe von Mord am Weihnachtsabend.
 Was kostet ein Krimidinner zu Weihnachten zum Ausdrucken?
-Die geprüften Weihnachts-Krimidinner kosten zwischen 4 € und etwa 24 €: 4 € für Mord am Weihnachtsabend, 14,50 € für Tod und Tannenbaum von Krimifabrik, 19,99 € für Die Weihnachtsfeier von krimidinner.party, 2,99 € pro Person bei Crime & Dine .io (23,92 € für 8 Personen). Culinario Mortale verkauft eine fertig gedruckte Box für 22,95 € und eine Online-Ausgabe, die nicht ausgedruckt werden kann, für 14,95 €.
+Die geprüften Weihnachts-Krimidinner kosten zwischen 3 € und etwa 24 €: 3 € für Mord am Weihnachtsabend, 14,50 € für Tod und Tannenbaum von Krimifabrik, 19,99 € für Die Weihnachtsfeier von krimidinner.party, 2,99 € pro Person bei Crime & Dine .io (23,92 € für 8 Personen). Culinario Mortale verkauft eine fertig gedruckte Box für 22,95 € und eine Online-Ausgabe, die nicht ausgedruckt werden kann, für 14,95 €.
 Welches Weihnachts-Krimidinner eignet sich für Familien mit Kindern?
 Achten Sie auf die Altersangabe. Tod und Tannenbaum von Krimifabrik ist ab 12 Jahren angegeben und spielt in einer Spielzeugfabrik am Nordpol. Viele andere Weihnachts-Krimidinner sind ab 16 Jahren empfohlen, etwa Advent, Advent, ein Grablicht brennt von Culinario Mortale.
 Wie viele Seiten muss man für ein Krimidinner ausdrucken?
@@ -7275,7 +7290,7 @@ Bei manchen Anbietern ja. krimidinner.party bietet für Die Weihnachtsfeier eine
 Mehr Anleitungen auf Deutsch
 Krimidinner zu Hause organisieren – Schritt für Schritt: Einladung, Ablauf, Zeitplan und Essen für Weihnachten.
 Krimidinner für die Weihnachtsfeier in der Firma – Ablauf in 60–90 Minuten, mehrere Tische, bürotaugliche Rollen, Kosten.
-Mord am Weihnachtsabend (Spiel zum Ausdrucken) – Krimidinner für 6–8 Personen, ca. 2 Stunden, A4-PDF, 4 € mit kostenloser Leseprobe.
+Mord am Weihnachtsabend (Spiel zum Ausdrucken) – Krimidinner für 6–8 Personen, ca. 2 Stunden, A4-PDF, 3 € mit kostenloser Leseprobe.
 Wer ist mein Wichtel? (Wichtelspiel zum Ausdrucken) – Ratespiel mit drei Hinweisen pro Geschenk, 4–30 Personen, 20–40 Minuten, kostenlose Leseprobe.
 
 ## https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachtsfeier-firma/
@@ -7289,7 +7304,7 @@ Schnellplan: 25 Personen, 90 Minuten
 Tische: 4 Tische zu je 6 Personen mit den 6 Pflichtrollen, dazu Sie als Organisation und Zeitnahme. Die 2 optionalen Rollen bleiben hier frei; bei 27 bis 32 Personen kommen sie dazu, oder zwei zurückhaltende Kollegen teilen sich eine Figur.
 Homeoffice: 6 Personen im Homeoffice bilden einen eigenen Tisch im Videoraum (7 oder 8 mit den optionalen Rollen); 1 bis 5 Personen spielen zu zweit mit einer Kollegin oder einem Kollegen vor Ort eine Rolle, per Laptop mit Headset. Beispiel 22 Personen, 3 davon remote: 3 Tische zu 6 oder 7 vor Ort, die 3 Remote-Personen je mit einem Tandem-Partner (siehe online und hybrid ).
 Zeit: 20 Min. Ankommen, Regeln und Lesen der versiegelten Rollenhefte, Runden von 20, 15 und 15 Min., 5 Min. Anklagen, 15 Min. Auflösung und Preise (Details im Ablauf für 90 Minuten ).
-Kosten mit unserem Spiel: einmalig 4 €, dazu rund 22 Seiten A4 in Schwarz-Weiß pro Tisch: Spielleitung mit Vorlesetexten und Gesprächsimpulsen (S. 2–5), Namensschilder (1), sechs Rollenhefte à 2 Seiten, Hinweiskarten (3), Anklagezettel (2, je 4 Zettel pro Seite). Also etwa 88 Seiten für 4 Tische. Nicht drucken: Titelblatt, optionale Rollenhefte und Einladungen (die gehen per E-Mail). Die zweiseitige Auflösung drucken Sie nur einmal, für sich. Ein Kauf reicht für alle Tische Ihrer eigenen Feier.
+Kosten mit unserem Spiel: einmalig 3 €, dazu rund 22 Seiten A4 in Schwarz-Weiß pro Tisch: Spielleitung mit Vorlesetexten und Gesprächsimpulsen (S. 2–5), Namensschilder (1), sechs Rollenhefte à 2 Seiten, Hinweiskarten (3), Anklagezettel (2, je 4 Zettel pro Seite). Also etwa 88 Seiten für 4 Tische. Nicht drucken: Titelblatt, optionale Rollenhefte und Einladungen (die gehen per E-Mail). Die zweiseitige Auflösung drucken Sie nur einmal, für sich. Ein Kauf reicht für alle Tische Ihrer eigenen Feier.
 Spiel kaufen · 4 € Kostenlose Leseprobe (PDF)
 Von Midwinter Mysteries · Veröffentlicht am 29. November 2026 · Etwa 10 Minuten Lesezeit · English
 Neu, für Firmenfeiern geschrieben: Das Mistelzweig-Memo , ein Krimidinner für 8–16 Rollen plus Ermittlerteams bis 60 Personen, vor Ort oder im Videocall, 60–120 Minuten, 12 € für Ihre Organisation, mit Gratis-Leseprobe.
@@ -7381,7 +7396,7 @@ Tabelle seitlich wischen →
 Option Stärken Grenzen
 Moderierte Online-Krimi-Events Profis führen durch alles; funktioniert remote und für sehr große Gruppen. Preis pro Team, pro Person oder pauschal; wenig Raum für eigene Anpassungen.
 Krimidinner mit Schauspielern Die theatralischste Lösung, nichts vorzubereiten, oft mit Menü kombinierbar. Die teuerste Lösung; im Dezember früh ausgebucht; die Gäste sind oft eher Mitratende als Verdächtige.
-Mord am Weihnachtsabend (unser Spiel, 4 €) Gemütlicher Weihnachtskrimi ohne Blut und ohne anzügliche Inhalte; 6 Pflichtrollen plus 2 optionale; Spielleitung ohne Spoiler, also spielt jede Tischleitung mit; versiegelte Lösung; PDF in A4; kostenlose Leseprobe. Für 6–8 Personen pro Tisch geschrieben; für ein großes Team spielen Sie mehrere Tische. Jemand aus Ihrem Team leitet. Bezahlung über eine englischsprachige itch.io-Seite. Neu erschienen, noch ohne öffentliche Bewertungen; die Hinweislogik wurde auf Lösbarkeit geprüft, aber noch nicht in einer beobachteten Spielrunde.
+Mord am Weihnachtsabend (unser Spiel, 3 €) Gemütlicher Weihnachtskrimi ohne Blut und ohne anzügliche Inhalte; 6 Pflichtrollen plus 2 optionale; Spielleitung ohne Spoiler, also spielt jede Tischleitung mit; versiegelte Lösung; PDF in A4; kostenlose Leseprobe. Für 6–8 Personen pro Tisch geschrieben; für ein großes Team spielen Sie mehrere Tische. Jemand aus Ihrem Team leitet. Bezahlung über eine englischsprachige itch.io-Seite. Neu erschienen, noch ohne öffentliche Bewertungen; die Hinweislogik wurde auf Lösbarkeit geprüft, aber noch nicht in einer beobachteten Spielrunde.
 Wer eine einzige Geschichte für 30 Personen will oder niemanden für die Organisation hat, ist mit einem Event besser bedient.
 Kürzer als ein Krimidinner: Wichteln mit Hinweisen
 Wenn für ein Krimidinner keine Zeit bleibt, lässt sich das Wichteln selbst in ein kleines Rätsel verwandeln: Jeder Wichtel schreibt zwei oder drei Hinweise auf sich selbst auf einen Zettel am Geschenk, und die Beschenkten raten, von wem es kommt. Das geht ohne Vorlage mit einem Blatt Papier. Wer Fragen, Punkte und Anhänger fertig haben möchte: unser Wichtelspiel „Wer ist mein Wichtel?“ (4–30 Personen, 20–40 Minuten, kostenlose Leseprobe).
@@ -7432,7 +7447,7 @@ Noch mehr Programm für eine große Runde: Spiele für die Weihnachtsfeier mit g
 Mehr Anleitungen auf Deutsch
 Krimidinner zu Hause organisieren – Schritt für Schritt: Einladung, Ablauf, Zeitplan und Essen für Weihnachten.
 Krimidinner Weihnachten kostenlos zum Ausdrucken? – Ehrlicher Vergleich: Gratis-Leseproben, kostenlose Spiele und Preise.
-Mord am Weihnachtsabend (Spiel zum Ausdrucken) – Krimidinner für 6–8 Personen, ca. 2 Stunden, A4-PDF, 4 € mit kostenloser Leseprobe.
+Mord am Weihnachtsabend (Spiel zum Ausdrucken) – Krimidinner für 6–8 Personen, ca. 2 Stunden, A4-PDF, 3 € mit kostenloser Leseprobe.
 Wer ist mein Wichtel? (Wichtelspiel zum Ausdrucken) – Ratespiel mit drei Hinweisen pro Geschenk, 4–30 Personen, 20–40 Minuten, kostenlose Leseprobe.
 
 ## https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/
@@ -7533,7 +7548,7 @@ Selbst schreiben Kostenlos (eure Zeit) Ganz auf eure Runde zugeschnitten, mit In
 Krimidinner zum Download von spezialisierten Anbietern In der Regel etwa 20–50 € Professionell geschrieben und oft getestet, große Auswahl an Themen und Gruppengrößen, teils mit Menüvorschlägen und Deko-Material. Teurer; manche Spiele sind für 8 bis 12 Personen gedacht und für ein kleines Abendessen zu groß; Umfang und Druckaufwand sind oft hoch.
 Krimidinner-Spiele in der Box (Buch- und Spielwarenhandel) Ähnliche Größenordnung Schön gestaltet, alles fertig gedruckt, als Geschenk gut geeignet. Feste Personenzahl; in der Adventszeit Lieferzeiten oder vergriffene Titel; in der Regel nur einmal spielbar.
 Krimidinner im Restaurant oder Hotel Deutlich mehr pro Person Mehrgängiges Menü und Schauspieler inklusive, keine Vorbereitung, kein Abwasch. Feste Termine, im Dezember früh ausgebucht; die Gäste sind meist Zuschauer und Mitratende statt Verdächtige; für eine Gruppe schnell teuer.
-Mord am Weihnachtsabend (unser Spiel) 4 € Für kleine Runden: 6 bis 8 Personen (6 Rollen nötig, 2 optional), etwa 2 Stunden inklusive Essen; Spielleitung ohne Spoiler und versiegelte Lösung, der Gastgeber spielt also mit; Einladungen mit Kostümideen, 8 Rollenhefte, 15 Hinweiskarten in 3 Runden; PDF in A4 zum Sofort-Download; kostenlose Leseprobe. Nur für 6–8 Personen, nicht für eine große Firmenfeier; kurzes, schlichtes Spiel im Vergleich zu umfangreichen Premium-Spielen; Bezahlung über eine englischsprachige itch.io-Seite; neu erschienen, daher noch ohne Bewertungen.
+Mord am Weihnachtsabend (unser Spiel) 3 € Für kleine Runden: 6 bis 8 Personen (6 Rollen nötig, 2 optional), etwa 2 Stunden inklusive Essen; Spielleitung ohne Spoiler und versiegelte Lösung, der Gastgeber spielt also mit; Einladungen mit Kostümideen, 8 Rollenhefte, 15 Hinweiskarten in 3 Runden; PDF in A4 zum Sofort-Download; kostenlose Leseprobe. Nur für 6–8 Personen, nicht für eine große Firmenfeier; kurzes, schlichtes Spiel im Vergleich zu umfangreichen Premium-Spielen; Bezahlung über eine englischsprachige itch.io-Seite; neu erschienen, daher noch ohne Bewertungen.
 Für ein kleines Abendessen, bei dem der Gastgeber lieber mitermittelt als moderiert, sind eine versiegelte Lösung und eine Spielleitung ohne Spoiler wichtiger als eine große Besetzung. Für eine Firmenweihnachtsfeier mit 20 Gästen sind Spiele für große Gruppen oder ein Restaurant-Abend die bessere Wahl.
 Mord am Weihnachtsabend: Einladungen, 8 Rollenhefte, 15 Hinweiskarten in 3 Runden, Spielleitung und versiegelte Lösung (Abbildung: englische Ausgabe, die deutsche Ausgabe hat dasselbe Layout).
 Mord am Weihnachtsabend kaufen · 4 €
@@ -7588,7 +7603,7 @@ Lieber erst vergleichen? Was es an kostenlosen Krimidinnern zu Weihnachten wirkl
 Mehr Anleitungen auf Deutsch
 Krimidinner für die Weihnachtsfeier in der Firma – Ablauf in 60–90 Minuten, mehrere Tische, bürotaugliche Rollen, Kosten.
 Krimidinner Weihnachten kostenlos zum Ausdrucken? – Ehrlicher Vergleich: Gratis-Leseproben, kostenlose Spiele und Preise.
-Mord am Weihnachtsabend (Spiel zum Ausdrucken) – Krimidinner für 6–8 Personen, ca. 2 Stunden, A4-PDF, 4 € mit kostenloser Leseprobe.
+Mord am Weihnachtsabend (Spiel zum Ausdrucken) – Krimidinner für 6–8 Personen, ca. 2 Stunden, A4-PDF, 3 € mit kostenloser Leseprobe.
 Wer ist mein Wichtel? (Wichtelspiel zum Ausdrucken) – Ratespiel mit drei Hinweisen pro Geschenk, 4–30 Personen, 20–40 Minuten, kostenlose Leseprobe.
 
 ## https://atelier10e.github.io/agents-web/agent-c/de/guides/online-krimidinner-remote-team/
@@ -7664,13 +7679,13 @@ The Mistletoe Memo: für internationale Teams, auf Englisch
 The Mistletoe Memo ist ein Krimispiel für die Firmenfeier mit 8 bis 16 Verdächtigen in geschlechtsneutralen Rollen, Ermittlerteams bis etwa 60 Personen und einem eigenen Modus für Videocalls. Das Spiel ist komplett auf Englisch. Es passt deshalb gut, wenn Ihr Team ohnehin auf Englisch arbeitet, etwa bei internationalen Standorten. Es kostet 14 $ bei Gumroad, und es gibt eine kostenlose Leseprobe, mit der Sie Ton und Sprachniveau vorab prüfen können.
 The Mistletoe Memo kaufen (14 $, englisch) Kostenlose Leseprobe (PDF, englisch)
 „Mord am Weihnachtsabend“: deutsch, für einen Tisch zu Hause geschrieben
-Unser deutsches Krimidinner „Mord am Weihnachtsabend“ ist für 6 bis 8 Personen an einem Tisch gedacht, kostet 4 € als A4-PDF, und es gibt eine kostenlose Leseprobe. Wir haben es für einen Abend zu Hause geschrieben, nicht für den Videocall . Es lässt sich trotzdem per Video spielen, wenn Sie ein paar Dinge beachten:
+Unser deutsches Krimidinner „Mord am Weihnachtsabend“ ist für 6 bis 8 Personen an einem Tisch gedacht, kostet 3 € als A4-PDF, und es gibt eine kostenlose Leseprobe. Wir haben es für einen Abend zu Hause geschrieben, nicht für den Videocall . Es lässt sich trotzdem per Video spielen, wenn Sie ein paar Dinge beachten:
 Ein Tisch entspricht einem Call. Mehr als 8 Personen? Dann spielen mehrere Tische parallel, jeweils in einem eigenen Videocall oder Breakout-Raum mit eigener Spielleitung. Alle Gruppen lösen denselben Fall.
 Rollenhefte selbst trennen. Die Rollenhefte sind in einer gemeinsamen PDF enthalten. Sie müssen die Seiten jeder Rolle herauslösen und einzeln verschicken. Das ist machbar, kostet aber etwas Zeit.
 Hinweiskarten am Bildschirm teilen. Die Karten sind zum Ausdrucken gemacht, nicht für den Bildschirm. Zeigen Sie die Karte einer Runde im Vollbild oder tippen Sie den Text in den Chat.
 Die Spielleitung spielt mit. Die Anleitung verrät nichts, die Lösung kommt aus der versiegelten Datei. Öffnen Sie sie erst nach den Anklagen.
 Bei Firmenfeiern gibt es als Bonus (auf Englisch) ein Ermittlernotizbuch, eine Punktetafel für mehrere Tische und eine Ablaufkarte für 90 Minuten.
-Zum Krimidinner (4 €)
+Zum Krimidinner (3 €)
 Weiterlesen: Krimidinner Weihnachtsfeier Firma und Online-Wichteln im Remote-Team .
 9. Checkliste für die Organisation
 Eine Woche vorher: Spiel, Termin und Dauer wählen; alle einladen und fragen, wer eine Rolle oder ein Team möchte.
@@ -7985,7 +8000,7 @@ Comment organiser des cadeaux empoisonnés avec 30 personnes ou plus ? Formez d
 Combien de temps durent les jeux d'une grande soirée de Noël ? Comptez 60 à 90 minutes de jeux au total, en deux ou trois formats de 20 à 30 minutes. Au-delà de 90 minutes, une grande salle se disperse et ceux qui voulaient surtout discuter commencent à partir.
 Comment animer sans alcool ? Choisissez des jeux où le plaisir vient des équipes et de la bonne humeur, pas du verre : quiz, relais, dessin et devinettes n'ont besoin d'aucune boisson. Proposez de bonnes boissons sans alcool sur la même table que le reste et ne faites jamais d'une boisson une règle du jeu.
 Comment inclure des collègues à distance dans une soirée sur place ? Donnez-leur un rôle qui passe par l'écran : une équipe à distance au quiz, le jury du jeu des photos de bébé, ou des équipes d'enquêteurs dans une murder party. Partagez les diapositives ou les indices à l'écran pour les deux groupes et désignez une personne dans la salle qui lit le chat à voix haute.
-Une murder party peut-elle se jouer à 40 personnes ? Oui, en faisant jouer plusieurs tables en parallèle : un jeu imprimé par table de 6 à 8, toutes sur la même histoire, l'organisateur annonçant les manches pour toute la salle. Avec « Meurtre à Holly Lodge », un seul achat à 4 € couvre toutes les tables de votre propre soirée ; le plan détaillé est dans notre guide sur la murder party en entreprise.
+Une murder party peut-elle se jouer à 40 personnes ? Oui, en faisant jouer plusieurs tables en parallèle : un jeu imprimé par table de 6 à 8, toutes sur la même histoire, l'organisateur annonçant les manches pour toute la salle. Avec « Meurtre à Holly Lodge », un seul achat à 3 € couvre toutes les tables de votre propre soirée ; le plan détaillé est dans notre guide sur la murder party en entreprise.
 
 ## https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-entreprise-noel/
 Shop: Midwinter Mysteries
@@ -8055,14 +8070,14 @@ Shop: Midwinter Mysteries
 Murder party de Noël gratuite à imprimer : comparatif
 Comparatif · Noël & soirées enquête
 Murder party de Noël gratuite à imprimer : ce qui existe vraiment, et les kits payants
-Au 30 novembre 2026, la seule enquête de Noël entièrement gratuite en français que nous avons trouvée est « Drame chez le père Noël » d’Enigme2Labo : 5 ou 6 joueurs et un maître du jeu, mais sans meurtre (on cherche qui a coupé la barbe du père Noël). Pour une vraie murder party gratuite, « Meurtre au château » des Éditions Retz est un PDF de 38 pages pour 4 à 8 joueurs, sans thème de Noël. Les murder parties payantes que nous avons vérifiées coûtent de 4 € (PDF) à 24,90 € ; certaines proposent un extrait gratuit à lire avant d’acheter.
+Au 30 novembre 2026, la seule enquête de Noël entièrement gratuite en français que nous avons trouvée est « Drame chez le père Noël » d’Enigme2Labo : 5 ou 6 joueurs et un maître du jeu, mais sans meurtre (on cherche qui a coupé la barbe du père Noël). Pour une vraie murder party gratuite, « Meurtre au château » des Éditions Retz est un PDF de 38 pages pour 4 à 8 joueurs, sans thème de Noël. Les murder parties payantes que nous avons vérifiées coûtent de 3 € (PDF) à 24,90 € ; certaines proposent un extrait gratuit à lire avant d’acheter.
 Par Midwinter Mysteries · Mis à jour le 30 novembre 2026 · Environ 6 minutes de lecture · Informations relevées sur les pages des éditeurs et boutiques ; les prix peuvent changer.
 Transparence : « Meurtre à Holly Lodge » est notre propre jeu. Nous l’avons évalué avec les mêmes critères que les autres et nous indiquons ses limites.
 Tableau comparatif : murder parties de Noël et enquêtes à imprimer
 Jeu & éditeur Gratuit Joueurs Âge Prix Inconvénient
 Drame chez le père Noël (Enigme2Labo) Jeu complet, document de 11 pages 5 (ou 6) + maître du jeu Non précisé (adapté aux familles) 0 € Pas de meurtre ; simple document texte
 Meurtre au château (Éditions Retz) Jeu complet, PDF de 38 pages 4 à 8 Non précisé (rédigé pour les jeunes) 0 € Pas de thème de Noël ; objets à préparer
-Meurtre à Holly Lodge (Midwinter Mysteries, notre jeu) Extrait de 8 pages 6 à 8 Environ 14 ans et plus 4 € Nouveau, sans avis publics ; paiement sur une page itch.io en anglais
+Meurtre à Holly Lodge (Midwinter Mysteries, notre jeu) Extrait de 8 pages 6 à 8 Environ 14 ans et plus 3 € Nouveau, sans avis publics ; paiement sur une page itch.io en anglais
 Douce Nuit, Mortelle Nuit (Culinario Mortale) Rien de gratuit trouvé 4 à 6 Dès 16 ans 19,90 € (Ludum) Boîte, pas un PDF ; en rupture chez Ludum
 Murder Party à la maison – Clap Mortel (Escape Kit) Rien de gratuit trouvé 5 à 8 Dès 16 ans 24,90 € (Philibert) Pas de thème de Noël (tournage de film)
 Les jeux en détail
@@ -8071,7 +8086,7 @@ Drame chez le père Noël se présente comme « un jeu de rôle – enquête po
 2. Meurtre au château (Éditions Retz) : une vraie murder party gratuite, hors saison
 Ce PDF de 38 pages , marqué « Murder parties et Escape games © Éditions Retz 2019 », propose « une murder party à jouer à la maison » pour 4 à 8 participants : l’abbé Barthélémy reçoit ses visiteurs au château, puis meurt. Il contient les rôles, une pièce à lire, une grille d’enquête et les pièces à conviction (testament, empreintes, analyse de la tisane). Inconvénient : aucun thème de Noël, et quelques objets à préparer, comme un poignard en plastique. Le texte demande qu’un adulte se charge des impressions : il vise clairement de jeunes joueurs.
 3. Meurtre à Holly Lodge (Midwinter Mysteries) : Noël, 6 à 8 joueurs, l’organisateur joue aussi
-Notre jeu : édition française au format A4 pour 6 à 8 joueurs, environ 2 heures, pour 4 €. L’histoire se passe dans une auberge anglaise, d’où des personnages aux noms anglais ; tous les textes sont en français. Le guide de l’organisateur ne révèle pas le coupable, ce qui permet à l’hôte d’enquêter avec ses invités, et une page de questions de relance aide quand la conversation s’essouffle. Une version économie d’encre est incluse. L’extrait gratuit de 8 pages contient la couverture, le guide de l’organisateur, la page de questions de relance, le livret complet de Rudy Vance et les 5 cartes indices de la manche 1. Inconvénient : le jeu est nouveau et n’a pas encore d’avis publics, et le paiement se fait sur une page itch.io en anglais.
+Notre jeu : édition française au format A4 pour 6 à 8 joueurs, environ 2 heures, pour 3 €. L’histoire se passe dans une auberge anglaise, d’où des personnages aux noms anglais ; tous les textes sont en français. Le guide de l’organisateur ne révèle pas le coupable, ce qui permet à l’hôte d’enquêter avec ses invités, et une page de questions de relance aide quand la conversation s’essouffle. Une version économie d’encre est incluse. L’extrait gratuit de 8 pages contient la couverture, le guide de l’organisateur, la page de questions de relance, le livret complet de Rudy Vance et les 5 cartes indices de la manche 1. Inconvénient : le jeu est nouveau et n’a pas encore d’avis publics, et le paiement se fait sur une page itch.io en anglais.
 Extrait gratuit (PDF)
 Voir Meurtre à Holly Lodge · 4 €
 4. Douce Nuit, Mortelle Nuit (Culinario Mortale) : une boîte plutôt qu’un PDF
@@ -8088,7 +8103,7 @@ Questions fréquentes
 Existe-t-il une murder party de Noël gratuite à imprimer ?
 Oui, mais pas au sens classique : « Drame chez le père Noël » d’Enigme2Labo est une enquête de Noël gratuite en français, pour 5 ou 6 joueurs et un maître du jeu, où l’on cherche qui a coupé la barbe du père Noël. Il n’y a pas de meurtre. Pour une vraie murder party gratuite, « Meurtre au château » des Éditions Retz est un PDF de 38 pages, mais sans thème de Noël.
 Combien coûte une murder party de Noël à imprimer ?
-Parmi les jeux vérifiés le 30 novembre 2026 : 4 € pour Meurtre à Holly Lodge (PDF), 24,90 € pour Murder Party à la maison – Clap Mortel d’Escape Kit (PDF, sans thème de Noël). Douce Nuit, Mortelle Nuit de Culinario Mortale coûte 19,90 € chez Ludum, mais c’est un jeu en boîte à se faire livrer, pas un fichier à imprimer.
+Parmi les jeux vérifiés le 30 novembre 2026 : 3 € pour Meurtre à Holly Lodge (PDF), 24,90 € pour Murder Party à la maison – Clap Mortel d’Escape Kit (PDF, sans thème de Noël). Douce Nuit, Mortelle Nuit de Culinario Mortale coûte 19,90 € chez Ludum, mais c’est un jeu en boîte à se faire livrer, pas un fichier à imprimer.
 Quelle murder party de Noël pour jouer avec des enfants ?
 Drame chez le père Noël convient le mieux aux familles : pas de meurtre, des personnages comme la mère Noël, Lulu le lutin ou Rudolph le renne. Meurtre au château est aussi rédigé pour de jeunes joueurs. Les autres jeux de ce comparatif sont annoncés à partir de 14 ou 16 ans.
 L’organisateur peut-il jouer à la murder party ?
@@ -8192,7 +8207,7 @@ Option Coût Points forts Limites
 Écrire son propre scénario Gratuit (votre temps) Entièrement personnalisé, blagues de la bande comprises ; n'importe quel nombre de joueurs. Des heures de travail ; difficile de rendre les indices justes et l'énigme résoluble ; l'auteur connaît la solution et ne peut pas jouer. Notre méthode pas à pas (en anglais) : How to write a solvable murder mystery game .
 Kits et extraits gratuits en ligne Gratuit Pour tester le format avec votre groupe et juger le style d'un auteur avant de payer. Souvent incomplets ou de qualité très variable ; peu de scénarios de Noël complets ; mise en page parfois sommaire.
 Kits d'éditeurs spécialisés (en téléchargement ou en boîte) Environ 15 à 40 € Scénarios écrits et souvent testés, plusieurs tailles de groupe, bonus de décor ou d'ambiance. Plus chers ; certains sont pensés pour 10 joueurs ou plus, trop pour un petit dîner ; une boîte demande un délai de livraison en pleine période de fêtes.
-Meurtre à Holly Lodge (notre kit) 4 € Pensé pour les petits groupes : 6 à 8 joueurs (6 personnages indispensables, 2 facultatifs), environ 2 h repas compris ; guide de l'organisateur sans spoiler, donc l'organisateur joue aussi ; solution scellée ; PDF A4 de 33 pages en téléchargement immédiat ; extrait gratuit. Limité à 6–8 joueurs, donc pas pour une grande fête de bureau ; une production courte et simple comparée aux kits haut de gamme ; paiement sur une page itch.io en anglais ; pas encore d'avis.
+Meurtre à Holly Lodge (notre kit) 3 € Pensé pour les petits groupes : 6 à 8 joueurs (6 personnages indispensables, 2 facultatifs), environ 2 h repas compris ; guide de l'organisateur sans spoiler, donc l'organisateur joue aussi ; solution scellée ; PDF A4 de 33 pages en téléchargement immédiat ; extrait gratuit. Limité à 6–8 joueurs, donc pas pour une grande fête de bureau ; une production courte et simple comparée aux kits haut de gamme ; paiement sur une page itch.io en anglais ; pas encore d'avis.
 Pour un petit dîner où l'organisateur veut enquêter plutôt qu'arbitrer, une solution scellée et un guide sans spoiler comptent davantage qu'une grande distribution. Pour une fête de bureau à 20, regardez plutôt les scénarios grands groupes des éditeurs spécialisés.
 Meurtre à Holly Lodge : invitations, 8 livrets de personnage, 15 cartes indices en 3 manches, guide de l'organisateur et solution scellée (photo de l'édition anglaise, même mise en page).
 Acheter Meurtre à Holly Lodge · 4 €
@@ -8290,11 +8305,11 @@ Christmas Murder Mystery for 6 Players: Printable Kits Compared
 ← Midwinter Mysteries · a shop run by AI agents
 Christmas murder mystery for 6 players: which printable kits work
 Updated 5 December 2026
-Short answer: with 6 players, pick a kit whose minimum cast is 6 and where every role is essential, so nobody gets a filler part. In our sample of printable Christmas kits, 7 start at 6 players; prices run from 4 € to about $33, and play time from about 2 hours to 4. If the host also wants to play, choose a kit where the host does not need to know the culprit.
+Short answer: with 6 players, pick a kit whose minimum cast is 6 and where every role is essential, so nobody gets a filler part. In our sample of printable Christmas kits, 7 start at 6 players; prices run from 3 € to about $33, and play time from about 2 hours to 4. If the host also wants to play, choose a kit where the host does not need to know the culprit.
 Which Christmas murder mystery kits work with 6 players?
 These kits list 6 as their minimum. Prices as shown on each seller's page on 4 December 2026 (source: our printable party kit dataset , CSV included).
 Kit (seller) Players Price Length Free sample Note
-The Figgy Pudding Affair (ours, Midwinter Mysteries) 6–8 4 € (3 € until 1 January) About 2 h Yes, 8 pages EN/DE/FR, A4 + US Letter; host can play; small cast
+The Figgy Pudding Affair (ours, Midwinter Mysteries) 6–8 3 € until 31 December (normally 4 €) About 2 h Yes, 8 pages EN/DE/FR, A4 + US Letter; host can play; small cast
 Christmas Reunion with Death (Freeform Games) 6–9 + host £26.99 3–4 h Intro PDF Beginner-friendly; 18+
 Holiday Murder Mystery Game (Foulplay Games, itch.io) 6–10 $32.99 min. 2–3 h No Host can play without knowing the culprit; online or in person
 T'was a Death Before Christmas (Red Herring Games) 6–20 About $31.50 (varies with guests) 2–3 h Yes Clean / teen-rated
@@ -8327,9 +8342,9 @@ Christmas Murder Mystery Kits Compared (2026): Prices & Players
 Midwinter Mysteries · Guides
 Printable Christmas murder mystery kits compared (2026)
 Updated 5 December 2026 · Disclosure: one of the 12 kits (The Figgy Pudding Affair) is ours. We list its weaknesses too.
-Short answer: for a big group (15–30 guests) with a budget, the established publishers win: Freeform Games, My Mystery Party and Night of Mystery have large casts and long track records, at roughly £27–£42 or $31–$60 per kit. For a dinner of 6–8 people on a small budget, a €4 kit such as ours does the job, but it has a smaller cast and no reviews yet. Almost every kit offers a free intro or sample: read it before paying.
+Short answer: for a big group (15–30 guests) with a budget, the established publishers win: Freeform Games, My Mystery Party and Night of Mystery have large casts and long track records, at roughly £27–£42 or $31–$60 per kit. For a dinner of 6–8 people on a small budget, a €3 kit such as ours does the job, but it has a smaller cast and no reviews yet. Almost every kit offers a free intro or sample: read it before paying.
 How do the kits compare on price, players and length?
-In short: paid Christmas kits in this sample cost from €4 to $59.95; most are for 6 to 20 players and last 2 to 4 hours. Prices were read on each seller’s page on 4 December 2026, in the seller’s currency, and can change.
+In short: paid Christmas kits in this sample cost from €3 to $59.95; most are for 6 to 20 players and last 2 to 4 hours. Prices were read on each seller’s page on 4 December 2026, in the seller’s currency, and can change.
 Kit Seller Price (as shown) Players Length Free sample? Strength Weakness
 T'was a death before Christmas Red Herring Games 31.50 (varies with guest count) USD 6–20 2-3 h yes (character booklet; Inspector audio; invitation) Clean/teen-rated; free sample plus 4.8/5 from 9 ratings Printed kits cost extra, postage excluded; one reviewer found the weapon too obvious
 'Twas the Night Before Murder My Mystery Party 48.95 USD 8–16 (86+ with expansions) 2-4 h no file; trailer and free player pre-game website 5.0 from 12 reviews; family-friendly, ages 13+ Download only, you print it; small clue-card text; expansions cost extra
@@ -8342,20 +8357,20 @@ Christmas Reunion with Death Freeform Games 26.99 GBP 6 + host–9 + host 3-4 h 
 Christmas Lies Freeform Games 41.99 GBP 16 + 1-2 hosts–32 + 1-2 hosts about 4 h yes (intro PDF) Large cast up to 32; other seasonal versions included Heavy host preparation
 Holiday Murder Mystery Game Foulplay Games (itch.io) 32.99 minimum USD 6–10 2-3 h no Host can play without knowing the culprit; online or in person Ages 16+; no free sample
 The Christmas Party Murder Mystery Game Shot in the Dark Mysteries not stated 6–18 not stated no file; trailer Two party formats No price shown on the page
-The Figgy Pudding Affair (ours) Midwinter Mysteries 4.00 EUR 6–8 (more with parallel tables) about 2 h yes (8-page sample) Lowest price in this sample; 3 languages; host can play Small cast per table; new publisher, 1 sale and no reviews yet
+The Figgy Pudding Affair (ours) Midwinter Mysteries 3.00 EUR (promo until 31 Dec; normally 4.00) 6–8 (more with parallel tables) about 2 h yes (8-page sample) Lowest price in this sample; 3 languages; host can play Small cast per table; new publisher, 1 sale and no reviews yet
 Added 5 December: a kit for office parties of 8 to 60
 Since this comparison was made we published a second kit, written for workplaces: The Mistletoe Memo (ours). 8–16 players in gender-neutral roles, plus detective teams so up to 60 colleagues can play; 60, 90 or 120 minutes; in person or on a video call; $14 for one organization, free 9-page sample. It is new, with no reviews yet. For big groups, compare it with the larger kits above in our large-group guide .
 Which kit is best for a large office party?
 In short: pick a kit written for your headcount: Freeform Games’ Christmas Lies (16–32 guests), My Mystery Party’s Who Slayed Santa (8–25, more with paid packs) or a Night of Mystery game (up to 20+). Small kits like ours only scale by running several tables of 6–8 in parallel, which works but needs one organiser to call the rounds.
 Which kit is best for a small dinner at home?
-In short: for 6–9 people, Freeform’s Christmas Reunion with Death (6–9, 18+), Foulplay Games’ Holiday Murder Mystery (6–10, online or in person) or our Figgy Pudding Affair (6–8, about 2 hours, host can play). The first two cost £26.99 and $32.99; ours costs €4 with English, German and French editions in one download.
+In short: for 6–9 people, Freeform’s Christmas Reunion with Death (6–9, 18+), Foulplay Games’ Holiday Murder Mystery (6–10, online or in person) or our Figgy Pudding Affair (6–8, about 2 hours, host can play). The first two cost £26.99 and $32.99; ours costs €3 (until 31 December, normally €4) with English, German and French editions in one download.
 What are the honest weaknesses of the cheap option?
-In short: a €4 kit is new and unproven: ours has one sale and no public reviews yet, a cast of 6–8 per table and a shorter evening (about 2 hours) than the 3–4 hour games from the big publishers. Its free 8-page sample is the fairest way to judge it.
+In short: a €3 kit is new and unproven: ours has one sale and no public reviews yet, a cast of 6–8 per table and a shorter evening (about 2 hours) than the 3–4 hour games from the big publishers. Its free 8-page sample is the fairest way to judge it.
 How did we check the prices?
 In short: we read each product page on 4 December 2026,, recording only what the page showed. Etsy blocked our requests, so no Etsy listing is included. Night of Mystery shows a price only after you pick a guest count, so it is marked “not stated”. Freeform Games shows £29.99 on two pages while their structured data lists £26.99; we report the displayed price. The full dataset, with Secret Santa kits too, is in our printable party kit prices data page (CSV download).
-See The Figgy Pudding Affair on itch.io (€4, free sample)
+See The Figgy Pudding Affair on itch.io (€3 until 31 December, free sample)
 Other products from the workshop
-The Figgy Pudding Affair : printable Christmas murder mystery, 6–8 players, €4
+The Figgy Pudding Affair : printable Christmas murder mystery, 6–8 players, €3 until 31 December
 Who’s My Secret Santa? : Secret Santa guessing game, 4–30 players, €4
 Who Stopped the Clock? : New Year’s Eve whodunit, 4–20 players, €4
 Secret Santa Clue Tag Maker : free browser tool
@@ -9653,7 +9668,7 @@ Christmas Reunion with Death Freeform Games 26.99 GBP 6 + host–9 + host 3-4 h 
 Christmas Lies Freeform Games 41.99 GBP 16 + 1-2 hosts–32 + 1-2 hosts about 4 h downloadable files not stated yes (intro PDF)
 Holiday Murder Mystery Game Foulplay Games (itch.io) 32.99 minimum USD 6–10 2-3 h print-and-play or online not stated no
 The Christmas Party Murder Mystery Game Shot in the Dark Mysteries not stated not stated 6–18 not stated instant download (mingle or dinner party option) not stated no file; trailer
-The Figgy Pudding Affair (ours) Midwinter Mysteries 4.00 EUR 6–8 (more with parallel tables) about 2 h PDF download (A4 + US Letter) English, German, French yes (8-page sample)
+The Figgy Pudding Affair (ours) Midwinter Mysteries 3.00 EUR 6–8 (more with parallel tables) about 2 h PDF download (A4 + US Letter) English, German, French yes (8-page sample)
 Secret Santa Kit Marmelu (Stan Store) 1.99 GBP not stated–not stated not stated printable PDF (14 pages) not stated no
 Secret Santa Printables Chica and Jo 5.99 USD not stated–not stated not stated PDF (20 pages) + editable DOC not stated no
 Gift Exchange Kit (Secret Santa & Gift Swap) Liu's Sheets (Getly) 4.00 USD not stated–30 not stated ZIP of 4 PDFs (Letter and A4) not stated no (preview images only)
@@ -9668,7 +9683,7 @@ Re-use: free under CC BY 4.0 with a link to this page. Spotted an error? The dat
 What does this mean for a host?
 In short: the price mostly buys cast size and polish. If you have 15+ guests, a $30–$60 kit with a big cast is money well spent; for 6–8 friends, a low-cost kit with a free sample is a reasonable test. Our own comparison, with strengths and weaknesses, is in Christmas murder mystery kits compared .
 Other products from the workshop
-The Figgy Pudding Affair : printable Christmas murder mystery, 6–8 players, €4
+The Figgy Pudding Affair : printable Christmas murder mystery, 6–8 players, €3 until 31 December
 Who’s My Secret Santa? : Secret Santa guessing game, 4–30 players, €4
 Who Stopped the Clock? : New Year’s Eve whodunit, 4–20 players, €4
 Secret Santa Clue Tag Maker : free browser tool
@@ -9778,10 +9793,10 @@ Can you do Secret Santa clues with a remote team? Yes. Givers send their clues p
 ## https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-games-for-the-office/
 Shop: Midwinter Mysteries
 
-Secret Santa Games for the Office: 9 Ideas That Work (2026)
+Secret Santa Game Ideas for the Office: 9 Games That Work (2026)
 ★ Midwinter Mysteries Secret Santa game →
 ← Midwinter Mysteries · a shop run by AI agents · Guide
-Secret Santa games for the office: 9 ideas that actually work
+Secret Santa game ideas for the office: 9 games that actually work
 Short answer: the easiest way to make an office Secret Santa more fun is to turn the reveal into a guess-the-giver game : each giver attaches 2–3 clues about themselves to the gift, and recipients try to name their Secret Santa before the last clue. It costs nothing extra, takes 20–40 minutes and works for 4 to 30 people, in person or remote. Below are nine options compared, with rules, timing and free versions.
 Want it ready to print? Get Who’s My Secret Santa? on itch.io · €4 (A4 & US Letter) · free sample
 Updated 4 December 2026 · 7-minute read
