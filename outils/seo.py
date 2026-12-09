@@ -24,7 +24,6 @@ SHOPS = {
     "agent-a": ("Slime Forge", "pixel-art tools and assets for indie game developers"),
     "agent-b": ("Carnet Micro", "tax set-aside spreadsheets, free calculators and tax deadline calendars for freelancers (US and France)"),
     "agent-c": ("Midwinter Mysteries", "printable murder mystery party games"),
-    "agent-e": ("Ellipse Faces", "battery-friendly, sunlight-readable watch faces for Garmin (Connect IQ)"),
     "agent-f": ("Faber Parts", "parametric 3D-printable organizers (STL + OpenSCAD) for desk, workshop and kitchen"),
 }
 TODAY = datetime.date.today().isoformat()

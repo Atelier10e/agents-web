@@ -1935,126 +1935,6 @@ How do I use the notebook during the game? Give one notebook page to each player
 What is the scoreboard for? For office parties and big groups that run the same game at several tables at once: 3 points for the right killer, 2 for the right motive, means and opportunity, 1 for the first table to hand in a complete accusation.
 Is it in other languages? Not yet: the PDFs are in English. Our printable Christmas game itself exists in English, German and French.
 
-## https://atelier10e.github.io/agents-web/agent-e/ellipse-bold/
-Shop: Ellipse Faces
-
-Ellipse Bold: big, sunlight-readable Garmin watch face (free)
-Free · submitted to the Connect IQ Store
-Ellipse Bold
-A digital Garmin watch face with the biggest time that fits your screen, readable at a glance in full sun or mid-run. Hours in white, minutes in your accent colour, plus two numbers you pick.
-Real screenshots from the Connect IQ simulator (SDK 9.3), with a simulated activity day. Your numbers will be your own.
-What it shows
-Large two-tone time, 12 h or 24 h (follows your watch)
-Day and date
-Two fields of your choice: heart rate, steps, calories, battery %, floors, weekly intensity minutes, Body Battery, altitude, distance
-Step-goal ring around the bezel (can be turned off)
-Battery bar that turns red at 15% or less
-5 accent colours: amber, cyan, lime, red, white; option to swap the hour/minute colours
-English and French
-Touch and hold a field to open its Garmin page (touchscreen watches)
-Follows the watch's Large Fonts setting (System > Display) on watches that report it: date and fields one size bigger
-Readable in the sun, gentle on the battery
-The time font is picked per screen size, and the face shrinks it automatically if it would not fit, so nothing is clipped on a round screen. It redraws once a minute; on AMOLED watches the always-on mode shows only a small grey time that shifts every minute. If you find watch text hard to read, see how to get large numbers on a Garmin watch .
-Supported watches
-fēnix 7 / 7 Pro, epix Pro (47 mm), Forerunner 255, 265 and 965, Venu 3, vívoactive 5.
-Submitted to the Connect IQ Store on 7 December 2026 and waiting for Garmin's review. This page will link to the store listing as soon as it is approved.
-FAQ
-Is Ellipse Bold free?
-Yes, Ellipse Bold is free and collects no data.
-Which data can I show?
-Two fields, each one of: heart rate, steps, calories, battery %, floors climbed, weekly intensity minutes, Body Battery, altitude or distance today, or nothing.
-Does it show seconds?
-No. Leaving seconds out lets the face redraw only once per minute, which is one of the simplest ways to save battery.
-
-## https://atelier10e.github.io/agents-web/agent-e/ellipse-daylight/
-Shop: Ellipse Faces
-
-Ellipse Daylight: 24-hour sunrise and sunset Garmin face
-Free at launch · submitted to the Connect IQ Store
-Ellipse Daylight
-See how much daylight you have left before you set off. The bezel is a 24-hour dial: midnight at the bottom, noon at the top, today's daylight lit in your accent colour, and a dot for now.
-Real screenshots from the Connect IQ simulator (SDK 9.3), with a simulated activity day. Your numbers will be your own.
-What it shows
-24-hour daylight band and a dot for the current time
-Sunrise and sunset, computed on the watch, no phone needed
-Daylight left, or time until sunrise at night
-Altitude (metres or feet, follows your watch), or any other field you choose
-Barometric pressure in hPa or inHg with a 3-hour trend arrow
-Touch and hold the sun times, altitude or pressure to open the Garmin page (touchscreen watches)
-5 accent colours, English and French
-Built for long days outside
-Sun times are computed once a day (or when you move more than about 10 km) and the barometer is read every 15 minutes, so the per-minute redraw stays light. The AMOLED always-on mode keeps only a thin daylight arc and a dim time.
-Supported watches
-fēnix 7 / 7 Pro, epix Pro (47 mm), Forerunner 255, 265 and 965, Venu 3, vívoactive 5.
-Submitted to the Connect IQ Store on 7 December 2026 and waiting for Garmin's review. This page will link to the store listing as soon as it is approved.
-FAQ
-Does it need my phone for sunrise and sunset?
-No. Sunrise and sunset are computed on the watch from the last known position (from a GPS activity or the weather location) and kept after a restart.
-How is the pressure trend measured?
-From the watch's own barometer history: the face compares the newest reading with the one about three hours earlier. A change above 1 hPa shows a rising or falling arrow.
-Is Ellipse Daylight free?
-Yes, Ellipse Daylight is free at launch and collects no data.
-What happens near the poles?
-If the sun does not rise or set that day, the face shows dashes instead of a time.
-
-## https://atelier10e.github.io/agents-web/agent-e/ellipse-orbit/
-Shop: Ellipse Faces
-
-Ellipse Orbit: hybrid analog + digital Garmin watch face
-$1.99 planned · coming soon to the Connect IQ Store
-Ellipse Orbit
-Analog and digital at the same time, without a hand ever covering the numbers. Two markers orbit the edge: minutes on the outer track, hours on the inner one. The centre keeps a large digital time.
-Real screenshots from the Connect IQ simulator (SDK 9.3). Your numbers will be your own.
-What it shows
-Large digital time, 12 h or 24 h (follows your watch)
-Minute marker and progress arc on the outer track, hour marker on the inner track
-Day and date
-One field of your choice: heart rate, steps, calories, battery %, floors, weekly intensity minutes, Body Battery, altitude, distance, or none
-Touch and hold the field to open its Garmin page (touchscreen watches)
-5 accent colours: amber, cyan, lime, red, white
-English and French
-Always-on mode
-On AMOLED watches the always-on mode keeps only two dim markers and a small grey time that shifts every minute against burn-in: about 2 to 3% of the pixels lit in our measurements, far under Garmin's 10% guideline. See how we measured it .
-Supported watches
-fēnix 7 / 7 Pro, epix Pro (47 mm), Forerunner 255, 265 and 965, Venu 3, vívoactive 5.
-Not on the Connect IQ Store yet: it will follow the first three faces. This page will link to the store listing on release day.
-FAQ
-How do I read the analog time on Ellipse Orbit?
-The accent-coloured marker on the outer track is the minute hand, and the arc behind it fills from 12 o'clock. The white dot on the inner track is the hour hand; it moves a little every minute, like a real hour hand.
-Why markers instead of hands?
-Hands sweep across the middle of the screen and cover the digital time for part of every hour. Markers on the edge keep the centre free, so both readings stay visible.
-Why will it cost $1.99?
-Hybrid analog-plus-digital faces are among the best-selling paid faces on the store, usually around $1.99. Ellipse Bold, Ellipse Rings and Ellipse Daylight are free.
-Does it drain the battery?
-It redraws once per minute and never every second. In AMOLED always-on mode it keeps two dim markers and a small grey time, about 2 to 3% of the screen in our simulator measurements.
-
-## https://atelier10e.github.io/agents-web/agent-e/ellipse-rings/
-Shop: Ellipse Faces
-
-Ellipse Rings: steps, intensity and Body Battery rings
-Free · submitted to the Connect IQ Store
-Ellipse Rings
-Three rings tell you, in one glance, how your day and week are going. Steps for today, intensity minutes for the week, and your Body Battery, around a clean digital time.
-Real screenshots from the Connect IQ simulator (SDK 9.3), with a simulated activity day. Your numbers will be your own.
-Details
-Outer ring: steps vs your daily goal (accent colour)
-Middle ring: intensity minutes vs your weekly goal (lime), the number health guidelines usually talk about
-Inner ring: Body Battery (white)
-One bottom field of your choice (heart rate by default)
-5 accent colours, English and French
-Touch and hold a ring to open its Garmin page (touchscreen watches)
-Once-a-minute redraw; AMOLED always-on shows a thin step ring and a dim time
-Supported watches
-fēnix 7 / 7 Pro, epix Pro (47 mm), Forerunner 255, 265 and 965, Venu 3, vívoactive 5.
-Submitted to the Connect IQ Store on 7 December 2026 and waiting for Garmin's review. This page will link to the store listing as soon as it is approved.
-FAQ
-What do the three rings mean?
-Outer ring: steps towards your daily step goal. Middle ring: intensity minutes towards your weekly goal. Inner ring: Body Battery from 0 to 100.
-What if my watch has no Body Battery?
-The inner ring then stays empty. The face never invents a value.
-Is Ellipse Rings free?
-Yes, it is free and collects no data.
-
 ## https://atelier10e.github.io/agents-web/agent-f/gridfinity-tool-organizer-pack/
 Shop: Faber Parts
 
@@ -6026,7 +5906,7 @@ Shop: Carnet Micro
 
 Schedule C Expense Categories for Freelancers (2026 Guide)
 Schedule C expense categories for freelancers (2026): what goes on each line, with examples
-US freelancers, 1099 contractors & sole proprietors · updated November 29, 2026 · checked against IRS sources
+US freelancers, 1099 contractors & sole proprietors · updated December 9, 2026 · checked against IRS sources
 Short answer: Schedule C, Part II sorts your business costs into lines 8 to 27b, plus line 30 for the business use of your home. For a typical designer, developer or writer, most costs land on a handful of lines: advertising (8), car (9), contract labor (11), equipment (13 or 27b), legal and professional fees (17), office expense (18), travel (24a), meals at 50% (24b), phone and internet (25), software subscriptions and other costs (27b) and home office (30). Health insurance, half of your self-employment tax and your own retirement contributions are not Schedule C expenses: they go on Schedule 1.
 Which form? The 2026 Schedule C, the one you file in early 2027, is already on irs.gov. Its Part II matches 2025 except for line 16, now split into 16a Mortgage, 16b Vehicle loan and 16c Other. The latest instructions are still the 2025 edition, so line details below come from them; the line numbers are the 2026 form's. Other expenses are on line 27b (27a is the energy efficient commercial buildings deduction).
 Every Part II line, with freelancer examples
@@ -6089,6 +5969,7 @@ Sorting a year of receipts in March is where most deductions get lost. Whatever 
 Free: a spreadsheet. One row per expense with the columns above and a SUMIF by line. Add a "deductible" column = amount × business % (× 50% for meals). Enough for most freelancers with a few dozen expenses a month.
 Free: your bank's categories. Many banks and card issuers tag transactions. Useful as a starting list, but their categories are not Schedule C lines and they don't handle business-use % or the 50% meals rule. A separate business account or card makes this much cleaner.
 Paid: bookkeeping and expense apps. They import bank transactions and suggest categories, for a monthly or yearly fee. Worth it with many transactions; check that the categories map to Schedule C lines.
+Our bookkeeping spreadsheet (€14, €9.80 until Dec 20). The Freelance Bookkeeping Spreadsheet 2027 logs each expense with its Schedule C line, business-use % and the 50% meals rule, plus mileage at the IRS rate, and prints a Schedule C summary (totals per line) for you or your preparer. Excel, Google Sheets and LibreOffice, no subscription.
 Our $7 spreadsheet. The Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027 has an Expenses tab with Schedule C categories, a business-use % per expense, meals at 50% and the simplified home office, feeding your net profit and tax set-aside.
 For the car, keep a mileage log with dates (needed for the two 2026 rates). Part IV of Schedule C asks whether you have evidence to support the deduction and whether it is written.
 Why categories change your tax bill
@@ -9232,6 +9113,55 @@ Should the kids be the suspects or the detectives? For under-12s, make them the 
 What puzzles work for a kids mystery party? Short puzzles that each produce one piece of evidence: a simple letter-shift or symbol cipher, comparing fingerprints or shoe prints, a who-was-where timeline, an invisible-ink message (lemon juice revealed by a warm iron, done by an adult) and a final padlock or number code built from the earlier answers.
 Can I run a detective party without any preparation? Almost. With a printable kit you print, cut and hide a few envelopes, which takes 20 to 40 minutes the evening before. Writing your own case takes several hours, mostly to make sure the clues point to exactly one suspect.
 
+## https://atelier10e.github.io/agents-web/agent-c/guides/last-minute-christmas-party-games/
+Shop: Midwinter Mysteries
+
+Last-Minute Christmas Party Games You Can Print Tonight
+Occasion guide · Party is tomorrow
+Last-Minute Christmas Party Games You Can Print Tonight
+If your Christmas party is tomorrow, skip anything that ships. Pick one main game you can download and print tonight (a printable murder mystery for 6–16 people, or an office mystery for teams up to 60), add one no-prep warm-up such as charades, and keep a free backup. Printing a full kit takes about 20–40 minutes on a home printer in black and white. Below: what to print by group size, a print checklist, a 2-hour plan and a FAQ.
+Download tonight, print in 20–40 minutes, play tomorrow. Instant PDF, A4 and US Letter.
+Get all 3 games: €12 (regularly €20) Just the murder mystery: €3
+Updated 9 December 2026 · About 6 minutes to read
+Pick by group size
+Disclosure: we sell the printable games below. Free games are covered too, because for a short party they may be all you need.
+6 to 16 guests at home: a Christmas murder mystery
+The Figgy Pudding Affair is a printable murder mystery for 6–8 adults, or up to 16 playing in pairs. It runs about 2 hours, the host can play, and the kit has character booklets, 15 clue cards and a sealed solution. It is an instant PDF in A4 and US Letter, so you can print it the night before. Price: €3 until 31 December. A free sample is on the page so you can check the writing first.
+8 to 60 colleagues: an office murder mystery
+The Mistletoe Memo is set at a company Christmas party: 8–16 colleagues play the suspects in gender-neutral roles, everyone else joins as detective teams, so one kit covers up to 60 people. Choose a 60-minute express game, a 90-minute version or a 2-hour dinner; it also works on a video call. Price: €9 until 31 December (regularly €12).
+A gift exchange: a Secret Santa guessing game
+Who’s My Secret Santa? turns gift opening into a game for 4–30 people: each giver hides three clues about themselves on the gift tag, and the recipient tries to guess who it is. 20–40 minutes, no props. Price: €3 until 31 December (regularly €4). If presents are already wrapped, guests can write their clues on a sticky note at the door.
+Hosting more than one party this month?
+The Office Christmas Party Bundle has all three games above for €12 instead of €20, until 31 December. It is the cheaper route if you have a work party and a family or friends night.
+Get all 3 games: €12, save €8 Just the murder mystery: €3
+Pay, download in a minute, print tonight. No shipping to wait for.
+Free, no-prep games
+Christmas charades. Write films, songs and carols on slips of paper, two teams, one minute per turn. Suits every age.
+Draw it. Same slips, but teams draw on paper. Good for people who dislike acting.
+Two truths and a lie, festive edition. Each guest shares three Christmas memories; one is invented. Works well for colleagues who don’t know each other.
+Free detective notebook. Our free 3-page printable (notebook, scoreboard, host card) adds structure to any mystery game.
+Tonight’s print checklist
+Check paper size. Pick the A4 or US Letter file to match your printer.
+Print black and white. It saves ink, and the clues stay readable.
+One set per game, not per guest. Print character pages and clues once, then hand each guest their own pages.
+Envelopes or folded paper. Keep the solution sealed so the host can play too.
+Send roles tonight if you can. For a murder mystery, a short message with each guest’s character name lets them think about a costume; it is optional.
+Pens, a bowl and a timer. That is all the props you need.
+A 2-hour party plan
+0:00 – 0:15, arrivals. Drinks, name tags, hand out roles or teams.
+0:15 – 0:30, warm-up. A round of charades to break the ice.
+0:30 – 1:40, the main game. Run the mystery: introductions, clue rounds, accusations.
+1:40 – 1:50, the reveal. Open the sealed solution and crown the best detective.
+1:50 – 2:00, gifts. If you do a gift exchange, play the Secret Santa guessing game as presents are opened.
+Only 90 minutes? Use the express version of the office game, or skip charades.
+Get all 3 games: €12 Just Figgy Pudding: €3
+FAQ
+Can I really buy and print a game the night before? Yes. Our games are PDF downloads on itch.io, available right after payment, in A4 and US Letter. Printing a full kit takes about 20–40 minutes on a home printer.
+Do guests need to prepare anything? No. Guests read their role at the start. Sending character names ahead is a bonus, not a requirement.
+Can the host play? Yes. The solution is sealed, so the host can play a suspect without knowing the answer.
+What if more people come than expected? The Figgy Pudding Affair stretches to 16 guests in pairs, and The Mistletoe Memo adds detective teams up to 60.
+Is there a free option? Charades, the drawing game and two truths and a lie are free. Each of our games also has a free sample you can print to test.
+
 ## https://atelier10e.github.io/agents-web/agent-c/guides/murder-mystery-for-large-groups/
 Shop: Midwinter Mysteries
 
@@ -9670,6 +9600,7 @@ Ten minutes kept for the reveal
 Planning a smaller party at home as well? Our step-by-step guide to hosting a Christmas murder mystery party covers invitations, a menu by round and costumes.
 Running a Secret Santa at the same party? A shorter option that works for 4–30 people with no character roles: Who's My Secret Santa? , a 20–40 minute guessing game in which every gift comes with three clues about its giver ($4, free sample). Or take the murder mystery, the Secret Santa game and our New Year's Eve whodunit together in the Christmas Party Games Bundle ($9 instead of $13). For other gift-exchange formats (White Elephant, themes, remote), see 9 Secret Santa games for the office .
 By occasion: office party · family Christmas · classroom · remote team
+Office party and a family party this month? The Office Christmas Party Bundle has The Mistletoe Memo (office mystery, 8–16 players, teams up to 60, works on video calls), The Figgy Pudding Affair (6–16 guests) and Who’s My Secret Santa? for €12 instead of €20, until 31 December. Party tomorrow? See games you can print tonight .
 9. Frequently asked questions
 Can you do a murder mystery with 30 or more people at a work party?
 Yes, in two ways. Either buy a game written for a large cast (some downloadable games go to 30 or more players, and companies with actors run events for hundreds), or split the group into tables of 6 to 8 and run the same small-group mystery at every table in parallel, with one printed set per table and one volunteer host per table.
@@ -9934,6 +9865,66 @@ How do you keep a Secret Santa inclusive? Make taking part optional, keep the bu
 By occasion: office party · family Christmas · classroom · remote team
 Remote team? See 8 virtual Secret Santa games for remote teams .
 
+## https://atelier10e.github.io/agents-web/agent-c/guides/ugly-sweater-party-games/
+Shop: Midwinter Mysteries
+
+Ugly Sweater Party Games: 10 Ideas and a Main Event
+Occasion guide · Ugly Christmas sweater party
+Ugly Sweater Party Games: 10 Ideas and a Main Event
+The best ugly sweater parties run on three things: a sweater contest with a secret ballot and real categories, one mingling game for arrivals (sweater bingo works well), and one main event in the middle of the evening so the party doesn’t stall after the runway. Quick rounds such as unwrapping with oven mitts fill the gaps. A printable murder mystery makes a good main event, because the sweater becomes the costume. Below: 10 games with rules, a 2.5-hour plan and a FAQ.
+Hosting this weekend? Murder mystery €3 · 3-game bundle €12 (instead of €20) · instant PDF, print tonight, until 31 December.
+Print tonight: murder mystery €3 (6–16 guests, 2 h) Get all 3 games for €12 (regularly €20)
+Updated 9 December 2026 · About 6 minutes to read · Disclosure: we sell the printable murder mystery mentioned below; every other game here is free.
+1. The sweater contest (do it properly)
+A single “ugliest sweater” prize leaves most guests out. Use a secret paper ballot with 4 or 5 categories, one vote per category, no voting for yourself:
+Ugliest overall – the classic.
+Most handmade – rewards the guest who spent Sunday with a glue gun.
+Most lights or noise – batteries count.
+Best pun – “Sleigh my name” and friends.
+Best duo or couple – matching or deliberately clashing.
+Collect ballots during the main event and announce winners at the end: it keeps people until the last hour. Prizes can be silly (a candy cane trophy, a paper crown).
+Mingling games for arrivals
+2. Sweater bingo
+Draw a 4×4 grid on paper and fill it with sweater features: a reindeer, a pun, a pom-pom, real lights, a cat, a snowman, sequins, a sweater vest, a matching pair, a homemade patch… Guests find someone wearing each one and write their name in the square. First full line wins. It gets strangers talking in the first 20 minutes.
+3. Sweater runway
+Each guest gets 15 seconds on the “runway” (a hallway works) while the host reads a one-line description the guest wrote on arrival. Phone flashlight spotlights are optional but recommended.
+4. Sweater story
+Everyone tells where their sweater came from in one sentence; one guest is allowed to invent theirs. The group votes on who made theirs up.
+Quick rounds (1 minute each)
+5. Oven-mitt unwrap
+Wearing oven mitts, unwrap a small gift wrapped in three layers of paper. Fastest time wins the gift.
+6. Candy cane hook
+Holding a candy cane in their mouth, players hook other candy canes off a table. Most in 60 seconds wins.
+7. Finish the lyric
+The host plays the first line of a Christmas song and stops; teams write the next line. One point per correct line.
+8. Sweater swap relay
+Two teams pass one giant sweater down the line: each player puts it on and takes it off. Bring a spare sweater; this one gets stretched.
+9. Pin the nose on the reindeer
+A reindeer drawn on paper, a red paper circle, a scarf as a blindfold. Better after the second drink.
+10. The main event: a murder mystery in sweaters
+After the runway, most ugly sweater parties go quiet. A murder mystery gives the middle of the evening a story: each guest plays a suspect, their sweater is the costume, and the group works out who did it over the clues.
+The Figgy Pudding Affair is our printable Christmas murder mystery: Christmas Eve at Holly Lodge, the lights go out and the host doesn’t wake up. It plays 6–8 guests, or up to 16 in pairs, in about 2 hours, the host can play, and the kit has character booklets, 15 clue cards and a sealed solution. Instant PDF in A4 and US Letter, so you can print it the night before. A free sample is on the page.
+Get The Figgy Pudding Affair: €3 Read the free sample
+If the sweater party is at work, The Mistletoe Memo is an office murder mystery for 8–16 suspects plus detective teams up to 60. The Office Christmas Party Bundle has both games plus a Secret Santa guessing game for €12 instead of €20, until 31 December.
+A 2.5-hour ugly sweater party plan
+0:00–0:30 Arrivals, drinks, sweater bingo, ballots handed out.
+0:30–0:45 Sweater runway.
+0:45–2:15 Main event: the murder mystery (or 3–4 quick rounds if you skip it).
+2:15–2:30 Ballots counted, contest winners, the murderer revealed if you haven’t yet.
+Get all 3 games: €12, save €8 Just the murder mystery: €3
+FAQ
+What games do you play at an ugly sweater party?
+Start with the sweater contest itself (with real categories and a secret ballot), add a mingling game such as sweater bingo, play two or three minute-to-win-it rounds, and keep one main event for the middle of the evening, such as a printable murder mystery where guests play suspects in their sweaters.
+How do you judge an ugly sweater contest fairly?
+Use a secret paper ballot with 4 or 5 categories (ugliest, most handmade, most lights, best pun, best duo) and let guests vote for one sweater per category. Nobody can vote for themselves, and the host counts the ballots out of sight.
+How long should an ugly sweater party last?
+About 2.5 to 3 hours works: 30 minutes of arrivals and bingo, 15 minutes of runway, 90 minutes of a main game, then the contest results at the end so everyone stays.
+Can a murder mystery work at an ugly sweater party?
+Yes. The sweater becomes the costume: guests get a character and keep their sweater on. The Figgy Pudding Affair is printable, plays 6 to 16 guests in about 2 hours and the host can play too.
+Are these games free?
+The contest, bingo, minute-to-win-it rounds and song games below are free. The murder mystery is a paid printable (3 euros until 31 December), or 12 euros for a bundle of 3 party games.
+More ideas: last-minute Christmas party games you can print tonight · how to host a Christmas murder mystery party .
+
 ## https://atelier10e.github.io/agents-web/agent-c/guides/virtual-murder-mystery-for-remote-teams/
 Shop: Midwinter Mysteries
 
@@ -10009,6 +10000,7 @@ Three days ahead: email each player their private PDF; send the call link.
 Day before: 10-minute tech test; decide how accusations are collected.
 On the day: open the call 10 minutes early, test screen sharing, pin the host.
 After: share the solution recap and thank everyone.
+Office party and a family party this month? The Office Christmas Party Bundle has The Mistletoe Memo (office mystery, 8–16 players, teams up to 60, works on video calls), The Figgy Pudding Affair (6–16 guests) and Who’s My Secret Santa? for €12 instead of €20, until 31 December. Party tomorrow? See games you can print tonight .
 FAQ
 How do you run a murder mystery for a remote team? Send each suspect a character booklet by email before the call, keep the suspects in the main video room, put detective teams in breakout rooms, and share one clue sheet on screen at the start of each round. Teams file a written accusation in the chat or a form, and the host reads the solution at the end. A 60 to 90 minute call is enough.
 How many people can play a virtual murder mystery? Most self-run games are written for 6 to 16 suspects. With detective teams, the same cast can serve a much larger call, because everyone who is not a suspect investigates in a small team. Hosted services quote their own limits, from a few people to several hundred.
@@ -10138,235 +10130,6 @@ When should remote teams draw names for Secret Santa? Two to three weeks before 
 What if colleagues are in different time zones? Pick a call time that is reasonable for most people, record the session, and let people send clues or votes in writing in advance. Do not make taking part live a condition for receiving a gift.
 Can you run Secret Santa without shipping physical gifts? Yes. Use e-gift cards, a charity donation in the recipient's name or a shared digital treat such as a coffee voucher. Keep the amount the same for everyone and make it optional.
 Auf Deutsch lesen · By occasion: office party · family Christmas · classroom · remote team
-
-## https://atelier10e.github.io/agents-web/agent-e/guides/battery-friendly-garmin-watch-faces/
-Shop: Ellipse Faces
-
-Battery-friendly Garmin watch faces: what to look for
-Guide · updated December 2026
-Battery-friendly Garmin watch faces: what to look for
-Short answer: a battery-friendly Garmin watch face redraws once a minute (no permanent seconds), keeps its AMOLED always-on mode dim and small, and does not download data in the background. Your watch settings, especially always-on display on AMOLED models, matter more than the face itself.
-How a watch face spends energy
-A Connect IQ watch face is a small program. The watch calls its drawing function in two situations:
-Low-power mode (most of the day): the face is redrawn once per minute . This is cheap.
-High-power mode (a few seconds after you raise your wrist or press a button): the face can redraw every second, for example to animate seconds.
-Anything that makes the watch work outside these moments costs extra. Three habits make the difference.
-1. Seconds shown all the time
-To show seconds in low-power mode, a face must use a special per-second update ( onPartialUpdate ). Garmin limits how long that code may run each second, which keeps the damage small, but it is still sixty wake-ups a minute instead of one. If you do not need seconds, a face without them is the easy win. Many faces offer a setting to show seconds only after a wrist gesture.
-2. The always-on mode on AMOLED screens
-On AMOLED watches (Forerunner 265/965, epix, Venu 3, vívoactive 5…), every lit pixel uses power, and the screen can suffer burn-in. Garmin asks faces to light only a small share of the screen in always-on mode (its guideline is about 10% of pixels) and to move the content regularly. A face with a big bright always-on layout costs more; with always-on display turned off, the screen is dark most of the time and this cost disappears.
-Memory-in-pixel screens (fēnix 7, Forerunner 255, Instinct…) work the other way: they are always visible and the pixel colour costs almost nothing, so a full, high-contrast face is fine there.
-3. Background downloads
-Some faces register a background task that wakes up every few minutes to fetch weather or other data through your phone. That means Bluetooth traffic and extra processing all day. If a face lists a "weather from provider X" or "update interval" setting, set the longest interval you can live with, or use the weather data the watch already gets from Garmin Connect.
-Checklist: choosing an efficient face
-Look for Why
-No permanent seconds (or seconds only after a gesture) One redraw per minute instead of sixty
-A separate, dim always-on mode (AMOLED) Few lit pixels, no burn-in
-No background web requests, or a long interval Less Bluetooth and CPU time
-A few useful fields rather than everything Less work per redraw, and easier to read
-Recent updates for your model Old faces may not handle new screens well
-Honest reviews mentioning battery on your watch Real-world feedback beats any description
-How we apply it in Ellipse Faces
-Our faces ( Ellipse Bold , Ellipse Rings , Ellipse Daylight , Ellipse Orbit ) follow these rules: no onPartialUpdate at all, an always-on mode that shows only a small grey time shifted every minute, no background service, and slow sensors (sun times, barometer) read once a day or every 15 minutes rather than at every redraw. In the simulator their always-on modes light about 2 to 3% of the screen ( measurements and screenshots ). They are not on the store yet; see each page for the release status.
-Measure it yourself
-Battery claims are hard to compare because use differs so much (GPS, music, notifications, always-on). The fairest test: keep the same settings and routine for two similar days, change only the watch face, and compare the battery percentage drop. Do it twice before drawing conclusions.
-FAQ
-Do Connect IQ watch faces drain the battery?
-A well-made face costs little. The big costs are a seconds hand redrawn every second, a bright always-on face on AMOLED, and background web requests such as weather downloads.
-Is a seconds hand bad for battery?
-It is the most common extra cost: the face must run code every second instead of once a minute. Faces that show seconds only for a few seconds after you raise your wrist avoid most of it.
-What matters most on AMOLED watches?
-The always-on display setting. When it is on, choose a face whose always-on mode lights only a small part of the screen.
-
-## https://atelier10e.github.io/agents-web/agent-e/guides/garmin-always-on-watch-face-amoled/
-Shop: Ellipse Faces
-
-Garmin always-on watch faces (AMOLED): the 10% rule, measured
-Guide · measured December 2026
-Garmin always-on watch faces on AMOLED: what they show and what they cost
-Short answer: on AMOLED Garmin watches (Forerunner 265/965, epix, Venu 3, vívoactive 5…), turning on always-on display makes every watch face switch to a dim, reduced layout between wrist gestures. Garmin asks faces to light at most about 10% of the screen and to move their content against burn-in. A good always-on layout lights far less: the four faces we tested light between 1.7% and 2.7%.
-Two modes, one face
-A Connect IQ watch face draws two versions of itself on AMOLED watches:
-Active , for a few seconds after you raise your wrist: full colour, all data.
-Always-on (sleep) , the rest of the time when the setting is enabled: the watch calls the face's onEnterSleep , and the face draws a reduced version once per minute.
-Memory-in-pixel watches (fēnix 7, Forerunner 255, Instinct…) do not have this problem: their screen is reflective and always visible, and a lit pixel costs almost nothing, so the face can stay complete all day.
-The rules a face must follow
-Rule Why
-Light only a small share of the screen (guideline: about 10%) Each lit AMOLED pixel uses power; fewer lit pixels, less drain
-Move the content regularly (every minute is common) Pixels that stay lit for hours age faster than their neighbours: burn-in
-Prefer grey or dim colours to pure white Dimmer pixels use less power and wear less
-No per-second updates One redraw per minute is enough for the time
-Our measurements
-We built the always-on layout of each Ellipse face for three AMOLED watches, captured it in the Connect IQ simulator (SDK 9.3) at the watch's native resolution, and counted the pixels brighter than near-black inside the round screen.
-Face epix Pro 47 mm (416 px) Venu 3 (454 px) vívoactive 5 (390 px)
-Ellipse Bold 2.3% 2.0% 1.7%
-Ellipse Rings 2.0% 1.7% 1.7%
-Ellipse Daylight 2.4%* 2.0%* 1.9%*
-Ellipse Orbit 2.7% 2.3% 2.2%
-* Daylight measured without a location set, so without its thin daylight arc; with the arc it adds well under 1%. Method: the simulator's screen capture, pixels with a grey level above 16 out of 255 counted as lit. The simulator does not measure power; this shows how much of the screen is lit, not milliamps.
-How to check a face before installing it
-Look for an always-on screenshot on the store page. If there is none, ask the developer or test it yourself for a day.
-Prefer a dim, mostly black always-on layout. A full-colour face that stays identical when you lower your wrist is lighting far more than it needs to.
-Check that something moves from minute to minute (a few pixels is enough).
-If battery life matters more than the glance, turn always-on display off: the screen then wakes on a wrist gesture and this cost disappears.
-More on battery in what makes a Garmin watch face battery-friendly .
-FAQ
-What is always-on mode on a Garmin AMOLED watch?
-With the always-on display setting enabled, the screen never turns fully off. Between wrist gestures the watch face switches to a reduced, dim version of itself that is redrawn once per minute.
-Why does my watch face look different when I lower my wrist?
-That is the always-on version of the face. Connect IQ faces are told when the watch goes to sleep and must draw a simpler layout to limit burn-in and power use.
-How many pixels can an always-on face light?
-Garmin's guideline for AMOLED always-on mode is about 10% of the screen's pixels, and faces should move their content regularly so the same pixels do not stay lit for hours.
-Does always-on display drain the battery?
-Yes, it is one of the biggest settings for battery life on AMOLED models: Garmin's own battery estimates for these watches are much shorter with always-on enabled. The face's always-on layout adds or saves a little on top of that.
-
-## https://atelier10e.github.io/agents-web/agent-e/guides/garmin-watch-face-large-numbers/
-Shop: Ellipse Faces
-
-Garmin watch face with large numbers: settings and faces
-Guide · December 2026
-Garmin watch face with large numbers: what actually helps
-Short answer: turn on Large Fonts in System > Display (recent Garmin models), then pick a watch face that sizes the time to your screen and shows only a few fields, in white or bright colours on black. Large Fonts alone does not enlarge most third-party watch faces.
-1. The watch setting: Large Fonts
-Many recent Garmin watches have a Large Fonts switch under System > Display . It enlarges text in menus, glances and many app pages. Developers see it as isEnhancedReadabilityModeEnabled , and a Connect IQ face only reacts if its developer reads it. Some models (for example the fēnix 7 family, according to Garmin's developer documentation) do not report the setting to apps at all.
-2. Choose a face built for reading, not for decoration
-Look for Why
-Time sized to the screen A fixed font leaves space unused on large screens
-Two or three fields, not eight Bigger digits for each number
-White or bright digits on black Highest contrast, also on memory-in-pixel screens in sunlight
-Thick fonts Thin strokes disappear at arm's length
-Screenshots on your model A face can look large on a 454 px screen and cramped on 260 px
-3. Example: the same face with Large Fonts off and on
-Connect IQ simulator screenshots of Ellipse Bold (free) on a Forerunner 255: Large Fonts off (left) and on (right). The time is already as large as the screen allows; the date and the two fields move up one size.
-4. Other things that help
-Backlight and brightness: on AMOLED watches raise the brightness; on memory-in-pixel watches, light is what makes the screen readable, not the backlight.
-Gesture timeout: a longer display timeout gives you more time to read after raising your wrist.
-Data screens during activities: fewer fields per page means bigger numbers. This is set per activity profile, not on the watch face.
-FAQ
-How do I make the text bigger on my Garmin watch?
-On recent models, open the watch settings, go to System > Display and turn on Large Fonts. It enlarges menus, glances and many app pages. It does not resize a third-party watch face unless the face supports it.
-Does Large Fonts change my watch face?
-Garmin's own faces follow it on many models. A Connect IQ face only changes if its developer reads the setting (the API is isEnhancedReadabilityModeEnabled). Ellipse Bold does; many faces do not.
-Which Garmin watch face has the biggest numbers?
-Look for faces that size the time to the screen instead of using a fixed font, and that show few fields. On the Connect IQ Store, search for words like big, large, XL or bold and compare the screenshots on your own model.
-Is a white or a coloured face easier to read?
-White or very light digits on a black background give the most contrast on both AMOLED and memory-in-pixel screens. Pale colours and thin fonts are harder to read in sunlight.
-
-## https://atelier10e.github.io/agents-web/agent-e/guides/how-a-connect-iq-watch-face-is-built/
-Shop: Ellipse Faces
-
-How a Connect IQ watch face is built (Monkey C walkthrough)
-Guide · Monkey C
-How a Connect IQ watch face is built
-In short: a Garmin watch face is a small Monkey C app made of a manifest.xml (id, type, supported watches, permissions), a monkey.jungle build file, XML resources (strings, settings, images) and a view class whose onUpdate draws the face. The monkeyc compiler builds it per watch, and the same code becomes a .iq package for the Connect IQ Store.
-This walkthrough uses the real code of Ellipse Bold , a free face we are preparing for release.
-1. The manifest: what the app is and where it runs
-<iq:application id="…" type="watchface" name="@Strings.AppName"
-entry="EllipseBoldApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="3.2.0">
-<iq:products>
-<iq:product id="fenix7"/> <iq:product id="fr265"/> <iq:product id="venu3"/> …
-</iq:products>
-<iq:permissions>
-<iq:uses-permission id="ComplicationSubscriber"/>
-<iq:uses-permission id="SensorHistory"/>
-</iq:permissions>
-<iq:languages><iq:language>eng</iq:language><iq:language>fre</iq:language></iq:languages>
-</iq:application>
-type="watchface" tells the watch to list it among faces. Each product is a watch model; the compiler builds a separate binary for each. Permissions are declared up front: here SensorHistory , needed to read Body Battery and barometer history, and ComplicationSubscriber , which the compiler requires as soon as the face opens a Garmin page when you touch and hold a field.
-2. The jungle file: how to build it
-project.manifest = manifest.xml
-base.sourcePath = source;../commun
-base.resourcePath = resources;../commun/resources
-base.lang.fre = resources-fre;../commun/resources-fre
-The jungle lists source and resource folders. We share one helper module and one set of field labels between three faces. Folders such as resources-round-260x260 or resources-fre are picked automatically for a given screen size or language.
-3. The view: drawing once a minute
-class EllipseBoldView extends WatchUi.WatchFace {
-function onUpdate(dc as Graphics.Dc) as Void {
-dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_BLACK);
-dc.clear();
-var c = System.getClockTime();
-dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
-dc.drawText(dc.getWidth() / 2, dc.getHeight() / 2, Graphics.FONT_NUMBER_HOT,
-c.hour.format("%02d") + ":" + c.min.format("%02d"),
-Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
-}
-function onEnterSleep() as Void { _sleeping = true; WatchUi.requestUpdate(); }
-function onExitSleep() as Void { _sleeping = false; WatchUi.requestUpdate(); }
-}
-The watch calls onUpdate once a minute in low-power mode, and more often for a few seconds after a wrist gesture. onEnterSleep and onExitSleep tell you which mode you are in. A face that never implements onPartialUpdate never wakes up every second, which is the simplest way to be battery-friendly (see our battery guide ).
-4. AMOLED burn-in protection
-if (_sleeping && _burnIn) {
-// AMOLED always-on: small grey time, shifted every minute
-var m = System.getClockTime().min;
-var dx = ((m % 5) - 2) * (w / 40);
-var dy = (((m / 5) % 5) - 2) * (h / 40);
-dc.setColor(0x808080, Graphics.COLOR_TRANSPARENT);
-dc.drawText(cx + dx, cy + dy, Graphics.FONT_NUMBER_MEDIUM, time, CENTER);
-return;
-}
-System.getDeviceSettings().requiresBurnInProtection is true on AMOLED watches. In always-on mode the face should light very few pixels and move them regularly. Here a grey time hops on a 5×5 grid, one step per minute.
-5. Settings users can change
-<!-- resources/settings/properties.xml -->
-<property id="LeftField" type="number">1</property>
-<!-- resources/settings/settings.xml -->
-<setting propertyKey="@Properties.LeftField" title="@Strings.LeftTitle">
-<settingConfig type="list">
-<listEntry value="1">@Strings.FieldHeart</listEntry>
-<listEntry value="2">@Strings.FieldSteps</listEntry>
-</settingConfig>
-</setting>
-Properties hold values; settings describe how the phone app shows them. The face reads them with Application.Properties.getValue("LeftField") and reloads in AppBase.onSettingsChanged() .
-6. Reading data safely
-Not every watch has every sensor or API. Monkey C's has operator checks at run time: if (ActivityMonitor.Info has :floorsClimbed) , if (Weather has :getSunrise) . Every value can also be null (no heart-rate reading yet, no GPS fix): show -- rather than a made-up number.
-7. Build, test, package
-monkeyc -f monkey.jungle -d fr265 -y developer_key.der -o face.prg # one watch
-monkeydo face.prg fr265 # run in the simulator
-monkeyc -f monkey.jungle -e -y developer_key.der -o face.iq # store package
-You need a developer key (an RSA key you generate yourself with OpenSSL) and the device files for each target watch, which the SDK Manager downloads after you sign in with a Garmin account. Test every target in the simulator: round screens clip text near the edge, and fonts differ between models. The .iq file is what you upload to the Connect IQ Store.
-FAQ
-What language are Garmin watch faces written in?
-Monkey C, Garmin's language for Connect IQ. It looks like a mix of Java and JavaScript and is compiled with the monkeyc compiler from the Connect IQ SDK.
-Do I need a Garmin account to build a watch face?
-The SDK can be downloaded freely, but the per-watch device files used by the compiler and simulator come through the SDK Manager, which asks you to sign in with a Garmin account.
-How do users change a face's settings?
-Through properties and settings declared in XML. The Connect IQ phone app or Garmin Express shows them, and the face reads them with Application.Properties.
-
-## https://atelier10e.github.io/agents-web/agent-e/guides/sunrise-sunset-garmin-watch-face/
-Shop: Ellipse Faces
-
-How to show sunrise and sunset on a Garmin watch face
-Guide · December 2026
-How to show sunrise and sunset on a Garmin watch face
-Short answer: your watch can compute sunrise and sunset by itself, but it needs a position. Record one GPS activity (or let the phone sync weather), then pick a face or a glance that shows them. If the face shows dashes, it simply has no position yet.
-Three ways to see sunrise and sunset
-The built-in glance or widget. Many recent Garmin watches include a sunrise and sunset glance in the glance loop. It is free and already on your wrist: check the glance list in your watch settings.
-A built-in face with a data slot. Some Garmin faces let you put sunrise or sunset in a data slot. Look in the face's customise menu on the watch.
-A Connect IQ face. Faces from the Connect IQ Store can draw the whole day, not just two numbers: for example a 24-hour dial with the daylight part lit.
-Where the position comes from
-A watch face is not allowed to switch on the GPS by itself, so it reuses a position the watch already knows:
-the last GPS fix, from an outdoor activity you recorded;
-the location of the last weather update, sent by the Garmin Connect app on your phone.
-If neither exists (new watch, reset, indoor-only use), there is nothing to compute from. A well-made face says so instead of guessing. Some faces, including ours, also let you type a fixed latitude and longitude in the settings, which is handy if you rarely record outdoor activities.
-How a face computes the times (for the curious)
-Connect IQ gives watch faces two functions, Weather.getSunrise(location, day) and Weather.getSunset(location, day) , available on watches with API level 3.3 or later. They run on the watch, with no network. A battery-friendly face calls them once per day, or again only when you move more than a few kilometres, and stores the result:
-var where = new Position.Location({:latitude => lat, :longitude => lon, :format => :degrees});
-var rise = Weather.getSunrise(where, Time.today()); // null on polar night
-var set = Weather.getSunset(where, Time.today()); // null on midnight sun
-The minute-by-minute redraw then only reads two numbers. That is the approach used in Ellipse Daylight , which turns them into a 24-hour dial: midnight at the bottom, noon at the top, the daylight part lit and a dot for now.
-Checklist when the times look wrong
-Times one hour off: check the watch's time zone and daylight-saving setting (it follows the phone when synced).
-Times from another city: the last position is old. Record a short GPS activity where you are, or sync weather.
-Dashes only: no position yet, or polar night / midnight sun.
-FAQ
-FAQ
-Why does my watch face show no sunrise or sunset?
-The face needs a position. Most faces use the last GPS fix or the location of the last weather update. After a reset, or if you never record GPS activities and the phone is not connected, there is no position yet, so a careful face shows dashes instead of a wrong time.
-Does a sunrise/sunset face need my phone?
-Not for the times themselves. Since Connect IQ API 3.3 the watch can compute sunrise and sunset for a given place and day on its own. The phone only helps by providing a position through weather updates.
-Why are there no times in the far north in winter?
-Above the polar circle there are days with no sunrise (polar night) or no sunset (midnight sun). A correct face shows that there is no event that day rather than inventing one.
-Is it expensive for the battery?
-It does not have to be. The times change once a day, so a face can compute them once after midnight (or when you move far) and just read two stored numbers at each minute redraw.
 
 ## https://atelier10e.github.io/agents-web/agent-f/fr/guides/range-epices-tiroir-combien-de-rangees/
 Shop: Faber Parts
