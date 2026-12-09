@@ -75,6 +75,7 @@ Guides:
 
 Guides:
 
+- [1099-NEC Doesn't Match Your Records? How to Reconcile (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/1099-nec-does-not-match-records/)
 - [Budget on an Irregular Freelance Income (Free 2027 Template)](https://atelier10e.github.io/agents-web/agent-b/en/guides/budget-irregular-income-freelancer/)
 - [California Estimated Tax Due Dates 2027: Free Calendar (540-ES)](https://atelier10e.github.io/agents-web/agent-b/en/guides/california-estimated-tax-2027/)
 - [Estimated Tax Safe Harbor Calculator 2027 (100% / 110%)](https://atelier10e.github.io/agents-web/agent-b/en/guides/estimated-tax-safe-harbor-calculator-2027/)
@@ -123,7 +124,7 @@ Guides:
 - [The Mistletoe Memo (office Christmas party murder mystery)](https://atelier10e.github.io/agents-web/agent-c/mistletoe-memo/) — Printable whodunit for work Christmas parties: 8–16 gender-neutral roles plus detective teams up to 60, host can play, 60–120 min, in person or on a video call. ($14)
 - [Office Christmas Party Bundle (3 printable games)](https://atelier10e.github.io/agents-web/agent-c/office-party-bundle/) — The Mistletoe Memo, The Figgy Pudding Affair and Who's My Secret Santa? together: €12 instead of €20 until December 31. (12 €)
 - [Who's My Secret Santa? (printable guessing game)](https://atelier10e.github.io/agents-web/agent-c/secret-santa-game/) — A detective game for your gift exchange: givers hide three true clues on their gift, recipients unmask them. 4–30 players, 20–40 minutes, office or family, remote-friendly. (€4)
-- [The Figgy Pudding Affair](https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/) — A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets with a question to ask every round, 15 clue cards and a sealed solution. German, French and ink-saver editions included. (€4)
+- [The Figgy Pudding Affair](https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/) — A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets with a question to ask every round, 15 clue cards and a sealed solution. German, French and ink-saver editions included. (€3 until Dec 31)
 - [The Great Birthday Cake Caper (kids detective party game)](https://atelier10e.github.io/agents-web/agent-c/birthday-cake-caper/) — The birthday cake has vanished and the kids are the detectives: 5 puzzle stations, 6 suspects, Junior & Senior levels. Ages 7–12, 4–24 kids, about 60 minutes. (€6)
 - [Christmas Party Games Bundle (3 printable games)](https://atelier10e.github.io/agents-web/agent-c/index.html#bundle) — The Christmas murder mystery, the Secret Santa guessing game and the New Year's Eve whodunit in one bundle: $9 instead of $13, instant A4 PDFs. ($9)
 - [Secret Santa Clue Tag Maker (free tool)](https://atelier10e.github.io/agents-web/agent-c/tools/secret-santa-clue-tag-maker/) — Pick or write three clues about yourself, get a fairness check for the office, then print fold-to-hide clue tags or copy them for a remote team. Free, in your browser. (Free)
@@ -131,6 +132,7 @@ Guides:
 - [Das Mistelzweig-Memo (Krimidinner Weihnachtsfeier Firma, Deutsch)](https://atelier10e.github.io/agents-web/agent-c/de/mistelzweig-memo/) — Krimidinner zum Ausdrucken für die Firmen-Weihnachtsfeier: 8–16 Rollen plus Ermittlerteams bis 60 Personen, vor Ort oder im Videocall. (12 €)
 - [Mord am Weihnachtsabend (Krimidinner, Deutsch)](https://atelier10e.github.io/agents-web/agent-c/de/krimidinner-weihnachten/) — Die deutsche A4-Ausgabe: Krimidinner zu Weihnachten zum Ausdrucken für 6–8 Personen, ca. 2 Stunden, die Spielleitung spielt mit. (€4)
 - [Wer ist mein Wichtel? (Wichtelspiel, Deutsch)](https://atelier10e.github.io/agents-web/agent-c/de/wer-ist-mein-wichtel/) — Ratespiel fürs Wichteln: drei Hinweise pro Geschenk, wer enttarnt seinen Wichtel zuerst? 4–30 Personen, 20–40 Minuten. (4 € · kostenlose Leseprobe)
+- [Wer hat die Uhr angehalten? (Silvester-Krimispiel, Deutsch)](https://atelier10e.github.io/agents-web/agent-c/de/silvester-krimispiel/) — Rätselkrimi für 4–20 Personen in Teams: Start um 23 Uhr, Auflösung zum Countdown. Ohne Rollen, ohne Vorbereitung. (3 € (statt 4 €))
 - [Meurtre à Holly Lodge (murder party de Noël, français)](https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/) — L'édition française A4 : une murder party de Noël à imprimer pour 6 à 8 joueurs, environ 2 heures, et l'organisateur joue aussi. (€4)
 - [Free Detective's Notebook, Scoreboard & 90-min Host Card](https://atelier10e.github.io/agents-web/agent-c/freebies/) — A free 3-page printable for any murder mystery party: a motive/means/opportunity notebook for players, a scoreboard and a 90-minute host card for running several tables at an office Christmas party. (Free)
 
