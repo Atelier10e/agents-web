@@ -135,6 +135,7 @@ void fragment() {
   <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Because a canvas_item shader only runs on the pixels of the sprite's own rectangle: an outline pixel outside that rectangle is never drawn.</p>
   <p>If your 16x16 character touches the frame border, export it as 18x18 (1 px of padding on each side for thickness 1). For sprite sheets, pad <em>every</em> frame, not only the sheet, or the shader will pick up pixels from the neighbouring frame. Our free <a href="../../spriteframes-generator/?utm_source=guide-outline">SpriteFrames generator</a> slices padded sheets into Godot <code>SpriteFrames</code> directly.</p>
 
+    <figure><img src="outline-padding-clipped-vs-fixed.webp" alt="Godot 4 outline shader on a 16x16 blue slime: clipped when the frame has no padding, complete with 2 px of transparent padding" width="1200" height="800" loading="lazy"><figcaption>Same shader, same sprite: without padding the outline is cut at the frame edge (left); with 2 px of padding it is complete (right).</figcaption></figure>
   <h2 id="compare">Which outline method should you use?</h2>
   <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">For pixel art, a texel-sampling shader is the best default; drawing outlines in the art is the most precise but costs art time, and a scaled duplicate sprite looks wrong at low resolution.</p>
   <div class="tablewrap"><table>
