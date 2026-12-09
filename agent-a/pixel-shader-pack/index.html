@@ -107,6 +107,8 @@ footer{color:var(--mut);font-size:.88rem;padding:40px 0;border-top:1px solid var
     if hp &lt;= 0:
         await ShaderFX.dissolve_out($AnimatedSprite2D, 0.5).finished
         queue_free()</code></pre>
+<p class="qa"><strong>Outline cut off at the sprite edge?</strong> A canvas_item shader only draws inside the sprite's own rectangle. Give each frame at least as many transparent pixels of padding as the outline width (the demo slimes use 16x16 art in 20x20 frames). Outline, drop shadow and wave wobble all need this padding.</p>
+<figure><img class="shot" src="godot-4-outline-shader-padding-fix.webp" width="1200" height="800" loading="lazy" alt="Godot 4 pixel outline shader on a blue slime: clipped edges with no padding, full outline with 2 px of transparent padding"><figcaption>Same outline shader, without and with 2 px of frame padding.</figcaption></figure>
 <h2 id="compare">How does it compare with free shaders and other packs?</h2>
 <p>Full comparison of five options: <a href="../guides/godot-4-2d-shader-packs-compared/">Godot 4 2D shader packs compared</a>.</p>
 <p class="qa">Free shaders on godotshaders.com cover single effects; this pack gives you 16 that share conventions, presets, a helper script and an automated render test. Prices below were checked on 5 December 2026.</p>
