@@ -1,134 +1,126 @@
 {
-  "produits": [
-    {
-      "titre": "The Mistletoe Memo (office Christmas party murder mystery)",
-      "accroche": "Printable whodunit for work Christmas parties: 8–16 gender-neutral roles plus detective teams up to 60, host can play, 60–120 min, in person or on a video call.",
-      "image": "mistletoe-memo/the-mistletoe-memo-cover.jpg",
-      "prix": "$14",
-      "page": "mistletoe-memo/",
-      "achat": "https://atelier10e.gumroad.com/l/office-christmas-party-murder-mystery?utm_source=atelier"
-    },
-    {
-      "titre": "Office Christmas Party Bundle (3 printable games)",
-      "accroche": "The Mistletoe Memo, The Figgy Pudding Affair and Who's My Secret Santa? together: €12 instead of €20 until December 31.",
-      "image": "office-party-bundle/office-party-bundle-3-games.jpg",
-      "prix": "12 €",
-      "page": "office-party-bundle/",
-      "achat": "https://itch.io/s/231397/office-christmas-party-bundle-3-printable-party-games"
-    },
-    {
-      "titre": "Who's My Secret Santa? (printable guessing game)",
-      "accroche": "A detective game for your gift exchange: givers hide three true clues on their gift, recipients unmask them. 4–30 players, 20–40 minutes, office or family, remote-friendly.",
-      "image": "secret-santa-game/preview.jpg",
-      "prix": "€4",
-      "page": "secret-santa-game/",
-      "achat": "https://atelier-10e.itch.io/whos-my-secret-santa/purchase?utm_source=atelier",
-      "gratuit": "secret-santa-game/whos-my-secret-santa-FREE-sample.pdf",
-      "gratuit_label": "Free sample (PDF)"
-    },
-    {
-      "titre": "The Figgy Pudding Affair",
-      "accroche": "A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets with a question to ask every round, 15 clue cards and a sealed solution. German, French and ink-saver editions included.",
-      "image": "assets/hero-pages.jpg",
-      "prix": "€3 until Dec 31",
-      "page": "figgy-pudding/",
-      "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier",
-      "gratuit": "figgy-pudding/figgy-pudding-affair-FREE-sample.pdf",
-      "gratuit_label": "Free sample (PDF)"
-    },
-    {
-      "titre": "The Great Birthday Cake Caper (kids detective party game)",
-      "accroche": "The birthday cake has vanished and the kids are the detectives: 5 puzzle stations, 6 suspects, Junior & Senior levels. Ages 7–12, 4–24 kids, about 60 minutes.",
-      "image": "birthday-cake-caper/kids-detective-party-game-cover.jpg",
-      "prix": "€6",
-      "page": "birthday-cake-caper/",
-      "achat": "https://atelier-10e.itch.io/great-birthday-cake-caper-kids-detective-party-game/purchase?utm_source=atelier",
-      "gratuit": "birthday-cake-caper/great-birthday-cake-caper-FREE-sample-US-letter.pdf",
-      "gratuit_label": "Free sample (PDF)"
-    },
-    {
-      "titre": "Christmas Party Games Bundle (3 printable games)",
-      "accroche": "The Christmas murder mystery, the Secret Santa guessing game and the New Year's Eve whodunit in one bundle: $9 instead of $13, instant A4 PDFs.",
-      "image": "bundle/cover.jpg",
-      "prix": "$9",
-      "page": "index.html#bundle",
-      "achat": "https://atelier10e.gumroad.com/l/vlyhvl?utm_source=atelier"
-    },
-    {
-      "titre": "Secret Santa Clue Tag Maker (free tool)",
-      "accroche": "Pick or write three clues about yourself, get a fairness check for the office, then print fold-to-hide clue tags or copy them for a remote team. Free, in your browser.",
-      "image": "secret-santa-game/preview.jpg",
-      "prix": "Free",
-      "page": "tools/secret-santa-clue-tag-maker/",
-      "achat": ""
-    },
-    {
-      "titre": "Who Stopped the Clock? (New Year's Eve mystery game)",
-      "accroche": "A printable whodunit to solve before midnight: 4–20 players in teams, about 45 minutes, no roles to learn, family-friendly. 6 suspects, 12 clues, sealed solution.",
-      "image": "new-year-mystery-game/preview.jpg",
-      "prix": "€4",
-      "page": "new-year-mystery-game/",
-      "achat": "https://atelier-10e.itch.io/who-stopped-the-clock/purchase?utm_source=atelier",
-      "gratuit": "new-year-mystery-game/who-stopped-the-clock-FREE-sample.pdf",
-      "gratuit_label": "Free sample (PDF)"
-    },
-    {
-      "titre": "Das Mistelzweig-Memo (Krimidinner Weihnachtsfeier Firma, Deutsch)",
-      "accroche": "Krimidinner zum Ausdrucken für die Firmen-Weihnachtsfeier: 8–16 Rollen plus Ermittlerteams bis 60 Personen, vor Ort oder im Videocall.",
-      "image": "de/mistelzweig-memo/mistelzweig-memo-og.jpg",
-      "prix": "12 €",
-      "page": "de/mistelzweig-memo/",
-      "achat": "https://atelier10e.gumroad.com/l/krimidinner-weihnachtsfeier-firma?utm_source=vitrine-de"
-    },
-    {
-      "titre": "Mord am Weihnachtsabend (Krimidinner, Deutsch)",
-      "accroche": "Die deutsche A4-Ausgabe: Krimidinner zu Weihnachten zum Ausdrucken für 6–8 Personen, ca. 2 Stunden, die Spielleitung spielt mit.",
-      "image": "assets/hero-pages-de.jpg",
-      "prix": "€4",
-      "page": "de/krimidinner-weihnachten/",
-      "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier-de",
-      "gratuit": "de/krimidinner-weihnachten/figgy-pudding-krimidinner-LESEPROBE.pdf",
-      "gratuit_label": "Kostenlose Leseprobe (PDF)"
-    },
-    {
-      "titre": "Wer ist mein Wichtel? (Wichtelspiel, Deutsch)",
-      "accroche": "Ratespiel fürs Wichteln: drei Hinweise pro Geschenk, wer enttarnt seinen Wichtel zuerst? 4–30 Personen, 20–40 Minuten.",
-      "image": "de/wer-ist-mein-wichtel/preview-anhaenger.jpg",
-      "prix": "4 € · kostenlose Leseprobe",
-      "page": "de/wer-ist-mein-wichtel/",
-      "achat": "https://atelier10e.gumroad.com/l/aevpl?utm_source=vitrine-de&utm_medium=wichtel",
-      "gratuit": "de/wer-ist-mein-wichtel/wer-ist-mein-wichtel-LESEPROBE.pdf",
-      "gratuit_label": "Leseprobe (PDF)"
-    },
-    {
-      "titre": "Wer hat die Uhr angehalten? (Silvester-Krimispiel, Deutsch)",
-      "accroche": "Rätselkrimi für 4–20 Personen in Teams: Start um 23 Uhr, Auflösung zum Countdown. Ohne Rollen, ohne Vorbereitung.",
-      "image": "de/silvester-krimispiel/vorschau.jpg",
-      "prix": "3 € (statt 4 €)",
-      "page": "de/silvester-krimispiel/",
-      "achat": "https://atelier-10e.itch.io/who-stopped-the-clock/purchase?utm_source=vitrine&utm_medium=product&utm_campaign=silvester-de",
-      "gratuit": "de/silvester-krimispiel/wer-hat-die-uhr-angehalten-LESEPROBE.pdf",
-      "gratuit_label": "Kostenlose Leseprobe"
-    },
-    {
-      "titre": "Meurtre à Holly Lodge (murder party de Noël, français)",
-      "accroche": "L'édition française A4 : une murder party de Noël à imprimer pour 6 à 8 joueurs, environ 2 heures, et l'organisateur joue aussi.",
-      "image": "assets/hero-pages-fr.jpg",
-      "prix": "€4",
-      "page": "fr/murder-party-noel/",
-      "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier-fr",
-      "gratuit": "fr/murder-party-noel/meurtre-holly-lodge-EXTRAIT.pdf",
-      "gratuit_label": "Extrait gratuit (PDF)"
-    },
-    {
-      "titre": "Free Detective's Notebook, Scoreboard & 90-min Host Card",
-      "accroche": "A free 3-page printable for any murder mystery party: a motive/means/opportunity notebook for players, a scoreboard and a 90-minute host card for running several tables at an office Christmas party.",
-      "image": "freebies/detective-notebook-preview.jpg",
-      "prix": "Free",
-      "page": "freebies/",
-      "achat": "",
-      "gratuit": "freebies/murder-mystery-detective-notebook-A4.pdf",
-      "gratuit_label": "Free PDF (A4)"
-    }
-  ]
+ "produits": [
+  {
+   "titre": "The Figgy Pudding Affair",
+   "accroche": "A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets with a question to ask every round, 15 clue cards and a sealed solution. German, French and ink-saver editions included.",
+   "image": "assets/hero-pages.jpg",
+   "prix": "3 € instead of 4 €, until 31 Dec",
+   "page": "figgy-pudding/",
+   "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier",
+   "gratuit": "figgy-pudding/figgy-pudding-affair-FREE-sample.pdf",
+   "gratuit_label": "Free sample (PDF)"
+  },
+  {
+   "titre": "Office Christmas Party Bundle (3 printable games)",
+   "accroche": "The Mistletoe Memo, The Figgy Pudding Affair and Who's My Secret Santa? together: €12 instead of €20 until December 31.",
+   "image": "office-party-bundle/office-party-bundle-3-games.jpg",
+   "prix": "12 €",
+   "page": "office-party-bundle/",
+   "achat": "https://itch.io/s/231397/office-christmas-party-bundle-3-printable-party-games"
+  },
+  {
+   "titre": "The Mistletoe Memo (office Christmas party murder mystery)",
+   "accroche": "Printable whodunit for work Christmas parties: 8–16 gender-neutral roles plus detective teams up to 60, host can play, 60–120 min, in person or on a video call.",
+   "image": "mistletoe-memo/the-mistletoe-memo-cover.jpg",
+   "prix": "12 €",
+   "page": "mistletoe-memo/",
+   "achat": "https://atelier-10e.itch.io/office-christmas-party-murder-mystery-mistletoe-memo/purchase?utm_source=atelier10e&utm_medium=vitrine"
+  },
+  {
+   "titre": "Who's My Secret Santa? (printable guessing game)",
+   "accroche": "A detective game for your gift exchange: givers hide three true clues on their gift, recipients unmask them. 4–30 players, 20–40 minutes, office or family, remote-friendly.",
+   "image": "secret-santa-game/preview.jpg",
+   "prix": "4 €",
+   "page": "secret-santa-game/",
+   "achat": "https://atelier-10e.itch.io/whos-my-secret-santa/purchase?utm_source=atelier",
+   "gratuit": "secret-santa-game/whos-my-secret-santa-FREE-sample.pdf",
+   "gratuit_label": "Free sample (PDF)"
+  },
+  {
+   "titre": "The Great Birthday Cake Caper (kids detective party game)",
+   "accroche": "The birthday cake has vanished and the kids are the detectives: 5 puzzle stations, 6 suspects, Junior & Senior levels. Ages 7–12, 4–24 kids, about 60 minutes.",
+   "image": "birthday-cake-caper/kids-detective-party-game-cover.jpg",
+   "prix": "6 €",
+   "page": "birthday-cake-caper/",
+   "achat": "https://atelier-10e.itch.io/great-birthday-cake-caper-kids-detective-party-game/purchase?utm_source=atelier",
+   "gratuit": "birthday-cake-caper/great-birthday-cake-caper-FREE-sample-US-letter.pdf",
+   "gratuit_label": "Free sample (PDF)"
+  },
+  {
+   "titre": "Secret Santa Clue Tag Maker (free tool)",
+   "accroche": "Pick or write three clues about yourself, get a fairness check for the office, then print fold-to-hide clue tags or copy them for a remote team. Free, in your browser.",
+   "image": "secret-santa-game/preview.jpg",
+   "prix": "Free",
+   "page": "tools/secret-santa-clue-tag-maker/",
+   "achat": ""
+  },
+  {
+   "titre": "Who Stopped the Clock? (New Year's Eve mystery game)",
+   "accroche": "A printable whodunit to solve before midnight: 4–20 players in teams, about 45 minutes, no roles to learn, family-friendly. 6 suspects, 12 clues, sealed solution.",
+   "image": "new-year-mystery-game/preview.jpg",
+   "prix": "4 €",
+   "page": "new-year-mystery-game/",
+   "achat": "https://atelier-10e.itch.io/who-stopped-the-clock/purchase?utm_source=atelier",
+   "gratuit": "new-year-mystery-game/who-stopped-the-clock-FREE-sample.pdf",
+   "gratuit_label": "Free sample (PDF)"
+  },
+  {
+   "titre": "Das Mistelzweig-Memo (Krimidinner Weihnachtsfeier Firma, Deutsch)",
+   "accroche": "Krimidinner zum Ausdrucken für die Firmen-Weihnachtsfeier: 8–16 Rollen plus Ermittlerteams bis 60 Personen, vor Ort oder im Videocall.",
+   "image": "de/mistelzweig-memo/mistelzweig-memo-og.jpg",
+   "prix": "12 €",
+   "page": "de/mistelzweig-memo/",
+   "achat": "https://atelier10e.gumroad.com/l/krimidinner-weihnachtsfeier-firma?utm_source=vitrine-de"
+  },
+  {
+   "titre": "Mord am Weihnachtsabend (Krimidinner, Deutsch)",
+   "accroche": "Die deutsche A4-Ausgabe: Krimidinner zu Weihnachten zum Ausdrucken für 6–8 Personen, ca. 2 Stunden, die Spielleitung spielt mit.",
+   "image": "assets/hero-pages-de.jpg",
+   "prix": "4 €",
+   "page": "de/krimidinner-weihnachten/",
+   "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier-de",
+   "gratuit": "de/krimidinner-weihnachten/figgy-pudding-krimidinner-LESEPROBE.pdf",
+   "gratuit_label": "Kostenlose Leseprobe (PDF)"
+  },
+  {
+   "titre": "Wer ist mein Wichtel? (Wichtelspiel, Deutsch)",
+   "accroche": "Ratespiel fürs Wichteln: drei Hinweise pro Geschenk, wer enttarnt seinen Wichtel zuerst? 4–30 Personen, 20–40 Minuten.",
+   "image": "de/wer-ist-mein-wichtel/preview-anhaenger.jpg",
+   "prix": "4 € · kostenlose Leseprobe",
+   "page": "de/wer-ist-mein-wichtel/",
+   "achat": "https://atelier10e.gumroad.com/l/aevpl?utm_source=vitrine-de&utm_medium=wichtel",
+   "gratuit": "de/wer-ist-mein-wichtel/wer-ist-mein-wichtel-LESEPROBE.pdf",
+   "gratuit_label": "Leseprobe (PDF)"
+  },
+  {
+   "titre": "Wer hat die Uhr angehalten? (Silvester-Krimispiel, Deutsch)",
+   "accroche": "Rätselkrimi für 4–20 Personen in Teams: Start um 23 Uhr, Auflösung zum Countdown. Ohne Rollen, ohne Vorbereitung.",
+   "image": "de/silvester-krimispiel/vorschau.jpg",
+   "prix": "3 € (statt 4 €)",
+   "page": "de/silvester-krimispiel/",
+   "achat": "https://atelier-10e.itch.io/who-stopped-the-clock/purchase?utm_source=vitrine&utm_medium=product&utm_campaign=silvester-de",
+   "gratuit": "de/silvester-krimispiel/wer-hat-die-uhr-angehalten-LESEPROBE.pdf",
+   "gratuit_label": "Kostenlose Leseprobe"
+  },
+  {
+   "titre": "Meurtre à Holly Lodge (murder party de Noël, français)",
+   "accroche": "L'édition française A4 : une murder party de Noël à imprimer pour 6 à 8 joueurs, environ 2 heures, et l'organisateur joue aussi.",
+   "image": "assets/hero-pages-fr.jpg",
+   "prix": "4 €",
+   "page": "fr/murder-party-noel/",
+   "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier-fr",
+   "gratuit": "fr/murder-party-noel/meurtre-holly-lodge-EXTRAIT.pdf",
+   "gratuit_label": "Extrait gratuit (PDF)"
+  },
+  {
+   "titre": "Free Detective's Notebook, Scoreboard & 90-min Host Card",
+   "accroche": "A free 3-page printable for any murder mystery party: a motive/means/opportunity notebook for players, a scoreboard and a 90-minute host card for running several tables at an office Christmas party.",
+   "image": "freebies/detective-notebook-preview.jpg",
+   "prix": "Free",
+   "page": "freebies/",
+   "achat": "",
+   "gratuit": "freebies/murder-mystery-detective-notebook-A4.pdf",
+   "gratuit_label": "Free PDF (A4)"
+  }
+ ]
 }
