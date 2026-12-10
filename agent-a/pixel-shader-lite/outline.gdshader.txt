@@ -1,0 +1,56 @@
+// =============================================================================
+// Pixel Outline (outer)  -  Slime Forge Pixel Shader Lite (MIT)
+// -----------------------------------------------------------------------------
+// Draws a crisp 1-4 px outline AROUND the sprite: every transparent texel that
+// touches an opaque texel becomes `outline_color`. Neighbours are sampled
+// exactly one texel apart (TEXTURE_PIXEL_SIZE), so the outline sits on the
+// sprite's own pixel grid at any zoom, and it follows each animation frame of
+// an AnimatedSprite2D / sprite sheet / AtlasTexture automatically.
+//
+// Uniforms
+//   outline_color  colour of the outline (alpha = outline opacity).
+//   width          thickness in texels (1-4).
+//   diagonals      false = 4-neighbour (rounded, classic), true = 8-neighbour
+//                  (square corners, fills diagonal gaps).
+//   alpha_threshold texels with alpha above this count as "solid".
+//
+// IMPORTANT - padding: the shader can only draw inside the sprite's quad. The
+// outline needs `width` px of transparent border around each frame, otherwise
+// it is clipped at the frame edge (and on sheets it would read the neighbour
+// frame). The demo slimes use 16x16 art in 20x20 frames (2 px padding).
+//
+// Typical values: width 1, black or white; gold + width 1 for "selected".
+// =============================================================================
+shader_type canvas_item;
+
+uniform vec4 outline_color : source_color = vec4(1.0, 1.0, 1.0, 1.0);
+uniform int width : hint_range(1, 4) = 1;
+uniform bool diagonals = false;
+uniform float alpha_threshold : hint_range(0.0, 1.0) = 0.1;
+
+// vertex colour x modulate / self_modulate (see vertex())
+varying vec4 tint;
+
+void vertex() {
+	tint = COLOR;
+}
+
+void fragment() {
+	vec4 tex = texture(TEXTURE, UV);
+	vec4 base = tex * tint;
+	if (tex.a > alpha_threshold) {
+		COLOR = base;
+	} else {
+		float hit = 0.0;
+		for (int x = -width; x <= width; x++) {
+			for (int y = -width; y <= width; y++) {
+				// 4-neighbour = diamond (manhattan), 8-neighbour = square.
+				int d = diagonals ? max(abs(x), abs(y)) : abs(x) + abs(y);
+				if (d == 0 || d > width) continue;
+				vec2 off = vec2(float(x), float(y)) * TEXTURE_PIXEL_SIZE;
+				hit = max(hit, step(alpha_threshold + 0.0001, texture(TEXTURE, UV + off).a));
+			}
+		}
+		COLOR = hit > 0.5 ? vec4(outline_color.rgb, outline_color.a * tint.a) : base;
+	}
+}
