@@ -100,12 +100,13 @@ Shop: Slime Forge
 
 2D Pixel Shader Pack for Godot 4: 16 Shaders + Live Demo
 Slime Forge
-16 shaders · Godot 4.3+ · 5 €
+16 shaders · Godot 4.3+ · 5 € 3.50 € until 15 Dec
 2D Pixel Shader Pack for Godot 4
-Updated 5 December 2026
+Updated 10 December 2026
 The Slime Forge 2D Pixel Shader Pack is 16 pixel-perfect canvas_item shaders for Godot 4.3+ (hit flash, palette swap, outline, inner outline, dissolve, x-ray silhouette, shine, wave, hue shift, freeze, poison, drop shadow, wind sway, pixelate, screen transitions and CRT), each with a drag-and-drop material preset, plus a ShaderFX helper script. Try every effect in the live demo on this page.
 Play the live demo
-Buy on itch.io · 5 €
+Buy on itch.io · 5 € 3.50 € (-30 %)
+Launch sale: -30 % until 15 December 2026 , then back to 5 €.
 Want to try first? 4 of the 16 shaders are free (MIT) . One-time payment on itch.io (card or PayPal), instant ZIP download, free updates in your itch.io library.
 Can I try the shaders before buying?
 Yes: the demo below is the real Godot 4 project exported to the web. Click it, then use the arrow keys or click a card, drag the sliders, and press Space to trigger an effect.
@@ -158,7 +159,7 @@ Free shaders on godotshaders.com cover single effects; this pack gives you 16 th
 Option Price Strength Weakness
 godotshaders.com Free Huge choice, community-made Mixed quality and conventions; you assemble and test each one
 Pixel Sprite FX (inkharbor) $7 24 shaders, 72 presets, browser demo, free Lite version Its page lists Godot 4.4 or later
-Slime Forge 2D Pixel Shader Pack (this page) 5 € 16 pixel-perfect shaders, LUT palette swap, ShaderFX helper, render test on Compatibility and Forward+, works on Godot 4.3 Fewer shaders than inkharbor's pack; outline, shadow and wave need padded frames
+Slime Forge 2D Pixel Shader Pack (this page) 3.50 € until 15 Dec (then 5 €) 16 pixel-perfect shaders, LUT palette swap, ShaderFX helper, render test on Compatibility and Forward+, works on Godot 4.3 Fewer shaders than inkharbor's pack; outline, shadow and wave need padded frames
 How was it tested?
 An automated render test checks every shader's pixels against a no-shader baseline: 18 of 18 checks pass on the Compatibility (OpenGL 3) and Forward+ (Vulkan) renderers in Godot 4.3, and the web export runs without errors in Chromium.
 Related guides: pixel outline shader , dissolve shader , hit flash shader , palette swap shader . Free sprites to test on: animated slime pack .
