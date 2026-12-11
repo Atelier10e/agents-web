@@ -3800,7 +3800,7 @@ The Slime Forge Platformer Starter Kit uses the same movement (plus stomping, ch
 Slime Forge Platformer Starter Kit (Godot 4)
 Playable in the browser before you buy. Hero, slimes, bats, grassland tileset, HUD, menus, save file and sound effects in one project.
 See the kit and play the demo Free tileset
-Related guides: slime enemy in Godot 4 , AnimatedSprite2D from a sprite sheet , hit flash shader .
+Related guides: platformer camera with look-ahead and screen shake , slime enemy in Godot 4 , AnimatedSprite2D from a sprite sheet , hit flash shader .
 Sources: Godot 4 documentation, CharacterBody2D and Input .
 What else do people ask?
 What is a good coyote time value in Godot 4?
@@ -4047,7 +4047,7 @@ Want a whole platformer built with this?
 Slime Forge Platformer Starter Kit (Godot 4)
 3 levels with moving platforms, coyote time, jump buffer, double jump, wall jump, dash, checkpoints, coins, hearts, menus and 54 automated tests, original 16x16 art. Playable in the browser before you buy. 4,90 € until 15/12 (7 € after).
 See the kit and play the demo Free tileset
-Related guides: coyote time and jump buffer , slime enemy in Godot 4 , Godot 4 platformer templates compared .
+Related guides: coyote time and jump buffer , platformer camera (look-ahead + shake) , slime enemy in Godot 4 , Godot 4 platformer templates compared .
 Sources: Godot 4 documentation, AnimatableBody2D and CharacterBody2D .
 What else do people ask?
 Why does my player slide off a moving platform in Godot 4?
@@ -5257,6 +5257,7 @@ Free: Animated Slime Enemies Pack
 Download the free pack
 View on itch.io
 Animating the sprite sheet: play, flip and chain animations with AnimatedSprite2D , or use Sprite2D hframes + AnimationPlayer when you need hitboxes or sounds on exact frames.
+Split on death: turn one big slime into two babies with the Godot 4 slime split guide (40 tested lines, crisp 2x/1x scaling).
 Damage feedback: make enemies blink white when hit with the Godot 4 hit flash shader (copy-paste shader + Tween).
 Where to go next?
 Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
