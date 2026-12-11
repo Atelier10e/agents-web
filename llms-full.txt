@@ -41,6 +41,7 @@ Level 3, spikes and moving platforms.
 Level complete with best time saved.
 Gameplay from the web build.
 New in v1.1: wall slide, wall jump and double jump, recorded in Godot 4.3 with both options switched on.
+The kit camera: look-ahead in the facing direction and pixel-snapped screen shake. How it works: Godot 4 platformer camera guide .
 How do you make a new level?
 Duplicate a level scene and paint the TileMapLayer in the Godot editor, or type the level as an ASCII map and let the included builder generate the scene.
 ..........................E.
