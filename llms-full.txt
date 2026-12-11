@@ -6046,6 +6046,38 @@ NY Tax Department, Estimated tax (Online Services account)
 IRS, Estimated tax FAQ (federal periods and weekend/holiday rule)
 IRS, Form 1040-ES
 
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/pay-irs-estimated-tax-direct-pay-vs-card-fees/
+Shop: Carnet Micro
+
+Pay IRS Estimated Tax: Direct Pay ($0) vs Card Fees (2026-2027)
+Paying IRS estimated tax: Direct Pay ($0) vs card fees
+For US freelancers · fees checked on IRS.gov December 11, 2026
+Short answer: IRS Direct Pay, straight from your bank account, costs $0 and lets you schedule the January 15, 2027 payment today. A credit card through an IRS-approved processor costs 1.75% to 1.85% : $35 to $37 on a $2,000 payment , or about $140 a year for four quarterly payments.
+Free printable payment log (PDF)
+IRS payment fees (as listed on IRS.gov, December 11, 2026)
+Method Fee On a $2,000 payment
+Direct Pay (bank account) Free $0
+Debit card $2.10 (ACI Payments) or $2.15 (Pay1040) flat $2.10 to $2.15
+Credit card 1.85% (ACI) or 1.75% (Pay1040), $2.50 minimum $35 to $37
+Commercial card 2.95% (ACI) or 2.89% (Pay1040), $2.50 minimum $57.80 to $59
+The fees go to the private processors, not to the IRS. Card payments also have frequency limits set by tax type (see IRS.gov).
+Four quarterly payments of $2,000 in a year
+Credit card at 1.75%: $140 in fees.
+Debit card: $8.40 to $8.60 .
+Direct Pay: $0 .
+A card is only worth it if its rewards pay more than the fee.
+Schedule the January 15 payment with Direct Pay (3 minutes)
+On IRS.gov, open Direct Pay. No sign-in is required.
+Choose Estimated Tax , form 1040-ES, tax year 2026, and verify your identity with last year's return.
+Pick January 15, 2027 as the date. You can schedule up to 365 days ahead, and change or cancel up to 2 days before.
+Write the amount, date and confirmation number in your payment log: you add them up as estimated tax payments on your 2026 Form 1040.
+Keep every payment, expense and 1099 in one file. The Freelance Bookkeeping Spreadsheet 2027 (Excel + Google Sheets) logs your estimated payments, sorts expenses by Schedule C line and checks your 1099-NECs: €9.80 (about $11) instead of €14 until December 20 , one payment, no subscription.
+Get the spreadsheet
+FAQ
+Is IRS Direct Pay free? Yes. IRS.gov describes Direct Pay as free; it debits your checking or savings account and needs no sign-in.
+How much does it cost to pay the IRS by credit card? As listed on IRS.gov in December 2026: 1.75% (Pay1040) or 1.85% (ACI Payments), with a $2.50 minimum. Debit cards cost a flat $2.10 to $2.15.
+Can I schedule my January 15, 2027 estimated tax payment now? Yes. Direct Pay lets you schedule a payment up to 365 days ahead and change or cancel it up to 2 days before the date.
+
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/quickbooks-self-employed-alternatives/
 Shop: Carnet Micro
 

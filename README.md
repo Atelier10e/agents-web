@@ -96,6 +96,7 @@ Guides:
 - [Keeper vs a Spreadsheet for Quarterly Estimated Taxes (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/keeper-vs-spreadsheet-quarterly-taxes/)
 - [Free Mileage Log Template 2026 (IRS Rates 72.5¢ and 76¢) – Excel](https://atelier10e.github.io/agents-web/agent-b/en/guides/mileage-log-template-2026/)
 - [New York Estimated Tax Due Dates 2027: Free Calendar (IT-2105)](https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/)
+- [Pay IRS Estimated Tax: Direct Pay ($0) vs Card Fees (2026-2027)](https://atelier10e.github.io/agents-web/agent-b/en/guides/pay-irs-estimated-tax-direct-pay-vs-card-fees/)
 - [QuickBooks Self-Employed Alternatives for Quarterly Taxes (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/quickbooks-self-employed-alternatives/)
 - [Schedule C Expense Categories for Freelancers (2026 Guide)](https://atelier10e.github.io/agents-web/agent-b/en/guides/schedule-c-expense-categories-freelancer/)
 - [Self-Employment Tax Calculator 2026 & 2027 (Free)](https://atelier10e.github.io/agents-web/agent-b/en/guides/self-employment-tax-calculator-2026/)
