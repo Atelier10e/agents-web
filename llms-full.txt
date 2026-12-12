@@ -7,12 +7,12 @@ Shop: Slime Forge
 
 Godot 4 Platformer Starter Kit: 3 Levels, 16x16 Art, Demo
 Slime Forge
-3 levels · Godot 4.3+ · 7 €
+3 levels · Godot 4.3+ · 4,90 € (-30 % until 15 Dec)
 Godot 4 Platformer Starter Kit
 Updated 5 December 2026
 The Slime Forge Platformer Starter Kit is a complete 2D pixel-art platformer project for Godot 4.3+: a polished player controller (coyote time, jump buffer, variable jump, stomps, optional double jump and wall jump), slimes and bats, spikes, coins, checkpoints, 3 handcrafted levels, title and pause menus, HUD and save file, with original 16x16 art, sound effects and music. Press F5 and you have a game to build on; play it in your browser below first.
 Play the live demo
-Buy on itch.io · 7 €
+Buy on itch.io · 4,90 € 7 € · sale ends 15 Dec
 One-time payment on itch.io (card or PayPal), instant ZIP download, free updates in your itch.io library.
 Can I play it before buying?
 Yes: this is the kit's own Godot 4 project exported to the web. Click inside, then move with the arrows or A/D, jump with Space, Z or W (hold to jump higher), drop through wooden platforms with Down + Jump, pause with Esc.
@@ -1687,7 +1687,7 @@ Reveal: read the solution, then start your own countdown.
 Scoring: 3 points for the thief, 1 for the tool, 1 for the motive, +2 for a correct sealed guess after Round 2.
 Look inside: every page of the PDF
 The case, rules and host script The six suspect cards 12 clue cards in three timed rounds Detective Sheet with timeline grid (solution page not shown)
-Prefer itch.io? The same game is also sold there for 4 €, with a US Letter version included: Who Stopped the Clock? on itch.io .
+Prefer itch.io? The same game is also sold there for 3 € (4 €, −25 % until 1 January), with a US Letter version included: Who Stopped the Clock? on itch.io .
 What’s in the full PDF (6 A4 pages)
 Case, rules and host script (no preparation)
 6 suspect cards
@@ -2547,7 +2547,7 @@ Godot 2D Platformer Starter Kit (Brett Chalupa) Prix libre Joueur animé, tilese
 Pixel Platformer Template (DARK_PALETTE) Prix libre (5,0 sur 2 notes) Tileset 16x16, chevalier, gobelin, pièces, IA d'ennemi, courte doc Art 16x16 cohérent Indiqué « en développement » ; ni niveaux ni démo indiqués
 Minimal Platformer Template, Godot 4 (Chroma Dave) Prix libre (5,0 sur 3 notes) Coyote time, jump buffer, double saut, ennemis patrouilleurs, menu, écran d'échec, build Windows Bons réglages de mouvement Art minimal ; un acheteur a demandé la licence
 Platformer Template/Starter Kit Plugin (wasivis) 4,99 $ Dash, saut mural, double saut, coyote jump, pièces, pics Le plus de capacités de mouvement Art provisoire, un seul niveau
-Slime Forge Platformer Starter Kit (le nôtre) 7 € Héros, slimes, chauves-souris et tileset 16x16 originaux ; 3 niveaux ; coyote time, jump buffer, écrasement, checkpoints ; menus et sauvegarde Démo jouable dans le navigateur ; art original avec fichier de licence Payant ; pas de dash ni de saut mural
+Slime Forge Platformer Starter Kit (le nôtre) 7 € (4,90 € jusqu'au 15/12) Héros, slimes, chauves-souris et tileset 16x16 originaux ; 3 niveaux ; coyote time, jump buffer, écrasement, checkpoints ; menus et sauvegarde Démo jouable dans le navigateur ; art original avec fichier de licence Payant ; pas de dash ni de saut mural
 Comment choisir un modèle de plateforme Godot 4 ?
 Vérifiez dans l'ordre : la version de Godot, la licence, les réglages de saut (coyote time, jump buffer) et la taille des graphismes.
 Version : Godot 4.3 a remplacé TileMap par TileMapLayer ; un modèle 4.0 s'ouvre mais affiche des avertissements.
@@ -4271,6 +4271,8 @@ _trauma = maxf(_trauma - shake_decay * delta, 0.0)
 offset = Vector2(randf_range(-_trauma, _trauma), randf_range(-_trauma, _trauma)).round()
 else:
 offset = Vector2.ZERO
+Get the Starter Kit · 4,90 € 7 € Pixel Shader Pack · 3,50 € 5 €
+This camera, 3 levels, enemies, HUD and a web demo. Sale ends 15 December.
 How to use it
 Your player needs a facing variable (1 or -1) that flips when it turns. The camera reads it through the parent.
 On a hit or a heavy landing: $Camera2D.add_trauma(3.0) . Shakes stack but cap at max_shake (6 px).
@@ -4302,7 +4304,7 @@ Godot 2D Platformer Starter Kit (Brett Chalupa) Name your own price Animated pla
 Pixel Platformer Template (DARK_PALETTE) Name your own price (5.0 from 2 ratings) 16x16 tileset, knight, goblin and coin sprites, enemy AI, short doc Cohesive 16x16 art Marked in development; no levels or demo listed
 Minimal Platformer Template, Godot 4 (Chroma Dave) Name your own price (5.0 from 3 ratings) Coyote time, jump buffer, double jump, patrolling enemies, menu, fail screen, Windows build Good movement features Minimal art; a buyer asked about the licence
 Platformer Template/Starter Kit Plugin (wasivis) $4.99 Dash, wall-jump, double jump, coyote jumps, coins, spikes Most movement abilities Placeholder art, one level
-Slime Forge Platformer Starter Kit (ours) 7 € Original 16x16 hero, slimes, bats, grassland tileset; 3 levels; Coyote time, jump buffer, variable jump, stomp, checkpoints Playable in the browser before buying; original art with a licence file Paid; fewer movement abilities than wasivis (no dash or wall-jump)
+Slime Forge Platformer Starter Kit (ours) 7 € (4,90 € until 15 Dec) Original 16x16 hero, slimes, bats, grassland tileset; 3 levels; Coyote time, jump buffer, variable jump, stomp, checkpoints Playable in the browser before buying; original art with a licence file Paid; fewer movement abilities than wasivis (no dash or wall-jump)
 How do you choose a Godot 4 platformer template?
 Check four things in order: Godot version, licence, game feel (coyote time, jump buffer) and whether the art matches the size and style of your game.
 Godot version. Godot 4.3 replaced TileMap with TileMapLayer; a 4.0-era template still opens, but you will see deprecation warnings.
@@ -4381,6 +4383,8 @@ baby.velocity = Vector2(90 * side, -180) # pop out left and right
 if child_frames:
 baby.get_node("AnimatedSprite2D").sprite_frames = child_frames
 get_parent().add_child.call_deferred(baby)
+Add a hit flash + dissolve: Pixel Shader Pack · 3,50 € 5 € Starter Kit · 4,90 € 7 € Free slimes
+16 pixel-perfect shaders for Godot 4 (outline, hit flash, dissolve, palette swap). Sale ends 15 December.
 3 details that make it work
 load(scene_file_path) re-instances the slime's own .tscn, so you don't need a separate "baby" scene. Save the scene first, or scene_file_path is empty.
 add_child.call_deferred : adding bodies while the physics step runs throws errors when the hit comes from a collision callback.
