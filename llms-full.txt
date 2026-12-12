@@ -301,9 +301,9 @@ Shop: Slime Forge
 Slime Forge
 16x16 slime enemy sprites with attacks and a King Slime boss
 Updated 4 December 2026
-Slime Forge DELUXE is a 4 € pixel-art pack of 16x16 slime enemies in 16 colours, each with 8 animations (idle, hop, hurt, death, attack, spawn, projectile and splash), plus a 32x32 King Slime boss in 6 colours. That is 704 frames as PNG strips and sheets with JSON frame data, ready for Godot 4, Unity, GameMaker and Phaser, enough for a whole slime-themed level or a holiday game project.
-4 € one-time · commercial use OK
-Buy on itch.io — 4 € Or buy on Payhip — $4.50 (card or PayPal) Try the free pack first
+Slime Forge DELUXE is a pixel-art pack (3 € until 15 December, then 4 €) of 16x16 slime enemies in 16 colours, each with 8 animations (idle, hop, hurt, death, attack, spawn, projectile and splash), plus a 32x32 King Slime boss in 6 colours. That is 704 frames as PNG strips and sheets with JSON frame data, ready for Godot 4, Unity, GameMaker and Phaser, enough for a whole slime-themed level or a holiday game project.
+3 € 4 € one-time · commercial use OK
+Buy on itch.io — 3 € 4 € · sale ends 15 Dec Or buy on Payhip — $4.50 (card or PayPal) Try the free pack first
 What you get
 16 colours : green, red, blue, purple, gold, ice, shadow, pink + lava, teal, toxic, crimson, ghost, void, metal, mud
 8 animations per slime : the 4 of the free pack + attack (angry lunge), spawn (rises from a puddle), projectile (goo ball) and splash (impact)
@@ -3886,6 +3886,84 @@ Hash the integer texel coordinate, floor(UV / TEXTURE_PIXEL_SIZE), instead of sa
 Can I dissolve in instead of out?
 Yes: tween progress from 1 to 0. The same edge colour appears while the sprite builds up, which works well for spawn or teleport effects.
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-freeze-shader-2d/
+Shop: Slime Forge
+
+Godot 4 Freeze Shader for 2D Pixel Sprites (Tested Code)
+Guide · Godot 4 · shaders
+Godot 4 freeze shader for 2D sprites: ice tint + freeze/thaw tween
+Updated 12 December 2026 · tested in Godot 4.3 (Compatibility renderer)
+Short answer: in a canvas_item shader, read the texel, take its brightness, snap it to 4 tones and map it onto a dark-blue → white ice ramp. Blend with an amount uniform, keep the alpha, and multiply by the vertex COLOR saved in vertex() (not the one in fragment() , which already holds the texture). Tween amount from 1 to 0 to thaw.
+Left: the original sprite. Right: the same sprite with amount = 1 . Rendered in Godot 4.3 and read back pixel by pixel.
+Pixel Shader Pack: 16 shaders · 3,50 € 5 € Sale ends 15 December.
+freeze.gdshader
+shader_type canvas_item;
+// 0 = normal, 1 = frozen solid. Tween it to freeze / thaw.
+uniform float amount : hint_range(0.0, 1.0) = 0.0;
+uniform vec4 ice_dark : source_color = vec4(0.07, 0.23, 0.38, 1.0);
+uniform vec4 ice_light : source_color = vec4(0.86, 0.97, 1.0, 1.0);
+// how many ice tones (keep it low for pixel art)
+uniform float steps : hint_range(2.0, 8.0, 1.0) = 4.0;
+// in fragment(), COLOR already holds texture x modulate,
+// so we keep the modulate from vertex() instead
+varying vec4 tint;
+void vertex() {
+tint = COLOR;
+}
+void fragment() {
+vec4 src = texture(TEXTURE, UV);
+// brightness of the original texel, snapped to a few tones
+float l = dot(src.rgb, vec3(0.299, 0.587, 0.114));
+l = floor(l * steps + 0.5) / steps;
+vec3 ice = mix(ice_dark.rgb, ice_light.rgb, l);
+COLOR = vec4(mix(src.rgb, ice, amount), src.a) * tint;
+}
+Get 16 pixel shaders · 3,50 € 5 € Free slimes
+The Pixel Shader Pack has a richer freeze (frost cap on top edges + twinkling texels), plus outline, hit flash, dissolve, palette swap and a live demo. Sale ends 15 December.
+Freeze an enemy, then thaw it (GDScript)
+Put a ShaderMaterial with freeze.gdshader on the enemy's AnimatedSprite2D , leave amount at 0 (the default), then call freeze() from your ice bullet or spell:
+extends CharacterBody2D
+@onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
+var frozen := false
+var mat: ShaderMaterial
+func _ready() -> void:
+# one material per enemy, or freezing one freezes them all
+mat = sprite.material.duplicate()
+sprite.material = mat
+func freeze(seconds := 1.5) -> void:
+if frozen: return
+frozen = true
+sprite.pause()
+var t_in := create_tween()
+t_in.tween_method(func(v): mat.set_shader_parameter("amount", v), 0.0, 1.0, 0.1)
+await get_tree().create_timer(seconds).timeout
+var tw := create_tween()
+tw.tween_method(func(v): mat.set_shader_parameter("amount", v), 1.0, 0.0, 0.25)
+await tw.finished
+sprite.play()
+frozen = false
+func _physics_process(delta: float) -> void:
+if frozen:
+velocity = Vector2.ZERO
+return
+# ... your normal movement here
+move_and_slide()
+4 details that make it work
+Multiply by the vertex colour, not by COLOR in fragment() . In Godot 4, COLOR inside fragment() is already texture × modulate. Our first test multiplied by it and the sprite came out darker (a white texel 244 became 233). With the tint varying, all 136 opaque texels of the slime matched the source exactly at amount = 0 .
+Snap the brightness to a few tones. floor(l * steps + 0.5) / steps keeps hard pixel-art bands. A smooth ramp gives muddy in-between colours on 16x16 art.
+Duplicate the material per enemy. A ShaderMaterial saved in the scene is shared by every instance: without duplicate() in _ready() , one frozen slime freezes them all (or tick Local to Scene ).
+Keep the alpha from the texture. Transparent texels stay transparent, so no ice halo appears around the sprite and no padding is needed.
+How it was tested
+A script renders a 24x20 slime frame in a 64x64 SubViewport (Godot 4.3, OpenGL 3, Nearest filter) and reads the pixels back (run on two sprites: the candy and gingerbread slimes). At amount = 0 : 136/136 opaque texels identical to the source, 0 transparent texels painted. At amount = 1 : 136/136 opaque texels turned blue (blue channel above red), alpha unchanged. Result: PASS. The GDScript above was run on two enemies sharing one material: only the frozen one changed (amount 1 vs 0), and it was back to 0 after the thaw.
+👉 Building a whole game? The Platformer Starter Kit (4,90 € 7 € until 15 December) has the hero, slimes, bats, 3 levels and a web demo, and the shader pack drops straight into it.
+FAQ
+Why does my sprite get darker when I multiply by COLOR?
+In a Godot 4 canvas_item fragment(), COLOR already contains the texture colour times modulate. Multiplying your own texture() result by it applies the texture twice. Save the vertex COLOR in a varying and multiply by that instead.
+Does the freeze shader work with AnimatedSprite2D?
+Yes. Put the ShaderMaterial on the AnimatedSprite2D; TEXTURE and UV follow the current frame. Call pause() while frozen so the animation stops too.
+Does it work in the Compatibility renderer and on the web?
+The shader uses only texture(), dot() and mix(). It was tested in Godot 4.3 with the Compatibility renderer (OpenGL 3), which is the one used for web exports.
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/
 Shop: Slime Forge
 
@@ -4271,15 +4349,13 @@ _trauma = maxf(_trauma - shake_decay * delta, 0.0)
 offset = Vector2(randf_range(-_trauma, _trauma), randf_range(-_trauma, _trauma)).round()
 else:
 offset = Vector2.ZERO
-Get the Starter Kit · 4,90 € 7 € Pixel Shader Pack · 3,50 € 5 €
-This camera, 3 levels, enemies, HUD and a web demo. Sale ends 15 December.
 How to use it
 Your player needs a facing variable (1 or -1) that flips when it turns. The camera reads it through the parent.
 On a hit or a heavy landing: $Camera2D.add_trauma(3.0) . Shakes stack but cap at max_shake (6 px).
 Why round? A camera at x = 12.4 px renders 16x16 sprites half a pixel off and they wobble. round() on the lead and on the shake keeps every frame on the grid.
 Tuning: look_ahead_speed 3 gives a calm turn; at 8 the camera snaps and feels twitchy. Use smaller look-ahead (12-16) for small viewports like 320x180.
 The kit wires this camera to everything: hit-stop + shake when an enemy is hit, camera limits per level, plus coyote time, jump buffer, double jump, wall jump, dash, slime enemies, checkpoints and a web demo. 54 automated tests, Godot 4.3+, MIT code, usable in commercial games.
-👉 Platformer Starter Kit for Godot 4 : 7 € 4,90 € (-30 % until 15 December).
+Get the Starter Kit · 4,90 € 7 € (until 15 Dec) Play the demo first
 FAQ
 Why does my pixel art shimmer when the camera moves?
 The camera sits on fractional pixel positions. Round the look-ahead and the shake offset (and use Nearest filtering) so every frame lands on the pixel grid.
@@ -4383,15 +4459,13 @@ baby.velocity = Vector2(90 * side, -180) # pop out left and right
 if child_frames:
 baby.get_node("AnimatedSprite2D").sprite_frames = child_frames
 get_parent().add_child.call_deferred(baby)
-Add a hit flash + dissolve: Pixel Shader Pack · 3,50 € 5 € Starter Kit · 4,90 € 7 € Free slimes
-16 pixel-perfect shaders for Godot 4 (outline, hit flash, dissolve, palette swap). Sale ends 15 December.
 3 details that make it work
 load(scene_file_path) re-instances the slime's own .tscn, so you don't need a separate "baby" scene. Save the scene first, or scene_file_path is empty.
 add_child.call_deferred : adding bodies while the physics step runs throws errors when the hit comes from a collision callback.
 Colour the babies by dragging another colour's SpriteFrames (.tres, 8 in the free pack) into child_frames : red big slime, green babies, and the player reads the split instantly.
 Tested in Godot 4.3: 3 hits on a big slime give 2 generation-1 slimes thrown at -90 and +90 px/s; the big one frees itself after its death animation; a baby takes 1 hit and does not split again. Call take_hit() from your sword or bullet.
 Want more animations? Slime Forge DELUXE adds 16 colours, attack, spawn, projectile and splash animations plus a 32x32 King Slime boss, same frame layout, so this script works unchanged. 4 € 3 € (-25 %).
-👉 Download the free slimes (8 colours, Godot 4 SpriteFrames included)
+Download the free slimes (8 colours) DELUXE + King Slime · 3 € 4 €
 FAQ
 Why does add_child fail when my slime splits?
 If take_hit() runs inside a physics callback (body_entered, area_entered), adding new physics bodies in the same step raises "Can't change this state while flushing queries". Use add_child.call_deferred(baby).
