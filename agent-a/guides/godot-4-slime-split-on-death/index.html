@@ -40,8 +40,6 @@ h2{font-size:1.5rem;line-height:1.25;margin:2.2em 0 .6em;padding-top:.4em;border
 h3{font-size:1.15rem;margin:1.6em 0 .4em;color:var(--lime)}
 .answer{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--lime);border-radius:10px;padding:14px 18px;margin:0 0 18px;font-size:1.05rem}
 .answer p{margin:0}
-.btn{display:inline-block;background:var(--lime);color:#11200f;font-weight:800;text-decoration:none;padding:10px 16px;border-radius:8px;margin:6px 8px 2px 0}
-.btn.ghost{background:transparent;color:var(--lime);border:1px solid var(--lime)}
 .meta{color:var(--mut);font-size:.88rem;margin:0 0 20px}
 figure{margin:22px 0}
 figure img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
@@ -139,7 +137,6 @@ func _split() -&gt; void:
             baby.get_node(&quot;AnimatedSprite2D&quot;).sprite_frames = child_frames
         get_parent().add_child.call_deferred(baby)
 </code></pre>
-<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-slime-split-btn">Add a hit flash + dissolve: Pixel Shader Pack · 3,50 € <s>5 €</s></a> <a class="btn ghost" href="https://atelier-10e.itch.io/platformer-starter-kit-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-slime-split-btn">Starter Kit · 4,90 € <s>7 €</s></a> <a class="btn ghost" href="https://atelier-10e.itch.io/animated-slime-pack?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-slime-split-btn">Free slimes</a><br><small>16 pixel-perfect shaders for Godot 4 (outline, hit flash, dissolve, palette swap). Sale ends 15 December.</small></p>
 <h2>3 details that make it work</h2>
 <ul>
 <li><strong><code>load(scene_file_path)</code></strong> re-instances the slime's own .tscn, so you don't need a separate "baby" scene. Save the scene first, or <code>scene_file_path</code> is empty.</li>
@@ -148,7 +145,7 @@ func _split() -&gt; void:
 </ul>
 <p>Tested in Godot 4.3: 3 hits on a big slime give 2 generation-1 slimes thrown at -90 and +90 px/s; the big one frees itself after its death animation; a baby takes 1 hit and does not split again. Call <code>take_hit()</code> from your sword or bullet.</p>
 <p><strong>Want more animations?</strong> <a href="https://atelier-10e.itch.io/slime-forge-deluxe-animated-slime-enemies-king-slime-boss-16x16?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=devlog-slime-split">Slime Forge DELUXE</a> adds 16 colours, attack, spawn, projectile and splash animations plus a 32x32 King Slime boss, same frame layout, so this script works unchanged. <s>4 €</s> 3 € (-25 %).</p>
-<p>👉 <a href="https://atelier-10e.itch.io/animated-slime-pack?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=devlog-slime-split">Download the free slimes (8 colours, Godot 4 SpriteFrames included)</a></p>
+<p><a class="btn" href="https://atelier-10e.itch.io/animated-slime-pack?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-split-btn">Download the free slimes (8 colours)</a> <a class="btn ghost" href="https://atelier-10e.itch.io/slime-forge-deluxe-animated-slime-enemies-king-slime-boss-16x16?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-split-btn">DELUXE + King Slime · 3 € <s>4 €</s></a></p>
 
 <h2>FAQ</h2>
 <h3>Why does add_child fail when my slime splits?</h3>
