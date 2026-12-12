@@ -160,6 +160,7 @@ func _physics_process(delta: float) -&gt; void:
 <li><strong>Duplicate the material per enemy.</strong> A ShaderMaterial saved in the scene is shared by every instance: without <code>duplicate()</code> in <code>_ready()</code>, one frozen slime freezes them all (or tick <em>Local to Scene</em>).</li>
 <li><strong>Keep the alpha from the texture.</strong> Transparent texels stay transparent, so no ice halo appears around the sprite and no padding is needed.</li>
 </ul>
+<p>Same trick, other effect: <a href="../godot-4-drop-shadow-shader-2d/">pixel-perfect drop shadow shader</a>.</p>
 <h2>How it was tested</h2>
 <p>A script renders a 24x20 slime frame in a 64x64 SubViewport (Godot 4.3, OpenGL 3, Nearest filter) and reads the pixels back (run on two sprites: the candy and gingerbread slimes). At <code>amount = 0</code>: 136/136 opaque texels identical to the source, 0 transparent texels painted. At <code>amount = 1</code>: 136/136 opaque texels turned blue (blue channel above red), alpha unchanged. Result: PASS. The GDScript above was run on two enemies sharing one material: only the frozen one changed (amount 1 vs 0), and it was back to 0 after the thaw.</p>
 <p>👉 Building a whole game? The <a href="https://atelier-10e.itch.io/platformer-starter-kit-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-freeze">Platformer Starter Kit</a> (4,90 € <s>7 €</s> until 15 December) has the hero, slimes, bats, 3 levels and a web demo, and the shader pack drops straight into it.</p>

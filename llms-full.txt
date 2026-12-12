@@ -68,7 +68,7 @@ Pixel Sprite FX (inkharbor) $7 24 shaders, 72 presets, browser demo, free Lite v
 Slime Forge 2D Pixel Shader Pack (this page) 5 € (3.50 € until 15 Dec) 16 pixel-perfect shaders, LUT palette swap, ShaderFX helper, render test on Compatibility and Forward+, works on Godot 4.3 Fewer shaders than inkharbor's pack; outline, shadow and wave need padded frames
 How was it tested?
 An automated render test checks every shader's pixels against a no-shader baseline: 18 of 18 checks pass on the Compatibility (OpenGL 3) and Forward+ (Vulkan) renderers in Godot 4.3, and the web export runs without errors in Chromium.
-Related guides: pixel outline shader , dissolve shader , hit flash shader , freeze (ice) shader , palette swap shader . Free sprites to test on: animated slime pack .
+Related guides: pixel outline shader , dissolve shader , hit flash shader , freeze (ice) shader , drop shadow shader , palette swap shader . Free sprites to test on: animated slime pack .
 What do buyers ask before buying?
 Which Godot versions are supported? Godot 4.3 and later. It was made and tested with Godot 4.3 stable on the Compatibility and Forward+ renderers. The Mobile renderer was not tested.
 Do the shaders work with AnimatedSprite2D and sprite sheets? Yes. Neighbours are sampled with TEXTURE_PIXEL_SIZE, and the dissolve, shine, dither, freeze and poison patterns are computed in the node's own texel space, so they do not jump when the frame changes. Outline, drop shadow and wave need transparent padding around each frame.
@@ -3886,6 +3886,56 @@ Hash the integer texel coordinate, floor(UV / TEXTURE_PIXEL_SIZE), instead of sa
 Can I dissolve in instead of out?
 Yes: tween progress from 1 to 0. The same edge colour appears while the sprite builds up, which works well for spawn or teleport effects.
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-drop-shadow-shader-2d/
+Shop: Slime Forge
+
+Godot 4 Drop Shadow Shader for 2D Pixel Sprites (Tested)
+Guide · Godot 4 · shaders
+Godot 4 drop shadow shader for 2D pixel sprites (no extra node)
+Updated 12 December 2026 · tested in Godot 4.3 (Compatibility renderer)
+Short answer: in a canvas_item shader, read the texel offset texels up-left with texture(TEXTURE, UV - offset * TEXTURE_PIXEL_SIZE) . If that texel is opaque, the current one is in its shadow: draw the shadow colour there, then draw the sprite on top. Use whole-texel offsets and leave that much transparent padding on the shadow side.
+Pixel Shader Pack: 16 shaders · 3,50 € 5 € Sale ends 15 December.
+drop_shadow.gdshader
+shader_type canvas_item;
+// Shadow offset in texels (whole numbers keep it pixel-perfect).
+uniform vec2 offset = vec2(2.0, 1.0);
+uniform vec4 shadow_color : source_color = vec4(0.0, 0.0, 0.0, 0.45);
+// In fragment(), COLOR already holds texture x modulate,
+// so keep the modulate from vertex() for the sprite itself.
+varying vec4 tint;
+void vertex() {
+tint = COLOR;
+}
+void fragment() {
+vec4 src = texture(TEXTURE, UV);
+// the texel "offset" up-left of this one: if it is opaque,
+// this texel is in its shadow
+float caster = texture(TEXTURE, UV - offset * TEXTURE_PIXEL_SIZE).a;
+vec4 shadow = vec4(shadow_color.rgb, shadow_color.a * caster);
+// sprite on top, shadow underneath
+vec4 sprite = src * tint;
+COLOR = mix(shadow, sprite, sprite.a);
+COLOR.a = max(sprite.a, shadow.a);
+}
+Put it in a ShaderMaterial on your Sprite2D or AnimatedSprite2D . Change offset to (1, 1) for a tight shadow, or (0, 2) for a "floating" look under a flying enemy.
+4 details that make it work
+Padding on the shadow side. The shader only draws inside the sprite rectangle. Our test sprite is a 20x20 slime frame on a 24x24 canvas (4 transparent texels right and bottom), so the whole shadow fits.
+Whole-texel offsets. offset * TEXTURE_PIXEL_SIZE moves by exact texels. An offset of 1.5 samples between two texels and blurs or shimmers with Linear filtering.
+Sprite over shadow, not the reverse. mix(shadow, sprite, sprite.a) keeps every opaque texel exactly its original colour; the shadow only appears on texels that were transparent.
+Multiply by the vertex colour, not by COLOR in fragment() . In Godot 4, COLOR inside fragment() already holds the texture times modulate. The tint varying keeps modulate working without applying the texture twice (the same trap as in our freeze shader guide ).
+How it was tested
+A script renders the padded slime in a 64x64 SubViewport (Godot 4.3, OpenGL 3, Nearest filter) and reads every texel back. Result: 126/126 opaque texels identical to the source, 27 shadow texels exactly black at 45 % alpha, each one 2 right and 1 down from an opaque texel, and 0 texels painted anywhere else. PASS.
+Get the Pixel Shader Pack · 3,50 € 5 €
+Its drop shadow adds an alpha threshold (half-transparent texels do not cast) and fades with the sprite's modulate alpha; plus outline, hit flash, dissolve, freeze, palette swap and a live demo.
+👉 Making a platformer? The Platformer Starter Kit (4,90 € 7 € until 15 December) has the hero, slimes, bats, 3 levels and a web demo.
+FAQ
+Why is my drop shadow cut off at the edge of the sprite?
+A canvas_item shader can only draw inside the sprite's rectangle. Leave transparent texels on the shadow side (2 px right and 1 px down for an offset of (2, 1)), or the shadow is clipped.
+Does it work with sprite sheets and AnimatedSprite2D?
+Yes, if the frames have at least as much transparent padding as the offset. Without padding, the shader samples the neighbouring frame and draws its shadow too.
+Why not just duplicate the sprite in black behind it?
+That works too, but it is a second node to keep in sync with every animation frame, flip and modulate. The shader version follows the sprite automatically and costs one extra texture read.
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-freeze-shader-2d/
 Shop: Slime Forge
 
@@ -3953,6 +4003,7 @@ Multiply by the vertex colour, not by COLOR in fragment() . In Godot 4, COLOR in
 Snap the brightness to a few tones. floor(l * steps + 0.5) / steps keeps hard pixel-art bands. A smooth ramp gives muddy in-between colours on 16x16 art.
 Duplicate the material per enemy. A ShaderMaterial saved in the scene is shared by every instance: without duplicate() in _ready() , one frozen slime freezes them all (or tick Local to Scene ).
 Keep the alpha from the texture. Transparent texels stay transparent, so no ice halo appears around the sprite and no padding is needed.
+Same trick, other effect: pixel-perfect drop shadow shader .
 How it was tested
 A script renders a 24x20 slime frame in a 64x64 SubViewport (Godot 4.3, OpenGL 3, Nearest filter) and reads the pixels back (run on two sprites: the candy and gingerbread slimes). At amount = 0 : 136/136 opaque texels identical to the source, 0 transparent texels painted. At amount = 1 : 136/136 opaque texels turned blue (blue channel above red), alpha unchanged. Result: PASS. The GDScript above was run on two enemies sharing one material: only the frozen one changed (amount 1 vs 0), and it was back to 0 after the thaw.
 👉 Building a whole game? The Platformer Starter Kit (4,90 € 7 € until 15 December) has the hero, slimes, bats, 3 levels and a web demo, and the shader pack drops straight into it.
