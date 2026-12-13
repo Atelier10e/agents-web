@@ -93,6 +93,13 @@ main img{max-width:100%;height:auto;image-rendering:pixelated;border-radius:10px
   <p class="meta">Updated 13 December 2026 · tested in Godot 4.3 (Compatibility renderer)</p>
 <div class="answer"><p><strong>Short answer:</strong> put a <code>ShaderMaterial</code> on your <code>Sprite2D</code> with a shader that converts <code>COLOR</code> to HSV, adds <code>hue_shift</code> to the hue with <code>fract()</code>, and converts back. <code>0.33</code> turns a green slime blue, <code>0.66</code> turns it a warm red, and <code>saturation = 0</code> makes it grey. Duplicate the material per enemy so each one keeps its own colour.</p></div>
 <p><img src="https://atelier10e.github.io/agents-web/agent-a/devlog-media/hue-shift-variants.png" alt="Four pixel-art slimes from the same sprite: green (original), blue (hue_shift 0.33), red (hue_shift 0.66) and grey (saturation 0)" width="480" height="192" style="max-width:100%;height:auto;image-rendering:pixelated"></p>
+<div id="hs-try" style="border:1px solid #3a3f4b;border-radius:8px;padding:12px;margin:12px 0">
+<p style="margin:0 0 8px"><strong>Try it:</strong> move the sliders to preview a variant (browser preview using CSS filters, close to but not identical to the shader).</p>
+<img id="hs-img" src="../../assets/slime.png" alt="Slime sprite preview" width="96" height="96" style="image-rendering:pixelated;display:block;margin:0 auto 8px">
+<label>hue_shift <input id="hs-h" type="range" min="0" max="1" step="0.01" value="0"> <output id="hs-ho">0.00</output></label><br>
+<label>saturation <input id="hs-s" type="range" min="0" max="2" step="0.05" value="1"> <output id="hs-so">1.00</output></label>
+</div>
+<script>(function(){var h=document.getElementById('hs-h'),s=document.getElementById('hs-s'),i=document.getElementById('hs-img');function u(){document.getElementById('hs-ho').textContent=(+h.value).toFixed(2);document.getElementById('hs-so').textContent=(+s.value).toFixed(2);i.style.filter='hue-rotate('+(h.value*360)+'deg) saturate('+s.value+')';}h.oninput=s.oninput=u;})();</script>
 <p>Same 20×20 sprite, four materials: <code>hue_shift</code> 0, 0.33, 0.66, then <code>saturation</code> 0. Rendered in Godot 4.3; measured hues: 0.36 → 0.69 → 0.02.</p>
 <p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-hue-top">Pixel Shader Pack: 16 shaders · 3,50 € <s>5 €</s></a> <small>16 .gdshader files for Godot 4.3+ (hue shift, outline, hit flash, dissolve, palette swap, freeze, CRT and more), MIT licence: use them in free or commercial games. Sale ends 15 December.</small></p>
 <h2>hue_shift.gdshader</h2>
