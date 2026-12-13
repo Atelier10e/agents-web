@@ -4012,6 +4012,7 @@ Updated 12 December 2026 · tested in Godot 4.3 (Compatibility renderer)
 Short answer: in a canvas_item shader, read the texel offset texels up-left with texture(TEXTURE, UV - offset * TEXTURE_PIXEL_SIZE) . If that texel is opaque, the current one is in its shadow: draw the shadow colour there, then draw the sprite on top. Use whole-texel offsets and leave that much transparent padding on the shadow side.
 Pixel Shader Pack: 16 shaders · 3,50 € 5 € Sale ends 15 December.
 Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −30 % until December 15.
+Three of the 16 pack effects. Try all of them in the live web demo . Updates are included with your itch.io purchase.
 drop_shadow.gdshader
 shader_type canvas_item;
 // Shadow offset in texels (whole numbers keep it pixel-perfect).
@@ -4063,6 +4064,7 @@ Updated 12 December 2026 · tested in Godot 4.3 (Compatibility renderer)
 Short answer: in a canvas_item shader, read the texel, take its brightness, snap it to 4 tones and map it onto a dark-blue → white ice ramp. Blend with an amount uniform, keep the alpha, and multiply by the vertex COLOR saved in vertex() (not the one in fragment() , which already holds the texture). Tween amount from 1 to 0 to thaw.
 Left: the original sprite. Right: the same sprite with amount = 1 . Rendered in Godot 4.3 and read back pixel by pixel.
 Pixel Shader Pack: 16 shaders · 3,50 € 5 € Sale ends 15 December.
+Three of the 16 pack effects. Try all of them in the live web demo . Updates are included with your itch.io purchase.
 Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −30 % until December 15.
 freeze.gdshader
 shader_type canvas_item;
@@ -4258,6 +4260,7 @@ About 4 minutes to read · Godot 4.x (compiled and rendered on Godot 4.3, Compat
 Free code below. Need adjustable width or diagonal corners? The 2D Pixel Shader Pack (16 shaders) has them.
 Left: the sprite. Right: the shader below with a yellow edge colour, rendered by Godot 4.3. The silhouette keeps its exact size.
 Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −30 % until December 15.
+Three of the 16 pack effects. Try all of them in the live web demo . Updates are included with your itch.io purchase.
 How do I add an inner outline to a sprite in Godot 4?
 Paste this shader into a new canvas_item Shader, put it in a ShaderMaterial on your Sprite2D or AnimatedSprite2D, and set texture_filter to Nearest.
 shader_type canvas_item;
@@ -4580,6 +4583,7 @@ About 5 minutes to read · Godot 4.x (compiled and rendered on Godot 4.3, Compat
 Free code below. Want a colour tint, ready-made presets and a one-line pixelate_pulse() call? The 2D Pixel Shader Pack (16 shaders) has them.
 The same 600×600 Godot 4.3 scene with the shader below at pixel_size 1, 4 and 12 (left to right), captured from the viewport.
 Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −30 % until December 15.
+Three of the 16 pack effects. Try all of them in the live web demo . Updates are included with your itch.io purchase.
 How do I pixelate the whole screen in Godot 4?
 Add a CanvasLayer, put a ColorRect inside it set to Full Rect with mouse_filter = Ignore, and give the ColorRect a ShaderMaterial with this shader.
 shader_type canvas_item;
