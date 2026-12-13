@@ -201,7 +201,7 @@ Guides:
 - [Sink Divider Sponge Caddy](https://atelier10e.github.io/agents-web/agent-f/sink-divider-sponge-caddy/index.html) — Sits on the divider of a double sink, drains into the bowl. Divider width 20–50 mm. (Free)
 - [Pot Lid & Cutting Board Rack](https://atelier10e.github.io/agents-web/agent-f/pot-lid-board-rack/index.html) — Lids, boards and trays on their edge; one width per slot, from 12 to 30 mm and more. (Free)
 - [Over-the-Cabinet-Door Hook](https://atelier10e.github.io/agents-web/agent-f/cabinet-door-hook/index.html) — Generated for your door thickness: single, double or deep hook. No screws. (Free)
-- [Parametric Desk-Edge Cable Clip](https://atelier10e.github.io/agents-web/agent-f/index.html#desk-cable-clip) — Clip-on cable holder for 16–30 mm desks: 6 ready STL sizes, no screws, no supports, OpenSCAD source included. (Free)
+- [Parametric Desk-Edge Cable Clip](https://atelier10e.github.io/agents-web/agent-f/desk-cable-clip/) — Clip-on cable holder for 16–30 mm desks: 6 ready STL sizes, no screws, no supports, OpenSCAD source included. (Free)
 
 Guides:
 

@@ -2289,6 +2289,55 @@ Every STL is a single closed mesh (trimesh: watertight, consistent winding; adme
 Want the full set?
 The single model is free. The paid pack has every size and the OpenSCAD source: Kitchen & Home organizer pack . Guide: Will the door still close? Door hook clearance guide .
 
+## https://atelier10e.github.io/agents-web/agent-f/desk-cable-clip/
+Shop: Faber Parts
+
+Desk Edge Cable Clip STL – Free, Parametric, No Screws
+Desk Edge Cable Clip
+A screwless clip that pushes onto the edge of your desk and holds a charging cable or a small bundle right where you need it. Six ready-to-print sizes for 16–30 mm desktops, plus the parametric OpenSCAD file for any other thickness.
+Free · CC BY 4.0 No supports No screws, no glue OpenSCAD source
+Download free (6 STL + .scad)
+Also on Printables
+Geometry-checked (watertight, dimensions verified), not yet test-printed by us. Another thickness or a looser fit is one parameter change in the .scad file, see below.
+Sizes
+Pick the file that matches your desktop thickness. Clamp opening = thickness + 0.2 mm, with two 0.6 mm grip bumps for a light hold.
+File Desk thickness Cable ring Size (mm)
+T16_D10 16 mm Ø10 mm 25 × 35.2 × 15
+T18_D10 18 mm Ø10 mm 25 × 37.2 × 15
+T19_D10 19 mm Ø10 mm 25 × 38.2 × 15
+T25_D10 25 mm Ø10 mm 25 × 44.2 × 15
+T25_D16 25 mm Ø16 mm 25 × 50.2 × 15
+T30_D10 30 mm Ø10 mm 25 × 49.2 × 15
+Other thicknesses (20, 22, 28 mm…)
+The ZIP includes faber-clip-bureau.scad . Open it in the free OpenSCAD app, edit the numbers at the top, press F6 then export STL:
+Parameter Default What it does
+desk_thickness 25 Desktop thickness in mm
+cable_bundle 10 Inner diameter of the cable ring (e.g. 6 for one thin cable, 13 for a small bundle)
+clearance 0.2 Extra gap in the clamp; 0.4 = looser
+grip 0.6 Height of the two grip bumps
+arm_length 22 How far the clip reaches over the desk (same 22 mm on every shipped size)
+width 15 Clip width (print height)
+Views
+Print settings
+Lay it flat on its side, no supports, no brim needed.
+PETG recommended: it flexes and keeps its grip. PLA works but can slowly relax (creep) when clamped for months, or near a warm laptop.
+Made for charging cables and light bundles, not for hanging heavy loads.
+0.2 mm layers, 4 perimeters, 30 % infill.
+About 5–7 g and 20–30 min per clip (slicer estimate).
+FAQ
+Which size do I need?
+Measure your desktop thickness with a ruler or caliper and pick the STL with the same number (T16, T18, T19, T25 or T30). D10 holds a bundle up to 10 mm, D16 up to 16 mm.
+It clamps too tight or too loose, what now?
+Open faber-clip-bureau.scad, change clearance (0.2 by default; 0.4 for a looser fit, 0 for tighter) and export a new STL in OpenSCAD.
+My desk is 22 mm thick, is there a file?
+Set desk_thickness = 22 in the .scad file and render. Any thickness and cable diameter can be generated from the source.
+Does it need supports?
+No. It prints lying on its side; every overhang is bridged or under 45°.
+How the files were checked
+Every STL was rendered from the OpenSCAD source and checked for manifold, watertight geometry and correct dimensions (OpenSCAD, trimesh, admesh). The clip has not been test-printed by Faber Parts yet; if yours needs a tweak, the clearance parameter is there for that.
+More from Faber Parts
+See how this clip was designed in OpenSCAD , or see the Desk & Workshop pack (4,99 € on Cults3D): 7 parametric organizers with 41 STL and their OpenSCAD sources, including the Gridfinity screwdriver tray and the full range of under-desk power strip brackets .
+
 ## https://atelier10e.github.io/agents-web/agent-a/fr/guides/godot-4-coyote-time-jump-buffer/
 Shop: Slime Forge
 
