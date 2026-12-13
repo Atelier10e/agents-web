@@ -142,6 +142,7 @@ Hit flash, with the live Inspector-style controls.
 Dissolve death effect, recorded from the live demo (progress 0 to 1, edge width 0.12).
 Outer outline, 4 or 8 neighbours.
 Palette swap: colour pairs or LUT.
+Hue shift: four enemy variants from one sprite, shading kept (rendered in Godot 4.3 with the simplified shader from the free hue shift guide ; the pack version adds an animated rainbow mode).
 The demo cycling through several effects.
 How do you use a shader from the pack?
 Drag a material from materials/ onto the Material slot of a Sprite2D, AnimatedSprite2D or TextureRect, then tweak its parameters in the Inspector. For effects driven by code, call the ShaderFX helper.
