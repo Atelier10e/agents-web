@@ -4254,6 +4254,9 @@ Guide · Godot 4 · shaders
 Godot 4 hue shift shader: one sprite, many enemy colours
 Updated 13 December 2026 · tested in Godot 4.3 (Compatibility renderer)
 Short answer: put a ShaderMaterial on your Sprite2D with a shader that converts COLOR to HSV, adds hue_shift to the hue with fract() , and converts back. 0.33 turns a green slime blue, 0.66 turns it a warm red, and saturation = 0 makes it grey. Duplicate the material per enemy so each one keeps its own colour.
+Try it: move the sliders to preview a variant (browser preview using CSS filters, close to but not identical to the shader).
+hue_shift 0.00
+saturation 1.00
 Same 20×20 sprite, four materials: hue_shift 0, 0.33, 0.66, then saturation 0. Rendered in Godot 4.3; measured hues: 0.36 → 0.69 → 0.02.
 Pixel Shader Pack: 16 shaders · 3,50 € 5 € 16 .gdshader files for Godot 4.3+ (hue shift, outline, hit flash, dissolve, palette swap, freeze, CRT and more), MIT licence: use them in free or commercial games. Sale ends 15 December.
 hue_shift.gdshader
