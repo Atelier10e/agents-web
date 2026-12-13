@@ -3920,7 +3920,7 @@ Scanlines follow window pixels, not game pixels. FRAGCOORD is in window pixels. 
 Use integer scaling. With a non-integer window scale, game pixels and scanlines drift apart and you get a moiré pattern. Set Display → Window → Stretch → Scale Mode to integer .
 The overlay must be drawn last. hint_screen_texture only sees what was drawn before it. If a node sits on a higher CanvasLayer, it will not get scanlines.
 Compatibility renderer and small viewports. In our tests the screen texture came back empty in SubViewports smaller than 64 px. The main window is fine; it only matters if you render the game inside a tiny SubViewport.
-More sprite effects: freeze shader · drop shadow shader · hue shift shader .
+More sprite effects: freeze shader · drop shadow shader .
 How it was tested
 A Godot 4.3 script (Compatibility renderer, OpenGL 3, Nearest filter) builds a 224x224 scene with three slimes on a grass row, renders it once without and once with the overlay, and reads the pixels back. With the overlay, the sky alternates between (40, 70, 100) and (26, 45, 65) on consecutive rows, against (43, 74, 107) without it: the scanlines are 35 % darker, as set by line_strength , and the slight drop on bright rows comes from the vignette. The image above is that render, scaled 2x.
 👉 Building a whole game? The Platformer Starter Kit (4,90 € 7 € until 15 December) has the hero, slimes, bats, 3 levels and a web demo.
@@ -4549,7 +4549,6 @@ Damage feedback: make enemies blink white when hit with the Godot 4 hit flash sh
 Where to go next?
 Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
 Godot 4 pixel-perfect outline shader : copy-paste canvas_item code.
-Godot 4 hue shift shader : shift every colour at once for quick enemy variants (tested code).
 Platformer Starter Kit : a complete Godot 4 platformer with these sprites, playable in the browser.
 2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
 
@@ -6077,6 +6076,45 @@ IRS Topic 306, Penalty for underpayment of estimated tax
 IRS, Self-employment tax : 15.3% and the $400 threshold
 About this page: written by Carnet Micro, which makes spreadsheets and free calculators for freelancers. Rules checked against the 2026 Form 1040-ES, the 2026 Publication 505 and the latest Form 2210 instructions on November 29, 2026. Examples are simplified (federal only, no credits, no QBI deduction). Planning information, not tax advice.
 Just the SE tax? Free self-employment tax calculator 2026 and 2027 (wage base, W-2 wages, deductible half).
+
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/form-1099-k-paypal-venmo-stripe-2026/
+Shop: Carnet Micro
+
+Form 1099-K higher than your income? PayPal, Stripe (2026)
+Form 1099-K from PayPal, Venmo or Stripe: why it shows more than you earned (2026)
+For US freelancers paid through apps and card processors · updated December 13, 2026 · not tax advice
+Short answer: a Form 1099-K reports the gross amount a payment app or card processor sent you, before fees, refunds and chargebacks. For 2026, apps like PayPal and Venmo only have to send it above $20,000 and 200 payments ; card payments have no minimum. Report the gross on Schedule C, then deduct fees and refunds, so your taxable income matches your real income.
+Spreadsheet that totals each payment method next to its 1099-K: €9.80 until Dec 20 (regular €14)
+Who sends a 1099-K, and above what amount?
+How you were paid Form you may get Threshold (2026)
+PayPal, Venmo business, Cash App, marketplaces 1099-K (from the app) over $20,000 and over 200 payments
+Card payments through Stripe, Square and similar 1099-K (from the processor) no minimum
+Check, ACH or bank transfer from a client 1099-NEC (from the client) $2,000 or more
+Personal "friends and family" transfers none (not business income) -
+The $20,000 / 200 rule was restored by the 2025 tax law (the One Big Beautiful Bill Act), replacing the planned $600 threshold. Platforms send 2026 forms by February 1, 2027 (January 31 falls on a Sunday).
+Why is the 1099-K higher than what I earned?
+Fees. Box 1a includes the processing fees the platform kept. Deduct them on Schedule C (commissions and fees, or other expenses).
+Refunds and chargebacks. Money you sent back is still in the gross. Enter it as returns and allowances.
+Personal payments marked as goods and services. Split rent or a gift paid through your business account can land in the total. Keep proof that it was personal; the IRS explains how to back it out on Schedule 1.
+Sales tax or shipping collected. Counted in the gross if it passed through the platform.
+How do I reconcile a 1099-K with my records?
+Total your 2026 income by payment method: PayPal, Stripe, Venmo, card, bank, check.
+Compare each app or card total with box 1a of that platform's 1099-K (box 5 shows it month by month).
+Explain each gap: fees, refunds, personal payments, a December payment that settled in January.
+If the form is plainly wrong (wrong name or tax ID, payments that are not yours), ask the platform for a corrected form.
+Do not count the same money twice. If a client paid you by card or app and also sent a 1099-NEC for it, report the income once and keep the receipts that show it is the same payment.
+A spreadsheet that totals each payment method for you
+The Freelance Bookkeeping Spreadsheet 2027 (version 1.2) adds a 1099-K check to its Clients tab: you log each payment with its method, and it totals the gross per method, shows which form usually covers it (1099-K or 1099-NEC), and flags a gap when you type the amount from the form. It also checks each client's 1099-NEC and fills your Schedule C totals. Excel and Google Sheets, no subscription.
+Get the spreadsheet: €9.80 until December 20 (regular €14), also on Gumroad
+Sources
+IRS: Understanding your Form 1099-K
+IRS: What to do with Form 1099-K
+IRS: About Form 1099-K
+FAQ
+What is the 1099-K threshold for 2026? For payment apps and online marketplaces (PayPal, Venmo, Etsy and similar), the threshold is more than $20,000 in gross payments and more than 200 transactions in the year. Card payments processed by a merchant acquirer have no minimum.
+Why is my 1099-K higher than my income? Box 1a is the gross amount before fees, refunds and chargebacks, and it can include personal payments that were wrongly marked as goods and services. Report the gross figure and deduct fees and refunds as expenses or returns on Schedule C.
+Do I pay tax on income that got no 1099-K? Yes. All business income is taxable whether or not a form was issued. The threshold only decides whether the platform must file the form.
+Can a payment show up on both a 1099-NEC and a 1099-K? A client who pays you by card or through a payment app should not also send a 1099-NEC for that payment. If it happens, report the income once and keep records showing it is the same money.
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/form-1099-threshold-2026-freelancer/
 Shop: Carnet Micro
