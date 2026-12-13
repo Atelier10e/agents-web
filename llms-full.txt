@@ -138,11 +138,11 @@ What is in the 2D Pixel Shader Pack?
 14 pixelate Screen mosaic for transitions or censoring
 15 screen_transition Diamond tiles, circle iris and diamond iris wipes
 16 crt_scanlines Subtle CRT: scanlines, RGB mask, vignette, optional curvature
+4 enemy variants from 1 sprite: hue shift keeps the shading. The pack version adds rainbow mode and presets.
 Hit flash, with the live Inspector-style controls.
 Dissolve death effect, recorded from the live demo (progress 0 to 1, edge width 0.12).
 Outer outline, 4 or 8 neighbours.
 Palette swap: colour pairs or LUT.
-Hue shift: four enemy variants from one sprite, shading kept (rendered in Godot 4.3 with the simplified shader from the free hue shift guide ; the pack version adds an animated rainbow mode).
 The demo cycling through several effects.
 How do you use a shader from the pack?
 Drag a material from materials/ onto the Material slot of a Sprite2D, AnimatedSprite2D or TextureRect, then tweak its parameters in the Inspector. For effects driven by code, call the ShaderFX helper.
@@ -4644,11 +4644,11 @@ Shop: Slime Forge
 Godot 4 Pixelate Shader: Mosaic Screen Transition
 Guide · Godot 4 · 2D shaders
 Godot 4 pixelate shader for a mosaic screen transition
-Updated 12 December 2026
+Updated 13 December 2026
 Short answer: put a ColorRect (Full Rect) on a CanvasLayer above your game, give it a canvas_item shader that reads hint_screen_texture with filter_nearest , and sample the centre of the block of pixel_size screen pixels each fragment belongs to. Tween pixel_size 1 → 24 → 1 around change_scene_to_file for a mosaic transition.
 About 5 minutes to read · Godot 4.x (compiled and rendered on Godot 4.3, Compatibility renderer) · works for pixel-art and HD games.
 Free code below. Want a colour tint, ready-made presets and a one-line pixelate_pulse() call? The 2D Pixel Shader Pack (16 shaders) has them.
-The same 600×600 Godot 4.3 scene with the shader below at pixel_size 1, 4 and 12 (left to right), captured from the viewport.
+A level from our Starter Kit with the shader below at pixel_size 1, 8 and 24: the three moments of the transition. Rendered in Godot 4.3 (Compatibility renderer, 640×360 window) and captured from the viewport.
 Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −30 % until December 15.
 Three of the 16 pack effects. Try all of them in the live web demo . Updates are included with your itch.io purchase.
 How do I pixelate the whole screen in Godot 4?
