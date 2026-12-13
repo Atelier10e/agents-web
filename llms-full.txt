@@ -3831,7 +3831,7 @@ Godot 4 CRT scanlines shader for pixel art (full-screen overlay)
 Updated 12 December 2026 · tested in Godot 4.3 (Compatibility renderer)
 Short answer: add a CanvasLayer above your game with a full-screen ColorRect (mouse filter: Ignore). Give it a shader that reads hint_screen_texture , darkens every other row of window pixels with step(0.5, fract(FRAGCOORD.y / (line_height * 2.0))) , and darkens the corners a little. That's the whole CRT look: one node, 14 lines of shader.
 Left: the game. Right: the same frame with the overlay ( line_strength = 0.35 , vignette = 0.4 ). Rendered in Godot 4.3.
-Pixel Shader Pack: 16 shaders · 3,50 € 5 € Outline, hit flash, dissolve, palette swap, freeze and more for your sprites. Sale ends 15 December.
+Pixel Shader Pack: 16 shaders · 3,50 € 5 € Per-sprite effects this full-screen overlay can't do: hit flash, outline, dissolve, palette swap, freeze, drop shadow, pixelate and 9 more, each with presets. Hit flash is one line: ShaderFX.flash(sprite) . Tested on Godot 4.x, including the Compatibility (web) renderer.
 crt.gdshader
 shader_type canvas_item;
 // Simple CRT scanlines: put this on a full-screen ColorRect above the game.
@@ -3872,7 +3872,6 @@ Compatibility renderer and small viewports. In our tests the screen texture came
 More sprite effects: freeze shader · drop shadow shader .
 How it was tested
 A Godot 4.3 script (Compatibility renderer, OpenGL 3, Nearest filter) builds a 224x224 scene with three slimes on a grass row, renders it once without and once with the overlay, and reads the pixels back. With the overlay, the sky alternates between (40, 70, 100) and (26, 45, 65) on consecutive rows, against (43, 74, 107) without it: the scanlines are 35 % darker, as set by line_strength , and the slight drop on bright rows comes from the vignette. The image above is that render, scaled 2x.
-👉 Building a whole game? The Platformer Starter Kit (4,90 € 7 € until 15 December) has the hero, slimes, bats, 3 levels and a web demo.
 FAQ
 Why is my CRT overlay black or empty?
 The shader reads the screen with hint_screen_texture. The ColorRect must be drawn after the game (put it in a CanvasLayer with a higher layer) and cover the full viewport. In the Compatibility renderer, very small SubViewports (under 64 px) can return an empty screen texture.
@@ -9046,6 +9045,62 @@ Who Stopped the Clock? : New Year’s Eve whodunit, 4–20 players, €4
 Secret Santa Clue Tag Maker : free browser tool
 Only 6 guests? See Christmas murder mystery for 6 players .
 >
+
+## https://atelier10e.github.io/agents-web/agent-c/guides/christmas-party-games-for-adults/
+Shop: Midwinter Mysteries
+
+Christmas Party Games for Adults: 8 Ideas That Get People Talking
+Party guide · Grown-ups only
+Christmas Party Games for Adults: 8 Ideas That Actually Get People Talking
+The best Christmas party game for adults is one that makes people talk to each other, not stare at a screen. For a dinner party of 6–16, a printable murder mystery does that best: everyone plays a suspect, hides a secret and questions the others for about 2 hours. For a looser crowd, mix two free games such as White Elephant and Christmas charades. Below: a comparison by group size, how each game runs, and a simple evening plan.
+Get The Figgy Pudding Affair: €3 Free 8-page sample
+Updated 12 December 2026 · About 5 minutes to read
+The 8 games compared
+Game Players Play time Prep Cost
+The Figgy Pudding Affair (printable murder mystery) 6–8 (16 in pairs) 2 hours 40 min €3
+White Elephant gift swap 6–30 45 min Each guest brings a gift Free
+Christmas charades 6–20 20–30 min 5 min (write titles) Free
+Two truths and a lie, festive edition 4–12 20 min None Free
+Christmas song lyric finish 4–20 15 min 10 min (playlist) Free
+Ugly sweater awards Any 10 min Paper ballots Free
+Festive pictionary 6–16 30 min Paper and pens Free
+Secret Santa with clues 5–30 Over a week Gift + 3 clues Free
+The main event: a printable murder mystery
+A murder mystery gives a grown-up party a shape. Instead of the same three people talking in the kitchen, everyone has a role, a secret and a reason to corner someone they barely know. The Figgy Pudding Affair is set at a 1920s-style Christmas dinner where the host collapses after the pudding. Your guests are the suspects.
+Players: 6–8 characters, up to 16 guests playing in pairs
+Length: about 2 hours, three rounds
+In the PDF: 33 pages, 8 character booklets, 15 clue cards, host guide, solution
+Prep: about 40 minutes (print, cut, send booklets)
+Price: €3, instant download, A4 and US Letter
+A character booklet: each guest gets a role, a secret and goals. Round 1 clue cards, revealed between courses.
+Tip for adults: send each guest their booklet a few days before. People who know their secret in advance play bolder, and the first round starts faster.
+Not sure it suits your group? The free sample shows the host guide, one full character booklet and the first clue cards, without giving away the killer. More detail on running one: how to host a Christmas murder mystery party .
+7 free games to fill the rest of the night
+White Elephant gift swap
+Everyone brings one wrapped gift under a set budget. Draw numbers; each player opens a new gift or steals one already opened. Cap steals at three per gift so it ends.
+Christmas charades
+Write film, song and book titles on slips (Home Alone, Last Christmas, A Christmas Carol). Two teams, one minute per turn, no talking.
+Two truths and a lie, festive edition
+Each guest tells three Christmas memories; one is invented. Good for mixed groups where not everyone knows each other.
+Christmas song lyric finish
+Play a carol or pop song, pause mid-line, first person to finish it scores. A speaker and a playlist is all it needs.
+Ugly sweater awards
+Paper ballots for categories like “most lights” and “least wearable”. More ideas in our ugly sweater party games guide .
+Festive pictionary
+Same slips as charades, drawn instead of mimed. Works well late in the evening when energy drops.
+Secret Santa with clues
+Givers leave three clues about who they are; the receiver guesses before unwrapping. See Secret Santa clue ideas .
+A simple evening plan (about 4 hours)
+Arrival and drinks (30 min): ugly sweater ballots, guests settle into character.
+Dinner and murder mystery (2 h): three rounds of The Figgy Pudding Affair between courses.
+Reveal and dessert (20 min): accusations, then the host reads the solution.
+Games to finish (1 h): White Elephant, then charades or the lyric game.
+Get The Figgy Pudding Affair: €3
+FAQ
+What is the best Christmas party game for adults? For 6 to 16 adults around a dinner table, a printable murder mystery works best because everyone gets a character, a secret and a reason to talk. For bigger or looser crowds, quick free games like White Elephant or Christmas charades are easier.
+How long does a murder mystery party take? The Figgy Pudding Affair runs about 2 hours over three rounds, which fits between drinks and dessert. Prep is about 40 minutes: printing, cutting the clue cards and sending booklets.
+Can I play with more than 8 adults? Yes. The Figgy Pudding Affair has 8 characters; with up to 16 guests, players share a character in pairs. For 20 or more, run two tables with the same kit.
+Do guests need to dress up or act? No. Costumes are optional. Each booklet gives the player what to say and what to hide, so shy guests can just read their lines and ask questions.
 
 ## https://atelier10e.github.io/agents-web/agent-c/guides/christmas-party-games-for-large-groups/
 Shop: Midwinter Mysteries
