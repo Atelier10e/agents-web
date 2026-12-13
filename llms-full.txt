@@ -2114,12 +2114,21 @@ Gridfinity bins for loose batteries. Pockets are sized for real cells (cell + 0.
 Free STL · CC BY 4.0 No supports Fits any Gridfinity baseplate
 Download the free STL (ZIP) On Printables All sizes + OpenSCAD (pack, 4,99 €)
 Sizes
-File Cells Pocket Ø Pocket depth In
-AA 1x1 AA 15.2 mm ≈ 28 mm Free
-AAA 1x1 AAA 11.2 mm ≈ 25 mm Free
-AA 2x1, AAA 2x1 AA / AAA 15.2 / 11.2 mm ≈ 28 / 25 mm Pack
-18650 2x2 18650 19.3 mm ≈ 36 mm Pack
-9V 1x2, CR2032 1x1 9V / coin cells cell + 0.7 mm — Pack
+File Cells Holds Pocket Ø Pocket depth In
+AA 1x1 AA 4 15.2 mm ≈ 28 mm Free
+AAA 1x1 AAA 9 11.2 mm ≈ 25 mm Free
+AA 2x1, AAA 2x1 AA / AAA 8 / 18 15.2 / 11.2 mm ≈ 28 / 25 mm Pack
+18650 2x2 18650 12 19.3 mm ≈ 36 mm Pack
+9V 1x2, CR2032 1x1 9V / coin cells 4 / 6 cell + 0.7 mm — Pack
+How many cells fit (any size, with the editable .scad)
+The .scad picks a square or staggered layout, whichever holds more cells, with 1.6 mm walls between pockets.
+Cell 1x1 2x1 2x2 3x2 3x3
+AA 4 8 20 30 49
+AAA 9 18 36 63 90
+18650 2 6 12 20 30
+CR2032 (on edge) 6 18 39 65 105
+9V (standing) 1 2 8 16 24
+Figures come from the model's layout formula. Print one cell's worth first if your cells run large.
 18650, 2x2 grid (render, not a photo)
 AAA, 2x1 grid, staggered layout (render)
 Print settings

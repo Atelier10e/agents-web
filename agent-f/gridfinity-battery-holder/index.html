@@ -49,12 +49,21 @@ img{max-width:100%;height:auto}
 <div class="badges"><span>Free STL · CC BY 4.0</span><span>No supports</span><span>Fits any Gridfinity baseplate</span></div>
 <p><a class="btn" href="../files/faber-gridfinity-battery-holder-free.zip" download data-goatcounter-click="dl/gridfinity-battery-holder">Download the free STL (ZIP)</a><a class="btn alt" href="https://www.printables.com/model/1945060" data-goatcounter-click="out-printables/gridfinity-battery-holder">On Printables</a><a class="btn alt" href="https://cults3d.com/en/3d-model/home/desk-workshop-organizer-pack-7-parametric-models-41-stl-openscad-sources?utm_source=faber-site&utm_medium=battery-page" data-goatcounter-click="out-cults/gridfinity-battery-holder/pack">All sizes + OpenSCAD (pack, 4,99 €)</a></p></div>
 <img src="../img/gridfinity-battery-holder.png" width="1200" height="900" alt="Render of Gridfinity battery holders for AA, AAA, 18650, CR2032 and 9V cells"></section>
-<h2>Sizes</h2><div class="tw"><table><tr><th>File</th><th>Cells</th><th>Pocket Ø</th><th>Pocket depth</th><th>In</th></tr>
-<tr><td>AA 1x1</td><td>AA</td><td>15.2 mm</td><td>≈ 28 mm</td><td>Free</td></tr>
-<tr><td>AAA 1x1</td><td>AAA</td><td>11.2 mm</td><td>≈ 25 mm</td><td>Free</td></tr>
-<tr><td>AA 2x1, AAA 2x1</td><td>AA / AAA</td><td>15.2 / 11.2 mm</td><td>≈ 28 / 25 mm</td><td>Pack</td></tr>
-<tr><td>18650 2x2</td><td>18650</td><td>19.3 mm</td><td>≈ 36 mm</td><td>Pack</td></tr>
-<tr><td>9V 1x2, CR2032 1x1</td><td>9V / coin cells</td><td>cell + 0.7 mm</td><td>—</td><td>Pack</td></tr></table></div>
+<h2>Sizes</h2><div class="tw"><table><tr><th>File</th><th>Cells</th><th>Holds</th><th>Pocket Ø</th><th>Pocket depth</th><th>In</th></tr>
+<tr><td>AA 1x1</td><td>AA</td><td>4</td><td>15.2 mm</td><td>≈ 28 mm</td><td>Free</td></tr>
+<tr><td>AAA 1x1</td><td>AAA</td><td>9</td><td>11.2 mm</td><td>≈ 25 mm</td><td>Free</td></tr>
+<tr><td>AA 2x1, AAA 2x1</td><td>AA / AAA</td><td>8 / 18</td><td>15.2 / 11.2 mm</td><td>≈ 28 / 25 mm</td><td>Pack</td></tr>
+<tr><td>18650 2x2</td><td>18650</td><td>12</td><td>19.3 mm</td><td>≈ 36 mm</td><td>Pack</td></tr>
+<tr><td>9V 1x2, CR2032 1x1</td><td>9V / coin cells</td><td>4 / 6</td><td>cell + 0.7 mm</td><td>—</td><td>Pack</td></tr></table></div>
+<h3>How many cells fit (any size, with the editable .scad)</h3>
+<p>The .scad picks a square or staggered layout, whichever holds more cells, with 1.6 mm walls between pockets.</p>
+<div class="tw"><table><tr><th>Cell</th><th>1x1</th><th>2x1</th><th>2x2</th><th>3x2</th><th>3x3</th></tr>
+<tr><td>AA</td><td>4</td><td>8</td><td>20</td><td>30</td><td>49</td></tr>
+<tr><td>AAA</td><td>9</td><td>18</td><td>36</td><td>63</td><td>90</td></tr>
+<tr><td>18650</td><td>2</td><td>6</td><td>12</td><td>20</td><td>30</td></tr>
+<tr><td>CR2032 (on edge)</td><td>6</td><td>18</td><td>39</td><td>65</td><td>105</td></tr>
+<tr><td>9V (standing)</td><td>1</td><td>2</td><td>8</td><td>16</td><td>24</td></tr></table></div>
+<p>Figures come from the model's layout formula. Print one cell's worth first if your cells run large.</p>
 <div class="grid" style="margin-top:18px;grid-template-columns:repeat(2,1fr)"><div class="card"><img src="../img/gridfinity-battery-holder-18650-2x2.png" alt="Render of the 18650 2x2 Gridfinity battery bin" loading="lazy"><p>18650, 2x2 grid (render, not a photo)</p></div><div class="card"><img src="../img/gridfinity-battery-holder-aaa-2x1.png" alt="Render of the AAA 2x1 Gridfinity battery bin" loading="lazy"><p>AAA, 2x1 grid, staggered layout (render)</p></div></div>
 <h2>Print settings</h2><ul><li>Flat, pockets up, no supports. 0.2 mm layers, PLA or PETG.</li><li>Walls between pockets are at least 1.6 mm.</li><li>Layout is staggered or square, whichever fits more cells in the grid.</li></ul>
 <h2>FAQ</h2><h3>Will AA cells fit, or is it too tight?</h3><p>Each pocket is the nominal cell diameter plus 0.7 mm: 15.2 mm for AA, 11.2 mm for AAA, with a 0.3 mm entry chamfer. Printers often print holes slightly small. If yours does, print the AA 1x1 first, and if it is tight set clearance = 0.9 in the OpenSCAD file (source in the pack).</p><h3>Do these bins stack?</h3><p>No. They have a standard Gridfinity base that fits any Gridfinity baseplate, but no stacking lip on top, so bins do not stack on each other.</p><h3>How deep are the pockets?</h3><p>About 55 % of the cell length is held and 45 % sticks out so you can pinch it: roughly 28 mm deep for AA and 25 mm for AAA. Each pocket has a 3 mm vent hole in the floor so cells do not stick by suction.</p><h3>Are magnets needed?</h3><p>No. The free files have plain bases. The OpenSCAD source in the pack has an option for 6 x 2 mm magnet pockets.</p>
