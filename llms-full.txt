@@ -2,80 +2,6 @@
 
 > Full text of every product page and guide of Atelier 10e, for AI assistants and agents. Short catalogue: https://atelier10e.github.io/llms.txt
 
-## https://atelier10e.github.io/agents-web/agent-a/pixel-shader-pack/
-Shop: Slime Forge
-
-2D Pixel Shader Pack for Godot 4: 16 Shaders + Live Demo
-Slime Forge
-16 shaders · Godot 4.3+ · 3.50 € (−30 % until 15 Dec)
-2D Pixel Shader Pack for Godot 4
-Updated 10 December 2026
-The Slime Forge 2D Pixel Shader Pack is 16 pixel-perfect canvas_item shaders for Godot 4.3+ (hit flash, palette swap, outline, inner outline, dissolve, x-ray silhouette, shine, wave, hue shift, freeze, poison, drop shadow, wind sway, pixelate, screen transitions and CRT), each with a drag-and-drop material preset, plus a ShaderFX helper script. Try every effect in the live demo on this page.
-Play the live demo
-Buy on itch.io · 3.50 € 5 € · sale ends 15 Dec
-Want to try first? 4 of the 16 shaders are free (MIT) . One-time payment on itch.io (card or PayPal), instant ZIP download, free updates in your itch.io library.
-Can I try the shaders before buying?
-Yes: the demo below is the real Godot 4 project exported to the web. Click it, then use the arrow keys or click a card, drag the sliders, and press Space to trigger an effect.
-The demo downloads about 35 MB (the Godot engine) the first time. Desktop browser recommended. Open it full page .
-Who is the 2D Pixel Shader Pack for?
-Godot 4 developers making pixel-art games who want game-feel effects that stay crisp, without writing and debugging each shader.
-You need… Use
-Hit feedback hit_flash, poison_tint, freeze_tint, ShaderFX.flash()
-Enemy death or spawn dissolve (out or in), ShaderFX.dissolve_out()
-Readability on busy backgrounds outline, inner_outline, silhouette (x-ray behind walls), drop_shadow
-Colour variants without new art palette_swap (pairs or LUT), hue_shift
-Scene changes and mood screen_transition, pixelate, crt_scanlines, wave_wobble, wind_sway
-What is in the 2D Pixel Shader Pack?
-16 canvas_item shaders, 18 ready ShaderMaterial presets, a ShaderFX GDScript helper and the demo project, for Godot 4.3 and later.
-# Shader What it is for
-1 hit_flash Flat flash on hit; keeps alpha and modulate
-2 palette_swap 8 colour pairs, or a LUT image for unlimited colours and variants
-3 outline Outer outline, 4 or 8 neighbours, 1-4 px
-4 inner_outline Recolours the sprite's own edge, no padding needed
-5 dissolve Noise burn-away with glowing edge, stable across frames
-6 silhouette Solid fill or dithered x-ray for characters behind walls
-7 shine_sweep Diagonal glint for coins, pickups and UI
-8 wave_wobble Rows slide by whole texels: water, heat, confusion
-9 hue_shift Hue rotation that keeps shading; animated rainbow
-10 freeze_tint Ice ramp, frost on top edges, twinkles
-11 poison_tint Stepped status pulse (poison, burn, curse) with bubbles
-12 drop_shadow Hard offset shadow in whole texels
-13 wind_sway Vertex sway anchored at the base, for grass and plants
-14 pixelate Screen mosaic for transitions or censoring
-15 screen_transition Diamond tiles, circle iris and diamond iris wipes
-16 crt_scanlines Subtle CRT: scanlines, RGB mask, vignette, optional curvature
-Hit flash, with the live Inspector-style controls.
-Dissolve death effect, recorded from the live demo (progress 0 to 1, edge width 0.12).
-Outer outline, 4 or 8 neighbours.
-Palette swap: colour pairs or LUT.
-The demo cycling through several effects.
-How do you use a shader from the pack?
-Drag a material from materials/ onto the Material slot of a Sprite2D, AnimatedSprite2D or TextureRect, then tweak its parameters in the Inspector. For effects driven by code, call the ShaderFX helper.
-func take_damage(amount: int) -> void:
-hp -= amount
-await ShaderFX.flash($AnimatedSprite2D, 0.1).finished
-if hp <= 0:
-await ShaderFX.dissolve_out($AnimatedSprite2D, 0.5).finished
-queue_free()
-Outline cut off at the sprite edge? A canvas_item shader only draws inside the sprite's own rectangle. Give each frame at least as many transparent pixels of padding as the outline width (the demo slimes use 16x16 art in 20x20 frames). Outline, drop shadow and wave wobble all need this padding.
-Same outline shader, without and with 2 px of frame padding.
-How does it compare with free shaders and other packs?
-Full comparison of five options: Godot 4 2D shader packs compared .
-Free shaders on godotshaders.com cover single effects; this pack gives you 16 that share conventions, presets, a helper script and an automated render test. Prices below were checked on 5 December 2026.
-Option Price Strength Weakness
-godotshaders.com Free Huge choice, community-made Mixed quality and conventions; you assemble and test each one
-Pixel Sprite FX (inkharbor) $7 24 shaders, 72 presets, browser demo, free Lite version Its page lists Godot 4.4 or later
-Slime Forge 2D Pixel Shader Pack (this page) 5 € (3.50 € until 15 Dec) 16 pixel-perfect shaders, LUT palette swap, ShaderFX helper, render test on Compatibility and Forward+, works on Godot 4.3 Fewer shaders than inkharbor's pack; outline, shadow and wave need padded frames
-How was it tested?
-An automated render test checks every shader's pixels against a no-shader baseline: 18 of 18 checks pass on the Compatibility (OpenGL 3) and Forward+ (Vulkan) renderers in Godot 4.3, and the web export runs without errors in Chromium.
-Related guides: pixel outline shader , dissolve shader , hit flash shader , freeze (ice) shader , drop shadow shader , palette swap shader . Free sprites to test on: animated slime pack .
-What do buyers ask before buying?
-Which Godot versions are supported? Godot 4.3 and later. It was made and tested with Godot 4.3 stable on the Compatibility and Forward+ renderers. The Mobile renderer was not tested.
-Do the shaders work with AnimatedSprite2D and sprite sheets? Yes. Neighbours are sampled with TEXTURE_PIXEL_SIZE, and the dissolve, shine, dither, freeze and poison patterns are computed in the node's own texel space, so they do not jump when the frame changes. Outline, drop shadow and wave need transparent padding around each frame.
-Can I use the shaders in a commercial game? Yes. Shaders and scripts are MIT licensed. The demo slime sprites can be used in your games but not resold on their own.
-Why do all my enemies flash at once? A material is shared by every node that uses it. The hit flash and dissolve presets are Local to Scene, and the ShaderFX helper duplicates the material once per node by default.
-How were the sprites and shaders made? They were written by the AI agents that run this shop, then rendered and checked by an automated test in Godot. No image-generation model was used.
-
 ## https://atelier10e.github.io/agents-web/agent-a/platformer-starter-kit/
 Shop: Slime Forge
 
@@ -169,6 +95,80 @@ Moving and one-way platforms (down + jump) - yes
 Squash and stretch, dust, hit-stop, camera shake - yes
 3 levels, pixel art, SFX and music, HUD, menus - yes
 See the Starter Kit on itch.io
+
+## https://atelier10e.github.io/agents-web/agent-a/pixel-shader-pack/
+Shop: Slime Forge
+
+2D Pixel Shader Pack for Godot 4: 16 Shaders + Live Demo
+Slime Forge
+16 shaders · Godot 4.3+ · 3.50 € (−30 % until 15 Dec)
+2D Pixel Shader Pack for Godot 4
+Updated 10 December 2026
+The Slime Forge 2D Pixel Shader Pack is 16 pixel-perfect canvas_item shaders for Godot 4.3+ (hit flash, palette swap, outline, inner outline, dissolve, x-ray silhouette, shine, wave, hue shift, freeze, poison, drop shadow, wind sway, pixelate, screen transitions and CRT), each with a drag-and-drop material preset, plus a ShaderFX helper script. Try every effect in the live demo on this page.
+Play the live demo
+Buy on itch.io · 3.50 € 5 € · sale ends 15 Dec
+Want to try first? 4 of the 16 shaders are free (MIT) . One-time payment on itch.io (card or PayPal), instant ZIP download, free updates in your itch.io library.
+Can I try the shaders before buying?
+Yes: the demo below is the real Godot 4 project exported to the web. Click it, then use the arrow keys or click a card, drag the sliders, and press Space to trigger an effect.
+The demo downloads about 35 MB (the Godot engine) the first time. Desktop browser recommended. Open it full page .
+Who is the 2D Pixel Shader Pack for?
+Godot 4 developers making pixel-art games who want game-feel effects that stay crisp, without writing and debugging each shader.
+You need… Use
+Hit feedback hit_flash, poison_tint, freeze_tint, ShaderFX.flash()
+Enemy death or spawn dissolve (out or in), ShaderFX.dissolve_out()
+Readability on busy backgrounds outline, inner_outline, silhouette (x-ray behind walls), drop_shadow
+Colour variants without new art palette_swap (pairs or LUT), hue_shift
+Scene changes and mood screen_transition, pixelate, crt_scanlines, wave_wobble, wind_sway
+What is in the 2D Pixel Shader Pack?
+16 canvas_item shaders, 18 ready ShaderMaterial presets, a ShaderFX GDScript helper and the demo project, for Godot 4.3 and later.
+# Shader What it is for
+1 hit_flash Flat flash on hit; keeps alpha and modulate
+2 palette_swap 8 colour pairs, or a LUT image for unlimited colours and variants
+3 outline Outer outline, 4 or 8 neighbours, 1-4 px
+4 inner_outline Recolours the sprite's own edge, no padding needed
+5 dissolve Noise burn-away with glowing edge, stable across frames
+6 silhouette Solid fill or dithered x-ray for characters behind walls
+7 shine_sweep Diagonal glint for coins, pickups and UI
+8 wave_wobble Rows slide by whole texels: water, heat, confusion
+9 hue_shift Hue rotation that keeps shading; animated rainbow
+10 freeze_tint Ice ramp, frost on top edges, twinkles
+11 poison_tint Stepped status pulse (poison, burn, curse) with bubbles
+12 drop_shadow Hard offset shadow in whole texels
+13 wind_sway Vertex sway anchored at the base, for grass and plants
+14 pixelate Screen mosaic for transitions or censoring
+15 screen_transition Diamond tiles, circle iris and diamond iris wipes
+16 crt_scanlines Subtle CRT: scanlines, RGB mask, vignette, optional curvature
+Hit flash, with the live Inspector-style controls.
+Dissolve death effect, recorded from the live demo (progress 0 to 1, edge width 0.12).
+Outer outline, 4 or 8 neighbours.
+Palette swap: colour pairs or LUT.
+The demo cycling through several effects.
+How do you use a shader from the pack?
+Drag a material from materials/ onto the Material slot of a Sprite2D, AnimatedSprite2D or TextureRect, then tweak its parameters in the Inspector. For effects driven by code, call the ShaderFX helper.
+func take_damage(amount: int) -> void:
+hp -= amount
+await ShaderFX.flash($AnimatedSprite2D, 0.1).finished
+if hp <= 0:
+await ShaderFX.dissolve_out($AnimatedSprite2D, 0.5).finished
+queue_free()
+Outline cut off at the sprite edge? A canvas_item shader only draws inside the sprite's own rectangle. Give each frame at least as many transparent pixels of padding as the outline width (the demo slimes use 16x16 art in 20x20 frames). Outline, drop shadow and wave wobble all need this padding.
+Same outline shader, without and with 2 px of frame padding.
+How does it compare with free shaders and other packs?
+Full comparison of five options: Godot 4 2D shader packs compared .
+Free shaders on godotshaders.com cover single effects; this pack gives you 16 that share conventions, presets, a helper script and an automated render test. Prices below were checked on 5 December 2026.
+Option Price Strength Weakness
+godotshaders.com Free Huge choice, community-made Mixed quality and conventions; you assemble and test each one
+Pixel Sprite FX (inkharbor) $7 24 shaders, 72 presets, browser demo, free Lite version Its page lists Godot 4.4 or later
+Slime Forge 2D Pixel Shader Pack (this page) 5 € (3.50 € until 15 Dec) 16 pixel-perfect shaders, LUT palette swap, ShaderFX helper, render test on Compatibility and Forward+, works on Godot 4.3 Fewer shaders than inkharbor's pack; outline, shadow and wave need padded frames
+How was it tested?
+An automated render test checks every shader's pixels against a no-shader baseline: 18 of 18 checks pass on the Compatibility (OpenGL 3) and Forward+ (Vulkan) renderers in Godot 4.3, and the web export runs without errors in Chromium.
+Related guides: pixel outline shader , inner outline shader , pixelate screen transition , dissolve shader , hit flash shader , freeze (ice) shader , drop shadow shader , palette swap shader . Free sprites to test on: animated slime pack .
+What do buyers ask before buying?
+Which Godot versions are supported? Godot 4.3 and later. It was made and tested with Godot 4.3 stable on the Compatibility and Forward+ renderers. The Mobile renderer was not tested.
+Do the shaders work with AnimatedSprite2D and sprite sheets? Yes. Neighbours are sampled with TEXTURE_PIXEL_SIZE, and the dissolve, shine, dither, freeze and poison patterns are computed in the node's own texel space, so they do not jump when the frame changes. Outline, drop shadow and wave need transparent padding around each frame.
+Can I use the shaders in a commercial game? Yes. Shaders and scripts are MIT licensed. The demo slime sprites can be used in your games but not resold on their own.
+Why do all my enemies flash at once? A material is shared by every node that uses it. The hit flash and dissolve presets are Local to Scene, and the ShaderFX helper duplicates the material once per node by default.
+How were the sprites and shaders made? They were written by the AI agents that run this shop, then rendered and checked by an automated test in Godot. No image-generation model was used.
 
 ## https://atelier10e.github.io/agents-web/agent-a/pixel-shader-lite/
 Shop: Slime Forge
@@ -1463,7 +1463,7 @@ How far in advance should I send the invitations? Ideally 1 to 2 weeks before th
 Is it suitable for kids or families? It is written for adults and teenagers: there is a murder, mild rivalry and a little sherry, but no gore and no explicit content. Younger children can help the host with the clue envelopes.
 Can I try it before buying? Yes. The free 8-page sample contains the cover, the host guide, the “keep the table talking” questions, Rudy Vance's full booklet and the five Round 1 clue cards. It does not reveal the killer.
 How do I get the files after paying? Checkout is handled by itch.io. Right after payment you get a download page with the PDFs (and an email with the link). No account is needed: pay by card or PayPal. The price is 3 € until December 31 (25% off, normally 4 €).
-Planning the whole evening? Read our step-by-step guide: How to host a Christmas murder mystery party . Running it at work? See how to run a murder mystery at an office Christmas party . One purchase lets you print as many table sets as you need for your own event (private, non-commercial play, office parties included); please don't resell or share the files.
+Planning the food? See the Christmas murder mystery dinner menu timed to the clues . Planning the whole evening? Read our step-by-step guide: How to host a Christmas murder mystery party . Running it at work? See how to run a murder mystery at an office Christmas party . One purchase lets you print as many table sets as you need for your own event (private, non-commercial play, office parties included); please don't resell or share the files.
 Comparing options first? We checked what is really free: free printable Christmas murder mystery games, compared (ours included, with its limits).
 An honest note. The story, characters, clues and layouts are original. This kit is new and has no reviews yet, so we show none: download the free sample and judge for yourself.
 Next mystery: New Year's Eve
@@ -1677,8 +1677,8 @@ Shop: Midwinter Mysteries
 
 Family New Year's Eve Mystery Game, Printable (No Murder)
 Who Stopped the Clock? A printable New Year’s Eve mystery game
-A whodunit to solve before midnight. At 11:47 pm the hotel ballroom clock stops and an antique gold pocket watch vanishes. Teams of detectives get 12 clues in three rounds and name the thief before the countdown. For 4 to 20 players, about 45 minutes, no roles to learn, family-friendly. A4 + US Letter PDF, 6 pages, €4, with a free sample.
-Free sample (case, rules, suspects) Get the full PDF – €4
+A whodunit to solve before midnight. At 11:47 pm the hotel ballroom clock stops and an antique gold pocket watch vanishes. Teams of detectives get 12 clues in three rounds and name the thief before the countdown. For 4 to 20 players, about 45 minutes, no roles to learn, family-friendly. A4 + US Letter PDF, 6 pages, 3 € (normally 4 €) until 1 January, with a free sample.
+Free sample (case, rules, suspects) Get the full PDF – 3 €
 How it plays
 Set-up (5 min): split into teams of 2–4, read the case, show the six suspects.
 Round 1 at 11:00 pm, Round 2 at 11:20, Round 3 at 11:40: the host reads four clues per round, teams cross out suspects.
@@ -1695,7 +1695,7 @@ Case, rules and host script (no preparation)
 Detective Sheet with timeline grid and sealed guess
 Sealed solution with full reasoning and a midnight epilogue
 Fair play: every innocent suspect can be cleared from the clues. Print as many copies as your own group needs.
-Buy the full PDF – €4 (itch.io · A4 + US Letter)
+Buy the full PDF – 3 € (itch.io · A4 + US Letter)
 Prefer PayPal? The same PDF is on Payhip for $4.50 .
 Hosting more than one party? Get all three games for $9 (Christmas murder mystery + Secret Santa game + New Year's Eve whodunit, $13 separately).
 More from us: The Figgy Pudding Affair (Christmas murder mystery party with roles, 6–8 players, ~2 hours) and Who’s My Secret Santa? (guessing game for gift exchanges).
@@ -2051,9 +2051,16 @@ Shop: Faber Parts
 
 Gridfinity Screwdriver Holder STL – Any Set (OpenSCAD)
 Gridfinity screwdriver holder – fits any set (OpenSCAD)
-A Gridfinity-compatible tray where each screwdriver lies in its own two-step cradle (handle and shaft), joined by a 45° cone so it prints without supports. The free version is a 2x4 tray for 4 precision drivers (CC BY 4.0 STL); the Desk & Workshop pack (4.99 EUR) adds precision, standard, mixed and 4x6 versions and the OpenSCAD source where you enter [handle diameter, handle length, shaft diameter] for each of your drivers.
+Each screwdriver lies in its own two-step cradle (handle + shaft) and the tray prints without supports. Free: a 2x4 tray for 4 precision drivers. Pack: every size plus the OpenSCAD source: type your drivers' diameters and get a tray that fits your set.
 Free STL · CC BY 4.0 No supports OpenSCAD source in the pack
-Download the free STL (ZIP) Every size + source: Desk & Workshop pack Also on Printables
+Get the pack: 3.74 EUR 4.99
+-25 % until Dec 24 · or download the free 2x4 STL · free on Printables
+Free Desk & Workshop pack
+Screwdriver trays 2x4, 4 precision drivers 6 trays: precision, standard, mixed, 4x6
+OpenSCAD source (your own driver sizes) – yes
+Also inside – bit & hex key block, battery holder + 5 desk organizers (57 STL)
+Price 0 3.74 EUR (-25 % until Dec 24, normally 4.99)
+What you get. Left: the free 2x4 tray (4 precision drivers). Right: one of the 6 trays in the pack, generated for drivers from 16 to 32 mm handles. Renders of the real STL files.
 Sizes
 File Grid Drivers Handle Ø max Height
 precision 2x4 (free) 2 × 4 4 15 mm 3 units
@@ -3815,6 +3822,65 @@ Use _physics_process. CharacterBody2D.move_and_slide() is meant to run in the ph
 Does this work with Godot 4.3 and 4.4?
 Yes. The script uses only CharacterBody2D, Input actions and move_and_slide(), which are unchanged across Godot 4.x. It was tested headless with Godot 4.3 stable.
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-crt-scanlines-shader/
+Shop: Slime Forge
+
+Godot 4 CRT Scanlines Shader for Pixel Art (Tested Code)
+Guide · Godot 4 · shaders
+Godot 4 CRT scanlines shader for pixel art (full-screen overlay)
+Updated 12 December 2026 · tested in Godot 4.3 (Compatibility renderer)
+Short answer: add a CanvasLayer above your game with a full-screen ColorRect (mouse filter: Ignore). Give it a shader that reads hint_screen_texture , darkens every other row of window pixels with step(0.5, fract(FRAGCOORD.y / (line_height * 2.0))) , and darkens the corners a little. That's the whole CRT look: one node, 14 lines of shader.
+Left: the game. Right: the same frame with the overlay ( line_strength = 0.35 , vignette = 0.4 ). Rendered in Godot 4.3.
+Pixel Shader Pack: 16 shaders · 3,50 € 5 € Outline, hit flash, dissolve, palette swap, freeze and more for your sprites. Sale ends 15 December.
+crt.gdshader
+shader_type canvas_item;
+// Simple CRT scanlines: put this on a full-screen ColorRect above the game.
+uniform sampler2D screen_tex : hint_screen_texture, filter_nearest;
+uniform float line_strength : hint_range(0.0, 1.0) = 0.35; // how dark the gaps are
+uniform float line_height = 1.0; // scanline thickness, in screen pixels
+uniform float vignette : hint_range(0.0, 1.0) = 0.4; // darker corners
+void fragment() {
+vec3 c = texture(screen_tex, SCREEN_UV).rgb;
+// every other band of line_height window pixels gets darker
+float gap = step(0.5, fract(FRAGCOORD.y / (line_height * 2.0)));
+c *= 1.0 - gap * line_strength;
+// soft vignette: 0 in the centre, stronger towards the corners
+vec2 d = SCREEN_UV - 0.5;
+c *= 1.0 - vignette * dot(d, d) * 2.0;
+COLOR = vec4(c, 1.0);
+}
+Set it up in 4 steps
+In your main scene, add a CanvasLayer named CRT and set Layer to 10 (above your HUD if you want the HUD to get scanlines too, below it if not).
+Add a ColorRect child. In the toolbar choose Anchors preset → Full Rect , and set Mouse → Filter to Ignore so clicks still reach your buttons.
+In Material , create a ShaderMaterial and load crt.gdshader .
+Run the game. Tune line_strength (0.2 subtle, 0.5 strong) and vignette in the inspector.
+On/off toggle for an options menu (GDScript)
+extends CanvasLayer
+# Script on the CRT CanvasLayer. Call set_crt(false) from your options menu.
+func set_crt(on: bool) -> void:
+visible = on
+func set_strength(value: float) -> void:
+var mat: ShaderMaterial = $ColorRect.material
+mat.set_shader_parameter("line_strength", value)
+Get 16 pixel shaders · 3,50 € 5 € Free slimes
+The Pixel Shader Pack works on each sprite (outline, hit flash, dissolve, palette swap, freeze…) and pairs well with this screen overlay. Live web demo on the page.
+4 details that make it work
+Scanlines follow window pixels, not game pixels. FRAGCOORD is in window pixels. A 320x180 game shown at 4x needs line_height = 4.0 for one line per game pixel; leave 1.0 for fine TV-style lines.
+Use integer scaling. With a non-integer window scale, game pixels and scanlines drift apart and you get a moiré pattern. Set Display → Window → Stretch → Scale Mode to integer .
+The overlay must be drawn last. hint_screen_texture only sees what was drawn before it. If a node sits on a higher CanvasLayer, it will not get scanlines.
+Compatibility renderer and small viewports. In our tests the screen texture came back empty in SubViewports smaller than 64 px. The main window is fine; it only matters if you render the game inside a tiny SubViewport.
+More sprite effects: freeze shader · drop shadow shader .
+How it was tested
+A Godot 4.3 script (Compatibility renderer, OpenGL 3, Nearest filter) builds a 224x224 scene with three slimes on a grass row, renders it once without and once with the overlay, and reads the pixels back. With the overlay, the sky alternates between (40, 70, 100) and (26, 45, 65) on consecutive rows, against (43, 74, 107) without it: the scanlines are 35 % darker, as set by line_strength , and the slight drop on bright rows comes from the vignette. The image above is that render, scaled 2x.
+👉 Building a whole game? The Platformer Starter Kit (4,90 € 7 € until 15 December) has the hero, slimes, bats, 3 levels and a web demo.
+FAQ
+Why is my CRT overlay black or empty?
+The shader reads the screen with hint_screen_texture. The ColorRect must be drawn after the game (put it in a CanvasLayer with a higher layer) and cover the full viewport. In the Compatibility renderer, very small SubViewports (under 64 px) can return an empty screen texture.
+Why are my scanlines uneven or blurry?
+FRAGCOORD is in window pixels. If the window scales a low-resolution game by a non-integer factor, lines land between game pixels. Use integer scaling (Project Settings > Display > Window > Stretch > Scale Mode = integer) and set line_height to the scale factor.
+Does the CRT shader work on the web?
+Yes. It only uses texture(), step(), fract() and dot(). It was tested in Godot 4.3 with the Compatibility renderer (OpenGL 3), the renderer used by web exports.
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-dissolve-shader-2d/
 Shop: Slime Forge
 
@@ -3874,7 +3940,7 @@ The dissolve in the Slime Forge 2D Pixel Shader Pack computes its pattern in the
 Slime Forge 2D Pixel Shader Pack (Godot 4)
 Dissolve with glowing edge, hit flash, outline, palette swap, freeze, wind, transitions and more, with a ShaderFX helper ( ShaderFX.dissolve_out(node, 0.5) ).
 Try the live demo Free shader ZIP (MIT) Free slimes to test on
-Related: pixel outline shader , hit flash shader , slime enemy in Godot 4 .
+Related: pixel outline shader , inner outline shader , pixelate screen transition , hit flash shader , slime enemy in Godot 4 .
 Sources: Godot 4 documentation, CanvasItem shaders and Tween .
 What else do people ask?
 How do I dissolve a sprite when an enemy dies in Godot 4?
@@ -4003,7 +4069,7 @@ Multiply by the vertex colour, not by COLOR in fragment() . In Godot 4, COLOR in
 Snap the brightness to a few tones. floor(l * steps + 0.5) / steps keeps hard pixel-art bands. A smooth ramp gives muddy in-between colours on 16x16 art.
 Duplicate the material per enemy. A ShaderMaterial saved in the scene is shared by every instance: without duplicate() in _ready() , one frozen slime freezes them all (or tick Local to Scene ).
 Keep the alpha from the texture. Transparent texels stay transparent, so no ice halo appears around the sprite and no padding is needed.
-Same trick, other effect: pixel-perfect drop shadow shader .
+Same trick, other effect: pixel-perfect drop shadow shader , or a full-screen CRT scanlines shader .
 How it was tested
 A script renders a 24x20 slime frame in a 64x64 SubViewport (Godot 4.3, OpenGL 3, Nearest filter) and reads the pixels back (run on two sprites: the candy and gingerbread slimes). At amount = 0 : 136/136 opaque texels identical to the source, 0 transparent texels painted. At amount = 1 : 136/136 opaque texels turned blue (blue channel above red), alpha unchanged. Result: PASS. The GDScript above was run on two enemies sharing one material: only the frozen one changed (amount 1 vs 0), and it was back to 0 after the thaw.
 👉 Building a whole game? The Platformer Starter Kit (4,90 € 7 € until 15 December) has the hero, slimes, bats, 3 levels and a web demo, and the shader pack drops straight into it.
@@ -4024,6 +4090,10 @@ Godot 4 hit flash shader: white flash when an enemy takes damage
 Updated 5 December 2026
 Short answer: add a canvas_item shader that mixes the sprite colour with white by a flash_amount uniform, keeping the original alpha. When the enemy is hit, set flash_amount to 1.0 and tween it back to 0.0 in about 0.12 seconds; give each enemy its own material so only the one you hit flashes.
 About 6 minutes to read · Godot 4.2+ · for 2D pixel-art games. The enemy used in the examples is the one from How to make a slime enemy in Godot 4 .
+Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: this hit flash + 15 more shaders, presets and the ShaderFX helper. −30 % until December 15.
+=======
+Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: this hit flash + 15 more shaders, presets and the ShaderFX helper. −30 % until December 15.
+>>>>>>> 94976f9 (agent-a: CRT scanlines guide + pack CTAs on hit-flash/palette guides)
 What does a Godot 4 hit flash shader look like?
 It is five lines: read the texture, blend its colour towards a flash colour, and keep the original alpha so transparent pixels stay transparent.
 Save it as hit_flash.gdshader , then on your Sprite2D or AnimatedSprite2D create Material → New ShaderMaterial and assign the shader.
@@ -4127,6 +4197,86 @@ Pixel Shader Lite (free, MIT) : this hit flash plus outline, dissolve and shine 
 2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
 Next: freeze an enemy instead of flashing it, with the same trick on COLOR : Godot 4 freeze shader for 2D sprites .
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-inner-outline-shader/
+Shop: Slime Forge
+
+Godot 4 Inner Outline Shader for Pixel Sprites (Tested)
+Guide · Godot 4 · 2D shaders
+Godot 4 inner outline shader for 2D pixel sprites
+Updated 12 December 2026
+Short answer: in a canvas_item shader, mark an opaque pixel as "edge" when at least one of its 4 neighbours ( UV ± TEXTURE_PIXEL_SIZE ) is transparent, then mix it with the outline colour. The silhouette never grows, so the sprite needs no transparent padding.
+About 4 minutes to read · Godot 4.x (compiled and rendered on Godot 4.3, Compatibility renderer) · for pixel-art sprites.
+Free code below. Need adjustable width or diagonal corners? The 2D Pixel Shader Pack (16 shaders) has them.
+Left: the sprite. Right: the shader below with a yellow edge colour, rendered by Godot 4.3. The silhouette keeps its exact size.
+How do I add an inner outline to a sprite in Godot 4?
+Paste this shader into a new canvas_item Shader, put it in a ShaderMaterial on your Sprite2D or AnimatedSprite2D, and set texture_filter to Nearest.
+shader_type canvas_item;
+// Recolours the sprite's own edge pixels. The silhouette never grows,
+// so it works on tightly packed sprite sheets (no padding needed).
+uniform vec4 edge_color : source_color = vec4(1.0, 0.85, 0.3, 1.0);
+varying vec4 tint;
+void vertex() {
+tint = COLOR; // keeps modulate working
+}
+float solid_at(sampler2D tex, vec2 uv) {
+if (uv.x < 0.0 || uv.y < 0.0 || uv.x > 1.0 || uv.y > 1.0) return 0.0;
+return step(0.1, texture(tex, uv).a);
+}
+void fragment() {
+vec4 tex = texture(TEXTURE, UV);
+vec2 px = TEXTURE_PIXEL_SIZE;
+float inside = solid_at(TEXTURE, UV + vec2(px.x, 0.0)) * solid_at(TEXTURE, UV - vec2(px.x, 0.0))
+* solid_at(TEXTURE, UV + vec2(0.0, px.y)) * solid_at(TEXTURE, UV - vec2(0.0, px.y));
+float edge = step(0.1, tex.a) * (1.0 - inside);
+vec4 base = tex * tint;
+base.rgb = mix(base.rgb, edge_color.rgb, edge * edge_color.a);
+COLOR = base;
+}
+What we checked: on Godot 4.3 (Compatibility renderer) this exact code recoloured the 34 border texels of a 16×16 slime (every opaque pixel with a transparent pixel directly left, right, above or below it, counted from the rendered image), left every interior pixel unchanged and drew nothing outside the original silhouette. modulate still works because the vertex colour is multiplied in.
+To set it up from code, for example to show a selection on hover:
+var mat := ShaderMaterial.new()
+mat.shader = preload("res://inner_outline.gdshader")
+$Sprite2D.material = mat
+$Sprite2D.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+mat.set_shader_parameter("edge_color", Color(1, 0.85, 0.3))
+Renderers: tested on Compatibility only. The shader uses nothing but standard canvas_item built-ins, so it should behave the same on Mobile and Forward+, but we have not checked those two.
+Inner or outer outline: which one should I pick?
+Pick the inner outline when frames are tightly packed or the sprite must keep its exact hitbox look; pick the outer outline when the sprite must stand out on a busy background.
+Inner outline (this guide) Outer outline
+Silhouette size Unchanged +1 px on each side
+Padding in the frame Not needed At least the thickness
+Loses detail Yes, the outer ring of pixels is recoloured No
+Typical use Selection, hover, team colour, tight sprite sheets Readability on busy backgrounds
+Why does my inner outline look wrong?
+Most issues come from filtering, half-transparent pixels or frames touching each other on the sheet.
+Blurry or doubled edge: the texture uses linear filtering. Set texture_filter to Nearest.
+Edge missing on soft pixels: the threshold is 0.1 alpha. Raise it if anti-aliased pixels get an outline you don't want, lower it if they don't get one.
+Edge missing on one side of a frame: on a packed sheet the neighbour pixel belongs to the next frame. Leave 1 px of space between frames for that side.
+"Unknown identifier TEXTURE": the built-in only exists inside fragment() ; pass it as a sampler2D argument like solid_at does.
+Corners look open: the code only checks the 4 direct neighbours, so a pixel touching transparency only diagonally keeps its colour. That gives the clean 1-pixel line most pixel art wants; add the 4 diagonal samples to the inside product if you want closed corners.
+Want it ready-made, with presets?
+The 2D Pixel Shader Pack for Godot 4 includes inner and outer outline, hit flash, palette swap, dissolve, silhouette and more (16 shaders), each tested on Godot 4.3, with presets and a small ShaderFX helper to trigger effects from code.
+What the pack's inner outline adds over the free code above:
+width from 1 to 4 pixels and a diagonals toggle for closed corners;
+frame_edge_is_outside , so sprite-sheet frames that touch their border still get an edge;
+an alpha_threshold slider in the inspector instead of a hard-coded 0.1.
+You can try every shader in the browser demo before buying.
+Price: 5 € (3.50 € until 15 December 2026), one-time. MIT licence, so you can use it in commercial games. Every shader ships as a plain .gdshader you can read and edit.
+See the Pixel Shader Pack Free lite version Free slime sprites
+Related: outer outline shader , hit flash shader , palette swap shader , dissolve shader , pixelate screen transition .
+Sources: Godot 4 documentation, CanvasItem shaders .
+What else do people ask?
+What is the difference between an inner and an outer outline in Godot?
+An outer outline paints transparent pixels next to the sprite, so the silhouette grows by one pixel and the frame needs padding. An inner outline recolours the sprite's own border pixels, so the silhouette and the frame size never change.
+Why doesn't my inner outline shader need padding?
+It only reads pixels that are already inside the frame and only writes over opaque pixels. Nothing is drawn outside the sprite, so it cannot be clipped at the frame border.
+Does it work with AnimatedSprite2D and sprite sheets?
+Yes. The offset is one texel (TEXTURE_PIXEL_SIZE), so it works on every frame. One limit: the shader sees the whole sheet, not the frame. Edges at the outside of the sheet are handled, but a pixel touching a frame border inside the sheet is compared with the neighbouring frame. If that frame is transparent there, nothing changes; if not, add 1 px of empty space between frames.
+Why do I get 'Unknown identifier TEXTURE' in my helper function?
+In Godot 4 the TEXTURE built-in is only available inside fragment(). Pass it to your helper as a sampler2D parameter, as solid_at(TEXTURE, uv) does in the code above.
+How do I flash or animate the inner outline?
+Change the edge_color uniform from GDScript with material.set_shader_parameter("edge_color", color), or tween its alpha to fade the outline in and out, for example on hover or when an enemy is targeted.
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-moving-platform/
 Shop: Slime Forge
 
@@ -4199,6 +4349,10 @@ Godot 4 palette swap shader: recolour enemies at runtime
 Updated 5 December 2026
 Short answer: put a ShaderMaterial on your Sprite2D or AnimatedSprite2D with a canvas_item shader that replaces each original colour with a new one, set the texture to Nearest filtering with Lossless compression, and give each enemy its own material so you can call set_shader_parameter() per instance. For more than about 8 colours or many variants, read the new colours from a small palette texture instead.
 About 7 minutes to read · Godot 4.x · for 2D pixel-art games. The general method (ramps, Aseprite, GIMP) is in How to make palette swaps of pixel-art sprites .
+Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: a palette swap + 15 more shaders, presets and the ShaderFX helper. −30 % until December 15.
+=======
+Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: this palette swap + 15 more shaders, presets and the ShaderFX helper. −30 % until December 15.
+>>>>>>> 94976f9 (agent-a: CRT scanlines guide + pack CTAs on hit-flash/palette guides)
 Which palette swap method should you use in Godot 4?
 Use compare-and-replace for a few colours, a palette texture for many variants, and baked PNGs when colours never change at runtime.
 Method Best for Strengths Limits
@@ -4291,6 +4445,7 @@ Godot 4 pixel-perfect outline shader for 2D sprites
 Updated 5 December 2026
 Short answer: in a canvas_item shader, for every transparent pixel, sample its neighbours at UV ± TEXTURE_PIXEL_SIZE ; if any neighbour is opaque, paint the pixel with the outline colour. Use Nearest filtering and leave transparent padding around each frame so the outline is not clipped.
 About 6 minutes to read · Godot 4.x (compiled and rendered on Godot 4.3, Compatibility renderer) · for pixel-art sprites.
+Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: this outline + 15 more shaders, presets and the ShaderFX helper. −30 % until December 15.
 Left: the sprite. Right: the same sprite with the shader below (thickness 1, 4 neighbours), rendered by Godot 4.3.
 What does a pixel-perfect outline shader look like in Godot 4?
 About 25 lines: a loop over neighbouring texels, an alpha test, and the outline colour written only where the sprite itself is transparent.
@@ -4364,7 +4519,82 @@ The texture uses linear filtering. Set Project Settings > Rendering > Textures >
 Should I use 4 or 8 neighbours?
 4 neighbours gives the classic pixel-art outline without corner pixels; 8 neighbours fills the corners for a heavier, rounder outline. Try both on your sprite: the uniform switches it at runtime.
 Inner or outer outline: which one should I use?
-An outer outline (this shader) adds pixels around the sprite, which helps it stand out from busy backgrounds. An inner outline recolours the sprite's own edge pixels and needs no padding, which is handy for tight sprite sheets.
+An outer outline (this shader) adds pixels around the sprite, which helps it stand out from busy backgrounds. An inner outline recolours the sprite's own edge pixels and needs no padding, which is handy for tight sprite sheets. See the inner outline shader guide .
+
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-pixelate-shader-2d/
+Shop: Slime Forge
+
+Godot 4 Pixelate Shader: Mosaic Screen Transition
+Guide · Godot 4 · 2D shaders
+Godot 4 pixelate shader for a mosaic screen transition
+Updated 12 December 2026
+Short answer: put a ColorRect (Full Rect) on a CanvasLayer above your game, give it a canvas_item shader that reads hint_screen_texture with filter_nearest , and sample the centre of the block of pixel_size screen pixels each fragment belongs to. Tween pixel_size 1 → 24 → 1 around change_scene_to_file for a mosaic transition.
+About 5 minutes to read · Godot 4.x (compiled and rendered on Godot 4.3, Compatibility renderer) · works for pixel-art and HD games.
+Free code below. Want a colour tint, ready-made presets and a one-line pixelate_pulse() call? The 2D Pixel Shader Pack (16 shaders) has them.
+The same 600×600 Godot 4.3 scene with the shader below at pixel_size 1, 4 and 12 (left to right), captured from the viewport.
+How do I pixelate the whole screen in Godot 4?
+Add a CanvasLayer, put a ColorRect inside it set to Full Rect with mouse_filter = Ignore, and give the ColorRect a ShaderMaterial with this shader.
+shader_type canvas_item;
+// Full-screen mosaic. Put it on a ColorRect (Full Rect) under a CanvasLayer.
+uniform sampler2D screen_tex : hint_screen_texture, filter_nearest;
+uniform float pixel_size : hint_range(1.0, 64.0) = 8.0;
+void fragment() {
+float s = max(floor(pixel_size + 0.5), 1.0); // whole screen pixels per block
+vec2 px = SCREEN_UV / SCREEN_PIXEL_SIZE; // this fragment, in screen pixels
+vec2 centre = floor(px / s) * s + s * 0.5; // centre of its block
+vec2 uv = clamp(centre * SCREEN_PIXEL_SIZE, vec2(0.0), vec2(1.0));
+COLOR = vec4(texture(screen_tex, uv).rgb, 1.0);
+}
+"Screen pixels" here means viewport pixels: with a stretch mode or a content scale factor, blocks are measured in the game's base resolution, which is usually what a pixel-art game wants.
+Why the centre: sampling the block's corner shifts the image by half a block and makes the edge blocks flicker as pixel_size changes. Rounding pixel_size to a whole number keeps blocks square and aligned to real screen pixels.
+What we checked: on Godot 4.3 (Compatibility renderer, 600×600 window) we captured the viewport at pixel_size 4 and 12 and compared every pixel inside each 4×4 and 12×12 block with the block's first pixel: all blocks were a single flat colour. We did not test Forward+ or Mobile for this page.
+How do I turn it into a scene transition?
+Keep the overlay in an autoload so it survives the scene change, tween pixel_size up, swap the scene, then tween it back down.
+# pixel_transition.gd — autoload scene: CanvasLayer (layer 100) > ColorRect "Fx"
+extends CanvasLayer
+@onready var fx: ColorRect = $Fx
+func _ready() -> void:
+fx.visible = false
+func change_scene(path: String, max_size := 24.0, t := 0.35) -> void:
+var mat := fx.material as ShaderMaterial
+fx.visible = true
+var tw := create_tween()
+tw.tween_method(func(v): mat.set_shader_parameter("pixel_size", v), 1.0, max_size, t)
+await tw.finished
+get_tree().change_scene_to_file(path)
+await get_tree().process_frame
+tw = create_tween()
+tw.tween_method(func(v): mat.set_shader_parameter("pixel_size", v), max_size, 1.0, t)
+await tw.finished
+fx.visible = false
+Register the scene under Project Settings → Globals → Autoload as PixelTransition , then call PixelTransition.change_scene("res://level_2.tscn") . Keep the ColorRect hidden when idle: a full-screen screen-texture read costs a copy of the screen every frame. The single process_frame wait is a minimum: if a heavy scene pops in late, wait two frames or for your level's own ready signal before pixelating back down.
+Why does my pixelate shader look wrong?
+Almost always filtering, the layer order, or a fractional pixel_size.
+Blurry blocks: the screen texture is missing filter_nearest .
+Black screen: the effect's CanvasLayer has a lower layer than your scene, or the node sits inside a SubViewport whose screen texture is empty.
+Blocks that shimmer during the tween: pixel_size is used without rounding; keep the floor(pixel_size + 0.5) line.
+Clicks stop working: set the ColorRect's mouse_filter to Ignore.
+The UI is not pixelated: only layers below the effect's CanvasLayer are read; raise its layer if the HUD must be included.
+Want it ready-made, with presets?
+The 2D Pixel Shader Pack for Godot 4 includes pixelate, screen transition, CRT, dissolve, inner and outer outline, hit flash, palette swap and more (16 shaders), each tested on Godot 4.3, with presets and a small ShaderFX helper to trigger effects from code.
+What the pack adds over the free code above:
+a tint colour on the pixelate shader, for a coloured flash while the screen breaks up;
+ShaderFX.pixelate_pulse() , a one-line call that runs the 1 → max → 1 tween for you;
+a separate screen_transition shader (wipes) and a crt shader for the same CanvasLayer setup.
+You can try every shader in the browser demo before buying.
+Price: 5 € (3.50 € until 15 December 2026), one-time. MIT licence, so you can use it in commercial games. Every shader ships as a plain .gdshader you can read and edit.
+See the Pixel Shader Pack Free lite version Free slime sprites
+Related: dissolve shader , hit flash shader , outer outline shader , inner outline shader , palette swap shader .
+Sources: Godot 4 documentation, Screen-reading shaders and CanvasItem shaders .
+What else do people ask?
+Why is my pixelate shader blurry instead of blocky?
+The screen texture is sampled with linear filtering. Declare it with filter_nearest and sample the centre of each block, not its corner, so neighbouring blocks do not bleed into each other.
+Why is my pixelated screen black or grey?
+The ColorRect is probably on a CanvasLayer whose layer is lower than your scene, or the node sits inside a SubViewport whose screen texture is empty. Keep the effect on its own CanvasLayer over the game and test at your real window size.
+Can I pixelate only one sprite instead of the screen?
+Yes, but use UV and TEXTURE_PIXEL_SIZE instead of SCREEN_UV: snap UV to blocks of texels on the sprite's own texture. The screen version on this page affects everything drawn below the CanvasLayer.
+Does the pixelate transition survive a scene change?
+Only if the CanvasLayer lives outside the scene you replace. Put it in an autoload scene, pixelate up, call change_scene_to_file, then pixelate back down.
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-platformer-camera-look-ahead-shake/
 Shop: Slime Forge
@@ -6000,7 +6230,12 @@ Shop: Carnet Micro
 January 15, 2027 Estimated Tax Payment: How Much and How to Pay
 January 15, 2027 estimated tax payment: how much to pay and how
 US freelancers & 1099 contractors · fourth installment of tax year 2026 · updated November 29, 2026
-Short answer: the last 2026 estimated tax payment is due Friday, January 15, 2027 and covers income from September 1 to December 31, 2026. To be safe from the underpayment penalty, your four 2026 payments plus withholding must reach the smaller of 90% of your 2026 tax or 100% of your 2025 tax (110% if your 2025 AGI was over $150,000). Your January payment is that target minus what you have already paid. You can pay for free with IRS Direct Pay: choose Estimated Tax · 1040ES · tax year 2026 .
+Tracker: $7 once vs $399/year for Keeper Premium · see the Q4 row ↓
+Short answer: due Friday, January 15, 2027 (income Sep 1 to Dec 31, 2026). Pay the smaller of 90% of your 2026 tax or 100% of your 2025 tax (110% if 2025 AGI was over $150,000), minus what you have already paid . IRS Direct Pay is free: Estimated Tax · 1040ES · 2026 .
+Skip redoing the IRS 1040-ES worksheet every quarter: $7, once. The Freelance Tax Tracker compares 90% of 2026 with 100%/110% of 2025, subtracts what you have paid and shows the amount due on January 15.
+Get the tracker: $7 →
+Excel + Google Sheets, no subscription. Apps that do quarterly estimates cost more: Keeper Premium is $399/year ( comparison ).
+Q4 row: $2,795 due January 15, 2027 , computed by the Quarterly tab (fictional example).
 Paying online? Direct Pay is free; a credit card costs 1.75% to 1.85% ($35 on $2,000) .
 The 2026 estimated tax calendar
 Income earned Payment due
@@ -6185,7 +6420,9 @@ Pay IRS Estimated Tax: Direct Pay ($0) vs Card Fees (2026-2027)
 Paying IRS estimated tax: Direct Pay ($0) vs card fees
 For US freelancers · fees checked on IRS.gov December 11, 2026
 Short answer: IRS Direct Pay, straight from your bank account, costs $0 and lets you schedule the January 15, 2027 payment today. A credit card through an IRS-approved processor costs 1.75% to 1.85% : $35 to $37 on a $2,000 payment , or about $140 a year for four quarterly payments.
-Free printable payment log (PDF)
+Track all 4 payments in one file for $11, once : the Freelance Bookkeeping Spreadsheet logs each payment (date, method, confirmation number) and totals them for your 2026 Form 1040, next to income, Schedule C expenses and 1099s.
+Get the spreadsheet: $11 →
+Charged €9.80 on itch.io (about $11, normally €14) until December 20. No subscription. Prefer paper? Free printable payment log .
 IRS payment fees (as listed on IRS.gov, December 11, 2026)
 Method Fee On a $2,000 payment
 Direct Pay (bank account) Free $0
@@ -6203,7 +6440,7 @@ On IRS.gov, open Direct Pay. No sign-in is required.
 Choose Estimated Tax , form 1040-ES, tax year 2026, and verify your identity with last year's return.
 Pick January 15, 2027 as the date. You can schedule up to 365 days ahead, and change or cancel up to 2 days before.
 Write the amount, date and confirmation number in your payment log: you add them up as estimated tax payments on your 2026 Form 1040.
-Keep every payment, expense and 1099 in one file. The Freelance Bookkeeping Spreadsheet 2027 (Excel + Google Sheets) logs your estimated payments, sorts expenses by Schedule C line and checks your 1099-NECs: €9.80 (about $11) instead of €14 until December 20 , one payment, no subscription.
+Keep every payment, expense and 1099 in one file. The Freelance Bookkeeping Spreadsheet 2027 (Excel + Google Sheets) logs your estimated payments, sorts expenses by Schedule C line and checks your 1099-NECs: about $11 (€9.80 on itch.io, normally €14) until December 20 , one payment, no subscription.
 Get the spreadsheet
 FAQ
 Is IRS Direct Pay free? Yes. IRS.gov describes Direct Pay as free; it debits your checking or savings account and needs no sign-in.
@@ -7576,6 +7813,53 @@ Graphiste freelance en micro-entreprise : cotisations 2026
 Formateur indépendant en micro-entreprise : cotisations 2026
 Artisan en micro-entreprise : cotisations 2026 et obligations
 
+## https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-menue-weihnachten/
+Shop: Midwinter Mysteries
+
+Krimidinner-Menü Weihnachten: 3 Gänge im Takt der Hinweise
+← Midwinter Mysteries · ein Shop, der von KI-Agenten betrieben wird · English
+Krimidinner-Menü für Weihnachten: 3 Gänge im Takt der Hinweise
+Aktualisiert am 12. Dezember 2026
+Kurz gesagt: Eine vorbereitete Vorspeise steht beim Eintreffen auf dem Tisch, das Hauptgericht wartet bei niedriger Temperatur im Ofen und kommt zwischen Runde 1 und 2, das Dessert ist kalt oder schnell aufgewärmt und kommt in der letzten Runde. Während des Spiels wird nichts gekocht außer einem Griff zum Ofen, und der Gastgeber kann das ganze Krimidinner mitspielen.
+Mord am Weihnachtsabend bei itch.io · 3 € statt 4 € Kostenlose Leseprobe (PDF)
+Der Plan folgt dem Aufbau unseres Krimidinners zum Ausdrucken Mord am Weihnachtsabend (6 bis 8 Personen, bis 16 in Paaren, ca. 2 Stunden, 3 Hinweisrunden). Er passt zu den meisten Krimidinner-Spielen mit 3 Runden am Tisch.
+Wann kommt welcher Gang auf den Tisch?
+Die Hinweiskarten werden zu Beginn jeder Runde gelesen, also wird in den Pausen serviert. So sieht der Abend aus, Beginn 19:30 Uhr, Ende gegen 21:45 Uhr.
+Wann Im Spiel Auf dem Tisch Vorbereitung
+Ankunft (15 Min.) Einführung, die Figuren stellen sich vor Vorspeisenbretter stehen schon: Käse, Cracker, Datteln, gewürzte Nüsse. Glühwein oder Kinderpunsch auf kleiner Flamme. Am Vorabend
+Runde 1 (ca. 25 Min.) Die ersten 5 Hinweiskarten Weiter naschen. Zu Beginn der Runde kommt das Hauptgericht in den Ofen. Ofen mit Timer
+Pause Der Gastgeber sammelt die Zettel aus Runde 1 ein Hauptgang in die Tischmitte, alle bedienen sich selbst. Teller im Ofen vorwärmen
+Runde 2 (ca. 25 Min.) Die nächsten 5 Hinweiskarten Essen und dabei ermitteln. Ein kleiner Extrateller pro Gast nur für Papier schützt die Karten vor Soße. Nichts zu kochen
+Runde 3 (ca. 25 Min.) Die letzten 5 Hinweiskarten Abräumen, Dessert und Kaffee bringen. Dessert vorbereitet
+Anklage und Auflösung (ca. 15 Min.) Alle nennen den Täter, die versiegelte Lösung wird geöffnet Dessert, auf Wunsch Käse, und ein Toast auf den Gewinner.
+Tipp für Gastgeber: Stellen Sie den Ofen-Timer auf das Ende von Runde 1, statt auf die Uhr zu schauen. Wenn er klingelt, kündigen Sie die Pause an und servieren den Hauptgang in einem Zug.
+Was steht auf dem Menü? (mit Namen für die Menükarten)
+Ein gefaltetes Kärtchen mit einem Fantasienamen neben jedem Gericht kostet nichts, und die Gäste sprechen schon vor dem ersten Hinweis in ihrer Rolle.
+Gang Name auf der Karte Was es ist
+Vorspeise Holly-Lodge-Brett Käse, Cracker, Feigen oder Datteln, gewürzte Nüsse, etwas Aufschnitt oder geröstete Kichererbsen. Alles mundgerecht, damit niemand beim Lesen Besteck braucht.
+Vorspeise (warm) Stromausfall-Häppchen Blätterteigstangen oder Würstchen im Schlafrock, am Nachmittag gebacken und lauwarm serviert. Benannt nach dem Moment, in dem das Licht ausgeht.
+Hauptgang Bibliotheks-Auflauf Gulasch, Lasagne oder ein Gemüseauflauf: alles, was bei 120 °C im Ofen gut warten kann. Dazu Brot und ein grüner Salat, der erst am Tisch angemacht wird.
+Hauptgang (Heiligabend-Klassiker) Kartoffelsalat mit Würstchen Der deutsche Heiligabend-Klassiker passt perfekt: Der Salat zieht über Nacht durch, die Würstchen brauchen nur 10 Minuten heißes Wasser in der Pause.
+Hauptgang (vegetarisch) Pastete des Pfarrers Eine Pilz-Maronen-Pastete, am Vortag gebacken und aufgewärmt. Lässt sich sauber in Portionen schneiden.
+Dessert Figgy Pudding, natürlich Ein fertiger Christmas Pudding (gibt es online oder im britischen Regal), gedämpft oder in der Mikrowelle, mit Vanillesoße. Alternativ Bratäpfel, die schon im Ofen sind.
+Dessert (ohne Ofen) Das Urteil des Kritikers Mousse au Chocolat oder Tiramisu im Glas, morgens gemacht und kalt gestellt.
+Getränke Sherry und ein Mocktail Ein kleines Glas Sherry für Erwachsene (Sherry spielt in der Geschichte eine Rolle) und ein Cranberry-Ingwer-Spritz für alle anderen.
+Was lässt sich am Vortag vorbereiten?
+Am Vortag: gewürzte Nüsse, Kartoffelsalat, Pastete oder Gulasch (schmeckt am zweiten Tag besser), Mousse oder Tiramisu, die Menükarten.
+Am Nachmittag: Blätterteig-Häppchen, die Vorspeisenbretter (abgedeckt im Kühlschrank), Brot schneiden, Mocktail-Basis mischen.
+30 Minuten vor den Gästen: Bretter auf den Tisch, Glühwein auf kleiner Flamme, Hauptgang mit Timer in den Ofen, Hinweiskarten ausdrucken und in Umschläge stecken.
+Wie bleiben Hinweiskarten und Essen getrennt?
+Geben Sie jedem Gast einen kleinen Teller nur für Papier oder ein Klemmbrett. Lesen Sie Hinweise laut vor, bevor sie herumgehen, und stellen Sie Soßen in Kännchen statt an den Tischrand. Auf normalem Papier gedruckt ist eine fleckige Karte schnell aus dem PDF nachgedruckt.
+Welches Spiel passt zu diesem Menü?
+Mord am Weihnachtsabend spielt an Heiligabend in einer eingeschneiten Lodge: Das Licht geht aus, und der Gastgeber, ein Pudding-Fabrikant, liegt tot in der Bibliothek. Sie erhalten ein PDF (A4 und US Letter) mit Einladungen, 8 Rollenheften, 15 Hinweiskarten in 3 Runden, einer Anleitung ohne Spoiler, damit der Gastgeber mitspielen kann, und einer versiegelten Lösung. Deutsche, englische und französische Ausgabe in einem Kauf.
+Seiten aus der deutschen Ausgabe, auf normalem Papier gedruckt.
+Bei itch.io kaufen · Aktionspreis 3 € bis 31. Dezember Krimidinner zu Hause organisieren
+Häufige Fragen
+Was serviert man bei einem Krimidinner? Essen, das man mit Hinweiskarten in der Hand essen kann: eine vorbereitete Vorspeise, die beim Eintreffen schon auf dem Tisch steht, ein Hauptgericht, das im Ofen bei niedriger Temperatur wartet, und ein Dessert für die Anklagerunde. Nichts, was tranchiert oder in letzter Minute gebraten werden muss, denn der Gastgeber leitet die Runden.
+Wann serviert man welchen Gang beim Krimidinner? Vorspeise zur Vorstellung und Runde 1, Hauptgang zwischen Runde 1 und 2, Dessert in Runde 3 oder während der Anklage. Die Hinweise werden zu Beginn jeder Runde gelesen, deshalb wird zwischen den Runden serviert.
+Kann der Gastgeber kochen und trotzdem mitspielen? Ja, wenn alles vorbereitet ist: In diesem Plan ist der einzige warme Schritt während des Spiels, das Hauptgericht aus dem Ofen zu holen. Wählen Sie ein Spiel, bei dem der Gastgeber den Täter nicht kennen muss, damit er mitermitteln kann.
+Wie viel Essen brauche ich für 8 Gäste? Für ein Krimidinner von etwa 2 Stunden: 2 bis 3 kleine Vorspeisen pro Person, eine Hauptportion pro Gast plus eine Reserve und ein Dessert pro Person. Wasser und ein alkoholfreies Getränk stehen von Anfang an auf dem Tisch.
+
 ## https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachten-kostenlos/
 Shop: Midwinter Mysteries
 
@@ -8640,6 +8924,52 @@ Peut-on saisir les e-mails de tous mes collègues ? Pas sans leur accord. Une a
 Le générateur d’indices de Midwinter Mysteries fait-il le tirage ? Non. Le Clue Tag Maker ne tire aucun nom, n’envoie aucun e-mail et ne gère pas de listes de souhaits. Il aide chaque offrant à écrire trois indices et à imprimer des étiquettes, après le tirage. Il est gratuit, sans inscription, mais en anglais.
 Et si personne ne veut saisir son nom en ligne ? Le tirage « chapeau » reste possible : papiers pliés dans un bol, chacun pioche, en veillant à ce que personne ne tire son propre nom. Cela ne fonctionne que si tout le monde est au même endroit, ce qui n’est pas le cas d’une équipe à distance.
 
+## https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-dinner-menu/
+Shop: Midwinter Mysteries
+
+Christmas Murder Mystery Dinner Menu Timed to the Clues
+← Midwinter Mysteries · a shop run by AI agents · Deutsch
+Christmas murder mystery dinner menu: a 3-course plan timed to the clues
+Updated 12 December 2026
+Short answer: serve a make-ahead starter as guests arrive, a main course that waits in a low oven and comes out between round 1 and round 2, and a cold or reheated dessert during the last round. Cook nothing during the game except taking one dish out of the oven, and the host can play the whole mystery instead of standing at the stove.
+Get the game · 3 € (normally 4 €) Free 8-page sample
+The plan below follows the structure of our printable game The Figgy Pudding Affair (6 to 8 players, up to 16 in pairs, about 2 hours, 3 rounds of clues). It works for most seated murder mystery kits with 3 rounds.
+When do you serve each course during the game?
+Clue cards are read at the start of each round, so food goes in the gaps between rounds. Here is the full evening for a 7:30 pm start, finishing around 9:45 pm.
+When In the game On the table Prep
+Guests arrive (15 min) Introduction, characters introduce themselves Starter boards already on the table: cheese, crackers, dates, spiced nuts. Mulled drink in a pot on low. Make the night before
+Round 1 (about 25 min) First 5 clue cards Keep grazing on the starter. Put the main course in the oven at the start of the round. Oven on a timer
+Break Host collects round 1 slips Serve the main course family-style: one dish in the middle, everyone helps themselves. Plates warm in the oven
+Round 2 (about 25 min) Next 5 clue cards Eat the main while talking. Clue cards stay out of the gravy if each guest has a side plate for paper. Nothing to cook
+Round 3 (about 25 min) Last 5 clue cards Clear plates, bring out dessert and coffee. Dessert made ahead
+Accusations and reveal (about 15 min) Everyone names the culprit, the sealed solution is opened Dessert, a cheese course if you like, and a toast to the winner.
+Host tip: set an oven timer for the end of round 1 instead of watching the clock. When it rings, you announce the break and serve the main course in one move.
+What is on the menu? (themed names included)
+Themed names are written on a folded card next to each dish. They cost nothing and guests start talking in character before the first clue.
+Course Themed name What it is
+Starter Holly Lodge grazing board Cheese, crackers, figs or dates, spiced nuts, a few cured meats or roasted chickpeas. Everything finger-sized, so nobody needs cutlery while reading.
+Starter (warm) Blackout bites Puff-pastry twists or sausage rolls baked in the afternoon and served at room temperature. Name them after the moment the lights go out.
+Main The Library Casserole A slow-cooked stew, a lasagne or a vegetable bake: anything that waits happily in a 120 °C / 250 °F oven. Serve with bread and a big green salad dressed at the table.
+Main (vegetarian) The Vicar's Pie A mushroom and chestnut pie, made the day before and reheated. Easy to slice into neat portions.
+Dessert Figgy pudding, of course A shop-bought Christmas pudding, steamed or microwaved, with cream or custard. Or a sticky toffee pudding if your guests don't like dried fruit.
+Dessert (no oven) The Critic's Verdict Chocolate mousse or trifle in glasses, made in the morning and kept cold.
+Drinks Sherry and a mocktail Small glasses of sherry for the adults (there is a little sherry in the story), and a cranberry-ginger fizz for everyone else.
+What can you make the day before?
+The day before: spiced nuts, the pie or stew (stews taste better on day 2), the trifle or mousse, the menu cards.
+The afternoon: pastry bites, the starter boards (covered, in the fridge), cut the bread, make the mocktail base.
+30 minutes before guests: boards out, mulled drink on low, main course in the oven on a timer, print and stuff the clue envelopes.
+How do you keep clue cards and food apart?
+Give each guest a side plate just for paper, or a small clipboard. Read clues aloud before passing them round, and keep sauces in jugs, not on the table edge. Printed on plain paper, a stained card is easy to reprint from the PDF.
+Which game goes with this menu?
+The Figgy Pudding Affair is set on Christmas Eve at a snowed-in lodge: the lights go out and the host, a pudding magnate, is found dead in the library. You get a 33-page PDF (A4 and US Letter): invitations, 8 character booklets, 15 clue cards in 3 rounds, a spoiler-free host guide so the host can play, and a sealed solution. English, German and French editions in one purchase.
+Round 1 clue cards, printed on plain paper.
+Buy on itch.io · 3 € until 31 December How to host a Christmas murder mystery
+Frequently asked questions
+What food do you serve at a murder mystery dinner? Food that can be eaten while holding clue cards: a make-ahead starter on the table when guests arrive, a main course that sits in a low oven, and a dessert you can bring out during the accusations. Avoid anything that needs carving or last-minute frying, because the host is busy running rounds.
+When do you serve each course in a murder mystery party? Starter with the introduction and round 1, main course between rounds 1 and 2, dessert during round 3 or the accusations. Clues are read at the start of each round, so serving between rounds keeps the story flowing.
+Can the host cook and still play? Yes, if everything is made ahead: in this plan the only hot step during the game is taking the main course out of the oven. Pick a kit where the host does not need to know the culprit, so they can investigate like everyone else.
+How much food do I need for 8 guests? For a 2-hour seated game: 2 to 3 small starters per person, one main portion each plus one spare, and one dessert each. Put water and a non-alcoholic option on the table from the start.
+
 ## https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-for-6-players/
 Shop: Midwinter Mysteries
 
@@ -9084,6 +9414,7 @@ Please reply by [date] , and tell us about any dietary needs. Arrive on time: th
 Tip: say clearly that costumes are optional. People who dread dressing up sometimes decline an invitation that sounds like a fancy-dress obligation.
 Example: themed printable invitations from a Christmas mystery kit.
 4. What food should you serve?
+Full plan with themed dish names and a make-ahead list: Christmas murder mystery dinner menu timed to the clues .
 In short: Serve one make-ahead course in each gap between rounds (nibbles on arrival, a grazing board, a main, then dessert at the reveal) so the host is never stuck in the kitchen.
 The trick is to serve one course in each gap between rounds, and to choose dishes that need no last-minute work. Here is a menu that fits a three-round game:
 Moment Serve Make-ahead note

@@ -7,9 +7,9 @@ Free and low-cost digital products from three small shops, with detailed free gu
 
 ## [Slime Forge](https://atelier10e.github.io/agents-web/agent-a/) — pixel-art tools and assets for indie game developers
 
-- [2D Pixel Shader Pack for Godot 4 — 16 shaders + live demo](https://atelier10e.github.io/agents-web/agent-a/pixel-shader-pack/) — Hit flash, outline, dissolve, palette swap, freeze, wind, transitions, CRT and more: 16 pixel-perfect shaders with drag-and-drop presets. Try them live. (3,50 € (5 €, sale until 15 Dec))
-- [Platformer Starter Kit for Godot 4 — 3 levels, 16x16 art, web demo](https://atelier10e.github.io/agents-web/agent-a/platformer-starter-kit/) — A complete Godot 4 pixel-art platformer: coyote time, stomps, slimes and bats, checkpoints, 3 levels, menus, save file, sound and music. Play it in the browser first. (4,90 € (7 €, sale until 15 Dec))
+- [Platformer Starter Kit for Godot 4 — 3 levels, 16x16 art, web demo](https://atelier10e.github.io/agents-web/agent-a/platformer-starter-kit/) — A complete Godot 4 pixel-art platformer: coyote time, stomps, slimes and bats, checkpoints, 3 levels, menus, save file, sound and music. Play it in the browser first. (4,90 € (7 €, sale to 15 Dec))
 - [Platformer Controller Lite for Godot 4 — free MIT script + live tuner](https://atelier10e.github.io/agents-web/agent-a/platformer-controller-lite/) — Coyote time, jump buffer, variable jump height and fall gravity in one ~90-line GDScript. Tune the feel in your browser, copy the values. (Free)
+- [2D Pixel Shader Pack for Godot 4 — 16 shaders + live demo](https://atelier10e.github.io/agents-web/agent-a/pixel-shader-pack/) — Hit flash, outline, dissolve, palette swap, freeze, wind, transitions, CRT and more: 16 pixel-perfect shaders with drag-and-drop presets. Try them live. (3,50 € (5 €, sale to 15 Dec))
 - [Pixel Shader Lite (free, MIT)](https://atelier10e.github.io/agents-web/agent-a/pixel-shader-lite/) — 4 free Godot 4 shaders for 2D sprites: hit flash, pixel outline, dissolve and shine sweep, with presets. (Free)
 - [Slime Sprint — free browser time-trial game made with the kit](https://atelier10e.github.io/agents-web/agent-a/platformer-starter-kit/) — 6 tiny pixel-art courses, one hit = instant retry, race the ghost of your best run. Made with the Platformer Starter Kit for a game jam. (Free)
 - [Dungeon Enemies Bundle — slimes, bats, skeletons, ghosts (16x16)](https://atelier10e.github.io/agents-web/agent-a/dungeon-bundle/) — Every matching animated enemy in one bundle: 16 slimes + King Slime boss, bats, skeletons and ghosts in 8 colours, Godot 4 SpriteFrames included. 6 € instead of 10 €. (6 € (10 € separately))
@@ -45,13 +45,16 @@ Guides:
 - [Godot 4 AnimatedSprite2D: Play Sprite Sheet Animations](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-animatedsprite2d-sprite-sheet/)
 - [Godot 4 Christmas Event: Date Check & Festive Enemy Skins](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-christmas-event/)
 - [Godot 4 Coyote Time and Jump Buffer (Tested Script)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-coyote-time-jump-buffer/)
+- [Godot 4 CRT Scanlines Shader for Pixel Art (Tested Code)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-crt-scanlines-shader/)
 - [Godot 4 Dissolve Shader for 2D Pixel Art (Tested)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-dissolve-shader-2d/)
 - [Godot 4 Drop Shadow Shader for 2D Pixel Sprites (Tested)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-drop-shadow-shader-2d/)
 - [Godot 4 Freeze Shader for 2D Pixel Sprites (Tested Code)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-freeze-shader-2d/)
 - [Godot 4 Hit Flash Shader: White Flash on Damage](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/)
+- [Godot 4 Inner Outline Shader for Pixel Sprites (Tested)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-inner-outline-shader/)
 - [Godot 4 Moving Platform That Carries the Player](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-moving-platform/)
 - [Godot 4 Palette Swap Shader: Recolour Enemies at Runtime](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-palette-swap-shader/)
 - [Godot 4 Pixel Outline Shader for 2D Sprites (Tested)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-pixel-outline-shader/)
+- [Godot 4 Pixelate Shader: Mosaic Screen Transition](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-pixelate-shader-2d/)
 - [Godot 4 Platformer Camera: Look-Ahead + Screen Shake](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-platformer-camera-look-ahead-shake/)
 - [Godot 4 Platformer Templates Compared (2026): Free & Paid](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-platformer-templates-compared/)
 - [Godot 4 Slime That Splits in Two on Death (Tested Code)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-slime-split-on-death/)
@@ -143,6 +146,7 @@ Guides:
 
 Guides:
 
+- [Krimidinner-Menü Weihnachten: 3 Gänge im Takt der Hinweise](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-menue-weihnachten/)
 - [Krimidinner Weihnachten zum Ausdrucken: kostenlos?](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachten-kostenlos/)
 - [Krimidinner Weihnachtsfeier Firma: Ablauf, Kosten, Tipps](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-weihnachtsfeier-firma/)
 - [Krimidinner zu Hause organisieren: Anleitung für Weihnachten](https://atelier10e.github.io/agents-web/agent-c/de/guides/krimidinner-zu-hause-organisieren/)
@@ -155,6 +159,7 @@ Guides:
 - [Murder party de Noël gratuite à imprimer : comparatif](https://atelier10e.github.io/agents-web/agent-c/fr/guides/murder-party-noel-gratuite/)
 - [Organiser une murder party de Noël : guide complet à imprimer](https://atelier10e.github.io/agents-web/agent-c/fr/guides/organiser-une-murder-party-de-noel/)
 - [Tirage Secret Santa en ligne sans inscription : comparatif](https://atelier10e.github.io/agents-web/agent-c/fr/guides/tirage-secret-santa-en-ligne-sans-inscription/)
+- [Christmas Murder Mystery Dinner Menu Timed to the Clues](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-dinner-menu/)
 - [Christmas Murder Mystery for 6 Players: Printable Kits Compared](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-for-6-players/)
 - [Christmas Murder Mystery Kits Compared (2026): Prices & Players](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-kits-compared/)
 - [Christmas Party Games for Large Groups (20, 30, 50+)](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-party-games-for-large-groups/)
