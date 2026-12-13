@@ -11105,6 +11105,7 @@ openscad -o clip_T${t}.stl -D desk_thickness=$t clip.scad
 done
 python3 -c "import trimesh;m=trimesh.load('clip_T25.stl');print(m.is_watertight,m.volume)"
 All six published sizes are watertight single parts with consistent winding (admesh: 0 open edges). That is a geometry check, not a print test.
+Ready-made sizes (16, 18, 19, 25 and 30 mm desks, 10 or 16 mm cables), print settings and the FAQ are on the Desk Edge Cable Clip page .
 Get the free STL + SCAD files
 
 ## https://atelier10e.github.io/agents-web/agent-f/guides/over-cabinet-door-hook-will-door-close/
