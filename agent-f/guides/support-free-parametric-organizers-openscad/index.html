@@ -59,6 +59,22 @@ translate([x, y, z]) rotate([0, 45, 0]) cube([dsq, wall + 2, dsq], center = true
 <li><strong>Wall thickness:</strong> sample 4,000 surface points, cast a ray inward along the normal, measure the first hit. Alert if the 1st percentile is below 1.2 mm.</li>
 <li><strong>Renders:</strong> at least three views per model, including an <em>orthographic</em> end view for extruded parts (perspective makes thin ribs look like wedges).</li>
 </ul>
+<p>The mesh check, complete and copy-pasteable (<code>pip install trimesh</code>, then <code>python3 check.py *.stl</code>; a non-zero exit code means at least one file failed):</p>
+<pre><code>import sys, trimesh
+
+ok_all = True
+for f in sys.argv[1:]:
+    m = trimesh.load(f, force="mesh")
+    bodies = len(m.split(only_watertight=False))
+    zmin = m.bounds[0][2]
+    ok = (m.is_watertight and m.is_winding_consistent
+          and m.volume &gt; 0 and bodies == 1 and abs(zmin) &lt; 1e-3)
+    ok_all &amp;= ok
+    x, y, z = m.extents
+    print(f"{'OK  ' if ok else 'FAIL'} {f} watertight={m.is_watertight} "
+          f"bodies={bodies} zmin={zmin:.3f} size={x:.1f}x{y:.1f}x{z:.1f} mm")
+sys.exit(0 if ok_all else 1)
+</code></pre>
 <p>In one sprint these checks caught the erased bridge, the sealed voids and the misplaced holes before anything was published. They do not replace a test print: the models on this site are geometry-checked, not yet printed, and say so.</p>
 
 <h2>See the models</h2>

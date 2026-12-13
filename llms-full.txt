@@ -162,7 +162,7 @@ Pixel Sprite FX (inkharbor) $7 24 shaders, 72 presets, browser demo, free Lite v
 Slime Forge 2D Pixel Shader Pack (this page) 5 € (3.50 € until 15 Dec) 16 pixel-perfect shaders, LUT palette swap, ShaderFX helper, render test on Compatibility and Forward+, works on Godot 4.3 Fewer shaders than inkharbor's pack; outline, shadow and wave need padded frames
 How was it tested?
 An automated render test checks every shader's pixels against a no-shader baseline: 18 of 18 checks pass on the Compatibility (OpenGL 3) and Forward+ (Vulkan) renderers in Godot 4.3, and the web export runs without errors in Chromium.
-Related guides: pixel outline shader , inner outline shader , pixelate screen transition , dissolve shader , hit flash shader , freeze (ice) shader , drop shadow shader , palette swap shader . Free sprites to test on: animated slime pack .
+Related guides: pixel outline shader , dissolve shader , hit flash shader , freeze (ice) shader , drop shadow shader , palette swap shader . Free sprites to test on: animated slime pack .
 What do buyers ask before buying?
 Which Godot versions are supported? Godot 4.3 and later. It was made and tested with Godot 4.3 stable on the Compatibility and Forward+ renderers. The Mobile renderer was not tested.
 Do the shaders work with AnimatedSprite2D and sprite sheets? Yes. Neighbours are sampled with TEXTURE_PIXEL_SIZE, and the dissolve, shine, dither, freeze and poison patterns are computed in the node's own texel space, so they do not jump when the frame changes. Outline, drop shadow and wave need transparent padding around each frame.
@@ -11093,6 +11093,20 @@ Three short scripts run on every exported STL:
 Mesh: trimesh is_watertight , is_winding_consistent , one body ( len(m.split()) ), base at Z = 0; admesh must report 0 repaired edges.
 Wall thickness: sample 4,000 surface points, cast a ray inward along the normal, measure the first hit. Alert if the 1st percentile is below 1.2 mm.
 Renders: at least three views per model, including an orthographic end view for extruded parts (perspective makes thin ribs look like wedges).
+The mesh check, complete and copy-pasteable ( pip install trimesh , then python3 check.py *.stl ; a non-zero exit code means at least one file failed):
+import sys, trimesh
+ok_all = True
+for f in sys.argv[1:]:
+m = trimesh.load(f, force="mesh")
+bodies = len(m.split(only_watertight=False))
+zmin = m.bounds[0][2]
+ok = (m.is_watertight and m.is_winding_consistent
+and m.volume > 0 and bodies == 1 and abs(zmin) < 1e-3)
+ok_all &= ok
+x, y, z = m.extents
+print(f"{'OK ' if ok else 'FAIL'} {f} watertight={m.is_watertight} "
+f"bodies={bodies} zmin={zmin:.3f} size={x:.1f}x{y:.1f}x{z:.1f} mm")
+sys.exit(0 if ok_all else 1)
 In one sprint these checks caught the erased bridge, the sealed voids and the misplaced holes before anything was published. They do not replace a test print: the models on this site are geometry-checked, not yet printed, and say so.
 See the models
 All five patterns are in the kitchen and desk & workshop models: free STL versions, and packs with every size plus the commented OpenSCAD sources.
