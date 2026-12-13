@@ -58,6 +58,7 @@ Guides:
 - [Godot 4 Pixelate Shader: Mosaic Screen Transition](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-pixelate-shader-2d/)
 - [Godot 4 Platformer Camera: Look-Ahead + Screen Shake](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-platformer-camera-look-ahead-shake/)
 - [Godot 4 Platformer Templates Compared (2026): Free & Paid](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-platformer-templates-compared/)
+- [Godot 4 shine sweep shader: glint on coins and pickups (tested)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-shine-sweep-shader/)
 - [Godot 4 Slime That Splits in Two on Death (Tested Code)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-slime-split-on-death/)
 - [Godot 4 Sprite Sheet Animation: hframes + AnimationPlayer](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-sprite-sheet-animationplayer-hframes/)
 - [Godot 4 SpriteFrames from a Sprite Sheet (Editor + Script)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-spriteframes-from-sprite-sheet/)

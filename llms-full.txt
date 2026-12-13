@@ -4812,6 +4812,67 @@ Usually yes, but read each licence. Code under MIT can be reused commercially. A
 Should I use a template or start from scratch in Godot 4?
 A template saves the first days of work (movement, camera, menus, save file) and shows one way to structure a project. Start from scratch if your game's core mechanic is very different from running and jumping, or if learning the basics is the goal.
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-shine-sweep-shader/
+Shop: Slime Forge
+
+Godot 4 shine sweep shader: glint on coins and pickups (tested)
+Guide · Godot 4 · shaders
+Godot 4 shine sweep shader for coins, gems and pickups
+Updated 13 December 2026 · tested in Godot 4.3 (Compatibility renderer)
+Short answer: add a ShaderMaterial to the Sprite2D , compute a moving position from mod(TIME, interval) , and brighten the pixels whose diagonal coordinate (x + y) in texels falls inside a narrow band. Keep the alpha, give each instance a time_offset , and your coins glint one after the other instead of all at once.
+Frame captured in Godot 4.3 with the shader below (sprite scaled ×6). Use it on coins, gems, keys, chests, shop buttons or a "new!" badge: anything the player should notice without a popup.
+The shader (free, copy it)
+Save it as shine_sweep.gdshader :
+shader_type canvas_item;
+// Shine sweep: a bright diagonal band crosses the sprite, then waits.
+uniform vec4 shine_color : source_color = vec4(1.0, 1.0, 1.0, 0.8);
+uniform float width = 0.15; // band width, as a fraction of the diagonal (0..1)
+uniform float sweep_time = 0.8; // seconds for the band to cross the sprite
+uniform float interval = 2.5; // seconds between the starts of two sweeps
+uniform float softness = 0.0; // 0 = hard edge, 0.05 = feathered
+uniform bool pixel_snap = true; // stair-step band on pixel art
+uniform float time_offset = 0.0; // desync instances
+void fragment() {
+vec4 c = COLOR; // texture x modulate, already sampled
+vec2 size = 1.0 / TEXTURE_PIXEL_SIZE; // texture size in pixels
+vec2 p = UV * size; // position in pixels
+if (pixel_snap) {
+p = floor(p) + 0.5; // one value per texel
+}
+float d = (p.x + p.y) / (size.x + size.y); // 0..1, true 45 degrees on any aspect ratio
+float t = mod(TIME + time_offset, interval) / sweep_time; // 0..1 during the sweep, then > 1 (waiting)
+float pos = t * (1.0 + width) - width; // band enters fully off-sprite, leaves fully off-sprite
+float s = max(softness, 0.0001);
+float band = smoothstep(pos - s, pos, d) * (1.0 - smoothstep(pos + width, pos + width + s, d));
+c.rgb = mix(c.rgb, shine_color.rgb, shine_color.a * band);
+COLOR = c; // alpha untouched: transparent pixels stay transparent
+}
+Set it up in 3 steps
+Select your Sprite2D (or TextureRect ), then Material > New ShaderMaterial .
+Drag shine_sweep.gdshader into the material's Shader slot. The band starts sweeping right away in the editor.
+Tune it in Shader Parameters : width 0.1–0.25, sweep_time 0.5–1 s, interval 2–4 s. The band crosses in sweep_time seconds, then the sprite rests for interval − sweep_time seconds, so the glint feels like a hint, not a strobe. Set softness to 0.03–0.05 for a feathered edge on HD art; keep 0 and pixel_snap on for pixel art.
+Desync your pickups (GDScript)
+extends Sprite2D
+func _ready() -> void:
+material = material.duplicate() # own copy per coin
+var v = material.get_shader_parameter("interval") # null if left at the default
+var interval: float = v if v != null else 2.5
+material.set_shader_parameter("time_offset", randf() * interval)
+Without duplicate() (or Resource > Local To Scene ) every coin shares one material and they all flash together.
+Get 16 pixel shaders · €3.50 €5 Free slime sprites
+What the free version handles, and what it does not
+Pixel art: handled. With pixel_snap on, each texel gets one value, so the band edge is a stair-step that matches your art even at ×4 or ×6.
+Non-square sprites: handled. The diagonal is computed in pixels and normalised by width + height , so a 32×16 sprite keeps a true 45° band.
+Sprite sheets: not handled. TEXTURE_PIXEL_SIZE and UV describe the whole sheet. With hframes or AnimatedSprite2D , pass the frame size and grid as uniforms and remap first: p = mod(UV * size, frame_size); then use frame_size instead of size in the diagonal. Otherwise each frame sees a different slice of the band.
+The shine sweep in the Shader Pack does the frame remap for you (same band position on every animation frame) and takes width and speed in pixels.
+Related guides
+Hit flash shader · Hue shift shader · Pixel outline shader · Dissolve shader
+FAQ
+Why does the shine cross my whole sprite sheet instead of one frame? UV covers the whole texture, not the current frame. With hframes or an AtlasTexture the band moves across the full sheet, so each frame sees only a slice of it. Pass the frame size as a uniform and remap the pixel position with mod(UV * size, frame_size) before computing the diagonal.
+How do I stop all my coins from shining at the same time? Give each instance its own time_offset: make the material Local To Scene or call material.duplicate(), then set time_offset to a random value between 0 and interval in _ready().
+Why is the band blurry or smooth on my pixel-art sprite? Check that pixel_snap is on and softness is 0: the shader then gives one value per texel, so the band edge follows your pixels. Also set the sprite's Texture > Filter to Nearest (or Project Settings > Rendering > Textures > Canvas Textures > Default Texture Filter) so the sprite itself is not blurred.
+Does the shine make transparent pixels visible? No. The shader only changes rgb and writes the original alpha back, so the band is drawn only where the sprite is opaque.
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-slime-split-on-death/
 Shop: Slime Forge
 
