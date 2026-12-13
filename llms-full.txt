@@ -3882,6 +3882,7 @@ Updated 12 December 2026 · tested in Godot 4.3 (Compatibility renderer)
 Short answer: add a CanvasLayer above your game with a full-screen ColorRect (mouse filter: Ignore). Give it a shader that reads hint_screen_texture , darkens every other row of window pixels with step(0.5, fract(FRAGCOORD.y / (line_height * 2.0))) , and darkens the corners a little. That's the whole CRT look: one node, 14 lines of shader.
 Left: the game. Right: the same frame with the overlay ( line_strength = 0.35 , vignette = 0.4 ). Rendered in Godot 4.3.
 Pixel Shader Pack: 16 shaders · 3,50 € 5 € Per-sprite effects this full-screen overlay can't do: hit flash, outline, dissolve, palette swap, freeze, drop shadow, pixelate and 9 more, each with presets. Hit flash is one line: ShaderFX.flash(sprite) . You get a Godot 4 project: 16 .gdshader files, .tres presets, the ShaderFX script and a demo scene. Code under MIT license (commercial games OK). Tested in Godot 4.3, Compatibility (web) renderer included. −30 % until 15 December.
+Three of the 16 pack effects (hit flash, outline, dissolve). Try all of them in the live web demo . Updates are included with your itch.io purchase.
 crt.gdshader
 shader_type canvas_item;
 // Simple CRT scanlines: put this on a full-screen ColorRect above the game.
@@ -3913,7 +3914,7 @@ func set_strength(value: float) -> void:
 var mat: ShaderMaterial = $ColorRect.material
 mat.set_shader_parameter("line_strength", value)
 Get 16 pixel shaders · 3,50 € 5 €
-The Pixel Shader Pack works on each sprite (outline, hit flash, dissolve, palette swap, freeze…) and pairs well with this screen overlay. Live web demo on the page.
+The Pixel Shader Pack works on each sprite (outline, hit flash, dissolve, palette swap, freeze…) and pairs well with this screen overlay. Live web demo .
 4 details that make it work
 Scanlines follow window pixels, not game pixels. FRAGCOORD is in window pixels. A 320x180 game shown at 4x needs line_height = 4.0 for one line per game pixel; leave 1.0 for fine TV-style lines.
 Use integer scaling. With a non-integer window scale, game pixels and scanlines drift apart and you get a moiré pattern. Set Display → Window → Stretch → Scale Mode to integer .
