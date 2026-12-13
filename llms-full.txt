@@ -2201,6 +2201,13 @@ File Rows Jar length Width Footprint
 J95 front / back rows 1–2 / 3–4 ≤ 95 mm 180 or 120 mm 200 × 180 mm
 J95 1tier_T1…T4 (new) row 1 / 2 / 3 / 4 ≤ 95 mm 180 mm 100 × 180 mm
 W90 front (new) rows 1–2 ≤ 110 or ≤ 95 mm 90 mm 230 or 200 × 90 mm
+Drawer depth and height needed
+Computed from the model geometry for 48 mm diameter jars (height = back of the top row plus one jar). A 180 mm module holds 3 jars of 48 mm across per row, or 4 jars up to 45 mm.
+Rows Depth (110 mm jars) Height (110 mm jars) Depth (95 mm jars) Height (95 mm jars)
+1 115 mm ≈ 65 mm 100 mm ≈ 64 mm
+2 230 mm ≈ 80 mm 200 mm ≈ 79 mm
+3 345 mm ≈ 95 mm 300 mm ≈ 94 mm
+4 460 mm ≈ 110 mm 400 mm ≈ 109 mm
 Front two-row module: tilted treads and front lips
 Print orientation: on its side, hollow ribs, no supports
 New in v1.1 (7 Dec 2026): single-row modules for ~95 mm jars (100 mm deep, fit any 220 mm bed) and a narrow 90 mm module for the gap left beside other organizers. Same geometry checks as the rest.
