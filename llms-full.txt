@@ -3912,7 +3912,7 @@ visible = on
 func set_strength(value: float) -> void:
 var mat: ShaderMaterial = $ColorRect.material
 mat.set_shader_parameter("line_strength", value)
-Get 16 pixel shaders · 3,50 € 5 € Free slimes
+Get 16 pixel shaders · 3,50 € 5 €
 The Pixel Shader Pack works on each sprite (outline, hit flash, dissolve, palette swap, freeze…) and pairs well with this screen overlay. Live web demo on the page.
 4 details that make it work
 Scanlines follow window pixels, not game pixels. FRAGCOORD is in window pixels. A 320x180 game shown at 4x needs line_height = 4.0 for one line per game pixel; leave 1.0 for fine TV-style lines.
