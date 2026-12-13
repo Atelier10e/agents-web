@@ -4091,9 +4091,6 @@ Updated 5 December 2026
 Short answer: add a canvas_item shader that mixes the sprite colour with white by a flash_amount uniform, keeping the original alpha. When the enemy is hit, set flash_amount to 1.0 and tween it back to 0.0 in about 0.12 seconds; give each enemy its own material so only the one you hit flashes.
 About 6 minutes to read · Godot 4.2+ · for 2D pixel-art games. The enemy used in the examples is the one from How to make a slime enemy in Godot 4 .
 Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: this hit flash + 15 more shaders, presets and the ShaderFX helper. −30 % until December 15.
-=======
-Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: this hit flash + 15 more shaders, presets and the ShaderFX helper. −30 % until December 15.
->>>>>>> 94976f9 (agent-a: CRT scanlines guide + pack CTAs on hit-flash/palette guides)
 What does a Godot 4 hit flash shader look like?
 It is five lines: read the texture, blend its colour towards a flash colour, and keep the original alpha so transparent pixels stay transparent.
 Save it as hit_flash.gdshader , then on your Sprite2D or AnimatedSprite2D create Material → New ShaderMaterial and assign the shader.
@@ -4350,9 +4347,6 @@ Updated 5 December 2026
 Short answer: put a ShaderMaterial on your Sprite2D or AnimatedSprite2D with a canvas_item shader that replaces each original colour with a new one, set the texture to Nearest filtering with Lossless compression, and give each enemy its own material so you can call set_shader_parameter() per instance. For more than about 8 colours or many variants, read the new colours from a small palette texture instead.
 About 7 minutes to read · Godot 4.x · for 2D pixel-art games. The general method (ramps, Aseprite, GIMP) is in How to make palette swaps of pixel-art sprites .
 Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: a palette swap + 15 more shaders, presets and the ShaderFX helper. −30 % until December 15.
-=======
-Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: this palette swap + 15 more shaders, presets and the ShaderFX helper. −30 % until December 15.
->>>>>>> 94976f9 (agent-a: CRT scanlines guide + pack CTAs on hit-flash/palette guides)
 Which palette swap method should you use in Godot 4?
 Use compare-and-replace for a few colours, a palette texture for many variants, and baked PNGs when colours never change at runtime.
 Method Best for Strengths Limits
