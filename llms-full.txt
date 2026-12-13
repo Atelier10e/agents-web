@@ -5234,6 +5234,71 @@ Browsers block audio until the player interacts with the page. Start music after
 How do I keep pixel art sharp in a Godot 4 web build?
 Set Rendering > Textures > Default Texture Filter to Nearest, Display > Window > Stretch > Mode to viewport (or canvas_items) and Scale Mode to integer, and set the itch.io embed size to a multiple of your base resolution, for example 960x540 for 320x180.
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-wind-sway-shader/
+Shop: Slime Forge
+
+Godot 4 wind sway shader for grass, trees and plants (tested)
+Guide · Godot 4 · shaders
+Godot 4 wind sway shader for grass, trees and plants
+Updated 13 December 2026 · tested in Godot 4.3 (Compatibility renderer)
+Short answer: give the grass Sprite2D a ShaderMaterial and, in vertex() , add sin(TIME * speed) * strength * (1.0 - UV.y) to VERTEX.x . The bottom edge (UV.y = 1) stays still, the top bends, and adding the world X position to the phase makes gusts roll across a whole field.
+Left: no shader. Middle: vertex version (smooth shear, base fixed). Right: pixel-row version (whole-texel steps). Real Godot 4.3 render of the code below, at ×6.
+Vertex version: smooth, never clipped
+Use this one by default. It moves the corners of the sprite's quad, so the bent top can leave the original rectangle without being cut off. strength is in the sprite's own pixels, before the node's scale.
+shader_type canvas_item;
+// wind_sway.gdshader: the base stays put, the top bends. Vertex version.
+uniform float strength = 3.0; // sway at the top, in texture pixels
+uniform float speed = 1.6; // radians per second
+uniform float wave = 0.04; // phase change per world pixel: gusts roll across
+uniform float time_offset = 0.0; // per-instance desync
+void vertex() {
+float h = 1.0 - UV.y; // 0 at the base, 1 at the top
+vec2 world = (MODEL_MATRIX * vec4(VERTEX, 0.0, 1.0)).xy;
+float phase = TIME * speed + world.x * wave + time_offset;
+VERTEX.x += sin(phase) * strength * h; // shear the quad: nothing gets clipped
+}
+Pixel-row version: crisp steps for pixel art
+If sub-pixel motion looks wrong next to your art, shift each row by a whole number of texels instead. The h * h curve keeps the lower rows still longer, like a real stem. A fragment shader cannot draw outside the sprite's rectangle, so leave at least strength transparent columns on each side of the tuft.
+shader_type canvas_item;
+// wind_sway_pixel.gdshader: each row shifts by whole texels. Needs transparent side columns.
+uniform float strength = 2.0; // max shift at the top, in texels
+uniform float speed = 1.6;
+uniform float time_offset = 0.0;
+void fragment() {
+vec2 size = 1.0 / TEXTURE_PIXEL_SIZE;
+float row = floor(UV.y * size.y);
+float h = 1.0 - (row + 0.5) / size.y;
+float shift = round(sin(TIME * speed + time_offset) * strength * h * h);
+vec2 uv = UV - vec2(shift * TEXTURE_PIXEL_SIZE.x, 0.0);
+COLOR = texture(TEXTURE, uv);
+if (uv.x < 0.0 || uv.x > 1.0) { COLOR.a = 0.0; }
+}
+Set it up in 3 steps
+Select the grass Sprite2D , then Material > New ShaderMaterial .
+Drag wind_sway.gdshader into the Shader slot. The sway runs in the editor right away.
+Tune strength 1–4 px for grass, 4–8 for tree tops, speed 1–2.5, wave 0.02–0.08. Larger wave means shorter gusts.
+Desync each tuft (GDScript)
+extends Sprite2D
+func _ready() -> void:
+material = material.duplicate() # own copy per tuft
+material.set_shader_parameter("time_offset", randf() * TAU)
+The vertex version already varies by position, so this is only needed for tufts that sit at the same X, or for the pixel-row version. Without duplicate() (or Resource > Local To Scene ) all instances share one material.
+Get 16 pixel shaders · €3.50 on sale (normally €5) Free slime sprites
+Limits of the free version
+Base must touch the bottom edge. Empty rows below the stem would sway. Crop the texture or offset h .
+Whole texture only. UV and size.y refer to the whole texture, so on sprite sheets with vertical frames, regions or atlases you need the frame offset described in the FAQ.
+One sine wave. Real wind has calm moments. Multiply by 0.6 + 0.4 * sin(TIME * 0.3) for slow gusts.
+No player push. Bending grass away from the player needs the player position as a uniform; that is not covered here.
+The Shader Pack (16 pixel-art shaders for Godot 4) includes its own wind sway shader next to outline, hit flash, dissolve, shine and the rest, each with a ready material and a demo scene. Compared with the free code here, the pack version anchors the base by a pixel position ( anchor_y , height ), so it works on sprite sheets and padded textures, snaps the top offset to whole pixels, adds a slow gust layer and gives every instance its own phase from its world position, with no script needed. The code on this page is a separate, simpler teaching version that is free to use.
+Related guides
+Shine sweep shader · Hit flash shader · Hue shift shader · Pixel outline shader
+FAQ
+Why is my grass blurry when it sways? The texture filter is Linear. Set the sprite's Texture > Filter to Nearest, or Project Settings > Rendering > Textures > Default Texture Filter to Nearest. For a pixel-perfect look with no sub-pixel motion, use the pixel-row version of the shader.
+Why does the top of my plant get cut off? A fragment shader can only draw inside the sprite's rectangle. The vertex version moves the quad itself, so nothing is clipped. With the pixel-row version, leave transparent columns on both sides of the sprite, at least as wide as strength.
+Why does the base of my grass move too? The bend is weighted by h = 1.0 - UV.y, which is 0 at the bottom edge of the texture. If your art has empty rows under the stem, crop them so the stem touches the bottom edge. If the sprite is flipped vertically, use h = UV.y instead.
+Does it work with sprite sheets and AnimatedSprite2D? Not as written. Both versions assume the sprite uses its whole texture. With region, AtlasTexture or vframes > 1, UV only spans that frame's slice of the sheet, so h is wrong. Pass the frame's top and height (in UV) as uniforms and use h = 1.0 - (UV.y - frame_top) / frame_height. A single row of frames (hframes only, vframes = 1) works unchanged.
+How do I make every tuft sway differently? The vertex version already shifts the phase by world X position, so a row of grass moves like a wave. For extra variety, duplicate the material per instance and set time_offset to a random value in _ready().
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/itch-pixel-art-asset-prices-2026/
 Shop: Slime Forge
 
