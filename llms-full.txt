@@ -162,7 +162,7 @@ Pixel Sprite FX (inkharbor) $7 24 shaders, 72 presets, browser demo, free Lite v
 Slime Forge 2D Pixel Shader Pack (this page) 5 € (3.50 € until 15 Dec) 16 pixel-perfect shaders, LUT palette swap, ShaderFX helper, render test on Compatibility and Forward+, works on Godot 4.3 Fewer shaders than inkharbor's pack; outline, shadow and wave need padded frames
 How was it tested?
 An automated render test checks every shader's pixels against a no-shader baseline: 18 of 18 checks pass on the Compatibility (OpenGL 3) and Forward+ (Vulkan) renderers in Godot 4.3, and the web export runs without errors in Chromium.
-Related guides: pixel outline shader , inner outline shader , pixelate screen transition , dissolve shader , hit flash shader , freeze (ice) shader , drop shadow shader , palette swap shader . Free sprites to test on: animated slime pack .
+Related guides: pixel outline shader , inner outline shader , pixelate screen transition , dissolve shader , hit flash shader , freeze (ice) shader , drop shadow shader , palette swap shader , hue shift shader . Free sprites to test on: animated slime pack .
 What do buyers ask before buying?
 Which Godot versions are supported? Godot 4.3 and later. It was made and tested with Godot 4.3 stable on the Compatibility and Forward+ renderers. The Mobile renderer was not tested.
 Do the shaders work with AnimatedSprite2D and sprite sheets? Yes. Neighbours are sampled with TEXTURE_PIXEL_SIZE, and the dissolve, shine, dither, freeze and poison patterns are computed in the node's own texel space, so they do not jump when the frame changes. Outline, drop shadow and wave need transparent padding around each frame.
@@ -3919,7 +3919,7 @@ Scanlines follow window pixels, not game pixels. FRAGCOORD is in window pixels. 
 Use integer scaling. With a non-integer window scale, game pixels and scanlines drift apart and you get a moiré pattern. Set Display → Window → Stretch → Scale Mode to integer .
 The overlay must be drawn last. hint_screen_texture only sees what was drawn before it. If a node sits on a higher CanvasLayer, it will not get scanlines.
 Compatibility renderer and small viewports. In our tests the screen texture came back empty in SubViewports smaller than 64 px. The main window is fine; it only matters if you render the game inside a tiny SubViewport.
-More sprite effects: freeze shader · drop shadow shader .
+More sprite effects: freeze shader · drop shadow shader · hue shift shader .
 How it was tested
 A Godot 4.3 script (Compatibility renderer, OpenGL 3, Nearest filter) builds a 224x224 scene with three slimes on a grass row, renders it once without and once with the overlay, and reads the pixels back. With the overlay, the sky alternates between (40, 70, 100) and (26, 45, 65) on consecutive rows, against (43, 74, 107) without it: the scanlines are 35 % darker, as set by line_strength , and the slight drop on bright rows comes from the vignette. The image above is that render, scaled 2x.
 👉 Building a whole game? The Platformer Starter Kit (4,90 € 7 € until 15 December) has the hero, slimes, bats, 3 levels and a web demo.
@@ -4253,7 +4253,7 @@ Godot 4 hue shift shader: recolor enemy sprites (tested)
 Guide · Godot 4 · shaders
 Godot 4 hue shift shader: one sprite, many enemy colours
 Updated 13 December 2026 · tested in Godot 4.3 (Compatibility renderer)
-Short answer: put a ShaderMaterial on your Sprite2D with a shader that converts COLOR to HSV, adds hue_shift to the hue with fract() , and converts back. 0.33 turns a green slime blue, 0.66 turns it red, and saturation = 0 makes it grey. Duplicate the material per enemy so each one keeps its own colour.
+Short answer: put a ShaderMaterial on your Sprite2D with a shader that converts COLOR to HSV, adds hue_shift to the hue with fract() , and converts back. 0.33 turns a green slime blue, 0.66 turns it a warm red, and saturation = 0 makes it grey. Duplicate the material per enemy so each one keeps its own colour.
 Same 20×20 sprite, four materials: hue_shift 0, 0.33, 0.66, then saturation 0. Rendered in Godot 4.3; measured hues: 0.36 → 0.69 → 0.02.
 Pixel Shader Pack: 16 shaders · 3,50 € 5 € 16 .gdshader files for Godot 4.3+ (hue shift, outline, hit flash, dissolve, palette swap, freeze, CRT and more), MIT licence: use them in free or commercial games. Sale ends 15 December.
 hue_shift.gdshader
@@ -4284,7 +4284,7 @@ COLOR = vec4(hsv2rgb(hsv), tex.a);
 }
 Set it up in 3 steps
 Select your Sprite2D (or AnimatedSprite2D ). In CanvasItem → Material , create a ShaderMaterial and load hue_shift.gdshader .
-Drag hue_shift in the inspector: 0.33 and 0.66 give the two other primary-looking variants, small values (0.05–0.1) give a subtle “elite” tint.
+Drag hue_shift in the inspector: 0.33 and 0.66 give two clearly different colour variants (blue and red from a green sprite), small values (0.05–0.1) give a subtle “elite” tint.
 If several enemies use the same material, tick Resource → Local To Scene , or duplicate it in code (below).
 One colour per enemy (GDScript)
 extends CharacterBody2D
@@ -4545,6 +4545,7 @@ Damage feedback: make enemies blink white when hit with the Godot 4 hit flash sh
 Where to go next?
 Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
 Godot 4 pixel-perfect outline shader : copy-paste canvas_item code.
+Godot 4 hue shift shader : shift every colour at once for quick enemy variants (tested code).
 Platformer Starter Kit : a complete Godot 4 platformer with these sprites, playable in the browser.
 2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
 

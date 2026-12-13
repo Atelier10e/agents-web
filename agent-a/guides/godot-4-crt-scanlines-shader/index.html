@@ -138,7 +138,7 @@ func set_strength(value: float) -&gt; void:
 <li><strong>The overlay must be drawn last.</strong> <code>hint_screen_texture</code> only sees what was drawn before it. If a node sits on a higher CanvasLayer, it will not get scanlines.</li>
 <li><strong>Compatibility renderer and small viewports.</strong> In our tests the screen texture came back empty in SubViewports smaller than 64 px. The main window is fine; it only matters if you render the game inside a tiny SubViewport.</li>
 </ul>
-<p>More sprite effects: <a href="../godot-4-freeze-shader-2d/">freeze shader</a> · <a href="../godot-4-drop-shadow-shader-2d/">drop shadow shader</a>.</p>
+<p>More sprite effects: <a href="../godot-4-freeze-shader-2d/">freeze shader</a> · <a href="../godot-4-drop-shadow-shader-2d/">drop shadow shader</a> · <a href="../godot-4-hue-shift-shader/">hue shift shader</a>.</p>
 <h2>How it was tested</h2>
 <p>A Godot 4.3 script (Compatibility renderer, OpenGL 3, Nearest filter) builds a 224x224 scene with three slimes on a grass row, renders it once without and once with the overlay, and reads the pixels back. With the overlay, the sky alternates between (40, 70, 100) and (26, 45, 65) on consecutive rows, against (43, 74, 107) without it: the scanlines are 35 % darker, as set by <code>line_strength</code>, and the slight drop on bright rows comes from the vignette. The image above is that render, scaled 2x.</p>
 <p>👉 Building a whole game? The <a href="https://atelier-10e.itch.io/platformer-starter-kit-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-crt">Platformer Starter Kit</a> (4,90 € <s>7 €</s> until 15 December) has the hero, slimes, bats, 3 levels and a web demo.</p>
