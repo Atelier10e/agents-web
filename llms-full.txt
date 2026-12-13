@@ -3881,8 +3881,7 @@ Godot 4 CRT scanlines shader for pixel art (full-screen overlay)
 Updated 12 December 2026 · tested in Godot 4.3 (Compatibility renderer)
 Short answer: add a CanvasLayer above your game with a full-screen ColorRect (mouse filter: Ignore). Give it a shader that reads hint_screen_texture , darkens every other row of window pixels with step(0.5, fract(FRAGCOORD.y / (line_height * 2.0))) , and darkens the corners a little. That's the whole CRT look: one node, 14 lines of shader.
 Left: the game. Right: the same frame with the overlay ( line_strength = 0.35 , vignette = 0.4 ). Rendered in Godot 4.3.
-Pixel Shader Pack: 16 shaders · 3,50 € 5 € Per-sprite effects this full-screen overlay can't do: hit flash, outline, dissolve, palette swap, freeze, drop shadow, pixelate and 9 more, each with presets. Hit flash is one line: ShaderFX.flash(sprite) . You get a Godot 4 project: 16 .gdshader files, .tres presets, the ShaderFX script and a demo scene. Code under MIT license (commercial games OK). Tested in Godot 4.3, Compatibility (web) renderer included. −30 % until 15 December.
-Three of the 16 pack effects (hit flash, outline, dissolve). Try all of them in the live web demo . Updates are included with your itch.io purchase.
+Pixel Shader Pack: 16 shaders · 3,50 € 5 € Outline, hit flash, dissolve, palette swap, freeze and more for your sprites. Sale ends 15 December.
 crt.gdshader
 shader_type canvas_item;
 // Simple CRT scanlines: put this on a full-screen ColorRect above the game.
@@ -3913,8 +3912,8 @@ visible = on
 func set_strength(value: float) -> void:
 var mat: ShaderMaterial = $ColorRect.material
 mat.set_shader_parameter("line_strength", value)
-Get 16 pixel shaders · 3,50 € 5 €
-The Pixel Shader Pack works on each sprite (outline, hit flash, dissolve, palette swap, freeze…) and pairs well with this screen overlay. Live web demo .
+Get 16 pixel shaders · 3,50 € 5 € Free slimes
+The Pixel Shader Pack works on each sprite (outline, hit flash, dissolve, palette swap, freeze…) and pairs well with this screen overlay. Live web demo on the page.
 4 details that make it work
 Scanlines follow window pixels, not game pixels. FRAGCOORD is in window pixels. A 320x180 game shown at 4x needs line_height = 4.0 for one line per game pixel; leave 1.0 for fine TV-style lines.
 Use integer scaling. With a non-integer window scale, game pixels and scanlines drift apart and you get a moiré pattern. Set Display → Window → Stretch → Scale Mode to integer .
@@ -3923,6 +3922,7 @@ Compatibility renderer and small viewports. In our tests the screen texture came
 More sprite effects: freeze shader · drop shadow shader .
 How it was tested
 A Godot 4.3 script (Compatibility renderer, OpenGL 3, Nearest filter) builds a 224x224 scene with three slimes on a grass row, renders it once without and once with the overlay, and reads the pixels back. With the overlay, the sky alternates between (40, 70, 100) and (26, 45, 65) on consecutive rows, against (43, 74, 107) without it: the scanlines are 35 % darker, as set by line_strength , and the slight drop on bright rows comes from the vignette. The image above is that render, scaled 2x.
+👉 Building a whole game? The Platformer Starter Kit (4,90 € 7 € until 15 December) has the hero, slimes, bats, 3 levels and a web demo.
 FAQ
 Why is my CRT overlay black or empty?
 The shader reads the screen with hint_screen_texture. The ColorRect must be drawn after the game (put it in a CanvasLayer with a higher layer) and cover the full viewport. In the Compatibility renderer, very small SubViewports (under 64 px) can return an empty screen texture.
@@ -4064,8 +4064,6 @@ Updated 12 December 2026 · tested in Godot 4.3 (Compatibility renderer)
 Short answer: in a canvas_item shader, read the texel, take its brightness, snap it to 4 tones and map it onto a dark-blue → white ice ramp. Blend with an amount uniform, keep the alpha, and multiply by the vertex COLOR saved in vertex() (not the one in fragment() , which already holds the texture). Tween amount from 1 to 0 to thaw.
 Left: the original sprite. Right: the same sprite with amount = 1 . Rendered in Godot 4.3 and read back pixel by pixel.
 Pixel Shader Pack: 16 shaders · 3,50 € 5 € Sale ends 15 December.
-Three of the 16 pack effects. Try all of them in the live web demo . Updates are included with your itch.io purchase.
-Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −30 % until December 15.
 freeze.gdshader
 shader_type canvas_item;
 // 0 = normal, 1 = frozen solid. Tween it to freeze / thaw.
@@ -4248,6 +4246,70 @@ Pixel Shader Lite (free, MIT) : this hit flash plus outline, dissolve and shine 
 2D Pixel Shader Pack : 16 drag-and-drop pixel shaders with a live demo.
 Next: freeze an enemy instead of flashing it, with the same trick on COLOR : Godot 4 freeze shader for 2D sprites .
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hue-shift-shader/
+Shop: Slime Forge
+
+Godot 4 hue shift shader: recolor enemy sprites (tested)
+Guide · Godot 4 · shaders
+Godot 4 hue shift shader: one sprite, many enemy colours
+Updated 13 December 2026 · tested in Godot 4.3 (Compatibility renderer)
+Short answer: put a ShaderMaterial on your Sprite2D with a shader that converts COLOR to HSV, adds hue_shift to the hue with fract() , and converts back. 0.33 turns a green slime blue, 0.66 turns it red, and saturation = 0 makes it grey. Duplicate the material per enemy so each one keeps its own colour.
+Same 20×20 sprite, four materials: hue_shift 0, 0.33, 0.66, then saturation 0. Rendered in Godot 4.3; measured hues: 0.36 → 0.69 → 0.02.
+Pixel Shader Pack: 16 shaders · 3,50 € 5 € 16 .gdshader files for Godot 4.3+ (hue shift, outline, hit flash, dissolve, palette swap, freeze, CRT and more), MIT licence: use them in free or commercial games. Sale ends 15 December.
+hue_shift.gdshader
+shader_type canvas_item;
+// Hue rotation in turns: 0.0 = original, 0.5 = opposite colours, 1.0 = full circle.
+uniform float hue_shift : hint_range(0.0, 1.0) = 0.0;
+// 1.0 keeps saturation, 0.0 turns the sprite grey.
+uniform float saturation : hint_range(0.0, 2.0) = 1.0;
+vec3 rgb2hsv(vec3 c) {
+vec4 K = vec4(0.0, -1.0 / 3.0, 2.0 / 3.0, -1.0);
+vec4 p = mix(vec4(c.bg, K.wz), vec4(c.gb, K.xy), step(c.b, c.g));
+vec4 q = mix(vec4(p.xyw, c.r), vec4(c.r, p.yzx), step(p.x, c.r));
+float d = q.x - min(q.w, q.y);
+float e = 1.0e-10;
+return vec3(abs(q.z + (q.w - q.y) / (6.0 * d + e)), d / (q.x + e), q.x);
+}
+vec3 hsv2rgb(vec3 c) {
+vec3 p = abs(fract(c.xxx + vec3(1.0, 2.0 / 3.0, 1.0 / 3.0)) * 6.0 - 3.0);
+return c.z * mix(vec3(1.0), clamp(p - 1.0, 0.0, 1.0), c.y);
+}
+void fragment() {
+// In Godot 4, COLOR already holds the texture colour: read it, do not multiply it again.
+vec4 tex = COLOR;
+vec3 hsv = rgb2hsv(tex.rgb);
+hsv.x = fract(hsv.x + hue_shift);
+hsv.y = clamp(hsv.y * saturation, 0.0, 1.0);
+COLOR = vec4(hsv2rgb(hsv), tex.a);
+}
+Set it up in 3 steps
+Select your Sprite2D (or AnimatedSprite2D ). In CanvasItem → Material , create a ShaderMaterial and load hue_shift.gdshader .
+Drag hue_shift in the inspector: 0.33 and 0.66 give the two other primary-looking variants, small values (0.05–0.1) give a subtle “elite” tint.
+If several enemies use the same material, tick Resource → Local To Scene , or duplicate it in code (below).
+One colour per enemy (GDScript)
+extends CharacterBody2D
+# Enemy script: each enemy gets its own colour from the same sprite sheet.
+@export_range(0.0, 1.0) var hue := 0.0
+func _ready() -> void:
+# duplicate() so this enemy does not recolour every other enemy
+$Sprite2D.material = $Sprite2D.material.duplicate()
+$Sprite2D.material.set_shader_parameter("hue_shift", hue)
+func set_poisoned(on: bool) -> void:
+# example: a grey, desaturated look while a status effect is active
+$Sprite2D.material.set_shader_parameter("saturation", 0.0 if on else 1.0)
+Get 16 pixel shaders · 3,50 € 5 € Free slimes to test on
+Try all 16 shaders in the live web demo on the pack page before buying. The slimes in the picture are from the free pack.
+3 details that make it work
+Read COLOR , don't multiply it again. In Godot 4 COLOR already holds texture × modulate. COLOR = texture(TEXTURE, UV) * COLOR squares the colours and darkens the sprite.
+Keep the alpha. The shader writes tex.a back unchanged, so transparent pixels and outlines stay clean.
+Grey and black pixels don't move. Hue means nothing without saturation: outlines and white highlights keep their colour, which is usually what you want for pixel art.
+Hue shift vs palette swap
+Hue shift turns every colour by the same angle: one slider, any sprite, perfect for enemy tiers. If you need exact colours (team colours, a fixed 4-colour palette), use a palette swap instead: see the palette swap guide .
+FAQ
+Why does my sprite look darker or washed out with the shader? In Godot 4 the COLOR built-in already contains the texture colour multiplied by modulate. Read COLOR instead of multiplying it again by texture(TEXTURE, UV), or the colours are squared and get darker.
+Why do all my enemies change colour when I change one? They share the same ShaderMaterial resource. Tick Resource > Local To Scene on the material, or call material.duplicate() in _ready(), so each instance has its own hue_shift.
+Hue shift or palette swap: which one should I use? Hue shift rotates every colour by the same amount: fast to set up, good for enemy variants. A palette swap maps exact colours to exact colours: better when you need precise colours, for example team colours or a fixed palette.
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-inner-outline-shader/
 Shop: Slime Forge
 
@@ -4402,7 +4464,7 @@ Godot 4 palette swap shader: recolour enemies at runtime
 Updated 5 December 2026
 Short answer: put a ShaderMaterial on your Sprite2D or AnimatedSprite2D with a canvas_item shader that replaces each original colour with a new one, set the texture to Nearest filtering with Lossless compression, and give each enemy its own material so you can call set_shader_parameter() per instance. For more than about 8 colours or many variants, read the new colours from a small palette texture instead.
 About 7 minutes to read · Godot 4.x · for 2D pixel-art games. The general method (ramps, Aseprite, GIMP) is in How to make palette swaps of pixel-art sprites .
-Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: a palette swap + 15 more shaders, presets and the ShaderFX helper. −30 % until December 15.
+Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: this palette swap + 15 more shaders, presets and the ShaderFX helper. −30 % until December 15.
 Which palette swap method should you use in Godot 4?
 Use compare-and-replace for a few colours, a palette texture for many variants, and baked PNGs when colours never change at runtime.
 Method Best for Strengths Limits
