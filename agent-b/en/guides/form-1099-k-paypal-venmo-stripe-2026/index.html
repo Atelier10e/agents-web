@@ -42,7 +42,7 @@ td.ln{font-weight:700;white-space:nowrap;color:var(--teal2)}tr.rare td{color:var
 <h1>Form 1099-K from PayPal, Venmo or Stripe: why it shows more than you earned (2026)</h1>
 <p class="meta">For US freelancers paid through apps and card processors · updated <time datetime="2026-12-13">December 13, 2026</time> · not tax advice</p>
 <div class="answer"><p><strong>Short answer:</strong> a Form 1099-K reports the <em>gross</em> amount a payment app or card processor sent you, before fees, refunds and chargebacks. For 2026, apps like PayPal and Venmo only have to send it above <strong>$20,000 and 200 payments</strong>; card payments have no minimum. Report the gross on Schedule C, then deduct fees and refunds, so your taxable income matches your real income.</p></div>
-<p class="cta"><a class="buy" href="../../freelance-bookkeeping-workbook/?utm_source=site&amp;utm_medium=guide&amp;utm_campaign=1099-k">Spreadsheet that totals each payment method next to its 1099-K: €9.80 until Dec 20 (regular €14)</a></p>
+<p class="cta"><a class="buy" href="https://atelier-10e.itch.io/freelance-bookkeeping-tax-workbook-2027?utm_source=site&amp;utm_medium=guide&amp;utm_campaign=1099-k">Get the spreadsheet that totals each payment method next to its 1099-K: from $11 on itch.io</a> <a class="buy" href="https://atelier10e.gumroad.com/l/bonprv?utm_source=site&amp;utm_campaign=1099-k">or on Gumroad (from $11)</a></p>
 <h2>Who sends a 1099-K, and above what amount?</h2>
 <div class="tw"><table><tr><th>How you were paid</th><th>Form you may get</th><th>Threshold (2026)</th></tr>
 <tr><td>PayPal, Venmo business, Cash App, marketplaces</td><td>1099-K (from the app)</td><td>over $20,000 and over 200 payments</td></tr>
@@ -65,9 +65,24 @@ td.ln{font-weight:700;white-space:nowrap;color:var(--teal2)}tr.rare td{color:var
 <li>If the form is plainly wrong (wrong name or tax ID, payments that are not yours), ask the platform for a corrected form.</li>
 </ol>
 <div class="note"><p>Do not count the same money twice. If a client paid you by card or app and also sent a 1099-NEC for it, report the income once and keep the receipts that show it is the same payment.</p></div>
+<h2>Quick 1099-K reconciliation calculator</h2>
+<p>Type the numbers from your 1099-K and your own records. Nothing is sent anywhere: the math runs in your browser.</p>
+<div class="calc" id="k99" style="background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0">
+<label>Gross amount on the 1099-K (box 1a) $ <input type="number" min="0" step="0.01" id="k_gross" value="0"></label><br>
+<label>Refunds and chargebacks $ <input type="number" min="0" step="0.01" id="k_ref" value="0"></label><br>
+<label>Personal payments included (gifts, splitting bills, reimbursements) $ <input type="number" min="0" step="0.01" id="k_pers" value="0"></label><br>
+<label>Platform fees $ <input type="number" min="0" step="0.01" id="k_fees" value="0"></label>
+<p id="k_out" aria-live="polite" style="font-weight:600;margin:10px 0 0"></p>
+</div>
+<script>(function(){function v(i){var x=parseFloat(document.getElementById(i).value);return isFinite(x)&&x>0?x:0}
+function f(n){return '$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function r(){var g=v('k_gross'),rf=v('k_ref'),b=Math.max(0,g-v('k_pers')),fe=v('k_fees');
+document.getElementById('k_out').textContent='Business gross receipts from this form: '+f(b)+' (Schedule C line 1, with your other income). Refunds and chargebacks: '+f(rf)+' (Schedule C line 2, returns and allowances). Fees: '+f(fe)+' (expense). Net from this platform: '+f(Math.max(0,b-rf-fe))+'.'}
+['k_gross','k_ref','k_pers','k_fees'].forEach(function(i){document.getElementById(i).addEventListener('input',r)});r()})();</script>
+<p class="meta">Personal payments are not business income: ask the platform to correct the form, and if it is not corrected follow the <a href="https://www.irs.gov/businesses/understanding-your-form-1099-k">IRS 1099-K instructions</a>. Keep the proof for each amount you subtract (refund records, notes on personal payments). If your gross receipts on Schedule C are lower than the 1099-K, the difference should be explainable from those records.</p>
 <h2>A spreadsheet that totals each payment method for you</h2>
 <p>The <a href="../../freelance-bookkeeping-workbook/?utm_source=site&amp;utm_medium=guide&amp;utm_campaign=1099-k">Freelance Bookkeeping Spreadsheet 2027</a> (version 1.2) adds a 1099-K check to its Clients tab: you log each payment with its method, and it totals the gross per method, shows which form usually covers it (1099-K or 1099-NEC), and flags a gap when you type the amount from the form. It also checks each client's 1099-NEC and fills your Schedule C totals. Excel and Google Sheets, no subscription.</p>
-<p class="cta"><a class="buy" href="../../freelance-bookkeeping-workbook/?utm_source=site&amp;utm_medium=guide&amp;utm_campaign=1099-k">Get the spreadsheet: €9.80 until December 20 (regular €14), also on Gumroad</a></p>
+<p class="cta"><a class="buy" href="https://atelier-10e.itch.io/freelance-bookkeeping-tax-workbook-2027?utm_source=site&amp;utm_medium=guide&amp;utm_campaign=1099-k">Get the spreadsheet that totals each payment method next to its 1099-K: from $11 on itch.io</a> <a class="buy" href="https://atelier10e.gumroad.com/l/bonprv?utm_source=site&amp;utm_campaign=1099-k">or on Gumroad (from $11)</a></p>
 <h2>Sources</h2>
 <ul><li><a href="https://www.irs.gov/businesses/understanding-your-form-1099-k">IRS: Understanding your Form 1099-K</a></li><li><a href="https://www.irs.gov/businesses/what-to-do-with-form-1099-k">IRS: What to do with Form 1099-K</a></li><li><a href="https://www.irs.gov/forms-pubs/about-form-1099-k">IRS: About Form 1099-K</a></li></ul>
 <h2>FAQ</h2>
