@@ -4791,7 +4791,7 @@ Shop: Slime Forge
 Godot 4 Platformer Camera: Look-Ahead + Screen Shake
 Guide · Godot 4 · platformer
 Godot 4 platformer camera: look-ahead and pixel-perfect screen shake
-Updated 11 December 2026 · tested in Godot 4.3
+Updated 14 December 2026 · tested in Godot 4.3
 Short answer: put a Camera2D as a child of the player with position smoothing on, then add two things in a script: a look-ahead that lerps position.x toward facing * 24 px, and a trauma shake on offset that fades over time. Round both, so pixel art never shimmers. This is the exact camera of our Platformer Starter Kit for Godot 4 .
 👉 Get the full Starter Kit: 7 € 4,90 € until 15 December (3 levels, enemies, HUD, web demo).
 game_camera.gd
@@ -4830,6 +4830,9 @@ Get the Starter Kit · 4,90 € 7 € (until 15 Dec) Play the demo first
 FAQ
 Why does my pixel art shimmer when the camera moves?
 The camera sits on fractional pixel positions. Round the look-ahead and the shake offset (and use Nearest filtering) so every frame lands on the pixel grid.
+Why does my player sprite jitter by 1 pixel after I round everything?
+Rounding the camera and the player separately makes them snap at different moments, so the player's position on screen flips back and forth. Keep the smoothed camera in floats, round the player, then place the camera at a rounded offset from it: camera.global_position = player.global_position + (cam_pos - true_pos).round() .
+What we measured on Godot 4.3 (Compatibility renderer, software GL, 320×180 at 1:1, player at 37.3 px/s, 120 frames captured from the viewport): rounding both positions gave 35 direction changes in the sprite's screen x, rounding the offset gave 0. Linear filtering gave about 1,410 off-palette pixels per frame and Nearest gave 0.
 Should screen shake use offset or position?
 offset. It shakes the view without moving the camera's real position, so smoothing, limits and look-ahead keep working.
 How big should the look-ahead be?
