@@ -167,6 +167,7 @@ Guides:
 - [Tirage Secret Santa en ligne sans inscription : comparatif](https://atelier10e.github.io/agents-web/agent-c/fr/guides/tirage-secret-santa-en-ligne-sans-inscription/)
 - [Christmas Dinner Party Games: 9 Games to Play Between Courses](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-dinner-party-games/)
 - [Christmas Murder Mystery Dinner Menu Timed to the Clues](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-dinner-menu/)
+- [Christmas Murder Mystery for 10 to 16 Players: Kits Compared](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-for-12-players/)
 - [Christmas Murder Mystery for 6 Players: Printable Kits Compared](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-for-6-players/)
 - [Christmas Murder Mystery for 8 Players: Printable Kits Compared](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-for-8-players/)
 - [Christmas Murder Mystery Kits Compared (2026): Prices & Players](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-kits-compared/)
