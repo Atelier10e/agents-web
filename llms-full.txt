@@ -4346,7 +4346,15 @@ func take_damage(amount: int) -> void:
 hp -= amount
 flash()
 Game.hitstop(0.05 if hp > 0 else 0.12)
-You do not need to await it at the call site. If two hits arrive in the same pause, the first timer to finish restores the speed, which is fine for short durations.
+You do not need to await it at the call site. If two hits can overlap (a heavy hit lands during a short pause), count the active pauses so the first timer to finish does not end the longer one early:
+var _hs := 0
+func hitstop(duration: float = 0.05) -> void:
+_hs += 1
+Engine.time_scale = 0.05
+await get_tree().create_timer(duration, true, false, true).timeout
+_hs -= 1
+if _hs == 0:
+Engine.time_scale = 1.0
 Which hit-stop durations feel good?
 Situation Duration Frames at 60 FPS
 Normal hit, stomp 0.03–0.05 s 2–3
@@ -4372,7 +4380,7 @@ Your timer is affected by Engine.time_scale. At time_scale 0.05 a normal 0.1 s t
 Should I set Engine.time_scale to 0 for hit-stop?
 Prefer a small value such as 0.05. With 0 nothing moves at all, physics delta becomes 0, and code that divides by delta can break. 0.05 looks frozen to the player but keeps everything safe.
 Does hit-stop pause the UI and the music?
-Engine.time_scale slows nodes that use delta, timers, tweens, animations and physics. Audio playback and the rendering of Control nodes are not slowed, so music keeps playing. Tweens can ignore it with set_ignore_time_scale(true).
+Engine.time_scale slows nodes that use delta, timers, tweens, animations and physics. Audio playback is not slowed, so music keeps playing; to slow sound too, change AudioServer.playback_speed_scale. Tweens can ignore it with set_ignore_time_scale(true).
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hue-shift-shader/
 Shop: Slime Forge
