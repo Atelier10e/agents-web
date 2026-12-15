@@ -477,6 +477,7 @@ Can I use the sprites outside Godot? Yes. Every variant ships as PNG strips per 
 What is the difference with Slime Forge DELUXE? This free asset has 20 variants with 4 animations each. The paid DELUXE pack (4 €) adds 16 colours in total (the 8 classic colours here plus 8 more) with attack, projectile and spawn animations and a 32x32 King Slime boss.
 Same art elsewhere
 Animated Slime Pack (8 colours, any engine) · Christmas Slimes · Guide: make a slime enemy in Godot 4 · Palette Swapper (recolour them for free).
+Make these slimes flash on hit, dissolve on death or glow with an outline: Pixel Shader Pack for Godot 4 (16 shaders, 5 €).
 Christmas edition
 Christmas Slimes are free (16x16, animated, winter colours). For a festive boss, Santa King Slime is a 32x32 animated boss with a gift-box mimic. Santa King is now included in Slime Forge DELUXE (4 €).
 
@@ -4368,6 +4369,7 @@ Want a whole platformer with this game feel?
 Slime Forge Platformer Starter Kit (Godot 4)
 This exact hitstop() is in the kit, wired to stomps and damage, with hit flash, screen shake, 3 levels and original 16x16 art. Playable in the browser before you buy.
 See the kit and play the demo
+The white hit flash used here is one of the 16 shaders in the Pixel Shader Pack for Godot 4 (5 €, 2,50 € in the itch.io Winter Sale, 17 Dec – 5 Jan), with dissolve, outline and palette swap.
 Related guides: hit flash shader , camera look-ahead and screen shake , coyote time and jump buffer , slime enemy in Godot 4 .
 Sources: Godot 4 documentation, SceneTree.create_timer and Engine.time_scale .
 What else do people ask?
