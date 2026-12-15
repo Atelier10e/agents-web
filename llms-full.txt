@@ -4216,12 +4216,12 @@ Shop: Slime Forge
 Godot 4 Hit Flash Shader: White Flash on Damage
 Guide · Godot 4 · 2D shaders
 Godot 4 hit flash shader: white flash when an enemy takes damage
-Updated 5 December 2026
+Updated 15 December 2026
 Short answer: add a canvas_item shader that mixes the sprite colour with white by a flash_amount uniform, keeping the original alpha. When the enemy is hit, set flash_amount to 1.0 and tween it back to 0.0 in about 0.12 seconds; give each enemy its own material so only the one you hit flashes.
 About 6 minutes to read · Godot 4.2+ · for 2D pixel-art games. The enemy used in the examples is the one from How to make a slime enemy in Godot 4 .
-Buy on itch · 5 € 2D Pixel Shader Pack: this hit flash + 15 more shaders, presets and the ShaderFX helper. −50 % in the itch Winter Sale, December 17 to January 5.
+Pixel Shader Pack on itch (5 €) 2D Pixel Shader Pack: this hit flash + 15 more shaders, presets and the ShaderFX helper. −50 % during the itch Winter Sale, from December 17.
 What does a Godot 4 hit flash shader look like?
-It is five lines: read the texture, blend its colour towards a flash colour, and keep the original alpha so transparent pixels stay transparent.
+It is a few lines: read the texture, blend its colour towards a flash colour, and keep the original alpha so transparent pixels stay transparent.
 Save it as hit_flash.gdshader , then on your Sprite2D or AnimatedSprite2D create Material → New ShaderMaterial and assign the shader.
 shader_type canvas_item;
 uniform vec4 flash_color : source_color = vec4(1.0);
