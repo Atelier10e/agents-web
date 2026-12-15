@@ -141,6 +141,7 @@ What is in the 2D Pixel Shader Pack?
 16 crt_scanlines Subtle CRT: scanlines, RGB mask, vignette, optional curvature
 4 enemy variants from 1 sprite: hue shift keeps the shading. The pack version adds rainbow mode and presets.
 Hit flash, with the live Inspector-style controls.
+Hit flash, animated. The red outline is the flash-outline variant from the free hit flash guide .
 Dissolve death effect, recorded from the live demo (progress 0 to 1, edge width 0.12).
 Outer outline, 4 or 8 neighbours.
 Palette swap: colour pairs or LUT.
@@ -4779,7 +4780,7 @@ material = material.duplicate() # one material per instance
 func set_highlight(on: bool) -> void:
 material.set_shader_parameter("thickness", 1 if on else 0)
 The same "one material per instance" rule is explained in the hit flash shader guide .
-The same shader with its outline width toggled from 0 to 1 when a slime is selected.
+The same shader with thickness toggled from 0 to 1 when a slime is selected.
 Why is my outline shader not working?
 Most often: no transparent padding, linear filtering, or a semi-transparent anti-aliased edge below the 0.5 alpha threshold.
 Symptom Cause Fix
