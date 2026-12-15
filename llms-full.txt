@@ -338,6 +338,7 @@ Get Slime Forge DELUXE — 4 €
 Need yet another colour? Make it in seconds with the free Palette Swapper .
 Christmas edition
 Christmas Slimes are free (16x16, animated, winter colours). For a festive boss, Santa King Slime is a 32x32 animated boss with a gift-box mimic. Santa King is now included in DELUXE (and so in the Dungeon Enemies bundle), as a separate file in the same download.
+Shaders for these slimes (hit flash, dissolve, outline, palette swap): Pixel Shader Pack for Godot 4 , 16 shaders, 5 €.
 
 ## https://atelier10e.github.io/agents-web/agent-a/bat-pack/
 Shop: Slime Forge
@@ -672,6 +673,7 @@ Pixelorama Free (open source) No, one sprite at a time Imports palettes Yes
 Lospec palette list Free No Source of palettes No
 Looking for Christmas sprites to recolour?
 Christmas Slimes are free (16x16, animated, winter colours). For a festive boss, Santa King Slime is a 32x32 animated boss with a gift-box mimic. Santa King is now included in Slime Forge DELUXE (4 €).
+Want the swap at runtime instead of baked PNGs? The Pixel Shader Pack for Godot 4 has a palette swap shader plus 15 others (hit flash, dissolve, outline, CRT), 5 €.
 
 ## https://atelier10e.github.io/agents-web/agent-a/palette/
 Shop: Slime Forge
@@ -4905,6 +4907,7 @@ Should screen shake use offset or position?
 offset. It shakes the view without moving the camera's real position, so smoothing, limits and look-ahead keep working.
 How big should the look-ahead be?
 About 24 px for a 320x180 or 480x270 viewport; 12-16 px for very small viewports. Raise look_ahead_speed for a snappier turn.
+Pair the shake with a white hit flash: it is one of the 16 shaders in the Pixel Shader Pack for Godot 4 (5 €).
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-platformer-templates-compared/
 Shop: Slime Forge
@@ -5076,6 +5079,7 @@ How do I scale pixel-art slimes without blur?
 Use integer scales (2 for the big slime, 1 for the babies) and Nearest texture filtering. Scales like 0.75 drop or double pixels unevenly.
 Do I need a separate scene for the baby slimes?
 No. load(scene_file_path) re-instances the slime's own saved scene; set generation on the copy so it knows it is a baby and does not split again.
+For the death itself, the Pixel Shader Pack for Godot 4 includes a pixel-perfect dissolve and a hit flash shader (16 shaders, 5 €).
 
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-sprite-sheet-animationplayer-hframes/
 Shop: Slime Forge

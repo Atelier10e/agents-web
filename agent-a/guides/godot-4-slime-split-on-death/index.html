@@ -154,6 +154,7 @@ func _split() -&gt; void:
 <p>Use integer scales (2 for the big slime, 1 for the babies) and Nearest texture filtering. Scales like 0.75 drop or double pixels unevenly.</p>
 <h3>Do I need a separate scene for the baby slimes?</h3>
 <p>No. load(scene_file_path) re-instances the slime&#x27;s own saved scene; set generation on the copy so it knows it is a baby and does not split again.</p>
+<p>For the death itself, the <a href="../../pixel-shader-pack/?utm_source=guide-slime-split">Pixel Shader Pack for Godot 4</a> includes a pixel-perfect dissolve and a hit flash shader (16 shaders, 5 €).</p>
 </main>
 <footer>
   <div class="wrap">
