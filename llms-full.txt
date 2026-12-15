@@ -4366,6 +4366,7 @@ Where to call it
 Which durations feel good?
 The 2-second freeze bug
 FAQ
+Same hit, slowed to 1/4 speed: on the right the game freezes for 0.05 s (3 frames at 60 fps) with a white flash, then the knockback plays.
 What does a hit-stop function look like in Godot 4?
 Put it in an autoload (for example Game ) so any node can call it:
 func hitstop(duration: float = 0.05, scale: float = 0.05) -> void:

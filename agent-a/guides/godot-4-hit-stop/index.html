@@ -99,6 +99,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 36px;colo
     <li><a href="#faq">FAQ</a></li>
   </ol></div>
 
+  <figure><img src="hit-stop-comparison.gif" alt="Side-by-side Godot 4 comparison at quarter speed: a slime hit without hit-stop, and the same hit frozen for 0.05 s with a white flash before the knockback" width="812" height="178" loading="lazy"><figcaption>Same hit, slowed to 1/4 speed: on the right the game freezes for 0.05 s (3 frames at 60 fps) with a white flash, then the knockback plays.</figcaption></figure>
   <h2 id="code">What does a hit-stop function look like in Godot 4?</h2>
   <p>Put it in an autoload (for example <code>Game</code>) so any node can call it:</p>
 <pre><code>func hitstop(duration: float = 0.05, scale: float = 0.05) -&gt; void:
