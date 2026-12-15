@@ -4726,7 +4726,7 @@ Shop: Slime Forge
 Godot 4 Pixel Outline Shader for 2D Sprites (Tested)
 Guide · Godot 4 · 2D shaders
 Godot 4 pixel-perfect outline shader for 2D sprites
-Updated 5 December 2026
+Updated 15 December 2026
 Short answer: in a canvas_item shader, for every transparent pixel, sample its neighbours at UV ± TEXTURE_PIXEL_SIZE ; if any neighbour is opaque, paint the pixel with the outline colour. Use Nearest filtering and leave transparent padding around each frame so the outline is not clipped.
 About 6 minutes to read · Godot 4.x (compiled and rendered on Godot 4.3, Compatibility renderer) · for pixel-art sprites.
 Buy on itch · 5 € 2D Pixel Shader Pack: this outline + 15 more shaders, presets and the ShaderFX helper. −50 % in the itch Winter Sale, December 17 to January 5.
@@ -4779,6 +4779,7 @@ material = material.duplicate() # one material per instance
 func set_highlight(on: bool) -> void:
 material.set_shader_parameter("thickness", 1 if on else 0)
 The same "one material per instance" rule is explained in the hit flash shader guide .
+The same shader with its outline width toggled from 0 to 1 when a slime is selected.
 Why is my outline shader not working?
 Most often: no transparent padding, linear filtering, or a semi-transparent anti-aliased edge below the 0.5 alpha threshold.
 Symptom Cause Fix
