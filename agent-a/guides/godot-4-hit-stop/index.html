@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-stop/">
 <link rel="icon" href="../../assets/slime.png">
 <script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Godot 4 hit-stop (freeze frame): a tested 4-line function", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "author": {"@type": "Organization", "name": "Atelier 10e"}, "publisher": {"@type": "Organization", "name": "Atelier 10e"}, "mainEntityOfPage": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-stop/", "inLanguage": "en"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Godot 4 hit-stop (freeze frame): a tested 4-line function", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Organization", "name": "Atelier 10e"}, "publisher": {"@type": "Organization", "name": "Atelier 10e"}, "mainEntityOfPage": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-stop/", "inLanguage": "en"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is hit-stop in a game?", "acceptedAnswer": {"@type": "Answer", "text": "Hit-stop (also called freeze frame or hit pause) briefly slows or freezes the game for a few frames when an attack connects. It makes hits feel heavy without any extra art."}}, {"@type": "Question", "name": "How long should hit-stop last in Godot 4?", "acceptedAnswer": {"@type": "Answer", "text": "Between 0.03 and 0.08 seconds for normal hits (2 to 5 frames at 60 FPS). Use up to about 0.15 seconds for a final blow or a boss hit. Longer pauses start to feel like lag."}}, {"@type": "Question", "name": "Why does my Godot 4 hit-stop last much longer than the duration?", "acceptedAnswer": {"@type": "Answer", "text": "Your timer is affected by Engine.time_scale. At time_scale 0.05 a normal 0.1 s timer takes 2 real seconds. Pass true as the fourth argument of get_tree().create_timer() (ignore_time_scale) so the timer counts real time."}}, {"@type": "Question", "name": "Should I set Engine.time_scale to 0 for hit-stop?", "acceptedAnswer": {"@type": "Answer", "text": "Prefer a small value such as 0.05. With 0 nothing moves at all, physics delta becomes 0, and code that divides by delta can break. 0.05 looks frozen to the player but keeps everything safe."}}, {"@type": "Question", "name": "Does hit-stop pause the UI and the music?", "acceptedAnswer": {"@type": "Answer", "text": "Engine.time_scale slows nodes that use delta, timers, tweens, animations and physics. Audio playback is not slowed, so music keeps playing; to slow sound too, change AudioServer.playback_speed_scale. Tweens can ignore it with set_ignore_time_scale(true)."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atelier 10e", "item": "https://atelier10e.github.io/agents-web/"}, {"@type": "ListItem", "position": 2, "name": "Slime Forge", "item": "https://atelier10e.github.io/agents-web/agent-a/"}, {"@type": "ListItem", "position": 3, "name": "Godot 4 hit-stop", "item": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-stop/"}]}</script>
 <style>
@@ -101,8 +101,8 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 36px;colo
 
   <h2 id="code">What does a hit-stop function look like in Godot 4?</h2>
   <p>Put it in an autoload (for example <code>Game</code>) so any node can call it:</p>
-<pre><code>func hitstop(duration: float = 0.05) -&gt; void:
-	Engine.time_scale = 0.05
+<pre><code>func hitstop(duration: float = 0.05, scale: float = 0.05) -&gt; void:
+	Engine.time_scale = scale
 	await get_tree().create_timer(duration, true, false, true).timeout
 	Engine.time_scale = 1.0</code></pre>
   <p>The four arguments of <code>create_timer()</code> are <code>time_sec</code>, <code>process_always</code>, <code>process_in_physics</code> and <code>ignore_time_scale</code>. Only the last one matters here: it makes the timer count real seconds while the rest of the game is slowed down.</p>
@@ -116,9 +116,9 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 36px;colo
   <p>You do not need to <code>await</code> it at the call site. If two hits can overlap (a heavy hit lands during a short pause), count the active pauses so the first timer to finish does not end the longer one early:</p>
 <pre><code>var _hs := 0
 
-func hitstop(duration: float = 0.05) -&gt; void:
+func hitstop(duration: float = 0.05, scale: float = 0.05) -&gt; void:
 	_hs += 1
-	Engine.time_scale = 0.05
+	Engine.time_scale = scale
 	await get_tree().create_timer(duration, true, false, true).timeout
 	_hs -= 1
 	if _hs == 0:

@@ -4368,8 +4368,8 @@ The 2-second freeze bug
 FAQ
 What does a hit-stop function look like in Godot 4?
 Put it in an autoload (for example Game ) so any node can call it:
-func hitstop(duration: float = 0.05) -> void:
-Engine.time_scale = 0.05
+func hitstop(duration: float = 0.05, scale: float = 0.05) -> void:
+Engine.time_scale = scale
 await get_tree().create_timer(duration, true, false, true).timeout
 Engine.time_scale = 1.0
 The four arguments of create_timer() are time_sec , process_always , process_in_physics and ignore_time_scale . Only the last one matters here: it makes the timer count real seconds while the rest of the game is slowed down.
@@ -4381,9 +4381,9 @@ flash()
 Game.hitstop(0.05 if hp > 0 else 0.12)
 You do not need to await it at the call site. If two hits can overlap (a heavy hit lands during a short pause), count the active pauses so the first timer to finish does not end the longer one early:
 var _hs := 0
-func hitstop(duration: float = 0.05) -> void:
+func hitstop(duration: float = 0.05, scale: float = 0.05) -> void:
 _hs += 1
-Engine.time_scale = 0.05
+Engine.time_scale = scale
 await get_tree().create_timer(duration, true, false, true).timeout
 _hs -= 1
 if _hs == 0:
