@@ -7,12 +7,12 @@ Shop: Slime Forge
 
 Godot 4 Platformer Starter Kit: 3 Levels, 16x16 Art, Demo
 Slime Forge
-3 levels · Godot 4.3+ · 7 €
+3 levels · Godot 4.3+ · 4,90 € (-30 % until 15 Dec)
 Godot 4 Platformer Starter Kit
 Updated 5 December 2026
 The Slime Forge Platformer Starter Kit is a complete 2D pixel-art platformer project for Godot 4.3+: a polished player controller (coyote time, jump buffer, variable jump, stomps, optional double jump and wall jump), slimes and bats, spikes, coins, checkpoints, 3 handcrafted levels, title and pause menus, HUD and save file, with original 16x16 art, sound effects and music. Press F5 and you have a game to build on; play it in your browser below first.
 Play the live demo
-Buy on itch.io · 7 € · Winter Sale −50 % from 17 Dec
+Buy on itch.io · 4,90 € 7 € · sale ends 15 Dec
 One-time payment on itch.io (card or PayPal), instant ZIP download, free updates in your itch.io library.
 Can I play it before buying?
 Yes: this is the kit's own Godot 4 project exported to the web. Click inside, then move with the arrows or A/D, jump with Space, Z or W (hold to jump higher), drop through wooden platforms with Down + Jump, pause with Esc.
@@ -102,13 +102,12 @@ Shop: Slime Forge
 
 2D Pixel Shader Pack for Godot 4: 16 Shaders + Live Demo
 Slime Forge
-16 shaders · Godot 4.3+ · MIT-licensed shaders
-5 € now · 2.50 € in the Winter Sale, 17 Dec – 5 Jan
+16 shaders · Godot 4.3+ · 3.50 € (−30 % until 15 Dec)
 2D Pixel Shader Pack for Godot 4
 Updated 10 December 2026
 The Slime Forge 2D Pixel Shader Pack is 16 pixel-perfect canvas_item shaders for Godot 4.3+ (hit flash, palette swap, outline, inner outline, dissolve, x-ray silhouette, shine, wave, hue shift, freeze, poison, drop shadow, wind sway, pixelate, screen transitions and CRT), each with a drag-and-drop material preset, plus a ShaderFX helper script. Try every effect in the live demo on this page.
 Play the live demo
-Buy on itch.io · 5 €
+Buy on itch.io · 3.50 € 5 € · sale ends 15 Dec
 Want to try first? 4 of the 16 shaders are free (MIT) . One-time payment on itch.io (card or PayPal), instant ZIP download, free updates in your itch.io library.
 Can I try the shaders before buying?
 Yes: the demo below is the real Godot 4 project exported to the web. Click it, then use the arrow keys or click a card, drag the sliders, and press Space to trigger an effect.
@@ -162,7 +161,7 @@ Free shaders on godotshaders.com cover single effects; this pack gives you 16 th
 Option Price Strength Weakness
 godotshaders.com Free Huge choice, community-made Mixed quality and conventions; you assemble and test each one
 Pixel Sprite FX (inkharbor) $7 24 shaders, 72 presets, browser demo, free Lite version Its page lists Godot 4.4 or later
-Slime Forge 2D Pixel Shader Pack (this page) 5 € 16 pixel-perfect shaders, LUT palette swap, ShaderFX helper, render test on Compatibility and Forward+, works on Godot 4.3 Fewer shaders than inkharbor's pack; outline, shadow and wave need padded frames
+Slime Forge 2D Pixel Shader Pack (this page) 5 € (3.50 € until 15 Dec) 16 pixel-perfect shaders, LUT palette swap, ShaderFX helper, render test on Compatibility and Forward+, works on Godot 4.3 Fewer shaders than inkharbor's pack; outline, shadow and wave need padded frames
 How was it tested?
 An automated render test checks every shader's pixels against a no-shader baseline: 18 of 18 checks pass on the Compatibility (OpenGL 3) and Forward+ (Vulkan) renderers in Godot 4.3, and the web export runs without errors in Chromium.
 Related guides: pixel outline shader , inner outline shader , pixelate screen transition , dissolve shader , hit flash shader , freeze (ice) shader , drop shadow shader , palette swap shader , hue shift shader . Free sprites to test on: animated slime pack .
@@ -733,8 +732,8 @@ Shop: Carnet Micro
 Freelance Bookkeeping & Tax Workbook 2027 – Excel & Google Sheets
 Freelance Bookkeeping & Tax Workbook 2027
 Excel + Google Sheets · for US freelancers, 1099 contractors & sole proprietors · version 1.1, updated December 8, 2026
-One spreadsheet for your whole freelance year: log payments, expenses and miles as they happen; the workbook sorts them into Schedule C lines, tracks unpaid invoices, tells you how much to set aside and what to pay the IRS each quarter, and hands you a Schedule C summary at tax time. Excel and Google Sheets, no subscription. $15, one-time on Gumroad , or €9.80 instead of €14 on itch.io until December 20.
-Get it on itch.io — €9.80 until Dec 20
+One spreadsheet for your whole freelance year: log payments, expenses and miles as they happen; the workbook sorts them into Schedule C lines, tracks unpaid invoices, tells you how much to set aside and what to pay the IRS each quarter, and hands you a Schedule C summary at tax time. Excel and Google Sheets, no subscription. $15, one-time on Gumroad , or free on itch.io (name your own price, $0 works).
+Get it free on itch.io
 Instant download: blank workbook + filled-in example. No macros. Next IRS payment: January 15, 2027.
 Download a free 4-page sample (PDF) : Quarterly Taxes, Schedule C Summary, Schedule SE estimate and Dashboard, printed from the fictional example year.
 Dashboard tab: revenue, profit, set-aside rate, next estimated payment and outstanding invoices (fictional example year) Quarterly Taxes tab: estimated tax per IRS period, due dates, payments and safe harbor Income and Expenses logs with Schedule C categories Schedule C Summary ready for your tax preparer
@@ -769,7 +768,7 @@ Tested
 Recalculated in LibreOffice 24.2 with zero formula errors in both files. In the example year, 23 figures (Schedule C totals, net profit $38,702.25, SE tax $5,468.45, total estimated tax $8,926.19, each quarterly amount) match an independent calculation, and three extra scenarios (married filing jointly with W-2 wages, head of household, Social Security wage cap) match our verified tax tracker to the cent.
 Start the 2027 books on the right foot
 Blank workbook + filled-in example, 2026 and 2027 IRS figures, 12 tabs.
-Get it on itch.io — €9.80 until Dec 20
+Get it free on itch.io
 Free tools that go with it
 Free mileage log template 2026
 Schedule C expense categories, line by line
@@ -1386,7 +1385,7 @@ Shop: Midwinter Mysteries
 
 Printable Christmas Murder Mystery Party Game (6–16 Players)
 The Figgy Pudding Affair is a printable Christmas murder mystery party game for 6 to 8 adults (up to 16 with guests playing in pairs) that plays in about 2 hours over dinner. You get a 33-page PDF (US Letter and A4): invitations, 8 character booklets, 15 clue cards in 3 rounds, a spoiler-free host guide and a sealed solution, so the host can play too. It costs 3 € on itch.io for a limited time (normally 4 €), with a free sample to try first.
-Office party of about 20? Buy once, print one set per table of 6–8 (3 tables = up to 24 players), and let one organiser call the rounds for the whole room. Plan 90 minutes with the free host card and scoreboard ; the full step-by-step plan is in the office party guide .
+Office party of about 20? Buy once, print one set per table of 6–8 (3 tables = up to 24 players), and let one organiser call the rounds for the whole room. Plan 90 minutes with the free host card, scoreboard and party planner (casting sheet for 6–16 guests and a 3-week countdown); the full step-by-step plan is in the office party guide .
 What is The Figgy Pudding Affair about?
 In short: A Christmas Eve murder at a snowed-in lodge: pudding magnate Barnaby Thorne is found dead in the library after a blackout, and 6 to 8 guests, each playing a suspect, have about 2 hours to work out who did it, how and why.
 A blizzard has cut Holly Lodge off from the world. Its owner, Barnaby Thorne , founder of Thorne & Co. and King of Christmas Pudding, has just promised to announce “a change to the company, and to my will” after dessert. Then the fairy lights blow every fuse in the house. When the lights come back, Barnaby is dead in the library, with an empty mug of mulled wine at his elbow.
@@ -1959,8 +1958,11 @@ Print one notebook page per player (page 1).
 When a clue proves a suspect couldn't have done it on one point (no reason, no access, or an alibi), tick that box for that suspect.
 The suspect still open on all three points is your accusation; use the notes column to back it up with the clues that point at them.
 Running several tables? Print the scoreboard (page 2) and the host card (page 3) once, for the organiser.
+Free party planner: casting sheet and countdown
+A second free 2-page printable for hosts: a casting sheet for 6 to 16 guests (character, guest, costume idea, invitation sent, RSVP) and a party countdown checklist from two weeks before to the final accusation. A4 and US Letter, no signup.
+Planner PDF (US Letter) Planner PDF (A4)
 Need a game to go with it?
-The Figgy Pudding Affair is our printable Christmas murder mystery for 6–8 players (about 2 hours, the host can play, 4 €, free sample), in English, German and French . Planning tips: how to host a Christmas murder mystery party , how to run one at an office party , and how to write your own solvable game (with a free checker script).
+The Figgy Pudding Affair is our printable Christmas murder mystery for 6–16 players (about 2 hours, the host can play, 4 €, free sample), in English, German and French . Planning tips: how to host a Christmas murder mystery party , how to run one at an office party , and how to write your own solvable game (with a free checker script).
 Questions
 Is it really free? Yes. Both PDFs are free to download, with no signup and no email address. You may print as many copies as you like for your own parties.
 Does it work with any murder mystery game? Yes. The notebook only assumes the classic motive, means and opportunity reasoning, so it works with boxed games, printable kits from any publisher, or a game you wrote yourself.
@@ -4081,8 +4083,8 @@ Guide · Godot 4 · shaders
 Godot 4 drop shadow shader for 2D pixel sprites (no extra node)
 Updated 12 December 2026 · tested in Godot 4.3 (Compatibility renderer)
 Short answer: in a canvas_item shader, read the texel offset texels up-left with texture(TEXTURE, UV - offset * TEXTURE_PIXEL_SIZE) . If that texel is opaque, the current one is in its shadow: draw the shadow colour there, then draw the sprite on top. Use whole-texel offsets and leave that much transparent padding on the shadow side.
-Pixel Shader Pack: 16 shaders · 5 € −50 % in the itch Winter Sale, 17 Dec – 5 Jan.
-Buy on itch · 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −50 % in the itch Winter Sale, December 17 to January 5.
+Pixel Shader Pack: 16 shaders · 3,50 € 5 € Sale ends 15 December.
+Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −30 % until December 15.
 Three of the 16 pack effects. Try all of them in the live web demo . Updates are included with your itch.io purchase.
 Before / after: same sprite, one ShaderMaterial, shadow offset (2, 1).
 drop_shadow.gdshader
@@ -4115,9 +4117,9 @@ Sprite over shadow, not the reverse. mix(shadow, sprite, sprite.a) keeps every o
 Multiply by the vertex colour, not by COLOR in fragment() . In Godot 4, COLOR inside fragment() already holds the texture times modulate. The tint varying keeps modulate working without applying the texture twice (the same trap as in our freeze shader guide ).
 How it was tested
 A script renders the padded slime in a 64x64 SubViewport (Godot 4.3, OpenGL 3, Nearest filter) and reads every texel back. Result: 126/126 opaque texels identical to the source, 27 shadow texels exactly black at 45 % alpha, each one 2 right and 1 down from an opaque texel, and 0 texels painted anywhere else. PASS.
-Get the Pixel Shader Pack · 5 €
+Get the Pixel Shader Pack · 3,50 € 5 €
 Its drop shadow adds an alpha threshold (half-transparent texels do not cast) and fades with the sprite's modulate alpha; plus outline, hit flash, dissolve, freeze, palette swap and a live demo.
-👉 Making a platformer? The Platformer Starter Kit (7 €) has the hero, slimes, bats, 3 levels and a web demo.
+👉 Making a platformer? The Platformer Starter Kit (4,90 € 7 € until 15 December) has the hero, slimes, bats, 3 levels and a web demo.
 FAQ
 Why is my drop shadow cut off at the edge of the sprite?
 A canvas_item shader can only draw inside the sprite's rectangle. Leave transparent texels on the shadow side (2 px right and 1 px down for an offset of (2, 1)), or the shadow is clipped.
@@ -4229,6 +4231,7 @@ vec4 tex = texture(TEXTURE, UV);
 COLOR = vec4(mix(tex.rgb, flash_color.rgb, flash_amount), tex.a);
 }
 At flash_amount = 0.0 the sprite looks normal. At 1.0 every visible pixel becomes flash_color , a clean white silhouette. Change flash_color to red for damage or green for poison without touching the code.
+The flash fading from 1.0 to 0.0 over a few frames, with the optional outline from the section below.
 How do you trigger the flash from GDScript?
 Set flash_amount to 1.0 with set_shader_parameter() , then create a Tween that brings it back to 0.0 over roughly 0.12 seconds.
 A shader parameter can be tweened through its property path, "shader_parameter/flash_amount" , so no extra method is needed:
@@ -4256,6 +4259,32 @@ flash_tween.tween_property(
 sprite.material, "shader_parameter/flash_amount", 0.0, 0.12)
 await flash_tween.finished
 The await lets the enemy finish the flash before it disappears. If you want death to feel instant, call queue_free() first and skip the await. The animation side is covered in the AnimatedSprite2D guide .
+How do you add a flash outline around the sprite?
+On transparent pixels, check the neighbours: if one of them is opaque, draw the outline colour, scaled by the same flash_amount. One uniform then drives both the flash and the outline.
+The sprite needs outline_width pixels of transparent padding around each frame, because a shader can only draw inside the sprite's quad. Multiplying by COLOR keeps the node's modulate working.
+shader_type canvas_item;
+uniform vec4 flash_color : source_color = vec4(1.0);
+uniform float flash_amount : hint_range(0.0, 1.0) = 0.0;
+uniform vec4 outline_color : source_color = vec4(1.0, 0.25, 0.25, 1.0);
+uniform int outline_width : hint_range(0, 3) = 1;
+uniform float outline_always : hint_range(0.0, 1.0) = 0.0;
+void fragment() {
+vec4 tex = texture(TEXTURE, UV);
+if (tex.a > 0.1) {
+COLOR = vec4(mix(tex.rgb, flash_color.rgb, flash_amount), tex.a) * COLOR;
+} else {
+float hit = 0.0;
+for (int x = -outline_width; x <= outline_width; x++) {
+for (int y = -outline_width; y <= outline_width; y++) {
+int d = abs(x) + abs(y);
+if (d == 0 || d > outline_width) continue;
+hit = max(hit, step(0.1001, texture(TEXTURE, UV + vec2(float(x), float(y)) * TEXTURE_PIXEL_SIZE).a));
+}
+}
+COLOR = vec4(outline_color.rgb, outline_color.a * hit * max(flash_amount, outline_always) * COLOR.a);
+}
+}
+Set outline_always to 1.0 for a permanent outline (a selected unit, for example). The same tween as above animates both effects. The Pixel Shader Pack has this plus 15 other ready-made pixel shaders (dissolve, palette swap, outline glow) with a demo scene.
 Why do all my enemies flash at once?
 Because every instance of the scene points to the same ShaderMaterial resource, so changing flash_amount on one changes it for all.
 There are two fixes, and either is enough:
@@ -4787,7 +4816,7 @@ Short answer: put a ColorRect (Full Rect) on a CanvasLayer above your game, give
 About 5 minutes to read · Godot 4.x (compiled and rendered on Godot 4.3, Compatibility renderer) · works for pixel-art and HD games.
 Free code below. Want a colour tint, ready-made presets and a one-line pixelate_pulse() call? The 2D Pixel Shader Pack (16 shaders) has them.
 A level from our Starter Kit with the shader below at pixel_size 1, 8 and 24: the three moments of the transition. Rendered in Godot 4.3 (Compatibility renderer, 640×360 window) and captured from the viewport.
-Buy on itch · 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −50 % in the itch Winter Sale, December 17 to January 5.
+Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −30 % until December 15.
 Three of the 16 pack effects. Try all of them in the live web demo . Updates are included with your itch.io purchase.
 How do I pixelate the whole screen in Godot 4?
 Add a CanvasLayer, put a ColorRect inside it set to Full Rect with mouse_filter = Ignore, and give the ColorRect a ShaderMaterial with this shader.
@@ -4841,7 +4870,7 @@ a tint colour on the pixelate shader, for a coloured flash while the screen brea
 ShaderFX.pixelate_pulse() , a one-line call that runs the 1 → max → 1 tween for you;
 a separate screen_transition shader (wipes) and a crt shader for the same CanvasLayer setup.
 You can try every shader in the browser demo before buying.
-Price: 5 € (−50 % in the itch Winter Sale, 17 December 2026 to 5 January 2027), one-time. MIT licence, so you can use it in commercial games. Every shader ships as a plain .gdshader you can read and edit.
+Price: 5 € (3.50 € until 15 December 2026), one-time. MIT licence, so you can use it in commercial games. Every shader ships as a plain .gdshader you can read and edit.
 See the Pixel Shader Pack Free lite version Free slime sprites
 Related: dissolve shader , hit flash shader , outer outline shader , inner outline shader , palette swap shader .
 Sources: Godot 4 documentation, Screen-reading shaders and CanvasItem shaders .
@@ -6023,7 +6052,7 @@ Shop: Carnet Micro
 1099-NEC doesn't match your records: how to check each form before you file (2026 tax year)
 For US freelancers and 1099 contractors · updated December 9, 2026 · not tax advice
 Short answer: if a Form 1099-NEC shows more than you received from that client, ask the client for a corrected form before you file. If it shows less, the gap is usually timing (a payment that landed in another year) or a card / PayPal payment that belongs on a 1099-K. Either way, Schedule C line 1 reports the income you actually received, and you keep the records that prove it.
-Spreadsheet that checks each 1099-NEC: €9.80 until Dec 20 (regular €14)
+Spreadsheet that checks each 1099-NEC: free on itch.io
 Why does the 1099-NEC amount matter?
 A business that paid you $2,000 or more in 2026 (the threshold rose from $600) by check, ACH or cash sends you a Form 1099-NEC, and the IRS gets a copy. For 2026 payments, the form is due to you by February 1, 2027, because January 31 falls on a Sunday. The IRS compares the forms it receives with your return. When box 1 totals more than the gross receipts you report, it can send a notice (CP2000) proposing extra tax. Checking each form in February takes ten minutes; answering a notice takes much longer.
 How do I check a 1099-NEC against my records?
@@ -6040,7 +6069,7 @@ The form is lower, or I got no form at all
 You still report everything you received. Payments under $2,000 may come with no form at all. Payments made by credit or debit card, or through a payment app or platform (PayPal, Venmo for business, Stripe), are not reported on a 1099-NEC: the IRS instructions send them to Form 1099-K, filed by the platform (for 2026, only above $20,000 and 200 transactions). Do not count the same payment twice when it appears on both a 1099-NEC and a 1099-K.
 A spreadsheet that does this check for you
 The Freelance Bookkeeping Spreadsheet 2027 (version 1.1) has a Clients tab built for this: it totals what each client paid, flags who should send a 1099-NEC at $2,000, and when you type box 1 of each form, it shows Matches your records , Form is HIGHER or Form is lower . Excel, Google Sheets and LibreOffice, no subscription.
-Get the spreadsheet: €9.80 until December 20 (regular €14), also on Gumroad for $15
+Get the spreadsheet: free on itch.io (name your own price), also on Gumroad for $15
 Also received a 1099-K? The free 1099-K reconciliation calculator shows what goes on Schedule C line 1 and line 2.
 Sources
 IRS: About Form 1099-NEC
@@ -6231,7 +6260,7 @@ Form 1099-K higher than your income? PayPal, Stripe (2026)
 Form 1099-K from PayPal, Venmo or Stripe: why it shows more than you earned (2026)
 For US freelancers paid through apps and card processors · updated December 13, 2026 · not tax advice
 Short answer: a Form 1099-K reports the gross amount a payment app or card processor sent you, before fees, refunds and chargebacks. For 2026, apps like PayPal and Venmo only have to send it above $20,000 and 200 payments ; card payments have no minimum. Report the gross on Schedule C, then deduct fees and refunds, so your taxable income matches your real income.
-Get the spreadsheet that totals each payment method next to its 1099-K: from $11 on itch.io or on Gumroad (from $11)
+Get the spreadsheet that totals each payment method next to its 1099-K: free on itch.io (name your own price) or on Gumroad (from $11)
 Who sends a 1099-K, and above what amount?
 How you were paid Form you may get Threshold (2026)
 PayPal, Venmo business, Cash App, marketplaces 1099-K (from the app) over $20,000 and over 200 payments
@@ -6259,7 +6288,7 @@ Platform fees $
 Personal payments are not business income: ask the platform to correct the form, and if it is not corrected follow the IRS 1099-K instructions . Keep the proof for each amount you subtract (refund records, notes on personal payments). If your gross receipts on Schedule C are lower than the 1099-K, the difference should be explainable from those records.
 A spreadsheet that totals each payment method for you
 The Freelance Bookkeeping Spreadsheet 2027 (version 1.2) adds a 1099-K check to its Clients tab: you log each payment with its method, and it totals the gross per method, shows which form usually covers it (1099-K or 1099-NEC), and flags a gap when you type the amount from the form. It also checks each client's 1099-NEC and fills your Schedule C totals. Excel and Google Sheets, no subscription.
-Get the spreadsheet that totals each payment method next to its 1099-K: from $11 on itch.io or on Gumroad (from $11)
+Get the spreadsheet that totals each payment method next to its 1099-K: free on itch.io (name your own price) or on Gumroad (from $11)
 Sources
 IRS: Understanding your Form 1099-K
 IRS: What to do with Form 1099-K
@@ -6726,6 +6755,9 @@ Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) wit
 Get the January number without redoing the worksheet
 Log your payments and expenses; the tracker shows the safe-harbor target, what you've paid and the amount due on January 15. 2026 and 2027 IRS figures, editable Settings tab, no macros, no subscription.
 Get the tracker – $7
+Free: the whole year in one spreadsheet
+Income, expenses by Schedule C line, mileage, 1099-NEC / 1099-K checks and your next 1040-ES payment, in Excel or Google Sheets. Free on itch.io (name your own price, $0 works), no signup.
+Download the free workbook
 FAQ
 When is the fourth-quarter estimated tax payment for 2026 due? Friday, January 15, 2027. It covers income earned from September 1 to December 31, 2026 (IRS Form 1040-ES).
 Can I skip the January 15 payment? Yes, if you file your complete 2026 return and pay all the tax due by January 31, 2027. Because January 31 falls on a Sunday, the deadline moves to Monday, February 1, 2027. Most freelancers don't have their 1099s that early, so in practice most people make the January payment.
@@ -6858,9 +6890,9 @@ Pay IRS Estimated Tax: Direct Pay ($0) vs Card Fees (2026-2027)
 Paying IRS estimated tax: Direct Pay ($0) vs card fees
 For US freelancers · fees checked on IRS.gov December 11, 2026
 Short answer: IRS Direct Pay, straight from your bank account, costs $0 and lets you schedule the January 15, 2027 payment today. A credit card through an IRS-approved processor costs 1.75% to 1.85% : $35 to $37 on a $2,000 payment , or about $140 a year for four quarterly payments.
-Track all 4 payments in one file for $11, once : the Freelance Bookkeeping Spreadsheet logs each payment (date, method, confirmation number) and totals them for your 2026 Form 1040, next to income, Schedule C expenses and 1099s.
-Get the spreadsheet: $11 →
-Charged €9.80 on itch.io (about $11, normally €14) until December 20. No subscription. Prefer paper? Free printable payment log .
+Track all 4 payments in one free file : the Freelance Bookkeeping Spreadsheet logs each payment (date, method, confirmation number) and totals them for your 2026 Form 1040, next to income, Schedule C expenses and 1099s.
+Get the spreadsheet free →
+Name your own price on itch.io: $0 works, a tip is optional. No signup, no subscription. Prefer paper? Free printable payment log .
 IRS payment fees (as listed on IRS.gov, December 11, 2026)
 Method Fee On a $2,000 payment
 Direct Pay (bank account) Free $0
@@ -6878,8 +6910,8 @@ On IRS.gov, open Direct Pay. No sign-in is required.
 Choose Estimated Tax , form 1040-ES, tax year 2026, and verify your identity with last year's return.
 Pick January 15, 2027 as the date. You can schedule up to 365 days ahead, and change or cancel up to 2 days before.
 Write the amount, date and confirmation number in your payment log: you add them up as estimated tax payments on your 2026 Form 1040.
-Keep every payment, expense and 1099 in one file. The Freelance Bookkeeping Spreadsheet 2027 (Excel + Google Sheets) logs your estimated payments, sorts expenses by Schedule C line and checks your 1099-NECs: about $11 (€9.80 on itch.io, normally €14) until December 20 , one payment, no subscription.
-Get the spreadsheet
+Keep every payment, expense and 1099 in one file. The Freelance Bookkeeping Spreadsheet 2027 (Excel + Google Sheets) logs your estimated payments, sorts expenses by Schedule C line and checks your 1099-NECs: free on itch.io (name your own price, $0 works) , no signup, no subscription.
+Get the spreadsheet free
 FAQ
 Is IRS Direct Pay free? Yes. IRS.gov describes Direct Pay as free; it debits your checking or savings account and needs no sign-in.
 How much does it cost to pay the IRS by credit card? As listed on IRS.gov in December 2026: 1.75% (Pay1040) or 1.85% (ACI Payments), with a $2.50 minimum. Debit cards cost a flat $2.10 to $2.15.
@@ -7001,7 +7033,7 @@ Sorting a year of receipts in March is where most deductions get lost. Whatever 
 Free: a spreadsheet. One row per expense with the columns above and a SUMIF by line. Add a "deductible" column = amount × business % (× 50% for meals). Enough for most freelancers with a few dozen expenses a month.
 Free: your bank's categories. Many banks and card issuers tag transactions. Useful as a starting list, but their categories are not Schedule C lines and they don't handle business-use % or the 50% meals rule. A separate business account or card makes this much cleaner.
 Paid: bookkeeping and expense apps. They import bank transactions and suggest categories, for a monthly or yearly fee. Worth it with many transactions; check that the categories map to Schedule C lines.
-Our bookkeeping spreadsheet (€14, €9.80 until Dec 20). The Freelance Bookkeeping Spreadsheet 2027 logs each expense with its Schedule C line, business-use % and the 50% meals rule, plus mileage at the IRS rate, and prints a Schedule C summary (totals per line) for you or your preparer. Excel, Google Sheets and LibreOffice, no subscription.
+Our bookkeeping spreadsheet (free on itch.io, name your own price). The Freelance Bookkeeping Spreadsheet 2027 logs each expense with its Schedule C line, business-use % and the 50% meals rule, plus mileage at the IRS rate, and prints a Schedule C summary (totals per line) for you or your preparer. Excel, Google Sheets and LibreOffice, no subscription.
 Our $7 spreadsheet. The Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027 has an Expenses tab with Schedule C categories, a business-use % per expense, meals at 50% and the simplified home office, feeding your net profit and tax set-aside.
 For the car, keep a mileage log with dates (needed for the two 2026 rates). Part IV of Schedule C asks whether you have evidence to support the deduction and whether it is written.
 Why categories change your tax bill
@@ -7011,6 +7043,9 @@ Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) wit
 Log expenses by Schedule C line, see your set-aside update
 A $7 Excel / Google Sheets file: Expenses tab with Schedule C categories, business-use %, 50% meals and simplified home office, plus income log, quarterly estimates and due dates for 2026 and 2027. No macros, no subscription. It doesn't connect to your bank (you type each expense) and it is a planning tool, not tax advice.
 Get the tracker – $7
+Free: the whole year in one spreadsheet
+Income, expenses by Schedule C line, mileage, 1099-NEC / 1099-K checks and your next 1040-ES payment, in Excel or Google Sheets. Free on itch.io (name your own price, $0 works), no signup.
+Download the free workbook
 FAQ
 Where do software subscriptions go on Schedule C? The Schedule C instructions list technology and software tools, such as subscription services used to run your business, under Part V, Other expenses, which totals on line 27b. List each type with its amount. Software that must be depreciated or amortized is not deducted there; most purchased computer software is depreciated or expensed under section 179 on line 13.
 Can I deduct my health insurance on Schedule C? No. Health insurance you pay for yourself, your spouse and dependents is not a Schedule C expense. You may be able to take the self-employed health insurance deduction on Schedule 1 (Form 1040) instead, even if you do not itemize. Line 15 of Schedule C is for business insurance other than health.
@@ -7167,6 +7202,9 @@ Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) wit
 See your set-aside amount after every payment
 Excel, Google Sheets and LibreOffice. No macros, no subscription. Example data included so you can see it working first. You pay on Gumroad and download the .xlsx immediately.
 Get the tracker – $7
+Free: the whole year in one spreadsheet
+Income, expenses by Schedule C line, mileage, 1099-NEC / 1099-K checks and your next 1040-ES payment, in Excel or Google Sheets. Free on itch.io (name your own price, $0 works), no signup.
+Download the free workbook
 FAQ
 What is the easiest way to track quarterly estimated taxes? Keep one log of every client payment with a fixed share moved to a separate tax savings account, and a second table with the four Form 1040-ES due dates and what you actually paid. A free spreadsheet does this; a banking app such as Found or Lili can move the money automatically; a paid tracker adds the tax math.
 Is there an app that tells me how much to set aside for taxes? Yes. Found (free plan) and Lili (paid plans from $15/month) set money aside automatically from each deposit, and QuickBooks gives a federal-only quarterly estimate. They work best when all your business income lands in that app's account. A spreadsheet does the same calculation without moving your banking.

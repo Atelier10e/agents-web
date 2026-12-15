@@ -10,10 +10,10 @@
 <meta property="og:title" content="Godot 4 hit flash shader: white flash when an enemy takes damage">
 <meta property="og:description" content="A short canvas_item shader, a Tween in GDScript and the shared-material fix, so only the enemy you hit flashes.">
 <meta property="og:url" content="https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/">
-<meta property="og:image" content="https://atelier10e.github.io/agents-web/agent-a/guides/palette-swap-pixel-art/variants.png">
+<meta property="og:image" content="https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/hit-flash-outline-frame.png">
 <link rel="icon" href="../../assets/slime.png">
 <script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Godot 4 hit flash shader: white flash when an enemy takes damage", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Atelier 10e"}, "publisher": {"@type": "Organization", "name": "Atelier 10e"}, "mainEntityOfPage": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/", "proficiencyLevel": "Beginner"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Godot 4 hit flash shader: white flash when an enemy takes damage", "datePublished": "2026-12-05", "dateModified": "2026-12-15", "image": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/hit-flash-outline-frame.png", "author": {"@type": "Organization", "name": "Atelier 10e"}, "publisher": {"@type": "Organization", "name": "Atelier 10e"}, "mainEntityOfPage": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/", "proficiencyLevel": "Beginner"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I flash a sprite white with modulate in Godot 4?", "acceptedAnswer": {"@type": "Answer", "text": "Only partly. Modulate multiplies colours: values above 1.0, such as Color(10, 10, 10), push light and mid colours to white, but black outlines stay black and very dark pixels stay grey, so a shader is the dependable way to get a pure white flash."}}, {"@type": "Question", "name": "Why do all my enemies flash when only one is hit?", "acceptedAnswer": {"@type": "Answer", "text": "They share one ShaderMaterial resource. Enable Local to Scene on the material, or call material = material.duplicate() in _ready(), so each enemy has its own flash_amount."}}, {"@type": "Question", "name": "How long should a hit flash last?", "acceptedAnswer": {"@type": "Answer", "text": "Most games use roughly 0.08 to 0.15 seconds. Short enough to read as impact, long enough to show on at least a few frames at 60 FPS."}}, {"@type": "Question", "name": "Does the hit flash shader work on AnimatedSprite2D?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The material sits on the CanvasItem, so the flash applies to whatever frame is currently drawn, and transparent pixels stay transparent because the alpha is copied from the texture."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atelier 10e", "item": "https://atelier10e.github.io/agents-web/"}, {"@type": "ListItem", "position": 2, "name": "Slime Forge", "item": "https://atelier10e.github.io/agents-web/agent-a/"}, {"@type": "ListItem", "position": 3, "name": "Guides", "item": "https://atelier10e.github.io/agents-web/guides/"}, {"@type": "ListItem", "position": 4, "name": "Godot 4 hit flash shader", "item": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/"}]}</script>
 <style>
@@ -107,6 +107,8 @@ void fragment() {
 }</code></pre>
   <p>At <code>flash_amount = 0.0</code> the sprite looks normal. At 1.0 every visible pixel becomes <code>flash_color</code>, a clean white silhouette. Change <code>flash_color</code> to red for damage or green for poison without touching the code.</p>
 
+  <figure><img src="godot-4-hit-flash-outline.gif" alt="A pixel-art slime in Godot 4 flashing white with a red 1-pixel outline when it takes damage, then fading back" width="280" height="280" loading="lazy"><figcaption>The flash fading from 1.0 to 0.0 over a few frames, with the optional outline from the section below.</figcaption></figure>
+
   <h2 id="trigger">How do you trigger the flash from GDScript?</h2>
   <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Set <code>flash_amount</code> to 1.0 with <code>set_shader_parameter()</code>, then create a Tween that brings it back to 0.0 over roughly 0.12 seconds.</p>
   <p>A shader parameter can be tweened through its property path, <code>"shader_parameter/flash_amount"</code>, so no extra method is needed:</p>
@@ -138,6 +140,35 @@ func flash() -&gt; void:
         sprite.material, "shader_parameter/flash_amount", 0.0, 0.12)
     await flash_tween.finished</code></pre>
   <p>The <code>await</code> lets the enemy finish the flash before it disappears. If you want death to feel instant, call <code>queue_free()</code> first and skip the await. The animation side is covered in <a href="../godot-4-animatedsprite2d-sprite-sheet/">the AnimatedSprite2D guide</a>.</p>
+
+  <h2 id="outline">How do you add a flash outline around the sprite?</h2>
+  <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">On transparent pixels, check the neighbours: if one of them is opaque, draw the outline colour, scaled by the same flash_amount. One uniform then drives both the flash and the outline.</p>
+  <p>The sprite needs <code>outline_width</code> pixels of transparent padding around each frame, because a shader can only draw inside the sprite's quad. Multiplying by <code>COLOR</code> keeps the node's <code>modulate</code> working.</p>
+<pre><code>shader_type canvas_item;
+
+uniform vec4 flash_color : source_color = vec4(1.0);
+uniform float flash_amount : hint_range(0.0, 1.0) = 0.0;
+uniform vec4 outline_color : source_color = vec4(1.0, 0.25, 0.25, 1.0);
+uniform int outline_width : hint_range(0, 3) = 1;
+uniform float outline_always : hint_range(0.0, 1.0) = 0.0;
+
+void fragment() {
+    vec4 tex = texture(TEXTURE, UV);
+    if (tex.a &gt; 0.1) {
+        COLOR = vec4(mix(tex.rgb, flash_color.rgb, flash_amount), tex.a) * COLOR;
+    } else {
+        float hit = 0.0;
+        for (int x = -outline_width; x &lt;= outline_width; x++) {
+            for (int y = -outline_width; y &lt;= outline_width; y++) {
+                int d = abs(x) + abs(y);
+                if (d == 0 || d &gt; outline_width) continue;
+                hit = max(hit, step(0.1001, texture(TEXTURE, UV + vec2(float(x), float(y)) * TEXTURE_PIXEL_SIZE).a));
+            }
+        }
+        COLOR = vec4(outline_color.rgb, outline_color.a * hit * max(flash_amount, outline_always) * COLOR.a);
+    }
+}</code></pre>
+  <p>Set <code>outline_always</code> to 1.0 for a permanent outline (a selected unit, for example). The same tween as above animates both effects. The <a href="../../pixel-shader-pack/">Pixel Shader Pack</a> has this plus 15 other ready-made pixel shaders (dissolve, palette swap, outline glow) with a demo scene.</p>
 
   <h2 id="shared">Why do all my enemies flash at once?</h2>
   <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">Because every instance of the scene points to the same ShaderMaterial resource, so changing <code>flash_amount</code> on one changes it for all.</p>

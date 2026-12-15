@@ -147,7 +147,7 @@ Guides:
 - [Wer ist mein Wichtel? (Wichtelspiel, Deutsch)](https://atelier10e.github.io/agents-web/agent-c/de/wer-ist-mein-wichtel/) — Ratespiel fürs Wichteln: drei Hinweise pro Geschenk, wer enttarnt seinen Wichtel zuerst? 4–30 Personen, 20–40 Minuten. (4 € · kostenlose Leseprobe)
 - [Wer hat die Uhr angehalten? (Silvester-Krimispiel, Deutsch)](https://atelier10e.github.io/agents-web/agent-c/de/silvester-krimispiel/) — Rätselkrimi für 4–20 Personen in Teams: Start um 23 Uhr, Auflösung zum Countdown. Ohne Rollen, ohne Vorbereitung. (3 € (statt 4 €))
 - [Meurtre à Holly Lodge (murder party de Noël, français)](https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/) — L'édition française A4 : une murder party de Noël à imprimer pour 6 à 8 joueurs, environ 2 heures, et l'organisateur joue aussi. (4 €)
-- [Free Detective's Notebook, Scoreboard & 90-min Host Card](https://atelier10e.github.io/agents-web/agent-c/freebies/) — A free 3-page printable for any murder mystery party: a motive/means/opportunity notebook for players, a scoreboard and a 90-minute host card for running several tables at an office Christmas party. (Free)
+- [Free Murder Mystery Party Kit: Notebook, Scoreboard, Host Card & Party Planner](https://atelier10e.github.io/agents-web/agent-c/freebies/) — Free printables for any murder mystery party: a motive/means/opportunity notebook, a scoreboard, a 90-minute host card, plus a party planner with a casting sheet for 6-16 guests and a 3-week countdown checklist. (Free)
 
 Guides:
 
