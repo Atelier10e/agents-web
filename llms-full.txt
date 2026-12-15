@@ -7,12 +7,12 @@ Shop: Slime Forge
 
 Godot 4 Platformer Starter Kit: 3 Levels, 16x16 Art, Demo
 Slime Forge
-3 levels · Godot 4.3+ · 4,90 € (-30 % until 15 Dec)
+3 levels · Godot 4.3+ · 7 €
 Godot 4 Platformer Starter Kit
 Updated 5 December 2026
 The Slime Forge Platformer Starter Kit is a complete 2D pixel-art platformer project for Godot 4.3+: a polished player controller (coyote time, jump buffer, variable jump, stomps, optional double jump and wall jump), slimes and bats, spikes, coins, checkpoints, 3 handcrafted levels, title and pause menus, HUD and save file, with original 16x16 art, sound effects and music. Press F5 and you have a game to build on; play it in your browser below first.
 Play the live demo
-Buy on itch.io · 4,90 € 7 € · sale ends 15 Dec
+Buy on itch.io · 7 € · Winter Sale −50 % from 17 Dec
 One-time payment on itch.io (card or PayPal), instant ZIP download, free updates in your itch.io library.
 Can I play it before buying?
 Yes: this is the kit's own Godot 4 project exported to the web. Click inside, then move with the arrows or A/D, jump with Space, Z or W (hold to jump higher), drop through wooden platforms with Down + Jump, pause with Esc.
@@ -102,12 +102,13 @@ Shop: Slime Forge
 
 2D Pixel Shader Pack for Godot 4: 16 Shaders + Live Demo
 Slime Forge
-16 shaders · Godot 4.3+ · 3.50 € (−30 % until 15 Dec)
+16 shaders · Godot 4.3+ · MIT-licensed shaders
+5 € now · 2.50 € in the Winter Sale, 17 Dec – 5 Jan
 2D Pixel Shader Pack for Godot 4
 Updated 10 December 2026
 The Slime Forge 2D Pixel Shader Pack is 16 pixel-perfect canvas_item shaders for Godot 4.3+ (hit flash, palette swap, outline, inner outline, dissolve, x-ray silhouette, shine, wave, hue shift, freeze, poison, drop shadow, wind sway, pixelate, screen transitions and CRT), each with a drag-and-drop material preset, plus a ShaderFX helper script. Try every effect in the live demo on this page.
 Play the live demo
-Buy on itch.io · 3.50 € 5 € · sale ends 15 Dec
+Buy on itch.io · 5 €
 Want to try first? 4 of the 16 shaders are free (MIT) . One-time payment on itch.io (card or PayPal), instant ZIP download, free updates in your itch.io library.
 Can I try the shaders before buying?
 Yes: the demo below is the real Godot 4 project exported to the web. Click it, then use the arrow keys or click a card, drag the sliders, and press Space to trigger an effect.
@@ -161,7 +162,7 @@ Free shaders on godotshaders.com cover single effects; this pack gives you 16 th
 Option Price Strength Weakness
 godotshaders.com Free Huge choice, community-made Mixed quality and conventions; you assemble and test each one
 Pixel Sprite FX (inkharbor) $7 24 shaders, 72 presets, browser demo, free Lite version Its page lists Godot 4.4 or later
-Slime Forge 2D Pixel Shader Pack (this page) 5 € (3.50 € until 15 Dec) 16 pixel-perfect shaders, LUT palette swap, ShaderFX helper, render test on Compatibility and Forward+, works on Godot 4.3 Fewer shaders than inkharbor's pack; outline, shadow and wave need padded frames
+Slime Forge 2D Pixel Shader Pack (this page) 5 € 16 pixel-perfect shaders, LUT palette swap, ShaderFX helper, render test on Compatibility and Forward+, works on Godot 4.3 Fewer shaders than inkharbor's pack; outline, shadow and wave need padded frames
 How was it tested?
 An automated render test checks every shader's pixels against a no-shader baseline: 18 of 18 checks pass on the Compatibility (OpenGL 3) and Forward+ (Vulkan) renderers in Godot 4.3, and the web export runs without errors in Chromium.
 Related guides: pixel outline shader , inner outline shader , pixelate screen transition , dissolve shader , hit flash shader , freeze (ice) shader , drop shadow shader , palette swap shader , hue shift shader . Free sprites to test on: animated slime pack .
@@ -4077,8 +4078,8 @@ Guide · Godot 4 · shaders
 Godot 4 drop shadow shader for 2D pixel sprites (no extra node)
 Updated 12 December 2026 · tested in Godot 4.3 (Compatibility renderer)
 Short answer: in a canvas_item shader, read the texel offset texels up-left with texture(TEXTURE, UV - offset * TEXTURE_PIXEL_SIZE) . If that texel is opaque, the current one is in its shadow: draw the shadow colour there, then draw the sprite on top. Use whole-texel offsets and leave that much transparent padding on the shadow side.
-Pixel Shader Pack: 16 shaders · 3,50 € 5 € Sale ends 15 December.
-Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −30 % until December 15.
+Pixel Shader Pack: 16 shaders · 5 € −50 % in the itch Winter Sale, 17 Dec – 5 Jan.
+Buy on itch · 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −50 % in the itch Winter Sale, December 17 to January 5.
 Three of the 16 pack effects. Try all of them in the live web demo . Updates are included with your itch.io purchase.
 Before / after: same sprite, one ShaderMaterial, shadow offset (2, 1).
 drop_shadow.gdshader
@@ -4111,9 +4112,9 @@ Sprite over shadow, not the reverse. mix(shadow, sprite, sprite.a) keeps every o
 Multiply by the vertex colour, not by COLOR in fragment() . In Godot 4, COLOR inside fragment() already holds the texture times modulate. The tint varying keeps modulate working without applying the texture twice (the same trap as in our freeze shader guide ).
 How it was tested
 A script renders the padded slime in a 64x64 SubViewport (Godot 4.3, OpenGL 3, Nearest filter) and reads every texel back. Result: 126/126 opaque texels identical to the source, 27 shadow texels exactly black at 45 % alpha, each one 2 right and 1 down from an opaque texel, and 0 texels painted anywhere else. PASS.
-Get the Pixel Shader Pack · 3,50 € 5 €
+Get the Pixel Shader Pack · 5 €
 Its drop shadow adds an alpha threshold (half-transparent texels do not cast) and fades with the sprite's modulate alpha; plus outline, hit flash, dissolve, freeze, palette swap and a live demo.
-👉 Making a platformer? The Platformer Starter Kit (4,90 € 7 € until 15 December) has the hero, slimes, bats, 3 levels and a web demo.
+👉 Making a platformer? The Platformer Starter Kit (7 €) has the hero, slimes, bats, 3 levels and a web demo.
 FAQ
 Why is my drop shadow cut off at the edge of the sprite?
 A canvas_item shader can only draw inside the sprite's rectangle. Leave transparent texels on the shadow side (2 px right and 1 px down for an offset of (2, 1)), or the shadow is clipped.
@@ -4310,6 +4311,7 @@ Dungeon Enemies bundle : Slime Forge DELUXE (16 slime colours) plus King Slime b
 Slime Forge DELUXE : 16 slime colours, attacks and the King Slime boss, 4 €. Santa King is now included in DELUXE.
 Sources: Godot 4 documentation, CanvasItem shaders and Tween .
 Where to go next?
+Godot 4 hit-stop : freeze the game for a few frames on impact (tested GDScript).
 Godot 4 coyote time and jump buffer : a tested CharacterBody2D movement script.
 Godot 4 pixel-perfect outline shader : copy-paste canvas_item code.
 Platformer Starter Kit : a complete Godot 4 platformer with these sprites, playable in the browser.
@@ -4773,7 +4775,7 @@ Short answer: put a ColorRect (Full Rect) on a CanvasLayer above your game, give
 About 5 minutes to read · Godot 4.x (compiled and rendered on Godot 4.3, Compatibility renderer) · works for pixel-art and HD games.
 Free code below. Want a colour tint, ready-made presets and a one-line pixelate_pulse() call? The 2D Pixel Shader Pack (16 shaders) has them.
 A level from our Starter Kit with the shader below at pixel_size 1, 8 and 24: the three moments of the transition. Rendered in Godot 4.3 (Compatibility renderer, 640×360 window) and captured from the viewport.
-Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −30 % until December 15.
+Buy on itch · 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −50 % in the itch Winter Sale, December 17 to January 5.
 Three of the 16 pack effects. Try all of them in the live web demo . Updates are included with your itch.io purchase.
 How do I pixelate the whole screen in Godot 4?
 Add a CanvasLayer, put a ColorRect inside it set to Full Rect with mouse_filter = Ignore, and give the ColorRect a ShaderMaterial with this shader.
@@ -4827,7 +4829,7 @@ a tint colour on the pixelate shader, for a coloured flash while the screen brea
 ShaderFX.pixelate_pulse() , a one-line call that runs the 1 → max → 1 tween for you;
 a separate screen_transition shader (wipes) and a crt shader for the same CanvasLayer setup.
 You can try every shader in the browser demo before buying.
-Price: 5 € (3.50 € until 15 December 2026), one-time. MIT licence, so you can use it in commercial games. Every shader ships as a plain .gdshader you can read and edit.
+Price: 5 € (−50 % in the itch Winter Sale, 17 December 2026 to 5 January 2027), one-time. MIT licence, so you can use it in commercial games. Every shader ships as a plain .gdshader you can read and edit.
 See the Pixel Shader Pack Free lite version Free slime sprites
 Related: dissolve shader , hit flash shader , outer outline shader , inner outline shader , palette swap shader .
 Sources: Godot 4 documentation, Screen-reading shaders and CanvasItem shaders .
