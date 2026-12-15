@@ -271,6 +271,7 @@ Updated 5 December 2026
 Santa King Slime is a 32x32 pixel-art Christmas boss in 6 winter colourways (snow, peppermint, holly, gingerbread, frost, gold ornament), each with idle, hop, ground-pound slam (wind-up, hold and dust impact), hurt and death animations — 156 frames — plus a 16x16 gift box mimic enemy that bursts out of a present, lunges and bites, gets hurt and dies (3 wrappings, 63 frames). Sprite sheets, JSON frame data and Godot 4 SpriteFrames are included. It is the boss for the free Christmas Slimes . Santa King is now included in DELUXE : buy Slime Forge DELUXE and you get it as a separate file, with 16 slime colours and the King Slime boss.
 Get it in Slime Forge DELUXE on itch.io — 4 € Just the Santa King? $2.99 on Payhip
 Get the free Christmas Slimes now
+Make these slimes flash white on hit, dissolve on death or get a selection outline: Pixel Shader Pack for Godot 4 (16 shaders, 5 €).
 What does the Santa King Slime pack contain at a glance?
 Six 32x32 Santa King colourways and a 16x16 gift box mimic in red, green and blue wrapping, each shown below in idle, slam and death.
 How does the Santa King move?
@@ -492,6 +493,7 @@ Updated 4 December 2026
 Animated Slime Enemies Pack is a free, pay-what-you-want set of 16x16 pixel-art slime enemies in 8 colours, each with idle, hop, hurt and death animations (136 frames). It ships as sprite strips and combined sheets with JSON frame data and palettes, ready for Godot 4, Unity, GameMaker and Phaser, and every colour shares the same frames so you can recolour it in one step.
 Download free (ZIP, 67 KB) Make more colours
 Using Godot 4? The free Godot 4 slime enemy asset (MIT) has these slimes with ready SpriteFrames and a drop-in enemy scene: patrol, ledge turns, contact damage, knockback and death.
+Make these slimes flash white on hit, dissolve on death or get a selection outline: Pixel Shader Pack for Godot 4 (16 shaders, 5 €).
 What is inside the free slime pack?
 8 slime colours with 4 animations each (idle, hop, hurt, death): 136 frames at 16x16, delivered as strips, combined sheets, JSON frame data and ready Godot 4 SpriteFrames.
 8 colours : green, red (fire), blue (water), purple (poison), gold, ice, shadow (glowing eyes), pink
@@ -540,6 +542,7 @@ Christmas Slimes is a free pack of 16x16 pixel-art slime enemies in 6 winter col
 Download free (ZIP, 108 KB) Need a boss? Santa King, now in DELUXE
 Also on itch.io: atelier-10e.itch.io/christmas-slimes (same files, plus a Godot 4.3+ file with ready SpriteFrames and a drop-in enemy scene for these winter slimes: see Free Godot 4 Slime Enemies ).
 Using Godot 4? The free Godot 4 slime enemy asset (MIT) has these slimes with ready SpriteFrames and a drop-in enemy scene: patrol, ledge turns, contact damage, knockback and death.
+Make these slimes flash white on hit, dissolve on death or get a selection outline: Pixel Shader Pack for Godot 4 (16 shaders, 5 €).
 What's inside
 6 winter designs : snowman (red scarf), peppermint candy cane (red stripes), holly (with a holly sprig and berries), gingerbread (white icing), frost (frosted top and icicles), gold bauble (with a hanging cap)
 Santa hat version of every design (3-tone hat with fur trim and pompom) — the hat falls off and stays on the ground when the slime dies
