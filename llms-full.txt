@@ -5043,7 +5043,7 @@ var v = material.get_shader_parameter("interval") # null if left at the default
 var interval: float = v if v != null else 2.5
 material.set_shader_parameter("time_offset", randf() * interval)
 Without duplicate() (or Resource > Local To Scene ) every coin shares one material and they all flash together.
-Get 16 pixel shaders · €3.50 €5 Free slime sprites
+Get 16 pixel shaders · €5 Free slime sprites
 What the free version handles, and what it does not
 Pixel art: handled. With pixel_snap on, each texel gets one value, so the band edge is a stair-step that matches your art even at ×4 or ×6.
 Non-square sprites: handled. The diagonal is computed in pixels and normalised by width + height , so a 32×16 sprite keeps a true 45° band.
@@ -5468,7 +5468,7 @@ func _ready() -> void:
 material = material.duplicate() # own copy per tuft
 material.set_shader_parameter("time_offset", randf() * TAU)
 The vertex version already varies by position, so this is only needed for tufts that sit at the same X, or for the pixel-row version. Without duplicate() (or Resource > Local To Scene ) all instances share one material.
-Get 16 pixel shaders · €3.50 on sale (normally €5) Free slime sprites
+Get 16 pixel shaders · €5 Free slime sprites
 Limits of the free version
 Base must touch the bottom edge. Empty rows below the stem would sway. Crop the texture or offset h .
 Whole texture only. UV and size.y refer to the whole texture, so on sprite sheets with vertical frames, regions or atlases you need the frame offset described in the FAQ.
