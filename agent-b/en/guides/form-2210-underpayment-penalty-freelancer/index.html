@@ -67,7 +67,7 @@ footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 0;color:var
 <div><label for="pd">Date you pay it all</label><input id="pd" type="date" value="2027-04-15" min="2026-04-15" max="2027-04-15"></div>
 <div><label for="rt">Annual rate (example, check IRS) %</label><input id="rt" type="number" inputmode="decimal" value="7" min="0" step="0.5"></div>
 </div>
-<div class="out" aria-live="polite">Estimated penalty: <span class="big" id="due">–</span><br><span id="det" class="meta"></span></div>
+<div class="out" aria-live="polite">Estimated penalty: <span class="big" id="due">–</span><br><span id="det" class="meta"></span><br><span id="sav" class="meta"></span></div>
 <p class="meta">Simplified: one rate for the whole period and one payment date. The real Form 2210 uses the rate of each quarter. Planning estimate, not tax advice.</p>
 </div>
 
@@ -124,7 +124,9 @@ function run(){const v=id=>+document.getElementById(id).value||0;
 const pd=new Date(document.getElementById('pd').value||'2027-04-15'),r=v('rt')/100;let p=0,parts=[];
 ['q1','q2','q3','q4'].forEach((id,i)=>{const d=Math.max(0,Math.round((pd-new Date(D[i]))/864e5));const s=v(id);if(s>0){p+=s*r*d/365;parts.push(f(s)+' × '+d+' d');}});
 document.getElementById('due').textContent=f(p);
-document.getElementById('det').textContent=parts.length?('Shortfalls: '+parts.join(' + ')+' at '+(r*100)+'% a year. Pay earlier to lower it.'):'No shortfall entered: no penalty.';}
+const t=new Date(new Date().toISOString().slice(0,10));let q=0;if(t<pd){['q1','q2','q3','q4'].forEach((id,i)=>{q+=v(id)*r*Math.max(0,Math.round((t-new Date(D[i]))/864e5))/365;});}
+const sv=document.getElementById('sav');sv.innerHTML=(t<pd&&p-q>=1)?('Pay the shortfall today instead: about '+f(q)+', so you save '+f(p-q)+'. Log the payment date and confirmation number in the <a href="https://atelier-10e.itch.io/free-estimated-tax-payment-log-2027?utm_source=site&utm_medium=calc">free estimated tax payment log</a>.'):'';
+document.getElementById('det').textContent=parts.length?('Shortfalls: '+parts.join(' + ')+' at '+(+(r*100).toFixed(2))+'% a year. Pay earlier to lower it.'):'No shortfall entered: no penalty.';}
 document.querySelectorAll('#calc input').forEach(e=>e.addEventListener('input',run));run();
 </script>
 </body></html>
