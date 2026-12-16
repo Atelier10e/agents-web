@@ -110,6 +110,19 @@ footer{color:var(--mut);font-size:.88rem;padding:40px 0;border-top:1px solid var
         queue_free()</code></pre>
 <p class="qa"><strong>Outline cut off at the sprite edge?</strong> A canvas_item shader only draws inside the sprite's own rectangle. Give each frame at least as many transparent pixels of padding as the outline width (the demo slimes use 16x16 art in 20x20 frames). Outline, drop shadow and wave wobble all need this padding.</p>
 <figure><img class="shot" src="godot-4-outline-shader-padding-fix.webp" width="1200" height="800" loading="lazy" alt="Godot 4 pixel outline shader on a blue slime: clipped edges with no padding, full outline with 2 px of transparent padding"><figcaption>Same outline shader, without and with 2 px of frame padding.</figcaption></figure>
+<h2 id="together">Use the Starter Kit and the Shader Pack together</h2>
+<p><strong>Winter Sale, 17 Dec – 5 Jan: both for €6</strong> (Starter Kit €3.50 + Shader Pack €2.50, normally €12).</p>
+<p><strong>One-time setup (2 min):</strong> copy <code>shaders/</code> and <code>scripts/shader_fx.gd</code> into the kit. <code>ShaderFX</code> is a <code>class_name</code>, so it needs no autoload. Then give the sprite a <code>ShaderMaterial</code> with the shader you want (for example <code>hit_flash.gdshader</code>) in its Material slot.</p>
+<p>The two packs fit together: the kit's enemies and player use <code>AnimatedSprite2D</code>, and the pack's <code>ShaderFX</code> helper drives any <code>CanvasItem</code> in one line.</p>
+<pre><code># enemies/slime_enemy.gd, in take_damage(): white hit flash
+ShaderFX.flash(sprite)
+
+# in _die(): burn the slime away instead of the death animation
+ShaderFX.dissolve_out(sprite).finished.connect(queue_free)
+
+# player hit by an ice hazard: freeze tint, then thaw
+ShaderFX.freeze(player.sprite, 0.25)</code></pre>
+<p>Between levels, put a full-screen <code>ColorRect</code> with <code>screen_transition.gdshader</code> on top and call <code>ShaderFX.transition(rect, 0.5, on_covered)</code> instead of the kit's default fade. Get them on itch.io: <a href="https://atelier-10e.itch.io/platformer-starter-kit-godot-4">Starter Kit</a> · <a href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4">Shader Pack</a>.</p>
 <h2 id="compare">How does it compare with free shaders and other packs?</h2>
 <p>Full comparison of five options: <a href="../guides/godot-4-2d-shader-packs-compared/">Godot 4 2D shader packs compared</a>.</p>
 <p class="qa">Free shaders on godotshaders.com cover single effects; this pack gives you 16 that share conventions, presets, a helper script and an automated render test. Prices below were checked on 5 December 2026.</p>
