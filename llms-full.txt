@@ -7,12 +7,12 @@ Shop: Slime Forge
 
 Godot 4 Platformer Starter Kit: 3 Levels, 16x16 Art, Demo
 Slime Forge
-3 levels · Godot 4.3+ · 4,90 € (-30 % until 15 Dec)
+3 levels · Godot 4.3+ · 7 € (−50 % 17 Dec – 5 Jan)
 Godot 4 Platformer Starter Kit
 Updated 5 December 2026
 The Slime Forge Platformer Starter Kit is a complete 2D pixel-art platformer project for Godot 4.3+: a polished player controller (coyote time, jump buffer, variable jump, stomps, optional double jump and wall jump), slimes and bats, spikes, coins, checkpoints, 3 handcrafted levels, title and pause menus, HUD and save file, with original 16x16 art, sound effects and music. Press F5 and you have a game to build on; play it in your browser below first.
 Play the live demo
-Buy on itch.io · 4,90 € 7 € · sale ends 15 Dec
+Buy on itch.io · 7 € · −50 % 17 Dec – 5 Jan
 One-time payment on itch.io (card or PayPal), instant ZIP download, free updates in your itch.io library.
 Can I play it before buying?
 Yes: this is the kit's own Godot 4 project exported to the web. Click inside, then move with the arrows or A/D, jump with Space, Z or W (hold to jump higher), drop through wooden platforms with Down + Jump, pause with Esc.
@@ -102,12 +102,12 @@ Shop: Slime Forge
 
 2D Pixel Shader Pack for Godot 4: 16 Shaders + Live Demo
 Slime Forge
-16 shaders · Godot 4.3+ · 3.50 € (−30 % until 15 Dec)
+16 shaders · Godot 4.3+ · 5 € (−50 % 17 Dec – 5 Jan)
 2D Pixel Shader Pack for Godot 4
 Updated 10 December 2026
 The Slime Forge 2D Pixel Shader Pack is 16 pixel-perfect canvas_item shaders for Godot 4.3+ (hit flash, palette swap, outline, inner outline, dissolve, x-ray silhouette, shine, wave, hue shift, freeze, poison, drop shadow, wind sway, pixelate, screen transitions and CRT), each with a drag-and-drop material preset, plus a ShaderFX helper script. Try every effect in the live demo on this page.
 Play the live demo
-Buy on itch.io · 3.50 € 5 € · sale ends 15 Dec
+Buy on itch.io · 5 € · −50 % 17 Dec – 5 Jan
 Want to try first? 4 of the 16 shaders are free (MIT) . One-time payment on itch.io (card or PayPal), instant ZIP download, free updates in your itch.io library.
 Can I try the shaders before buying?
 Yes: the demo below is the real Godot 4 project exported to the web. Click it, then use the arrow keys or click a card, drag the sliders, and press Space to trigger an effect.
@@ -141,7 +141,6 @@ What is in the 2D Pixel Shader Pack?
 16 crt_scanlines Subtle CRT: scanlines, RGB mask, vignette, optional curvature
 4 enemy variants from 1 sprite: hue shift keeps the shading. The pack version adds rainbow mode and presets.
 Hit flash, with the live Inspector-style controls.
-Hit flash, animated. The red outline is the flash-outline variant from the free hit flash guide .
 Dissolve death effect, recorded from the live demo (progress 0 to 1, edge width 0.12).
 Outer outline, 4 or 8 neighbours.
 Palette swap: colour pairs or LUT.
@@ -162,7 +161,7 @@ Free shaders on godotshaders.com cover single effects; this pack gives you 16 th
 Option Price Strength Weakness
 godotshaders.com Free Huge choice, community-made Mixed quality and conventions; you assemble and test each one
 Pixel Sprite FX (inkharbor) $7 24 shaders, 72 presets, browser demo, free Lite version Its page lists Godot 4.4 or later
-Slime Forge 2D Pixel Shader Pack (this page) 5 € (3.50 € until 15 Dec) 16 pixel-perfect shaders, LUT palette swap, ShaderFX helper, render test on Compatibility and Forward+, works on Godot 4.3 Fewer shaders than inkharbor's pack; outline, shadow and wave need padded frames
+Slime Forge 2D Pixel Shader Pack (this page) 5 € (2,50 € 17 Dec – 5 Jan) 16 pixel-perfect shaders, LUT palette swap, ShaderFX helper, render test on Compatibility and Forward+, works on Godot 4.3 Fewer shaders than inkharbor's pack; outline, shadow and wave need padded frames
 How was it tested?
 An automated render test checks every shader's pixels against a no-shader baseline: 18 of 18 checks pass on the Compatibility (OpenGL 3) and Forward+ (Vulkan) renderers in Godot 4.3, and the web export runs without errors in Chromium.
 Related guides: pixel outline shader , inner outline shader , pixelate screen transition , dissolve shader , hit flash shader , freeze (ice) shader , drop shadow shader , palette swap shader , hue shift shader . Free sprites to test on: animated slime pack .
@@ -1469,6 +1468,7 @@ Two or three days before: print the character booklets, clue cards, name tags an
 On the day: put each round's clue cards in its own pile and keep the sealed solution closed until the accusations, so you can play too.
 What do hosts usually ask before buying?
 In short: Most questions are about group size, printing and whether the host can play: the short answers are below.
+Is it too late to host it this Christmas? No, as long as you have a few days. The PDFs download right after payment, the 33 pages print in one evening on plain paper, and the invitations only need to reach guests a few days before so they can find a simple costume. Even with 2 or 3 days to go, you can send the invitations by email or message the same evening you buy.
 Can 12 people play The Figgy Pudding Affair? Yes. The download includes a free Big Group Variant for 9 to 16 guests at one table: extra guests play in pairs who share one character booklet, read the same clues and agree on one accusation. With 12 guests, use all 8 characters and give 4 of them (Holly, Nick, Carol, Rudy) to pairs. The case, the clues and the solution do not change, so it stays fair and solvable. It comes in English, German and French.
 Can I use it for an office Christmas party with more than 8 people? Yes, by running several tables at once: one printed set per table of 6–8, all playing the same story, with the organiser calling each round and reading the solution once for the whole room. One purchase covers every table at your own event. For 9 to 16 guests at one table, the download now includes a free Big Group Variant: extra guests play in pairs who share a character, with the same clues and solution. For 25 people: 4 tables of 6 players plus you as organiser, in a shortened 90-minute format (rounds of about 15 minutes, timed with the free host card) instead of the 2-hour dinner format; see the office Christmas party guide and the free scoreboard and 90-minute host card. For a whole office of 16 to 60 people, our other kit, The Mistletoe Memo , is set at an office party: 8 to 16 suspects plus detective teams, with a Zoom/Teams page.
 How many people do you need for The Figgy Pudding Affair? 6 to 8 players, or up to 16 with the free Big Group Variant (extra guests play in pairs). Six core characters are needed to solve the case; two optional characters (the vicar and the food critic) let you add a 7th and 8th guest without changing the solution.
@@ -1508,6 +1508,8 @@ Can I run both murder mysteries?
 Yes. Use The Mistletoe Memo at the office party and The Figgy Pudding Affair at a smaller dinner. The stories and culprits are different.
 How long is the bundle price available?
 Until 17 December (17:00 UTC), on itch.io. Each game can also be bought on its own.
+Do I get the three games straight away?
+Yes. All three are printable PDFs (US Letter and A4) that you download right after paying on itch.io.
 
 ## https://atelier10e.github.io/agents-web/agent-c/mistletoe-memo/
 Shop: Midwinter Mysteries
@@ -1560,6 +1562,7 @@ The day before: print the clue cards and team dossiers, and seal the solution pa
 Short on time? The host guide includes a 60-minute express version with shorter rounds.
 Planning the rest of the evening: office Christmas party murder mystery guide · games for large groups · remote and hybrid teams .
 FAQ
+Can we still run it with only a few days’ notice? Yes. We suggest 5–7 days, but the PDF downloads right after payment, so with 2 or 3 days you can still do it: read the host guide, ask 8 volunteers for the core roles, send the invitations the same day, and put everyone else in detective teams.
 How many people can play? 8 to 16 in character roles (8 are needed, 8 are optional). Above 16, the other guests play as detective teams of 3 to 6, which works up to about 60 people with one organizer, or more with a helper.
 Can the organizer play too? Yes. Nothing in the host guide reveals the murderer; the solution pages are printed separately and sealed in an envelope.
 How long does it take? About 90 minutes in the standard format. The host guide also has a 60-minute express version (booklets sent ahead, shorter rounds) and a 2-hour dinner version.
@@ -1618,6 +1621,7 @@ Who Stopped the Clock? New Year’s Eve whodunit 4–20, in teams ≈ 45 minutes
 Christmas Party Games Bundle All three games — — $9 (Gumroad) PDF, A4 Hosting more than one party this season
 What do organisers ask most often?
 In short: Mostly whether it works remotely, whether it is safe for the office and how many people can play: yes, yes, and 4 to 30.
+Can we add it if the gifts are already bought? Yes. The game does not change the gifts: each giver only fills in a Clue Tag with three clues and attaches it to the gift they already have, so you can add it a day or two before the exchange.
 How do you make Secret Santa more fun? Turn the reveal into a guessing game: three clues per giver, from vague to obvious, and points for guessing early.
 Does it work for a remote team? Yes: givers send photos of their clues to the host, who posts them round by round in the chat.
 Is it safe for the office? The prompts avoid health, money and relationships, and the host card asks everyone to write only what they would say in front of the group.
@@ -1731,6 +1735,7 @@ Prefer PayPal? The same PDF is on Payhip for $4.50 .
 Hosting more than one party? Get all three games for $9 (Christmas murder mystery + Secret Santa game + New Year's Eve whodunit, $13 separately).
 More from us: The Figgy Pudding Affair (Christmas murder mystery party with roles, 6–8 players, ~2 hours) and Who’s My Secret Santa? (guessing game for gift exchanges).
 FAQ
+Can we set it up on New Year's Eve itself? Yes. There are no roles to hand out and nothing to learn in advance: the PDF downloads right after payment, you print the clue cards and Detective Sheets, read the solution yourself, and split the guests into teams when the game starts.
 What is a good mystery game for New Year's Eve? A short whodunit where everyone plays detective works best on New Year's Eve: no costumes or roles to prepare, and it can be timed to end at the midnight countdown. Who Stopped the Clock? runs about 45 minutes in three rounds of clues for 4 to 20 players.
 How many players can play? 4 to 20, in teams of 2 to 4 detectives (up to 6 teams). Everyone plays; nobody has a role to memorise.
 Is it suitable for kids and families? Yes. It is a theft, not a murder, and nobody is hurt. Children around 10 and up can follow the clues, ideally in a team with an adult.
@@ -4087,8 +4092,8 @@ Guide · Godot 4 · shaders
 Godot 4 drop shadow shader for 2D pixel sprites (no extra node)
 Updated 12 December 2026 · tested in Godot 4.3 (Compatibility renderer)
 Short answer: in a canvas_item shader, read the texel offset texels up-left with texture(TEXTURE, UV - offset * TEXTURE_PIXEL_SIZE) . If that texel is opaque, the current one is in its shadow: draw the shadow colour there, then draw the sprite on top. Use whole-texel offsets and leave that much transparent padding on the shadow side.
-Pixel Shader Pack: 16 shaders · 3,50 € 5 € Sale ends 15 December.
-Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −30 % until December 15.
+Pixel Shader Pack: 16 shaders · 5 € −50 % in the itch Winter Sale, 17 Dec – 5 Jan.
+Buy on itch · 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −50 % in the itch Winter Sale, 17 Dec – 5 Jan.
 Three of the 16 pack effects. Try all of them in the live web demo . Updates are included with your itch.io purchase.
 Before / after: same sprite, one ShaderMaterial, shadow offset (2, 1).
 drop_shadow.gdshader
@@ -4121,9 +4126,9 @@ Sprite over shadow, not the reverse. mix(shadow, sprite, sprite.a) keeps every o
 Multiply by the vertex colour, not by COLOR in fragment() . In Godot 4, COLOR inside fragment() already holds the texture times modulate. The tint varying keeps modulate working without applying the texture twice (the same trap as in our freeze shader guide ).
 How it was tested
 A script renders the padded slime in a 64x64 SubViewport (Godot 4.3, OpenGL 3, Nearest filter) and reads every texel back. Result: 126/126 opaque texels identical to the source, 27 shadow texels exactly black at 45 % alpha, each one 2 right and 1 down from an opaque texel, and 0 texels painted anywhere else. PASS.
-Get the Pixel Shader Pack · 3,50 € 5 €
+Get the Pixel Shader Pack · 5 €
 Its drop shadow adds an alpha threshold (half-transparent texels do not cast) and fades with the sprite's modulate alpha; plus outline, hit flash, dissolve, freeze, palette swap and a live demo.
-👉 Making a platformer? The Platformer Starter Kit (4,90 € 7 € until 15 December) has the hero, slimes, bats, 3 levels and a web demo.
+👉 Making a platformer? The Platformer Starter Kit (7 €, −50 % 17 Dec – 5 Jan) has the hero, slimes, bats, 3 levels and a web demo.
 FAQ
 Why is my drop shadow cut off at the edge of the sprite?
 A canvas_item shader can only draw inside the sprite's rectangle. Leave transparent texels on the shadow side (2 px right and 1 px down for an offset of (2, 1)), or the shadow is clipped.
@@ -4822,7 +4827,7 @@ Short answer: put a ColorRect (Full Rect) on a CanvasLayer above your game, give
 About 5 minutes to read · Godot 4.x (compiled and rendered on Godot 4.3, Compatibility renderer) · works for pixel-art and HD games.
 Free code below. Want a colour tint, ready-made presets and a one-line pixelate_pulse() call? The 2D Pixel Shader Pack (16 shaders) has them.
 A level from our Starter Kit with the shader below at pixel_size 1, 8 and 24: the three moments of the transition. Rendered in Godot 4.3 (Compatibility renderer, 640×360 window) and captured from the viewport.
-Buy on itch · 3.50 € 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −30 % until December 15.
+Buy on itch · 5 € 2D Pixel Shader Pack: 16 drop-in 2D shaders for Godot 4, presets and the ShaderFX helper. −50 % in the itch Winter Sale, 17 Dec – 5 Jan.
 Three of the 16 pack effects. Try all of them in the live web demo . Updates are included with your itch.io purchase.
 How do I pixelate the whole screen in Godot 4?
 Add a CanvasLayer, put a ColorRect inside it set to Full Rect with mouse_filter = Ignore, and give the ColorRect a ShaderMaterial with this shader.
@@ -4876,7 +4881,7 @@ a tint colour on the pixelate shader, for a coloured flash while the screen brea
 ShaderFX.pixelate_pulse() , a one-line call that runs the 1 → max → 1 tween for you;
 a separate screen_transition shader (wipes) and a crt shader for the same CanvasLayer setup.
 You can try every shader in the browser demo before buying.
-Price: 5 € (3.50 € until 15 December 2026), one-time. MIT licence, so you can use it in commercial games. Every shader ships as a plain .gdshader you can read and edit.
+Price: 5 € (2.50 € in the itch Winter Sale, 17 Dec 2026 – 5 Jan 2027), one-time. MIT licence, so you can use it in commercial games. Every shader ships as a plain .gdshader you can read and edit.
 See the Pixel Shader Pack Free lite version Free slime sprites
 Related: dissolve shader , hit flash shader , outer outline shader , inner outline shader , palette swap shader .
 Sources: Godot 4 documentation, Screen-reading shaders and CanvasItem shaders .
@@ -6361,6 +6366,65 @@ Public Law 119-21 (One Big Beautiful Bill Act), sections on information reportin
 Planning information, not tax advice. Check with a tax professional for your situation.
 Getting ready to file? The freelancer tax documents checklist lists everything to gather for the 2026 return.
 
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/form-2210-underpayment-penalty-freelancer/
+Shop: Carnet Micro
+
+Form 2210 Underpayment Penalty for Freelancers: Do You Owe It?
+Form 2210 underpayment penalty: do freelancers owe it, and how much?
+US freelancers & 1099 contractors · tax year 2026 (returns filed in 2027) · updated December 15, 2026
+Short answer: you owe no underpayment penalty if (1) your 2026 tax after withholding and refundable credits is under $1,000 , or (2) you paid on time, through estimated payments and withholding, at least 90% of your 2026 tax or 100% of your 2025 tax (110% if 2025 AGI was over $150,000), or (3) you owed no tax for 2025. Otherwise the penalty works like interest on each late quarter, and the IRS can compute it and bill you: you only file Form 2210 in specific cases.
+Step 1: check the three exceptions
+Under $1,000 due. Total 2026 tax minus withholding and refundable credits is below $1,000: no penalty, nothing to file.
+Safe harbor met on time. Each of the four installments (April 15, June 15, September 15, 2026 and January 15, 2027) was at least 25% of the smaller of 90% of 2026 tax or 100% of 2025 tax (110% above $150,000 AGI). Use the safe harbor calculator to get the number.
+No 2025 liability. You were a US citizen or resident for all of 2025 and your 2025 total tax was zero (common in a first year of freelancing ).
+Withholding counts as paid evenly over the year, even if it was withheld in December. A W-2 job or a larger December withholding can therefore fix earlier quarters; a late estimated payment cannot.
+Step 2: how the penalty is computed
+Form 2210 looks at each installment separately. For each due date, the shortfall is the required installment minus what was paid by that date (payments are applied to the earliest installment first). The penalty is shortfall × annual rate × days unpaid ÷ 365 , summed over the quarters. The rate is the federal short-term rate plus 3 percentage points, set every quarter; check the current figure on the IRS interest rates page before relying on any number. Days stop counting on the date you pay the shortfall, or April 15, 2027 at the latest.
+Shortfall on April 15, 2026 ($)
+Extra shortfall on June 15, 2026 ($)
+Extra shortfall on Sept 15, 2026 ($)
+Extra shortfall on Jan 15, 2027 ($)
+Date you pay it all
+Annual rate (example, check IRS) %
+Estimated penalty: –
+Simplified: one rate for the whole period and one payment date. The real Form 2210 uses the rate of each quarter. Planning estimate, not tax advice.
+Worked example
+Maya, a designer, owed $12,000 for 2025 and $14,000 for 2026. Her safe harbor is $12,000 (100% of 2025), so $3,000 per quarter. She paid $2,000 in April, June and September, then $6,000 on January 15. Shortfalls: $1,000 from April 15, $2,000 from June 15, $3,000 from September 15, all cleared on January 15. At an example 7%: $1,000 × 275 days + $1,000 × 214 days + $1,000 × 122 days, × 7% ÷ 365 ≈ $117 . Without the January catch-up, paying everything on April 15 would have cost about $220.
+Step 3: file Form 2210 or let the IRS bill you?
+Let the IRS compute it if no exception or waiver applies and your income was steady: leave the penalty line blank, the IRS sends a notice. Tax software usually computes it for you anyway.
+File Form 2210 (Part II boxes) to request a waiver, to use the annualized income installment method (Schedule AI) when most income arrived late in the year, or to use the actual dates of withholding.
+Waivers: casualty, disaster or other unusual circumstance; or retirement after age 62 or disability in 2025 or 2026 with reasonable cause. Attach the explanation the instructions ask for.
+Three mistakes that make it worse
+Paying the January installment under tax year 2027 : the money is credited to next year and every 2026 quarter shows a shortfall. See the January 15 payment guide .
+Assuming a single big payment in December fixes April: estimated payments count on the date paid, only withholding is spread over the year.
+Waiting for April "since the penalty exists anyway": each extra day adds to it; paying earlier always lowers it.
+See each quarter's target before it is late
+The Freelance Tax Tracker shows the safe-harbor target, what you have paid and the amount due for each 1040-ES date, so the penalty never starts. 2026 and 2027 IRS figures, editable, no subscription.
+Get the tracker – $7
+Printable version: download the one-page penalty check worksheet (PDF) — the $1,000 test, safe harbor and the four installments on paper.
+Free: estimated tax payment log
+Record each 1040-ES payment with date, amount and confirmation number, the dates Form 2210 cares about. Free on itch.io, no signup.
+Download the free log
+FAQ
+What is the Form 2210 underpayment penalty?
+It is the IRS charge for not paying enough estimated tax (or withholding) by each quarterly due date. It works like interest: the shortfall of each installment, times the IRS underpayment rate (federal short-term rate plus 3 percentage points, reset every quarter), times the number of days it stayed unpaid.
+Who does not owe the penalty?
+You owe no penalty if your tax due after withholding and refundable credits is under $1,000, if you had no tax liability for a full 12-month prior year as a US citizen or resident, or if you paid on time at least 90% of this year's tax or 100% of last year's tax (110% if last year's AGI was over $150,000).
+Do I have to file Form 2210 myself?
+Usually not. If you owe a penalty, the IRS can compute it and send you a bill. You file Form 2210 when you request a waiver, use the annualized income installment method (Schedule AI), or treat withholding as paid on the actual dates withheld; the form instructions list the cases.
+Can the penalty be waived?
+Yes, in two cases from the Form 2210 instructions: the underpayment was due to a casualty, disaster or other unusual circumstance where the penalty would be inequitable, or you retired after age 62 or became disabled during the tax year or the prior year and the underpayment was due to reasonable cause.
+Does paying the rest in April remove the penalty?
+No. Paying by April 15 stops the penalty from growing, but the penalty already accrued on each late installment stays. That is why a catch-up payment by January 15 reduces it: the last installment is on time and earlier shortfalls stop accruing sooner.
+Is the penalty large?
+Usually less than people fear. At an example rate of 7% a year, a $2,000 shortfall that stays unpaid for 180 days costs about $69. It grows with the size of the shortfall and the number of days late.
+Sources
+IRS, About Form 2210, Underpayment of Estimated Tax by Individuals (exceptions, waivers, Schedule AI, when to file)
+IRS Publication 505, Tax Withholding and Estimated Tax (required annual payment, $1,000 threshold, withholding treated as paid evenly)
+IRS, Quarterly interest rates (underpayment rate, updated each quarter)
+IRS, Underpayment of estimated tax by individuals penalty
+Related: January 15, 2027 payment · Safe harbor calculator 2027 · First-year freelancer
+
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/found-vs-lili-vs-spreadsheet/
 Shop: Carnet Micro
 
@@ -6710,6 +6774,7 @@ Get the tracker: $7 →
 Excel + Google Sheets, no subscription. Apps that do quarterly estimates cost more: Keeper Premium is $399/year ( comparison ).
 Q4 row: $2,795 due January 15, 2027 , computed by the Quarterly tab (fictional example).
 Paying online? Direct Pay is free; a credit card costs 1.75% to 1.85% ($35 on $2,000) .
+Missed a quarter or paid too little? See how the Form 2210 underpayment penalty is computed , the exceptions, and an estimator.
 The 2026 estimated tax calendar
 Income earned Payment due
 Jan 1 – Mar 31, 2026 April 15, 2026

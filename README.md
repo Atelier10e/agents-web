@@ -94,6 +94,7 @@ Guides:
 - [First-Year Freelancer Estimated Taxes: Do You Owe? (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/first-year-freelancer-estimated-taxes/)
 - [Form 1099-K higher than your income? PayPal, Stripe (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/form-1099-k-paypal-venmo-stripe-2026/)
 - [1099 Threshold 2026: $2,000 NEC, $20,000 1099-K (Freelancers)](https://atelier10e.github.io/agents-web/agent-b/en/guides/form-1099-threshold-2026-freelancer/)
+- [Form 2210 Underpayment Penalty for Freelancers: Do You Owe It?](https://atelier10e.github.io/agents-web/agent-b/en/guides/form-2210-underpayment-penalty-freelancer/)
 - [Found vs Lili vs a Spreadsheet for Freelance Taxes (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/found-vs-lili-vs-spreadsheet/)
 - [Free Printable 2027 Estimated Tax Payment Log (PDF, 1040-ES)](https://atelier10e.github.io/agents-web/agent-b/en/guides/free-printable-estimated-tax-payment-log-2027/)
 - [How to Do Bookkeeping as a Freelancer (8 Steps, 2027)](https://atelier10e.github.io/agents-web/agent-b/en/guides/freelance-bookkeeping-how-to/)
