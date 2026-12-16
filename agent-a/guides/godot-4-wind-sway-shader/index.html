@@ -140,6 +140,7 @@ func _ready() -&gt; void:
 	material.set_shader_parameter(&quot;time_offset&quot;, randf() * TAU)</code></pre>
 <p>The vertex version already varies by position, so this is only needed for tufts that sit at the same X, or for the pixel-row version. Without <code>duplicate()</code> (or <em>Resource &gt; Local To Scene</em>) all instances share one material.</p>
 <p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-wind">Get 16 pixel shaders · €5</a> <a class="btn ghost" href="../../slime-pack/?utm_source=guide-wind">Free slime sprites</a></p>
+<p class="note">itch.io Winter Sale, 17 Dec – 5 Jan: the full pack (16 shaders, 18 presets, demo project) is €2.50 instead of €5.</p>
 <h2>Limits of the free version</h2>
 <ul class="mistakes">
 <li><strong>Base must touch the bottom edge.</strong> Empty rows below the stem would sway. Crop the texture or offset <code>h</code>.</li>
