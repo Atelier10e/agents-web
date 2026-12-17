@@ -9,7 +9,7 @@ Godot 4 Platformer Starter Kit: 3 Levels, 16x16 Art, Demo
 Slime Forge
 3 levels · Godot 4.3+ · 7 € (−50 % 17 Dec – 5 Jan)
 Godot 4 Platformer Starter Kit
-Updated 5 December 2026
+Updated 16 December 2026
 The Slime Forge Platformer Starter Kit is a complete 2D pixel-art platformer project for Godot 4.3+: a polished player controller (coyote time, jump buffer, variable jump, stomps, optional double jump and wall jump), slimes and bats, spikes, coins, checkpoints, 3 handcrafted levels, title and pause menus, HUD and save file, with original 16x16 art, sound effects and music. Press F5 and you have a game to build on; play it in your browser below first.
 Play the live demo
 Buy on itch.io · 7 € · −50 % 17 Dec – 5 Jan
@@ -49,6 +49,17 @@ Duplicate a level scene and paint the TileMapLayer in the Godot editor, or type 
 P.....###########.......S...
 ############################
 # is ground, = a one-way platform, C a coin, S a slime, P the player start and E the goal; spikes, bats, checkpoints, hearts, moving platforms and decor each have their own character.
+Use the Starter Kit and the Shader Pack together
+Winter Sale, 17 Dec – 5 Jan: both for €6 (Starter Kit €3.50 + Shader Pack €2.50, normally €12).
+One-time setup (2 min): copy shaders/ and scripts/shader_fx.gd into the kit. ShaderFX is a class_name , so it needs no autoload. Then give the sprite a ShaderMaterial with the shader you want (for example hit_flash.gdshader ) in its Material slot.
+The two packs fit together: the kit's enemies and player use AnimatedSprite2D , and the pack's ShaderFX helper drives any CanvasItem in one line.
+# enemies/slime_enemy.gd, in take_damage(): white hit flash
+ShaderFX.flash(sprite)
+# in _die(): burn the slime away instead of the death animation
+ShaderFX.dissolve_out(sprite).finished.connect(queue_free)
+# player hit by an ice hazard: freeze tint, then thaw
+ShaderFX.freeze(player.sprite, 0.25)
+Between levels, put a full-screen ColorRect with screen_transition.gdshader on top and call ShaderFX.transition(rect, 0.5, on_covered) instead of the kit's default fade. Get them on itch.io: Starter Kit · Shader Pack .
 How does it compare with other Godot 4 platformer templates?
 Free kits exist and are good for learning; this one adds a browser demo, original matching art with a licence file, and levels you can edit in the TileMapLayer editor. See the full comparison .
 How was it tested?
@@ -104,7 +115,7 @@ Shop: Slime Forge
 Slime Forge
 16 shaders · Godot 4.3+ · 5 € (−50 % 17 Dec – 5 Jan)
 2D Pixel Shader Pack for Godot 4
-Updated 10 December 2026
+Updated 16 December 2026
 The Slime Forge 2D Pixel Shader Pack is 16 pixel-perfect canvas_item shaders for Godot 4.3+ (hit flash, palette swap, outline, inner outline, dissolve, x-ray silhouette, shine, wave, hue shift, freeze, poison, drop shadow, wind sway, pixelate, screen transitions and CRT), each with a drag-and-drop material preset, plus a ShaderFX helper script. Try every effect in the live demo on this page.
 Play the live demo
 Buy on itch.io · 5 € · −50 % 17 Dec – 5 Jan
@@ -155,6 +166,30 @@ await ShaderFX.dissolve_out($AnimatedSprite2D, 0.5).finished
 queue_free()
 Outline cut off at the sprite edge? A canvas_item shader only draws inside the sprite's own rectangle. Give each frame at least as many transparent pixels of padding as the outline width (the demo slimes use 16x16 art in 20x20 frames). Outline, drop shadow and wave wobble all need this padding.
 Same outline shader, without and with 2 px of frame padding.
+On the free bat, ghost and skeleton sprites: hit flash, outline, then dissolve death.
+ShaderFX one-liners: what can you call?
+Every helper is a static function on ShaderFX (a class_name , no autoload) and returns the Tween so you can await it.
+Call Effect
+ShaderFX.flash(sprite) Hit flash, 0.12 s, white by default (pass a Color for poison, crits…)
+await ShaderFX.dissolve_out(enemy).finished Pixel dissolve death, 0.6 s; then queue_free()
+ShaderFX.dissolve_in(pickup) Pixel dissolve spawn
+ShaderFX.freeze(enemy, 0.25) Ice tint; pass thaw = true to melt it back
+ShaderFX.blink(player, 1.0) Invincibility blink after a hit (no shader needed)
+ShaderFX.transition(rect, 0.5, change_level) Pixelate screen transition; the callable runs when the screen is covered
+ShaderFX.pixelate_pulse(rect) Short pixelate pulse for teleports or big hits
+ShaderFX.tween_param(node, &"progress", 0.0, 1.0, 0.4) Animate any uniform of any shader in the pack
+Sprite helpers (flash, dissolve, freeze, tween_param ) duplicate the material by default, so ten slimes sharing one material still flash one at a time. Screen helpers work on the shared material of your full-screen ColorRect .
+Use the Starter Kit and the Shader Pack together
+Winter Sale, 17 Dec (18:00 UTC) – 5 Jan: both for €6 (Starter Kit €3.50 + Shader Pack €2.50, normally €12).
+One-time setup (2 min): copy shaders/ and scripts/shader_fx.gd into the kit. ShaderFX is a class_name , so it needs no autoload. Then give the sprite a ShaderMaterial with the shader you want (for example hit_flash.gdshader ) in its Material slot.
+The two packs fit together: the kit's enemies and player use AnimatedSprite2D , and the pack's ShaderFX helper drives any CanvasItem in one line.
+# enemies/slime_enemy.gd, in take_damage(): white hit flash
+ShaderFX.flash(sprite)
+# in _die(): burn the slime away instead of the death animation
+ShaderFX.dissolve_out(sprite).finished.connect(queue_free)
+# player hit by an ice hazard: freeze tint, then thaw
+ShaderFX.freeze(player.sprite, 0.25)
+Between levels, put a full-screen ColorRect with screen_transition.gdshader on top and call ShaderFX.transition(rect, 0.5, on_covered) instead of the kit's default fade. Get them on itch.io: Starter Kit · Shader Pack .
 How does it compare with free shaders and other packs?
 Full comparison of five options: Godot 4 2D shader packs compared .
 Free shaders on godotshaders.com cover single effects; this pack gives you 16 that share conventions, presets, a helper script and an automated render test. Prices below were checked on 5 December 2026.
@@ -258,6 +293,7 @@ Slimes + King Slime · Bats · Skeletons · Ghosts
 Get the bundle — 6 €
 Christmas edition
 Christmas Slimes are free (16x16, animated, winter colours). For a festive boss, Santa King Slime is a 32x32 animated boss with a gift-box mimic. Santa King is now included in DELUXE, so this bundle includes it too.
+Hit flash, dissolve death, outline and palette swap for these sprites: Pixel Shader Pack for Godot 4 , 16 canvas_item shaders ( ShaderFX cheat sheet: all 16 effects on one image ).
 
 ## https://atelier10e.github.io/agents-web/agent-a/santa-king/
 Shop: Slime Forge
@@ -370,6 +406,7 @@ How do I use it in Godot 4? Copy the slime_forge_bats folder to res://slime_forg
 Can I use it in a commercial game? Yes, and you can modify it. Just don't resell or redistribute the sprites themselves as an asset pack. Credit is appreciated, not required.
 Other engines? Yes: plain PNG sheets with 16x16 frames and JSON frame data work in Unity, GameMaker, Phaser, Defold or PICO-8-style engines. Need different colours? Recolour it in seconds with the free Palette Swapper .
 Also free in the same style: skeleton warrior enemy , animated slimes .
+Hit flash, dissolve death, outline and palette swap for these sprites: Pixel Shader Pack for Godot 4 , 16 canvas_item shaders ( ShaderFX cheat sheet: all 16 effects on one image ).
 
 ## https://atelier10e.github.io/agents-web/agent-a/skeleton-pack/
 Shop: Slime Forge
@@ -405,6 +442,7 @@ Platformer or top-down? It is drawn in side view facing right, so it drops strai
 Can I use it in a commercial game? Yes, and you can modify it. Just don't resell or redistribute the sprites themselves as an asset pack. Credit is appreciated, not required.
 Other engines? Yes: plain PNG sheets with 16x16 frames and JSON frame data work in Unity, GameMaker, Phaser or Defold. Want other colours? Recolour it with the free Palette Swapper .
 More free enemies in the same style: animated slimes , bats , Godot 4 slime enemy scene .
+Hit flash, dissolve death, outline and palette swap for these sprites: Pixel Shader Pack for Godot 4 , 16 canvas_item shaders ( ShaderFX cheat sheet: all 16 effects on one image ).
 
 ## https://atelier10e.github.io/agents-web/agent-a/ghost-pack/
 Shop: Slime Forge
@@ -439,6 +477,7 @@ Platformer or top-down? Both: the ghost is drawn front-facing and floats, so it 
 Can I use it in a commercial game? Yes, and you can modify it. Just don't resell or redistribute the sprites themselves as an asset pack. Credit is appreciated, not required.
 Other engines? Yes: plain PNG sheets with 16x16 frames and JSON frame data work in Unity, GameMaker, Phaser or Defold. Want other colours? Recolour it with the free Palette Swapper .
 More free enemies in the same style: animated slimes , bats , skeletons , Godot 4 slime enemy scene .
+Hit flash, dissolve death, outline and palette swap for these sprites: Pixel Shader Pack for Godot 4 , 16 canvas_item shaders ( ShaderFX cheat sheet: all 16 effects on one image ).
 
 ## https://atelier10e.github.io/agents-web/agent-a/godot-slime-enemies/
 Shop: Slime Forge
@@ -632,6 +671,7 @@ Is there a free version? Yes. Palette Swapper MCP Lite is free (MIT) with 4 of t
 Can I use the results in a commercial game? Yes, the files you make are yours. The licence covers use of the tool on your own machines.
 Guide: How to make palette swaps of pixel-art sprites (Aseprite, Krita, GIMP, Godot, free tools)
 Get Palette Swapper MCP · 4 €
+Need the swap at runtime in Godot 4 (team colours, elite enemies) rather than exported variants? The Pixel Shader Pack for Godot 4 has a palette_swap shader (colour pairs or LUT) and hue_shift, among 16 canvas_item shaders.
 
 ## https://atelier10e.github.io/agents-web/agent-a/palette-swap/
 Shop: Slime Forge
@@ -675,7 +715,7 @@ Pixelorama Free (open source) No, one sprite at a time Imports palettes Yes
 Lospec palette list Free No Source of palettes No
 Looking for Christmas sprites to recolour?
 Christmas Slimes are free (16x16, animated, winter colours). For a festive boss, Santa King Slime is a 32x32 animated boss with a gift-box mimic. Santa King is now included in Slime Forge DELUXE (4 €).
-Want the swap at runtime instead of baked PNGs? The Pixel Shader Pack for Godot 4 has a palette swap shader plus 15 others (hit flash, dissolve, outline, CRT), 5 €.
+Want the swap at runtime instead of baked PNGs? The Pixel Shader Pack for Godot 4 has a palette swap shader plus 15 others (hit flash, dissolve, outline, CRT), 5 €, 2,50 € in the itch.io Winter Sale (17 Dec – 5 Jan).
 
 ## https://atelier10e.github.io/agents-web/agent-a/palette/
 Shop: Slime Forge
@@ -699,6 +739,7 @@ With the MCP, just ask your AI coding agent: “Snap every sprite in ./enemies t
 Enemies already drawn in this palette
 Every Slime Forge enemy uses these exact ramps, so they drop straight into a game built on Slime Forge 16: Slime Forge DELUXE (16 slime colours, 8 animations, King Slime boss, €4) and 8-colour packs of bats, skeletons and ghosts (€6 for all three in the Dungeon Enemies pack, free 1-colour samples).
 Slime Forge DELUXE · €4 Skeletons Ghosts Bats
+Want these colours swapped at runtime in Godot 4 instead of baked into new sheets? The Pixel Shader Pack for Godot 4 includes a palette_swap shader (colour pairs or a LUT) plus hue_shift, among 16 canvas_item shaders.
 
 ## https://atelier10e.github.io/agents-web/agent-a/grassland-tiles/
 Shop: Slime Forge
@@ -980,7 +1021,7 @@ IRS Online Account Free Shows the payments you already made Checking what the IR
 Printable 2027 payment log Free Planned vs paid on paper, with confirmation numbers People who like paper
 Freelance tax tracker (.xlsx) $7 one-time Set-aside per payment, amount due each quarter, safe harbor; PDF log and .ics included Several clients or irregular income
 QuickBooks Lite (formerly Self-Employed) $20/month list price Bookkeeping; federal quarterly estimate People who also want bookkeeping
-Prices checked December 4, 2026 on each provider's page (QuickBooks: quickbooks.intuit.com/money/see-plans). Carnet Micro makes the tracker and the printable log.
+Prices checked December 4, 2026 on each provider's page (QuickBooks: quickbooks.intuit.com/money/see-plans). Atelier 10e makes the tracker and the printable log.
 A calendar tells you when ; the amount depends on your profit. Two free guides on this site do the math:
 How much should a freelancer set aside for taxes in 2026? (set-aside rate by profit level, calculator)
 January 15, 2027 estimated tax payment: how much and how to pay (safe harbor catch-up calculator, free payment methods)
@@ -1387,7 +1428,7 @@ Mon TJM dépasse-t-il le plafond de la micro-entreprise ? Multipliez votre TJM p
 Shop: Midwinter Mysteries
 
 Printable Christmas Murder Mystery Party Game (6–16 Players)
-The Figgy Pudding Affair is a printable Christmas murder mystery party game for 6 to 8 adults (up to 16 with guests playing in pairs) that plays in about 2 hours over dinner. You get a 33-page PDF (US Letter and A4): invitations, 8 character booklets, 15 clue cards in 3 rounds, a spoiler-free host guide and a sealed solution, so the host can play too. It costs 3 € on itch.io for a limited time (normally 4 €), with a free sample to try first.
+The Figgy Pudding Affair is a printable Christmas murder mystery party game for 6 to 8 adults (up to 16 with guests playing in pairs) that plays in about 2 hours over dinner. You get a 33-page PDF (US Letter and A4): invitations, 8 character booklets, 15 clue cards in 3 rounds, a spoiler-free host guide and a sealed solution, so the host can play too. It costs 3 € on itch.io until 17 Dec (17:00 UTC) (normally 4 €), with a free sample to try first.
 Office party of about 20? Buy once, print one set per table of 6–8 (3 tables = up to 24 players), and let one organiser call the rounds for the whole room. Plan 90 minutes with the free host card, scoreboard and party planner (casting sheet for 6–16 guests and a 3-week countdown); the full step-by-step plan is in the office party guide .
 What is The Figgy Pudding Affair about?
 In short: A Christmas Eve murder at a snowed-in lodge: pudding magnate Barnaby Thorne is found dead in the library after a blackout, and 6 to 8 guests, each playing a suspect, have about 2 hours to work out who did it, how and why.
@@ -1447,20 +1488,20 @@ The vicar, fond of sherry.
 Jules Tinsley (optional)
 The food critic who called the pudding “a festive brick”.
 Which of our games fits your party?
-In short: pick the Figgy Pudding Affair for a seated Christmas dinner of 6–8, Who’s My Secret Santa? for a gift exchange of up to 30 people, and Who Stopped the Clock? for a New Year’s Eve party with children or a big mixed group. Each costs €4 on itch.io, with a free sample to check first.
+In short: pick the Figgy Pudding Affair for a seated Christmas dinner of 6–8, Who’s My Secret Santa? for a gift exchange of up to 30 people, and Who Stopped the Clock? for a New Year’s Eve party with children or a big mixed group. Each costs €4 on itch.io (the Figgy Pudding Affair is €3 until 17 December) (Figgy Pudding and Secret Santa are €3 until 17 Dec, 17:00 UTC), with a free sample to check first.
 Game Occasion Players Playing time Price Formats Best for
-The Figgy Pudding Affair Christmas murder mystery dinner 6–8 (one set per table for bigger groups) ≈ 2 hours €4 PDF, A4 + US Letter; English, German, French A dinner party at home; the host can play
-Who’s My Secret Santa? Secret Santa gift exchange 4–30 20–40 minutes €4 PDF, A4 + US Letter; English + German Office parties, family gift exchanges, remote teams
+The Figgy Pudding Affair Christmas murder mystery dinner 6–8 (one set per table for bigger groups) ≈ 2 hours €3 until 17 Dec (17:00 UTC), then €4 PDF, A4 + US Letter; English, German, French A dinner party at home; the host can play
+Who’s My Secret Santa? Secret Santa gift exchange 4–30 20–40 minutes €3 until 17 Dec (17:00 UTC), then €4 PDF, A4 + US Letter; English + German Office parties, family gift exchanges, remote teams
 Who Stopped the Clock? New Year’s Eve whodunit 4–20, in teams ≈ 45 minutes €4 PDF, A4 + US Letter Families and mixed ages, no roles to learn
 Christmas Party Games Bundle All three games — — $9 (Gumroad) PDF, A4 Hosting more than one party this season
 How much does it cost, and where do I buy it?
-In short: €4 on itch.io, as an instant PDF download in A4 and US Letter, with the English, German and French editions in the same purchase.
-Holiday sale: 25 % off on itch.io for a limited time, so the full kit is €3 instead of €4 (shown at checkout). Not sure yet? Read the free 8-page sample first .
+In short: €3 on itch.io until 17 Dec (17:00 UTC), then €4, as an instant PDF download in A4 and US Letter, with the English, German and French editions in the same purchase.
+Holiday sale: 25 % off on itch.io until 17 Dec (17:00 UTC), so the full kit is €3 instead of €4 (shown at checkout). Not sure yet? Read the free 8-page sample first .
 Secure checkout on itch.io. 3 € until 17 December (normally 4 €), card or PayPal, no account needed; the PDFs download instantly.
 The Figgy Pudding Affair by atelier-10e
 Buy the full kit · 3 €
 Office party? Get it with The Mistletoe Memo and Who's My Secret Santa? in the Office Christmas Party Bundle: 3 games for 12 € (until 31 Dec).
-Prefer Gumroad? The kit is also on Gumroad for $5 (US Letter, A4 and the German edition), and on Payhip for $4.50 (card or PayPal checkout). The itch.io download (3 € for a limited time) is the most complete: English, German and French editions, the ink-saver edition and the office-party bonus.
+Prefer Gumroad? The kit is also on Gumroad for $5 (US Letter, A4 and the German edition), and on Payhip for $4.50 (card or PayPal checkout). The itch.io download (3 € until 17 Dec (17:00 UTC)) is the most complete: English, German and French editions, the ink-saver edition and the office-party bonus.
 Hosting before Christmas? A simple countdown
 In short: If the party is less than two weeks away, you can still run it: the invitations need a few days, the rest fits in an evening.
 As soon as you have the date: buy, print the 8 invitations and assign the characters, so each guest has at least a few days to find a simple costume.
@@ -1478,7 +1519,7 @@ What do I need to print, and on what paper? Everything is in the PDF: invitation
 How far in advance should I send the invitations? Ideally 1 to 2 weeks before the party if you can (a few days is the minimum), so each guest has time to find a simple costume. Each invitation names the character and suggests a costume from an ordinary wardrobe.
 Is it suitable for kids or families? It is written for adults and teenagers: there is a murder, mild rivalry and a little sherry, but no gore and no explicit content. Younger children can help the host with the clue envelopes.
 Can I try it before buying? Yes. The free 8-page sample contains the cover, the host guide, the “keep the table talking” questions, Rudy Vance's full booklet and the five Round 1 clue cards. It does not reveal the killer.
-How do I get the files after paying? Checkout is handled by itch.io. Right after payment you get a download page with the PDFs (and an email with the link). No account is needed: pay by card or PayPal. The price is 3 € for a limited time (25% off, normally 4 €).
+How do I get the files after paying? Checkout is handled by itch.io. Right after payment you get a download page with the PDFs (and an email with the link). No account is needed: pay by card or PayPal. The price is 3 € until 17 Dec (17:00 UTC) (25% off, normally 4 €).
 Planning the food? See the Christmas murder mystery dinner menu timed to the clues . Planning the whole evening? Read our step-by-step guide: How to host a Christmas murder mystery party . Running it at work? See how to run a murder mystery at an office Christmas party . One purchase lets you print as many table sets as you need for your own event (private, non-commercial play, office parties included); please don't resell or share the files.
 Comparing options first? We checked what is really free: free printable Christmas murder mystery games, compared (ours included, with its limits).
 An honest note. The story, characters, clues and layouts are original. This kit is new and has no reviews yet, so we show none: download the free sample and judge for yourself.
@@ -1613,14 +1654,15 @@ Want a longer evening? Our Christmas murder mystery party The Figgy Pudding Affa
 Planning the exchange?
 More help for organisers: Secret Santa clue ideas , Secret Santa games for the office , virtual Secret Santa for remote teams and free draw tools with no sign-up .
 Which of our games fits your party?
-In short: pick the Figgy Pudding Affair for a seated Christmas dinner of 6–8, Who’s My Secret Santa? for a gift exchange of up to 30 people, and Who Stopped the Clock? for a New Year’s Eve party with children or a big mixed group. Each costs €4 on itch.io, with a free sample to check first.
+In short: pick the Figgy Pudding Affair for a seated Christmas dinner of 6–8, Who’s My Secret Santa? for a gift exchange of up to 30 people, and Who Stopped the Clock? for a New Year’s Eve party with children or a big mixed group. Each costs €4 on itch.io (the Figgy Pudding Affair is €3 until 17 December), with a free sample to check first.
 Game Occasion Players Playing time Price Formats Best for
-The Figgy Pudding Affair Christmas murder mystery dinner 6–8 (one set per table for bigger groups) ≈ 2 hours €4 PDF, A4 + US Letter; English, German, French A dinner party at home; the host can play
+The Figgy Pudding Affair Christmas murder mystery dinner 6–8 (one set per table for bigger groups) ≈ 2 hours €3 until 17 Dec, then €4 PDF, A4 + US Letter; English, German, French A dinner party at home; the host can play
 Who’s My Secret Santa? Secret Santa gift exchange 4–30 20–40 minutes €4 PDF, A4 + US Letter; English + German Office parties, family gift exchanges, remote teams
 Who Stopped the Clock? New Year’s Eve whodunit 4–20, in teams ≈ 45 minutes €4 PDF, A4 + US Letter Families and mixed ages, no roles to learn
 Christmas Party Games Bundle All three games — — $9 (Gumroad) PDF, A4 Hosting more than one party this season
 What do organisers ask most often?
 In short: Mostly whether it works remotely, whether it is safe for the office and how many people can play: yes, yes, and 4 to 30.
+Our exchange is tomorrow. Is it too late? No. The PDF downloads straight after payment and prints on ordinary paper. Print and cut the Clue Tags tonight, hand them out in the morning, and givers need only a few minutes to write their three clues before the exchange; the host reads the script on the day.
 Can we add it if the gifts are already bought? Yes. The game does not change the gifts: each giver only fills in a Clue Tag with three clues and attaches it to the gift they already have, so you can add it a day or two before the exchange.
 How do you make Secret Santa more fun? Turn the reveal into a guessing game: three clues per giver, from vague to obvious, and points for guessing early.
 Does it work for a remote team? Yes: givers send photos of their clues to the host, who posts them round by round in the chat.
@@ -1711,9 +1753,9 @@ Shop: Midwinter Mysteries
 
 Family New Year's Eve Mystery Game, Printable (No Murder)
 Who Stopped the Clock? A printable New Year’s Eve mystery game
-Who Stopped the Clock? is a printable New Year’s Eve mystery game: a 3 € PDF for 4 to 20 players, solved before midnight. At 11:47 pm the hotel ballroom clock stops and an antique gold pocket watch vanishes. Teams of detectives get 12 clues in three rounds and name the thief before the countdown. For 4 to 20 players, about 45 minutes, no roles to learn, family-friendly. A4 + US Letter PDF, 6 pages, 3 € (normally 4 €) until 16 December, with a free sample.
-Free sample (case, rules, suspects) Get the full PDF – 3 €
-Planning it on the 31st? Nothing ships: download, print 6 pages, and the host is ready in about 10 minutes. The three clue rounds are timed for 11:00, 11:20 and 11:40 pm, so the reveal lands just before the countdown .
+Who Stopped the Clock? is a printable New Year’s Eve mystery game: a 4 € PDF for 4 to 20 players, solved before midnight. At 11:47 pm the hotel ballroom clock stops and an antique gold pocket watch vanishes. Teams of detectives get 12 clues in three rounds and name the thief before the countdown. For 4 to 20 players, about 45 minutes, no roles to learn, family-friendly. A4 + US Letter PDF, 6 pages, 4 €, with a free sample.
+Free sample (case, rules, suspects) Get the full PDF – 4 €
+Planning it on the 31st? Instant PDF download, print at home tonight: nothing ships, just print 6 pages, and the host is ready in about 10 minutes. The three clue rounds are timed for 11:00, 11:20 and 11:40 pm, so the reveal lands just before the countdown .
 How it plays
 Set-up (5 min): split into teams of 2–4, read the case, show the six suspects.
 Round 1 at 11:00 pm, Round 2 at 11:20, Round 3 at 11:40: the host reads four clues per round, teams cross out suspects.
@@ -1722,7 +1764,7 @@ Reveal: read the solution, then start your own countdown.
 Scoring: 3 points for the thief, 1 for the tool, 1 for the motive, +2 for a correct sealed guess after Round 2.
 Look inside: every page of the PDF
 The case, rules and host script The six suspect cards 12 clue cards in three timed rounds Detective Sheet with timeline grid (solution page not shown)
-Prefer itch.io? The same game is also sold there for 3 € (4 €, −25 % until 16 December), with a US Letter version included: Who Stopped the Clock? on itch.io .
+Prefer itch.io? The same game is also sold there for 4 €, with a US Letter version included: Who Stopped the Clock? on itch.io .
 What’s in the full PDF (6 A4 pages)
 Case, rules and host script (no preparation)
 6 suspect cards
@@ -1730,7 +1772,7 @@ Case, rules and host script (no preparation)
 Detective Sheet with timeline grid and sealed guess
 Sealed solution with full reasoning and a midnight epilogue
 Fair play: every innocent suspect can be cleared from the clues. Print as many copies as your own group needs.
-Buy the full PDF – 3 € (itch.io · A4 + US Letter)
+Buy the full PDF – 4 € (itch.io · A4 + US Letter)
 Prefer PayPal? The same PDF is on Payhip for $4.50 .
 Hosting more than one party? Get all three games for $9 (Christmas murder mystery + Secret Santa game + New Year's Eve whodunit, $13 separately).
 More from us: The Figgy Pudding Affair (Christmas murder mystery party with roles, 6–8 players, ~2 hours) and Who’s My Secret Santa? (guessing game for gift exchanges).
@@ -1739,6 +1781,7 @@ Can we set it up on New Year's Eve itself? Yes. There are no roles to hand out a
 What is a good mystery game for New Year's Eve? A short whodunit where everyone plays detective works best on New Year's Eve: no costumes or roles to prepare, and it can be timed to end at the midnight countdown. Who Stopped the Clock? runs about 45 minutes in three rounds of clues for 4 to 20 players.
 How many players can play? 4 to 20, in teams of 2 to 4 detectives (up to 6 teams). Everyone plays; nobody has a role to memorise.
 Is it suitable for kids and families? Yes. It is a theft, not a murder, and nobody is hurt. Children around 10 and up can follow the clues, ideally in a team with an adult.
+Can we play earlier, for example with kids before bedtime? Yes. The round times are only a suggestion: keep the 20 minutes between rounds and start whenever suits you, for example 7:00, 7:20 and 7:40 pm, with the reveal and an early family countdown at 8.
 Can we play it on a video call? Yes. The host shares the suspect and clue pages on screen and each team fills in its Detective Sheet.
 What is in the free sample? The case, the full rules, the scoring and the six suspect cards. The paid PDF adds the 12 clue cards, the Detective Sheet and the sealed solution.
 Free alternatives? A classic game of Mafia/Werewolf or a home-made quiz also works on New Year’s Eve; this kit adds a ready-made story with fair clues and a solution timed for midnight.
@@ -1885,8 +1928,8 @@ Silvester-Krimispiel zum Ausdrucken (4–20 Personen)
 MIDWINTER MYSTERIES · SILVESTER
 Wer hat die Uhr angehalten? Ein Silvester-Krimispiel zum Ausdrucken
 Kurz gesagt: ein Rätselkrimi für 4 bis 20 Personen in Teams, etwa 45 Minuten. Ihr startet um 23 Uhr, bekommt 12 Hinweise in drei Runden und entlarvt den Dieb genau vor dem Countdown. Keine Rollen, keine Vorbereitung: ausdrucken, vorlesen, rätseln.
-3 € 4 €  Weihnachtsangebot bis 16. Dezember · sofortiger Download (PDF)
-Jetzt kaufen (3 €)
+4 €  sofortiger Download (PDF)
+Jetzt kaufen (4 €)
 Kostenlose Leseprobe (PDF)
 Der Fall
 Silvester, 23:47 Uhr, im Hotel Larkspur. Die große Standuhr im Ballsaal bleibt stehen. Während alle hinschauen, verlässt der Wachmann kurz die Vitrine, und die antike goldene Taschenuhr von Großmutter Hazel verschwindet. Sechs Verdächtige: eine Hoteldirektorin, ein Bandleader, eine Fotografin, ein Uhrmacher, ein Enkel und eine Konditorin. Findet den Dieb vor Mitternacht.
@@ -1912,7 +1955,7 @@ Wie viel Vorbereitung braucht die Spielleitung? Nur das Ausdrucken der 6 Seiten 
 Ist das Spiel für Kinder und Familien geeignet? Ja. Es geht um einen Diebstahl, niemand kommt zu Schaden. Jugendliche ab etwa 10 Jahren können in gemischten Teams gut miträtseln.
 Kann man es online spielen? Ja. Die Spielleitung zeigt die Verdächtigen- und Hinweiskarten per Bildschirmfreigabe, jedes Team füllt seinen Ermittlungsbogen aus und schickt die Anklage im Chat.
 Was bekomme ich beim Kauf? Eine PDF auf Deutsch (A4, 6 Seiten) und im selben Kauf die englische Ausgabe in A4 und US Letter. Bezahlt wird sicher über itch.io, der Download kommt sofort.
-Silvester-Krimispiel kaufen (3 €) Zur Seite auf itch.io
+Silvester-Krimispiel kaufen (4 €) Zur Seite auf itch.io
 
 ## https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/
 Shop: Midwinter Mysteries
@@ -4366,7 +4409,7 @@ Shop: Slime Forge
 Godot 4 Hit-Stop / Freeze Frame (Tested GDScript)
 Guide · Godot 4 · game feel
 Godot 4 hit-stop (freeze frame): a tested 4-line function
-Short answer: set Engine.time_scale = 0.05 , wait on get_tree().create_timer(duration, true, false, true) (the last true is ignore_time_scale ), then set Engine.time_scale = 1.0 . Call it with 0.03–0.08 s when an attack connects.
+Short answer: set Engine.time_scale = 0.05 , wait on get_tree().create_timer(duration, true, false, true) (the last true is ignore_time_scale ), then set Engine.time_scale = 1.0 . Call it with 0.03–0.05 s when an attack connects.
 About 4 minutes to read · Godot 4.x (tested on 4.3 stable, headless) · works for 2D and 3D.
 On this page
 The function
@@ -4404,7 +4447,7 @@ Heavy hit, enemy defeated 0.08 s 5
 Boss hit, final blow 0.12–0.15 s 7–9
 Above about 0.2 s players read the pause as lag rather than impact.
 Why does my hit-stop freeze the game for 2 seconds?
-Because a plain create_timer(0.1) is slowed by Engine.time_scale like everything else. At a time scale of 0.05 it lasts 0.1 / 0.05 = 2 real seconds. We measured it in Godot 4.3: 1994 ms with a plain timer, 107 ms with ignore_time_scale set to true .
+Because a plain create_timer(0.1) is slowed by Engine.time_scale like everything else. At a time scale of 0.05 it lasts 0.1 / 0.05 = 2 real seconds. We measured that same 0.1 s timer in Godot 4.3: 1994 ms of real time with a plain timer, 107 ms with ignore_time_scale set to true .
 The same applies to tweens you start during the pause: call tween.set_ignore_time_scale(true) on any tween that must keep normal speed.
 Want a whole platformer with this game feel?
 Slime Forge Platformer Starter Kit (Godot 4)
@@ -4417,7 +4460,7 @@ What else do people ask?
 What is hit-stop in a game?
 Hit-stop (also called freeze frame or hit pause) briefly slows or freezes the game for a few frames when an attack connects. It makes hits feel heavy without any extra art.
 How long should hit-stop last in Godot 4?
-Between 0.03 and 0.08 seconds for normal hits (2 to 5 frames at 60 FPS). Use up to about 0.15 seconds for a final blow or a boss hit. Longer pauses start to feel like lag.
+Between 0.03 and 0.05 seconds for normal hits (2 to 3 frames at 60 FPS). Use up to about 0.15 seconds for a final blow or a boss hit. Longer pauses start to feel like lag.
 Why does my Godot 4 hit-stop last much longer than the duration?
 Your timer is affected by Engine.time_scale. At time_scale 0.05 a normal 0.1 s timer takes 2 real seconds. Pass true as the fourth argument of get_tree().create_timer() (ignore_time_scale) so the timer counts real time.
 Should I set Engine.time_scale to 0 for hit-stop?
@@ -4903,6 +4946,7 @@ Guide · Godot 4 · platformer
 Godot 4 platformer camera: look-ahead and pixel-perfect screen shake
 Updated 14 December 2026 · tested in Godot 4.3
 Short answer: put a Camera2D as a child of the player with position smoothing on, then add two things in a script: a look-ahead that lerps position.x toward facing * 24 px, and a trauma shake on offset that fades over time. Round both, so pixel art never shimmers. This is the exact camera of our Platformer Starter Kit for Godot 4 .
+itch.io Winter Sale, 17 Dec – 5 Jan: the Starter Kit is €3.50 instead of €7.
 👉 Get the full Starter Kit: 7 € (3 levels, enemies, HUD, web demo).
 game_camera.gd
 extends Camera2D
@@ -5044,6 +5088,7 @@ var interval: float = v if v != null else 2.5
 material.set_shader_parameter("time_offset", randf() * interval)
 Without duplicate() (or Resource > Local To Scene ) every coin shares one material and they all flash together.
 Get 16 pixel shaders · €5 Free slime sprites
+itch.io Winter Sale, 17 Dec – 5 Jan: the full pack (16 shaders, 18 presets, demo project) is €2.50 instead of €5.
 What the free version handles, and what it does not
 Pixel art: handled. With pixel_snap on, each texel gets one value, so the band edge is a stair-step that matches your art even at ×4 or ×6.
 Non-square sprites: handled. The diagonal is computed in pixels and normalised by width + height , so a 32×16 sprite keeps a true 45° band.
@@ -5469,6 +5514,7 @@ material = material.duplicate() # own copy per tuft
 material.set_shader_parameter("time_offset", randf() * TAU)
 The vertex version already varies by position, so this is only needed for tufts that sit at the same X, or for the pixel-row version. Without duplicate() (or Resource > Local To Scene ) all instances share one material.
 Get 16 pixel shaders · €5 Free slime sprites
+itch.io Winter Sale, 17 Dec – 5 Jan: the full pack (16 shaders, 18 presets, demo project) is €2.50 instead of €5.
 Limits of the free version
 Base must touch the bottom edge. Empty rows below the stem would sway. Crop the texture or offset h .
 Whole texture only. UV and size.y refer to the whole texture, so on sprite sheets with vertical frames, regions or atlases you need the frame offset described in the FAQ.
@@ -5637,6 +5683,7 @@ COLOR = vec4(texture(palette, uv).rgb, src.a);
 Step by step in Godot 4: the full setup (import settings, palette texture, one variant per enemy, GDScript) is in Godot 4 palette swap shader: recolour enemies at runtime .
 Ready-made options exist too, such as MIT-licensed palette-swap shaders in the Godot Asset Library. The same logic works in Unity with Shader Graph or a custom sprite shader.
 Engine settings matter: use nearest/point filtering, no mipmaps and no lossy texture compression on both the sprite and the palette texture. Otherwise the GPU blends or alters colours and the compare or index lookup misses pixels.
+Want it ready to drop in? The 2D Pixel Shader Pack for Godot 4 includes a palette swap shader and 15 other pixel-safe effects (hit flash, outline, dissolve, freeze…), with material presets and a demo scene, Godot 4.3+, MIT. 5 €, 2,50 € in the itch.io Winter Sale (17 Dec – 5 Jan). Try the browser demo .
 Prefer ready-made animated enemies to recolour? The Slime Forge DELUXE (4 €) gives you 16 slime colours with attacks and the King Slime boss. Santa King is now included in DELUXE, so you also get the 32x32 Christmas boss.
 Which free browser tools batch-export colour variants?
 Palette Swapper makes many variants of many sprites at once and exports a ZIP; other free options are compared below.
@@ -6086,7 +6133,7 @@ Sources
 IRS: About Form 1099-NEC
 IRS: Instructions for Forms 1099-MISC and 1099-NEC
 IRS: Understanding your CP2000 series notice
-Carnet Micro: 1099 thresholds for 2026
+Atelier 10e: 1099 thresholds for 2026
 FAQ
 What if the client refuses to correct a wrong 1099-NEC? Report the income you actually received on Schedule C, keep your invoices and bank records, and keep a copy of your request to the client. If the IRS later sends a CP2000 notice based on the form, you answer it with those records; a tax professional can help you decide how to present the difference on your return.
 Do I have to report income if I did not get a 1099-NEC? Yes. All business income is taxable whether or not a form was issued. The $2,000 threshold only decides whether the payer must file a form.
@@ -6157,6 +6204,7 @@ Estimated Tax Safe Harbor Calculator 2027 (100% / 110%)
 Estimated tax safe harbor calculator for 2027 (100% and 110% rules)
 US freelancers & 1099 contractors · updated December 5, 2026 · IRS Form 1040-ES, Pub. 505
 Short answer: to avoid the IRS underpayment penalty for 2027, pay in four equal installments the smaller of 90% of your 2027 tax or 100% of your 2026 tax ( 110% if your 2026 AGI was over $150,000, or $75,000 married filing separately). Withholding from a W-2 job counts. The 2027 due dates are April 15, June 15 and September 15, 2027, and January 18, 2028 .
+Already missed or short-paid an installment? Estimate the Form 2210 penalty and what you save by paying the shortfall now.
 Safe harbor calculator (2027 payments)
 Total tax on your 2026 return (Form 1040 "total tax") $
 Was your 2026 AGI over $150,000? No Yes
@@ -6261,7 +6309,7 @@ IRS Publication 505 (2026) : "Estimated tax not required" conditions, annualized
 IRS, Instructions for Form 2210 : withholding treated as paid one-fourth on each due date, Schedule AI
 IRS Topic 306, Penalty for underpayment of estimated tax
 IRS, Self-employment tax : 15.3% and the $400 threshold
-About this page: written by Carnet Micro, which makes spreadsheets and free calculators for freelancers. Rules checked against the 2026 Form 1040-ES, the 2026 Publication 505 and the latest Form 2210 instructions on November 29, 2026. Examples are simplified (federal only, no credits, no QBI deduction). Planning information, not tax advice.
+About this page: written by Atelier 10e, which makes spreadsheets and free calculators for freelancers. Rules checked against the 2026 Form 1040-ES, the 2026 Publication 505 and the latest Form 2210 instructions on November 29, 2026. Examples are simplified (federal only, no credits, no QBI deduction). Planning information, not tax advice.
 Just the SE tax? Free self-employment tax calculator 2026 and 2027 (wage base, W-2 wages, deductible half).
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/form-1099-k-paypal-venmo-stripe-2026/
@@ -6290,6 +6338,7 @@ Compare each app or card total with box 1a of that platform's 1099-K (box 5 show
 Explain each gap: fees, refunds, personal payments, a December payment that settled in January.
 If the form is plainly wrong (wrong name or tax ID, payments that are not yours), ask the platform for a corrected form.
 Do not count the same money twice. If a client paid you by card or app and also sent a 1099-NEC for it, report the income once and keep the receipts that show it is the same payment.
+If the reconciled total is well above what your quarterly estimated payments assumed, you may owe an underpayment penalty: estimate it with the Form 2210 calculator .
 Quick 1099-K reconciliation calculator
 Type the numbers from your 1099-K and your own records. Nothing is sent anywhere: the math runs in your browser.
 Gross amount on the 1099-K (box 1a) $
@@ -6340,7 +6389,7 @@ Printable 2027 payment log Free Payments to the IRS No Paper records
 Freelance tax tracker $7 one-time Yes, with client list Yes, per payment and per quarter Several clients, irregular income
 QuickBooks Lite (formerly Self-Employed) $20/month list price Yes, from bank feeds Federal estimate only People who also want bookkeeping
 Wave Free starter plan Yes No Invoicing plus basic books
-QuickBooks price from quickbooks.intuit.com/money/see-plans, checked December 4, 2026. Carnet Micro makes the tracker and the log.
+QuickBooks price from quickbooks.intuit.com/money/see-plans, checked December 4, 2026. Atelier 10e makes the tracker and the log.
 Free: a spreadsheet you build yourself, or our free printable estimated tax payment log for the payments you send to the IRS.
 Accounting software (QuickBooks Self-Employed, Wave and similar): useful if you also need invoicing and bank sync; most have a monthly fee.
 Our tracker ($7, one-time): the Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027 (Excel and Google Sheets) logs income by client, totals it by quarter, and shows how much to set aside and pay each due date. It does not file anything for you.
@@ -6473,7 +6522,7 @@ Sources
 Found pricing (plans, prices, features)
 Lili plans (plans, prices, footnotes)
 IRS, Form 1040-ES
-Planning information, not tax advice. Carnet Micro is not affiliated with Found or Lili.
+Planning information, not tax advice. Atelier 10e is not affiliated with Found or Lili.
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/freelance-bookkeeping-how-to/
 Shop: Carnet Micro
@@ -6682,7 +6731,7 @@ Freelance tax tracker $7 one-time Yes, automatic Yes (your flat rate) Several cl
 Found (bank account) Free; Plus $35/month Yes, automatic tax pocket Estimate included Income paid into that account
 QuickBooks Lite (formerly Self-Employed) $20/month list price Federal estimate only No People who also want bookkeeping
 Keeper $199/year; quarterly payments in Premium $399/year Estimate Yes People who also want filing
-Prices from found.com/pricing, keepertax.com/pricing and quickbooks.intuit.com/money/see-plans, checked December 4, 2026. Carnet Micro makes the tracker and the log; no affiliate links.
+Prices from found.com/pricing, keepertax.com/pricing and quickbooks.intuit.com/money/see-plans, checked December 4, 2026. Atelier 10e makes the tracker and the log; no affiliate links.
 IRS Form 1040-ES worksheet (free, official): exact but done by hand once a year. irs.gov
 Online 1099 calculators (free, e.g. Everlance, Keeper, QuickBooks): quick one-off estimate; you re-enter numbers each time.
 Bookkeeping apps (QuickBooks Self-Employed, Keeper, Hurdlr, about $10–20/month): automatic bank import; a subscription.
@@ -6750,7 +6799,7 @@ Platform reports + a notes file Free One game, a few sales a year
 Printable payment log (PDF) Free Recording quarterly payments
 Irregular income budget (Excel / Google Sheets) Free Turning lumpy launch-month payouts into a steady monthly salary
 Accounting apps (QuickBooks Self-Employed, Wave) Free to ~$20/month Bank-feed categorizing, invoices
-Carnet Micro tax tracker (Excel / Google Sheets) $7 once Logging each payout, set-aside per payment, quarterly totals, no subscription
+Atelier 10e tax tracker (Excel / Google Sheets) $7 once Logging each payout, set-aside per payment, quarterly totals, no subscription
 Log each itch.io or Steam payout and see what to set aside
 One row per payout: the spreadsheet computes the set-aside, quarterly estimated tax and Schedule C totals for 2026–2027. One-time $7, Excel and Google Sheets.
 Get the tracker ($7)
@@ -6862,7 +6911,7 @@ Keeper Premium $399/year Yes (“quarterly estimated tax payments”) Yes, plus 
 Keeper Business $1,199/year Yes Yes, including S-Corp (1120-S) and partnership (1065)
 Your own spreadsheet + IRS 1040-ES worksheet Free Yes, if you build the formulas No
 Freelance Tax Tracker 2026–2027 (ours) $7 one-time Yes: set-aside per payment, amount per IRS period, safe harbor 100%/110% No
-Keeper prices are list prices from keepertax.com/pricing on December 4, 2026; every Keeper plan has a 14-day free trial. Carnet Micro makes one option in this table; no affiliate links.
+Keeper prices are list prices from keepertax.com/pricing on December 4, 2026; every Keeper plan has a 14-day free trial. Atelier 10e makes one option in this table; no affiliate links.
 What does Keeper do that a spreadsheet can't?
 It reads your bank and card transactions to find deductible expenses, and on paid tax plans a tax professional prepares and signs your return.
 If you have dozens of small expenses a month (software, mileage, meals with clients), automatic categorization saves real time, and having your return filed is worth more than any tracker. A spreadsheet only knows what you type, and it will never file anything.
@@ -6980,7 +7029,8 @@ Schedule the January 15 payment with Direct Pay (3 minutes)
 On IRS.gov, open Direct Pay. No sign-in is required.
 Choose Estimated Tax , form 1040-ES, tax year 2026, and verify your identity with last year's return.
 Pick January 15, 2027 as the date. You can schedule up to 365 days ahead, and change or cancel up to 2 days before.
-Write the amount, date and confirmation number in your payment log: you add them up as estimated tax payments on your 2026 Form 1040.
+Write the amount, date and confirmation number in your payment log (a free printable 2027 log has a column for it): you add them up as estimated tax payments on your 2026 Form 1040.
+Used EFTPS before? EFTPS.gov stopped taking new enrollments from individuals on October 17, 2025, and says all individuals must move to IRS Direct Pay or the IRS Online Account for Individuals in late 2026. If you paid earlier quarters through EFTPS, set up the January 15 payment in Direct Pay or your Online Account now rather than on the due date. Source: EFTPS.gov, notice to individual taxpayers .
 Keep every payment, expense and 1099 in one file. The Freelance Bookkeeping Spreadsheet 2027 (Excel + Google Sheets) logs your estimated payments, sorts expenses by Schedule C line and checks your 1099-NECs: free on itch.io (name your own price, $0 works) , no signup, no subscription.
 Get the spreadsheet free
 FAQ
@@ -7007,7 +7057,7 @@ Found Free; Plus $35/month or $315/year Automatic “Taxes Pocket” and real-ti
 Lili Core free; Pro $15/month Automatic tax allocation on paid plans Not on the free Core plan; tied to a Lili account Same as Found, with a monthly plan
 Freelance Tax Tracker 2026–2027 (ours) $7 one-time Set-aside amount for each payment including your state rate; amount due per IRS period; safe harbor (100%/110%); 2026 and 2027 numbers; PDF log and .ics calendar included You type each payment; no bank import; state tax is one flat rate; ignores credits and the 0.9% Additional Medicare Tax Several clients, irregular income, you like to see the math
 IRS Form 1040-ES worksheet + your own spreadsheet Free Official; nothing to buy Done by hand; federal only; no running set-aside unless you build it One or two steady clients
-Prices are list prices read on each provider's pricing page on December 4, 2026 (links in the sources). Prices change; check before you buy. Carnet Micro makes one of the options in this table; there are no affiliate links on this page.
+Prices are list prices read on each provider's pricing page on December 4, 2026 (links in the sources). Prices change; check before you buy. Atelier 10e makes one of the options in this table; there are no affiliate links on this page.
 Which one should I pick?
 Pick by the job you need done, not by brand.
 “I just need to know what to save and when to pay” : a spreadsheet (free if you build it, $7 for ours) plus a separate savings account.
@@ -7134,7 +7184,7 @@ IRS Publication 334 (2025) , Tax Guide for Small Business (expenses you can and 
 IRS Publication 587 (2025) , Business Use of Your Home (exclusive use, telephone)
 IRS Publication 463 (2025) , Travel, Gift, and Car Expenses (meals, entertainment, $25 gift limit)
 IRS Publication 946 (2025) , How To Depreciate Property (section 179, partial business use)
-About this page: written by Carnet Micro, which makes spreadsheets and free calculators for freelancers. Checked against IRS sources on November 29, 2026; next review when the 2026 Instructions for Schedule C are published.
+About this page: written by Atelier 10e, which makes spreadsheets and free calculators for freelancers. Checked against IRS sources on November 29, 2026; next review when the 2026 Instructions for Schedule C are published.
 Line 9 made easy: 2026 has two mileage rates (72.5¢ then 76¢). Our free mileage log template applies the right one to each trip. Choosing a tool to sort expenses by line? See Wave vs QuickBooks vs a spreadsheet .
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/self-employment-tax-calculator-2026/
@@ -7246,7 +7296,7 @@ Lili Free Core; Pro $15/mo and up Automatic tax allocation on paid plans Not on 
 QuickBooks (Solopreneur / self-employed plans) About $20/mo (Lite list price on Intuit's plans page, Nov 29, 2026) Federal quarterly estimate (income + SE tax) Intuit calls it a "rough guide": no state tax, credits or phase-outs
 Keeper $199/yr Standard; $399/yr Premium Premium and up include scheduling estimated payments; free quarterly calculator Priced for people who also want expense tracking and filing
 CPA / enrolled agent Varies widely; preparers report charging $300–$500+ per quarter (anecdotal) Yes, tailored Cost; worth it for complex cases
-Prices from each provider's pricing page on November 29, 2026; Found, Keeper and QuickBooks rechecked December 4, 2026 (accountant range from preparers discussing their own fees on Intuit's ProConnect forum). Prices change; check before you buy. Carnet Micro sells one of the spreadsheet trackers in this table; no affiliate links here.
+Prices from each provider's pricing page on November 29, 2026; Found, Keeper and QuickBooks rechecked December 4, 2026 (accountant range from preparers discussing their own fees on Intuit's ProConnect forum). Prices change; check before you buy. Atelier 10e sells one of the spreadsheet trackers in this table; no affiliate links here.
 Leaving QuickBooks Self-Employed? See QuickBooks Self-Employed alternatives for quarterly taxes , with strengths and weaknesses of each option.
 EFTPS change: the EFTPS home page now carries a "Notice to Individual Taxpayers": "As of November 13th, 2026, Individuals can no longer make or modify payments via EFTPS.gov." Enrolled individuals can still log in to see their payment history and cancel a scheduled payment ( eftps.gov , read November 29, 2026). If you used it for quarterly payments, switch to IRS Direct Pay (no sign-up) or your IRS Online Account, where your estimated payments also show up in your payment history. Old guides that say "pay via EFTPS" are now out of date for individuals.
 What does a good tracking system need to do?
@@ -7254,7 +7304,7 @@ Five things: a set-aside amount for each payment including state tax, income gro
 Whatever tool you pick, check it against these five jobs. Most problems at filing time come from skipping one of them.
 A set-aside amount for each payment, with state tax. Self-employment tax is 15.3% of 92.35% of profit from the first dollar; federal income tax is progressive; your state adds its own share. A single federal percentage undershoots in California or New York. (Rates by profit level are in our guide how much to set aside for taxes in 2026 .)
 Income grouped by IRS period, not calendar quarter. The periods are January–March, April–May, June–August and September–December, paid on April 15, June 15, September 15 and January 15.
-The safe-harbor target. You avoid the underpayment penalty by paying the smaller of 90% of this year's tax or 100% of last year's tax (110% if last year's AGI was over $150,000). When income grows, last year's tax divided by four is the simplest target.
+The safe-harbor target. You avoid the underpayment penalty by paying the smaller of 90% of this year's tax or 100% of last year's tax (110% if last year's AGI was over $150,000). When income grows, last year's tax divided by four is the simplest target. If you missed one, estimate the Form 2210 penalty .
 A log of what you actually paid, by tax year. The January 15 payment belongs to the previous tax year; mixing them up is a classic error when filing.
 Reminders. A free calendar with every 2027 due date is available here: estimated tax due dates 2027 (.ics) .
 Can I build a free tracker myself?
@@ -7293,7 +7343,7 @@ IRS Publication 505 (annualized installment method)
 Pricing pages: Found , Lili , Keeper , QuickBooks ; QuickBooks estimate limits
 Free templates: Tiller quarterly estimated tax spreadsheet , Coefficient quarterly tax estimate template
 ProConnect community: estimated tax pricing
-About this page: written by Carnet Micro, which makes spreadsheets and free calculators for freelancers. Tax figures checked against IRS sources and prices against each provider's pricing page on November 29, 2026; next review in January 2027 when the 2027 Form 1040-ES is published.
+About this page: written by Atelier 10e, which makes spreadsheets and free calculators for freelancers. Tax figures checked against IRS sources and prices against each provider's pricing page on November 29, 2026; next review in January 2027 when the 2027 Form 1040-ES is published.
 Planning 2027? Safe harbor calculator for 2027 estimated payments (100% / 110% rule, withholding, 4 due dates).
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/us-freelancer-tax-calendar-2027/
@@ -9633,7 +9683,7 @@ Want lighter games for a dinner without a mystery? See Christmas dinner party ga
 Which game goes with this menu?
 The Figgy Pudding Affair is set on Christmas Eve at a snowed-in lodge: the lights go out and the host, a pudding magnate, is found dead in the library. You get a 33-page PDF (A4 and US Letter): invitations, 8 character booklets, 15 clue cards in 3 rounds, a spoiler-free host guide so the host can play, and a sealed solution. English, German and French editions in one purchase.
 Round 1 clue cards, printed on plain paper.
-Buy on itch.io · 3 € for a limited time How to host a Christmas murder mystery
+Buy on itch.io · 3 € until 17 Dec (17:00 UTC) How to host a Christmas murder mystery
 Frequently asked questions
 What food do you serve at a murder mystery dinner? Food that can be eaten while holding clue cards: a make-ahead starter on the table when guests arrive, a main course that sits in a low oven, and a dessert you can bring out during the accusations. Avoid anything that needs carving or last-minute frying, because the host is busy running rounds.
 When do you serve each course in a murder mystery party? Starter with the introduction and round 1, main course between rounds 1 and 2, dessert during round 3 or the accusations. Clues are read at the start of each round, so serving between rounds keeps the story flowing.
@@ -9655,7 +9705,7 @@ T'was a Death Before Christmas (Red Herring Games) 6–20 About $31.50 (varies w
 Ho Ho Homicide (Night of Mystery) 6–20+ Shown after choosing guest count Not stated Intro PDF Virtual option
 Holly Jolly Company Folly (Night of Mystery) 6–20+ Shown after choosing guest count Not stated Intro PDF Office-party theme
 The Christmas Party Murder Mystery Game (Shot in the Dark) 6–18 Not stated Not stated Trailer only Mingle or dinner format
-The Figgy Pudding Affair (ours, Midwinter Mysteries) 6–8, up to 16 in pairs 3 € for a limited time (normally 4 €) About 2 h Yes, 8 pages Works for 12 only if guests share roles in pairs; EN/DE/FR
+The Figgy Pudding Affair (ours, Midwinter Mysteries) 6–8, up to 16 in pairs 3 € until 17 Dec (17:00 UTC) (normally 4 €) About 2 h Yes, 8 pages Works for 12 only if guests share roles in pairs; EN/DE/FR
 Fixed cast or detective teams?
 Fixed cast of 12+ roles: everyone is a suspect with secrets. Best when every guest enjoys acting and the list is final.
 Core cast plus detective teams: 8 or so suspects, and the other guests investigate in teams of 2–4. Best for offices and mixed groups where some people prefer not to perform.
@@ -9692,7 +9742,7 @@ Short answer: with 6 players, pick a kit whose minimum cast is 6 and where every
 Which Christmas murder mystery kits work with 6 players?
 These kits list 6 as their minimum. Prices as shown on each seller's page on 4 December 2026 (source: our printable party kit dataset , CSV included).
 Kit (seller) Players Price Length Free sample Note
-The Figgy Pudding Affair (ours, Midwinter Mysteries) 6–8 3 € for a limited time (normally 4 €) About 2 h Yes, 8 pages EN/DE/FR, A4 + US Letter; host can play; small cast
+The Figgy Pudding Affair (ours, Midwinter Mysteries) 6–8 3 € until 17 Dec (17:00 UTC) (normally 4 €) About 2 h Yes, 8 pages EN/DE/FR, A4 + US Letter; host can play; small cast
 Christmas Reunion with Death (Freeform Games) 6–9 + host £26.99 3–4 h Intro PDF Beginner-friendly; 18+
 Holiday Murder Mystery Game (Foulplay Games, itch.io) 6–10 $32.99 min. 2–3 h No Host can play without knowing the culprit; online or in person
 T'was a Death Before Christmas (Red Herring Games) 6–20 About $31.50 (varies with guests) 2–3 h Yes Clean / teen-rated
@@ -9729,7 +9779,7 @@ Short answer: with 8 players, pick a kit whose range includes 8 with a little ro
 Which Christmas murder mystery kits work with 8 players?
 Every kit below lists 8 inside its player range. Third-party prices as shown on each seller's page on 4 December 2026 (source: our printable party kit dataset , CSV included); check the seller's page before buying.
 Kit (seller) Players Price Length Free sample Note
-The Figgy Pudding Affair (ours, Midwinter Mysteries) 6–8 3 € for a limited time (normally 4 €) About 2 h Yes, 8 pages 8 is the full cast; still works if 1 or 2 cancel; EN/DE/FR
+The Figgy Pudding Affair (ours, Midwinter Mysteries) 6–8 3 € until 17 Dec (17:00 UTC) (normally 4 €) About 2 h Yes, 8 pages 8 is the full cast; still works if 1 or 2 cancel; EN/DE/FR
 The Mistletoe Memo (ours, Midwinter Mysteries) 8–16, plus detective teams 9 € until 17 Dec (normally 12 €) 60 or 90 min Yes Office or friends; gender-neutral roles; Zoom/Teams mode; room to grow
 Christmas Reunion with Death (Freeform Games) 6–9 + host £26.99 3–4 h Intro PDF Beginner-friendly; 18+
 Holiday Murder Mystery Game (Foulplay Games, itch.io) 6–10 $32.99 min. 2–3 h No Host can play without knowing the culprit
@@ -9783,20 +9833,20 @@ Christmas Reunion with Death Freeform Games 26.99 GBP 6 + host–9 + host 3-4 h 
 Christmas Lies Freeform Games 41.99 GBP 16 + 1-2 hosts–32 + 1-2 hosts about 4 h yes (intro PDF) Large cast up to 32; other seasonal versions included Heavy host preparation
 Holiday Murder Mystery Game Foulplay Games (itch.io) 32.99 minimum USD 6–10 2-3 h no Host can play without knowing the culprit; online or in person Ages 16+; no free sample
 The Christmas Party Murder Mystery Game Shot in the Dark Mysteries not stated 6–18 not stated no file; trailer Two party formats No price shown on the page
-The Figgy Pudding Affair (ours) Midwinter Mysteries 3.00 EUR (promo for a limited time; normally 4.00) 6–8 (more with parallel tables) about 2 h yes (8-page sample) Lowest price in this sample; 3 languages; host can play Small cast per table; new publisher, 1 sale and no reviews yet
+The Figgy Pudding Affair (ours) Midwinter Mysteries 3.00 EUR (promo until 17 Dec (17:00 UTC); normally 4.00) 6–8 (more with parallel tables) about 2 h yes (8-page sample) Lowest price in this sample; 3 languages; host can play Small cast per table; new publisher, 1 sale and no reviews yet
 Added 5 December: a kit for office parties of 8 to 60
 Since this comparison was made we published a second kit, written for workplaces: The Mistletoe Memo (ours). 8–16 players in gender-neutral roles, plus detective teams so up to 60 colleagues can play; 60, 90 or 120 minutes; in person or on a video call; $14 for one organization, free 9-page sample. It is new, with no reviews yet. For big groups, compare it with the larger kits above in our large-group guide . By guest count: 6 players , 8 players , 10–16 players .
 Which kit is best for a large office party?
 In short: pick a kit written for your headcount: Freeform Games’ Christmas Lies (16–32 guests), My Mystery Party’s Who Slayed Santa (8–25, more with paid packs) or a Night of Mystery game (up to 20+). Small kits like ours only scale by running several tables of 6–8 in parallel, which works but needs one organiser to call the rounds.
 Which kit is best for a small dinner at home?
-In short: for 6–9 people, Freeform’s Christmas Reunion with Death (6–9, 18+), Foulplay Games’ Holiday Murder Mystery (6–10, online or in person) or our Figgy Pudding Affair (6–8, about 2 hours, host can play). The first two cost £26.99 and $32.99; ours costs €3 (for a limited time, normally €4) with English, German and French editions in one download.
+In short: for 6–9 people, Freeform’s Christmas Reunion with Death (6–9, 18+), Foulplay Games’ Holiday Murder Mystery (6–10, online or in person) or our Figgy Pudding Affair (6–8, about 2 hours, host can play). The first two cost £26.99 and $32.99; ours costs €3 (until 17 Dec (17:00 UTC), normally €4) with English, German and French editions in one download.
 What are the honest weaknesses of the cheap option?
 In short: a €3 kit is new and unproven: ours has one sale and no public reviews yet, a cast of 6–8 per table and a shorter evening (about 2 hours) than the 3–4 hour games from the big publishers. Its free 8-page sample is the fairest way to judge it.
 How did we check the prices?
 In short: we read each product page on 4 December 2026,, recording only what the page showed. Etsy blocked our requests, so no Etsy listing is included. Night of Mystery shows a price only after you pick a guest count, so it is marked “not stated”. Freeform Games shows £29.99 on two pages while their structured data lists £26.99; we report the displayed price. The full dataset, with Secret Santa kits too, is in our printable party kit prices data page (CSV download).
-See The Figgy Pudding Affair on itch.io (€3 for a limited time, free sample)
+See The Figgy Pudding Affair on itch.io (€3 until 17 Dec (17:00 UTC), free sample)
 Other products from the workshop
-The Figgy Pudding Affair : printable Christmas murder mystery, 6–8 players, €3 for a limited time
+The Figgy Pudding Affair : printable Christmas murder mystery, 6–8 players, €3 until 17 Dec (17:00 UTC)
 Who’s My Secret Santa? : Secret Santa guessing game, 4–30 players, €4
 Who Stopped the Clock? : New Year’s Eve whodunit, 4–20 players, €4
 Secret Santa Clue Tag Maker : free browser tool
@@ -10627,13 +10677,13 @@ Updated 9 December 2026 · About 6 minutes to read
 Pick by group size
 Disclosure: we sell the printable games below. Free games are covered too, because for a short party they may be all you need.
 6 to 16 guests at home: a Christmas murder mystery
-The Figgy Pudding Affair is a printable murder mystery for 6–8 adults, or up to 16 playing in pairs. It runs about 2 hours, the host can play, and the kit has character booklets, 15 clue cards and a sealed solution. It is an instant PDF in A4 and US Letter, so you can print it the night before. Price: €3 for a limited time. A free sample is on the page so you can check the writing first.
+The Figgy Pudding Affair is a printable murder mystery for 6–8 adults, or up to 16 playing in pairs. It runs about 2 hours, the host can play, and the kit has character booklets, 15 clue cards and a sealed solution. It is an instant PDF in A4 and US Letter, so you can print it the night before. Price: €3 until 17 Dec (17:00 UTC). A free sample is on the page so you can check the writing first.
 8 to 60 colleagues: an office murder mystery
-The Mistletoe Memo is set at a company Christmas party: 8–16 colleagues play the suspects in gender-neutral roles, everyone else joins as detective teams, so one kit covers up to 60 people. Choose a 60-minute express game, a 90-minute version or a 2-hour dinner; it also works on a video call. Price: €9 for a limited time (regularly €12).
+The Mistletoe Memo is set at a company Christmas party: 8–16 colleagues play the suspects in gender-neutral roles, everyone else joins as detective teams, so one kit covers up to 60 people. Choose a 60-minute express game, a 90-minute version or a 2-hour dinner; it also works on a video call. Price: €9 until 17 Dec (17:00 UTC) (regularly €12).
 A gift exchange: a Secret Santa guessing game
-Who’s My Secret Santa? turns gift opening into a game for 4–30 people: each giver hides three clues about themselves on the gift tag, and the recipient tries to guess who it is. 20–40 minutes, no props. Price: €3 for a limited time (regularly €4). If presents are already wrapped, guests can write their clues on a sticky note at the door.
+Who’s My Secret Santa? turns gift opening into a game for 4–30 people: each giver hides three clues about themselves on the gift tag, and the recipient tries to guess who it is. 20–40 minutes, no props. Price: €3 until 17 Dec (17:00 UTC) (regularly €4). If presents are already wrapped, guests can write their clues on a sticky note at the door.
 Hosting more than one party this month?
-The Office Christmas Party Bundle has all three games above for €12 instead of €20, for a limited time. It is the cheaper route if you have a work party and a family or friends night.
+The Office Christmas Party Bundle has all three games above for €12 instead of €20, until 17 Dec (17:00 UTC). It is the cheaper route if you have a work party and a family or friends night.
 Get all 3 games: €12, save €8 Just the murder mystery: €3
 Pay, download in a minute, print tonight. No shipping to wait for.
 Free, no-prep games
@@ -10841,7 +10891,7 @@ Who said it? The year in quotes 6–30 15–20 min 30 min 10:15 pm
 A mystery whose reveal lands at midnight 4–20 About 45 min Print and cut 11:00 pm
 Midnight toast round 4–40 10 min None 11:45 pm
 Our option for the 11:00 pm slot (disclosure: we sell it)
-(Disclosure: we sell this one.) Who Stopped the Clock? is a printable New Year's Eve mystery game for 4–20 players in teams, about 45 minutes. You start at 11:00 pm and play three clue rounds at 11:00, 11:20 and 11:40 pm. A sealed solution is read during the countdown, so the reveal lands at midnight. It comes as a 6-page PDF in A4 and US Letter, and the host reads a word-for-word script. A free sample is available. The price is 4 €, and 25% less in the holiday sale until 16 December.
+(Disclosure: we sell this one.) Who Stopped the Clock? is a printable New Year's Eve mystery game for 4–20 players in teams, about 45 minutes. You start at 11:00 pm and play three clue rounds at 11:00, 11:20 and 11:40 pm. A sealed solution is read during the countdown, so the reveal lands at midnight. It comes as a 6-page PDF in A4 and US Letter, and the host reads a word-for-word script. A free sample is available. The price is 4 €.
 See it on itch.io Free sample
 Bigger party? See New Year's Eve games for large groups . Children coming? See New Year's Eve mystery games for families .
 FAQ
@@ -10872,7 +10922,7 @@ Fishbowl / Celebrity 8–20 Paper slips and a bowl 30–60 min Free Loud; needs 
 Mafia / Werewolf 7–18 None (playing cards) 20–40 min per round Free Eliminated players sit out
 Two Truths and a Lie 5–15 None 15–30 min Free Slow with more than 15
 Character murder mystery 6–30 (fixed cast) Invitations and roles days ahead 2–4 h About $25–60 (see our price table ) No-shows break the cast
-Team whodunit: Who Stopped the Clock? (ours) 4–20 Print and cut clue cards About 45 min 4 € (3 € in the holiday sale until 16 December) Deduction, not acting; no character costumes
+Team whodunit: Who Stopped the Clock? (ours) 4–20 Print and cut clue cards About 45 min 4 € Deduction, not acting; no character costumes
 How do you run a game with 20 people at once?
 Split into teams of 3 to 5 with one host. Each team gets the same clue cards; teams answer on paper so quieter guests still play. Score the teams, not individuals.
 Teams of 3–5, mixed ages and mixed groups of friends.
@@ -11103,7 +11153,7 @@ Ten minutes kept for the reveal
 Planning a smaller party at home as well? Our step-by-step guide to hosting a Christmas murder mystery party covers invitations, a menu by round and costumes.
 Running a Secret Santa at the same party? A shorter option that works for 4–30 people with no character roles: Who's My Secret Santa? , a 20–40 minute guessing game in which every gift comes with three clues about its giver ($4, free sample). Or take the murder mystery, the Secret Santa game and our New Year's Eve whodunit together in the Christmas Party Games Bundle ($9 instead of $13). For other gift-exchange formats (White Elephant, themes, remote), see 9 Secret Santa games for the office .
 By occasion: office party · family Christmas · classroom · remote team
-Office party and a family party this month? The Office Christmas Party Bundle has The Mistletoe Memo (office mystery, 8–16 players, teams up to 60, works on video calls), The Figgy Pudding Affair (6–16 guests) and Who’s My Secret Santa? for €12 instead of €20, for a limited time. Party tomorrow? See games you can print tonight .
+Office party and a family party this month? The Office Christmas Party Bundle has The Mistletoe Memo (office mystery, 8–16 players, teams up to 60, works on video calls), The Figgy Pudding Affair (6–16 guests) and Who’s My Secret Santa? for €12 instead of €20, until 17 Dec (17:00 UTC). Party tomorrow? See games you can print tonight .
 9. Frequently asked questions
 Can you do a murder mystery with 30 or more people at a work party?
 Yes, in two ways. Either buy a game written for a large cast (some downloadable games go to 30 or more players, and companies with actors run events for hundreds), or split the group into tables of 6 to 8 and run the same small-group mystery at every table in parallel, with one printed set per table and one volunteer host per table.
@@ -11171,7 +11221,7 @@ Re-use: free under CC BY 4.0 with a link to this page. Spotted an error? The dat
 What does this mean for a host?
 In short: the price mostly buys cast size and polish. If you have 15+ guests, a $30–$60 kit with a big cast is money well spent; for 6–8 friends, a low-cost kit with a free sample is a reasonable test. Our own comparison, with strengths and weaknesses, is in Christmas murder mystery kits compared .
 Other products from the workshop
-The Figgy Pudding Affair : printable Christmas murder mystery, 6–8 players, €3 for a limited time
+The Figgy Pudding Affair : printable Christmas murder mystery, 6–8 players, €3 until 17 Dec (17:00 UTC)
 Who’s My Secret Santa? : Secret Santa guessing game, 4–30 players, €4
 Who Stopped the Clock? : New Year’s Eve whodunit, 4–20 players, €4
 Secret Santa Clue Tag Maker : free browser tool
@@ -11375,7 +11425,7 @@ Ugly Sweater Party Games: 10 Ideas and a Main Event
 Occasion guide · Ugly Christmas sweater party
 Ugly Sweater Party Games: 10 Ideas and a Main Event
 The best ugly sweater parties run on three things: a sweater contest with a secret ballot and real categories, one mingling game for arrivals (sweater bingo works well), and one main event in the middle of the evening so the party doesn’t stall after the runway. Quick rounds such as unwrapping with oven mitts fill the gaps. A printable murder mystery makes a good main event, because the sweater becomes the costume. Below: 10 games with rules, a 2.5-hour plan and a FAQ.
-Hosting this weekend? Murder mystery €3 · 3-game bundle €12 (instead of €20) · instant PDF, print tonight, for a limited time.
+Hosting this weekend? Murder mystery €3 · 3-game bundle €12 (instead of €20) · instant PDF, print tonight, until 17 Dec (17:00 UTC).
 Print tonight: murder mystery €3 (6–16 guests, 2 h) Get all 3 games for €12 (regularly €20)
 Updated 9 December 2026 · About 6 minutes to read · Disclosure: we sell the printable murder mystery mentioned below; every other game here is free.
 1. The sweater contest (do it properly)
@@ -11408,7 +11458,7 @@ A reindeer drawn on paper, a red paper circle, a scarf as a blindfold. Better af
 After the runway, most ugly sweater parties go quiet. A murder mystery gives the middle of the evening a story: each guest plays a suspect, their sweater is the costume, and the group works out who did it over the clues.
 The Figgy Pudding Affair is our printable Christmas murder mystery: Christmas Eve at Holly Lodge, the lights go out and the host doesn’t wake up. It plays 6–8 guests, or up to 16 in pairs, in about 2 hours, the host can play, and the kit has character booklets, 15 clue cards and a sealed solution. Instant PDF in A4 and US Letter, so you can print it the night before. A free sample is on the page.
 Get The Figgy Pudding Affair: €3 Read the free sample
-If the sweater party is at work, The Mistletoe Memo is an office murder mystery for 8–16 suspects plus detective teams up to 60. The Office Christmas Party Bundle has both games plus a Secret Santa guessing game for €12 instead of €20, for a limited time.
+If the sweater party is at work, The Mistletoe Memo is an office murder mystery for 8–16 suspects plus detective teams up to 60. The Office Christmas Party Bundle has both games plus a Secret Santa guessing game for €12 instead of €20, until 17 Dec (17:00 UTC).
 A 2.5-hour ugly sweater party plan
 0:00–0:30 Arrivals, drinks, sweater bingo, ballots handed out.
 0:30–0:45 Sweater runway.
@@ -11425,7 +11475,7 @@ About 2.5 to 3 hours works: 30 minutes of arrivals and bingo, 15 minutes of runw
 Can a murder mystery work at an ugly sweater party?
 Yes. The sweater becomes the costume: guests get a character and keep their sweater on. The Figgy Pudding Affair is printable, plays 6 to 16 guests in about 2 hours and the host can play too.
 Are these games free?
-The contest, bingo, minute-to-win-it rounds and song games below are free. The murder mystery is a paid printable (3 euros for a limited time), or 12 euros for a bundle of 3 party games.
+The contest, bingo, minute-to-win-it rounds and song games below are free. The murder mystery is a paid printable (3 euros until 17 Dec (17:00 UTC)), or 12 euros for a bundle of 3 party games.
 More ideas: last-minute Christmas party games you can print tonight · how to host a Christmas murder mystery party .
 
 ## https://atelier10e.github.io/agents-web/agent-c/guides/virtual-murder-mystery-for-remote-teams/
