@@ -110,8 +110,23 @@ footer{color:var(--mut);font-size:.88rem;padding:40px 0;border-top:1px solid var
         queue_free()</code></pre>
 <p class="qa"><strong>Outline cut off at the sprite edge?</strong> A canvas_item shader only draws inside the sprite's own rectangle. Give each frame at least as many transparent pixels of padding as the outline width (the demo slimes use 16x16 art in 20x20 frames). Outline, drop shadow and wave wobble all need this padding.</p>
 <figure><img class="shot" src="godot-4-outline-shader-padding-fix.webp" width="1200" height="800" loading="lazy" alt="Godot 4 pixel outline shader on a blue slime: clipped edges with no padding, full outline with 2 px of transparent padding"><figcaption>Same outline shader, without and with 2 px of frame padding.</figcaption></figure>
+<p><img src="enemy_shader_demo.gif" width="360" height="120" style="image-rendering:pixelated;max-width:100%;height:auto" alt="Bat, ghost and skeleton sprites: idle, hit flash, outline, then dissolve death with an orange edge" loading="lazy"><br>On the free bat, ghost and skeleton sprites: hit flash, outline, then dissolve death.</p>
+<h2 id="cheatsheet">ShaderFX one-liners: what can you call?</h2>
+<p>Every helper is a static function on <code>ShaderFX</code> (a <code>class_name</code>, no autoload) and returns the <code>Tween</code> so you can <code>await</code> it.</p>
+<p><img src="cheatsheet_shaderfx.png" alt="ShaderFX cheat sheet: the eight one-line calls of the Pixel Shader Pack helper for Godot 4, each with a preview of its effect" width="1200" height="900" loading="lazy" style="max-width:100%;height:auto"></p>
+<table><thead><tr><th>Call</th><th>Effect</th></tr></thead><tbody>
+<tr><td><code>ShaderFX.flash(sprite)</code></td><td>Hit flash, 0.12 s, white by default (pass a <code>Color</code> for poison, crits…)</td></tr>
+<tr><td><code>await ShaderFX.dissolve_out(enemy).finished</code></td><td>Pixel dissolve death, 0.6 s; then <code>queue_free()</code></td></tr>
+<tr><td><code>ShaderFX.dissolve_in(pickup)</code></td><td>Pixel dissolve spawn</td></tr>
+<tr><td><code>ShaderFX.freeze(enemy, 0.25)</code></td><td>Ice tint; pass <code>thaw = true</code> to melt it back</td></tr>
+<tr><td><code>ShaderFX.blink(player, 1.0)</code></td><td>Invincibility blink after a hit (no shader needed)</td></tr>
+<tr><td><code>ShaderFX.transition(rect, 0.5, change_level)</code></td><td>Pixelate screen transition; the callable runs when the screen is covered</td></tr>
+<tr><td><code>ShaderFX.pixelate_pulse(rect)</code></td><td>Short pixelate pulse for teleports or big hits</td></tr>
+<tr><td><code>ShaderFX.tween_param(node, &amp;"progress", 0.0, 1.0, 0.4)</code></td><td>Animate any uniform of any shader in the pack</td></tr>
+</tbody></table>
+<p>Sprite helpers (flash, dissolve, freeze, <code>tween_param</code>) duplicate the material by default, so ten slimes sharing one material still flash one at a time. Screen helpers work on the shared material of your full-screen <code>ColorRect</code>.</p>
 <h2 id="together">Use the Starter Kit and the Shader Pack together</h2>
-<p><strong>Winter Sale, 17 Dec – 5 Jan: both for €6</strong> (Starter Kit €3.50 + Shader Pack €2.50, normally €12).</p>
+<p><strong>Winter Sale, 17 Dec (18:00 UTC) – 5 Jan: both for €6</strong> (Starter Kit €3.50 + Shader Pack €2.50, normally €12).</p>
 <p><strong>One-time setup (2 min):</strong> copy <code>shaders/</code> and <code>scripts/shader_fx.gd</code> into the kit. <code>ShaderFX</code> is a <code>class_name</code>, so it needs no autoload. Then give the sprite a <code>ShaderMaterial</code> with the shader you want (for example <code>hit_flash.gdshader</code>) in its Material slot.</p>
 <p>The two packs fit together: the kit's enemies and player use <code>AnimatedSprite2D</code>, and the pack's <code>ShaderFX</code> helper drives any <code>CanvasItem</code> in one line.</p>
 <pre><code># enemies/slime_enemy.gd, in take_damage(): white hit flash
