@@ -6176,7 +6176,7 @@ How to pay California estimated tax
 Web Pay on ftb.ca.gov: direct from your bank account, free, can be scheduled ahead.
 Credit card : online, with a processing fee.
 Mail : a check with the Form 540-ES voucher for that due date (there is a separate voucher per payment; use the one with the matching date in the top margin).
-Log in to MyFTB to see the estimated payments you have already made. Pay the IRS separately (IRS Direct Pay or EFTPS): the two agencies do not share payments.
+Log in to MyFTB to see the estimated payments you have already made. Pay the IRS separately (IRS Direct Pay or your IRS Online Account): the two agencies do not share payments.
 How much should you set aside?
 The percentages above apply to your California tax; you also owe federal income tax and the 15.3% self-employment tax. Our free guide How much should a freelancer set aside for taxes? gives set-aside rates by profit level with a calculator, and the IRS estimated tax due dates 2027 calendar covers the federal side.
 Other options: the 540-ES worksheet in the FTB instructions (free, exact, redone by hand), tax software or an accountant, or our spreadsheet. Honest note on the spreadsheet: it computes federal 1040-ES estimates in detail and uses a flat state rate you enter for the state set-aside; it does not split California tax 30/40/0/30, so apply the percentages from this page yourself.
@@ -6929,7 +6929,7 @@ Freelance Tax Tracker 2026–2027 — $7 one-time
 Excel & Google Sheets. Set-aside per payment (federal + SE + your state rate), amount due per IRS period, safe harbor, 2026 and 2027 numbers. Includes a 10-page printable 2027 log and an IRS calendar file.
 See every tab
 How do I pay quarterly taxes without software?
-Use IRS Direct Pay or EFTPS (both free), or mail a check with a Form 1040-ES voucher.
+Use IRS Direct Pay or your IRS Online Account (both free), or mail a check with a Form 1040-ES voucher.
 Next due date: January 15, 2027 for the fourth 2026 period. 2027 dates: April 15, June 15, September 15, 2027 and January 18, 2028 (January 15, 2028 falls on a Saturday). See the 2027 tax calendar for sources.
 How did we check this page?
 We read Keeper's pricing page and the IRS pages listed below on December 4, 2026, and quote list prices without promotions.
@@ -6937,7 +6937,7 @@ We will recheck prices monthly and change the date at the top only when somethin
 FAQ
 Does Keeper handle quarterly estimated taxes? Only on Premium ($399/year) and Business ($1,199/year). Keeper's pricing page lists quarterly estimated tax payments as a Premium feature; Standard ($199/year) and Bookkeeping Only ($20/month) do not include it (checked December 4, 2026).
 Is a spreadsheet enough for quarterly estimated taxes? Yes, if you have a handful of client payments a month and are comfortable typing them in. A spreadsheet can compute what to set aside from each payment, the amount due for each IRS period and the safe-harbor target. It cannot import bank transactions or file your return.
-How do I pay estimated taxes without software? Use IRS Direct Pay or EFTPS, both free on irs.gov, or mail a check with a Form 1040-ES voucher. Software is not required to pay.
+How do I pay estimated taxes without software? Use IRS Direct Pay or your IRS Online Account, both free on irs.gov, or mail a check with a Form 1040-ES voucher. Software is not required to pay.
 Sources
 Keeper pricing (plans, prices, 14-day trial)
 IRS, Form 1040-ES (worksheet, vouchers, safe harbor)
@@ -6983,7 +6983,7 @@ How to pay New York estimated tax
 Online Services on tax.ny.gov: direct debit from your checking or savings account (ACH), and you can see your past estimated payments. Do not mail a voucher if you pay online.
 Credit card : online, with a fee charged by the card service provider.
 Mail : a check or money order payable to NYS Income Tax with Form IT-2105, to NYS Estimated Income Tax Processing Center, PO Box 4122, Binghamton NY 13902-4122.
-Pay the IRS separately (IRS Direct Pay or EFTPS): the two agencies do not share payments.
+Pay the IRS separately (IRS Direct Pay or your IRS Online Account): the two agencies do not share payments.
 How much should you set aside?
 The installments above cover New York tax only; you also owe federal income tax and the 15.3% self-employment tax. Our free guide How much should a freelancer set aside for taxes? gives set-aside rates by profit level with a calculator, the IRS estimated tax due dates 2027 calendar covers the federal side, and the California estimated tax 2027 guide shows how a state with an uneven split works.
 Other options: the worksheet in the IT-2105 instructions (free, exact, redone by hand), tax software or an accountant, or our spreadsheet. Honest note on the spreadsheet: it computes federal 1040-ES estimates in detail and uses a flat state rate you enter for the state set-aside; it does not compute New York State, NYC or MCTMT tax separately, so use the IT-2105 worksheet for the exact New York amount.
@@ -7298,7 +7298,7 @@ Keeper $199/yr Standard; $399/yr Premium Premium and up include scheduling estim
 CPA / enrolled agent Varies widely; preparers report charging $300–$500+ per quarter (anecdotal) Yes, tailored Cost; worth it for complex cases
 Prices from each provider's pricing page on November 29, 2026; Found, Keeper and QuickBooks rechecked December 4, 2026 (accountant range from preparers discussing their own fees on Intuit's ProConnect forum). Prices change; check before you buy. Atelier 10e sells one of the spreadsheet trackers in this table; no affiliate links here.
 Leaving QuickBooks Self-Employed? See QuickBooks Self-Employed alternatives for quarterly taxes , with strengths and weaknesses of each option.
-EFTPS change: the EFTPS home page now carries a "Notice to Individual Taxpayers": "As of November 13th, 2026, Individuals can no longer make or modify payments via EFTPS.gov." Enrolled individuals can still log in to see their payment history and cancel a scheduled payment ( eftps.gov , read November 29, 2026). If you used it for quarterly payments, switch to IRS Direct Pay (no sign-up) or your IRS Online Account, where your estimated payments also show up in your payment history. Old guides that say "pay via EFTPS" are now out of date for individuals.
+EFTPS change: EFTPS is being phased out for individuals. Its "Notice to Individual Taxpayers" says new individual enrollments ended on October 17, 2025 and that all individuals will be required to move to IRS Direct Pay or the IRS Online Account for Individuals (anticipated for late 2026; the date may change) ( eftps.gov , checked December 17, 2026). If you used it for quarterly payments, switch now to Direct Pay (no sign-up) or your IRS Online Account, where your estimated payments also show up in your payment history.
 What does a good tracking system need to do?
 Five things: a set-aside amount for each payment including state tax, income grouped by IRS period, the safe-harbor target, a log of payments by tax year, and reminders.
 Whatever tool you pick, check it against these five jobs. Most problems at filing time come from skipping one of them.
