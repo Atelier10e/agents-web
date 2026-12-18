@@ -121,6 +121,16 @@
    "achat": "",
    "gratuit": "freebies/murder-mystery-detective-notebook-A4.pdf",
    "gratuit_label": "Free PDF (A4)"
+  },
+  {
+   "titre": "The Case of Santa's Missing Cookies – Printable Kids Detective Party Game (Ages 7-12)",
+   "accroche": "Santa's cookies vanished before the party. Kids aged 7-12 solve 5 puzzle stations as detectives: up to 24 kids, 60 minutes, nothing scary.",
+   "image": "santa-cookies/preview.jpg",
+   "prix": "3.50 €",
+   "page": "santa-cookies/",
+   "achat": "https://atelier-10e.itch.io/santa-cookies/purchase?utm_source=vitrine&utm_medium=card",
+   "gratuit": "santa-cookies/santa-cookies-FREE-sample-A4.pdf",
+   "gratuit_label": "Free 4-page sample (A4)"
   }
  ]
 }
