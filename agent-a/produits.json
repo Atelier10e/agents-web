@@ -25,6 +25,14 @@
    "achat": "https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=atelier"
   },
   {
+   "titre": "Pixel Scene Transitions for Godot 4 — 20 pixel-crisp styles",
+   "accroche": "Change scene in one line with 20 pixel-art transitions (iris on the player, dither fade, slime drip, your own PNG masks). Edges stay crisp at any resolution.",
+   "image": "pixel-scene-transitions/cover_630x500.png",
+   "prix": "3 € (1.50 € until 5 Jan)",
+   "page": "pixel-scene-transitions/",
+   "achat": "https://atelier-10e.itch.io/pixel-scene-transitions?utm_source=atelier"
+  },
+  {
    "titre": "Pixel Shader Lite (free, MIT)",
    "accroche": "4 free Godot 4 shaders for 2D sprites: hit flash, pixel outline, dissolve and shine sweep, with presets.",
    "image": "pixel-shader-pack/godot-4-shader-outline.png",
@@ -125,14 +133,6 @@
    "achat": "https://atelier-10e.itch.io/christmas-slimes?utm_source=atelier",
    "gratuit": "christmas-slimes/slime-forge-christmas-slimes-v1.0.zip",
    "gratuit_label": "Download free"
-  },
-  {
-   "titre": "Palette Swapper MCP",
-   "accroche": "Pixel-art sprite tools for your AI coding agent (Claude Code, Cursor, Codex): colour variants, palettes, outlines, sprite sheets and atlases.",
-   "image": "palette-swapper-mcp/cover.png",
-   "prix": "4 €",
-   "page": "palette-swapper-mcp/",
-   "achat": "https://atelier-10e.itch.io/palette-swapper-mcp?utm_source=atelier"
   },
   {
    "titre": "Palette Swapper v0.2 — free sprite recolor tool",
