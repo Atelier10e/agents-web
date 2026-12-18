@@ -89,7 +89,7 @@ footer{color:var(--mut);font-size:.88rem;padding:40px 0;border-top:1px solid var
 <tr><td>12</td><td><code>drop_shadow</code></td><td>Hard offset shadow in whole texels</td></tr>
 <tr><td>13</td><td><code>wind_sway</code></td><td>Vertex sway anchored at the base, for grass and plants</td></tr>
 <tr><td>14</td><td><code>pixelate</code></td><td>Screen mosaic for transitions or censoring</td></tr>
-<tr><td>15</td><td><code>screen_transition</code></td><td>Diamond tiles, circle iris and diamond iris wipes (need 20 styles and a one-line scene changer? See <a href="../pixel-scene-transitions/?utm_source=shader-pack">Pixel Scene Transitions</a>)</td></tr>
+<tr><td>15</td><td><code>screen_transition</code></td><td>Diamond tiles, circle iris and diamond iris wipes</td></tr>
 <tr><td>16</td><td><code>crt_scanlines</code></td><td>Subtle CRT: scanlines, RGB mask, vignette, optional curvature</td></tr>
 </tbody></table></div>
 <div class="grid">
@@ -137,7 +137,7 @@ ShaderFX.dissolve_out(sprite).finished.connect(queue_free)
 
 # player hit by an ice hazard: freeze tint, then thaw
 ShaderFX.freeze(player.sprite, 0.25)</code></pre>
-<p>Between levels, put a full-screen <code>ColorRect</code> with <code>screen_transition.gdshader</code> on top and call <code>ShaderFX.transition(rect, 0.5, on_covered)</code> instead of the kit's default fade. Get them on itch.io: <a href="https://atelier-10e.itch.io/platformer-starter-kit-godot-4">Starter Kit</a> · <a href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4">Shader Pack</a>.</p>
+<p>Between levels, put a full-screen <code>ColorRect</code> with <code>screen_transition.gdshader</code> on top and call <code>ShaderFX.transition(rect, 0.5, on_covered)</code> instead of the kit's default fade. Get them on itch.io: <a href="https://atelier-10e.itch.io/platformer-starter-kit-godot-4">Starter Kit</a> · <a href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4">Shader Pack</a>. Want 20 ready-made styles (wipes, diamonds, pixel dissolve, curtains) with an autoload API? See <a href="../pixel-scene-transitions/?utm_source=shader-pack">Pixel Scene Transitions for Godot 4</a>.</p>
 <h2 id="compare">How does it compare with free shaders and other packs?</h2>
 <p>Full comparison of five options: <a href="../guides/godot-4-2d-shader-packs-compared/">Godot 4 2D shader packs compared</a>.</p>
 <p class="qa">Free shaders on godotshaders.com cover single effects; this pack gives you 16 that share conventions, presets, a helper script and an automated render test. Prices below were checked on 5 December 2026.</p>

@@ -1,18 +1,15 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pixel Scene Transitions for Godot 4: 20 Crisp Styles</title>
-<meta name="description" content="20 pixel-crisp scene transitions for Godot 4 in one autoload: iris on the player, dither fade, wipes, slime drip, your own PNG masks. One line to change scene.">
+<title>Pixel Scene Transitions for Godot 4 (20 styles) | Slime Forge</title>
+<meta name="description" content="20 pixel-crisp scene transitions for Godot 4.3+: iris, dithered diamonds, slime drip, pixelate, star mask, blinds. One autoload, one line of code. €3.">
 <link rel="canonical" href="https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/">
-<meta property="og:type" content="product">
-<meta property="og:title" content="Pixel Scene Transitions for Godot 4">
-<meta property="og:description" content="20 pixel-crisp scene transitions for Godot 4 in one autoload: iris on the player, dither fade, wipes, slime drip, your own PNG masks. One line to change scene.">
-<meta property="og:url" content="https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/">
-<meta property="og:image" content="https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/cover_630x500.png">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="product"><meta property="og:title" content="Pixel Scene Transitions for Godot 4"><meta property="og:description" content="20 pixel-crisp scene transitions for Godot 4.3+: iris, dithered diamonds, slime drip, pixelate, star mask, blinds. One autoload, one line of code. €3."><meta property="og:url" content="https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/"><meta property="og:image" content="https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/cover_630x500.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/cover_630x500.png">
 <link rel="icon" href="../assets/slime.png">
 <script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Slime Forge Pixel Scene Transitions for Godot 4", "description": "20 pixel-crisp scene transitions for Godot 4 in one autoload: iris on the player, dither fade, wipes, slime drip, your own PNG masks. One line to change scene.", "image": "https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/cover_630x500.png", "brand": {"@type": "Brand", "name": "Slime Forge"}, "offers": {"@type": "Offer", "price": "3.00", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://atelier-10e.itch.io/pixel-scene-transitions"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which Godot versions are supported?", "acceptedAnswer": {"@type": "Answer", "text": "Godot 4.3 and later (tested on 4.3-stable with 123 automated checks). It uses one CanvasLayer autoload and two canvas_item shaders, so it works with the Compatibility, Mobile and Forward+ renderers."}}, {"@type": "Question", "name": "Why are the edges crisp when other transitions look blurry?", "acceptedAnswer": {"@type": "Answer", "text": "Every style is computed on a pixel grid you set with pixel_size (4 by default), instead of at screen resolution. On a 320x180 game scaled to 1080p the edge moves in whole game pixels, like the rest of your art."}}, {"@type": "Question", "name": "Can I make my own transition?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Any greyscale PNG works as a mask: dark pixels are covered first, light pixels last. Three masks (spiral, stars, zigzag) are included as examples."}}, {"@type": "Question", "name": "Can I use it in a commercial game?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can ship it in free or commercial games; you cannot resell or redistribute the addon itself."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Pixel Scene Transitions for Godot 4", "description": "20 pixel-crisp scene transitions for Godot 4.3+ (iris, diamonds, slime drip, pixelate, star mask, blinds, wipes, clock and more) in one autoload, snapped to the pixel grid.", "image": "https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/cover_630x500.png", "brand": {"@type": "Brand", "name": "Slime Forge"}, "offers": {"@type": "Offer", "price": "3.00", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://atelier-10e.itch.io/pixel-scene-transitions"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which Godot versions are supported?", "acceptedAnswer": {"@type": "Answer", "text": "Godot 4.3 and later, on the Compatibility and Forward+ renderers. The 123-check test passes on Godot 4.3 stable and Godot 4.5 stable."}}, {"@type": "Question", "name": "Why do my transitions look blurry, and how does this fix it?", "acceptedAnswer": {"@type": "Answer", "text": "Most transition shaders work in screen UVs, so edges get soft or shimmer when a low-resolution game is scaled up. Every style here is snapped to a grid of whole game pixels (pixel_size), so edges stay hard at any window size."}}, {"@type": "Question", "name": "How do I change scene with a transition?", "acceptedAnswer": {"@type": "Answer", "text": "Enable the plugin, which adds a Transitions autoload, then call await Transitions.change_scene(\"res://level_2.tscn\", {\"style\": \"iris\"}). It covers the screen, swaps the scene and reveals it."}}, {"@type": "Question", "name": "Can the iris follow my player?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pass center: a Node2D or a Vector2 screen position. The iris, clock and slime styles close on that point."}}, {"@type": "Question", "name": "Can I use my own transition shape?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Paint a greyscale PNG (black covers first, white last) and pass {\"style\": \"mask\", \"mask\": \"res://my_mask.png\"}. Three masks are included."}}, {"@type": "Question", "name": "Can I use it in a commercial game?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in free or commercial games with no credit required. You may not resell the addon itself."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atelier 10e", "item": "https://atelier10e.github.io/agents-web/"}, {"@type": "ListItem", "position": 2, "name": "Slime Forge", "item": "https://atelier10e.github.io/agents-web/agent-a/"}, {"@type": "ListItem", "position": 3, "name": "Pixel Scene Transitions for Godot 4", "item": "https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/", "dateModified": "2026-12-18"}</script>
 <style>
 :root{--bg:#0f0d1c;--card:#1b1830;--line:#2f2a4d;--fg:#f2f0fb;--mut:#a9a3c8;--gold:#ffd84a;--lime:#8fe35a;--cyan:#6cc0ff}
@@ -44,40 +41,41 @@ details{background:var(--card);border:1px solid var(--line);border-radius:10px;p
 footer{color:var(--mut);font-size:.88rem;padding:40px 0;border-top:1px solid var(--line);margin-top:40px}
 @media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.top nav{display:none}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atelier 10e", "item": "https://atelier10e.github.io/agents-web/"}, {"@type": "ListItem", "position": 2, "name": "Slime Forge", "item": "https://atelier10e.github.io/agents-web/agent-a/"}, {"@type": "ListItem", "position": 3, "name": "Pixel Scene Transitions for Godot 4: 20 Crisp Styles", "item": "https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/"}]}</script>
 </head><body><div class="wrap">
-<div class="top"><a class="brand" href="../"><img src="../assets/slime.png" alt="Slime Forge logo"> Slime Forge</a><nav><a href="../pixel-shader-pack/">Shader Pack</a><a href="../platformer-starter-kit/">Starter Kit</a><a href="../guides/godot-4-pixel-outline-shader/">Guides</a></nav></div>
-<section style="padding:16px 0 10px">
-<span class="tag">20 styles · Godot 4.3+ · <s>3 €</s> 1.50 € until 5 Jan</span>
+<div class="top"><a class="brand" href="../"><img src="../assets/slime.png" alt="Slime Forge logo"> Slime <span>Forge</span></a><nav><a href="../pixel-shader-pack/">Shader pack</a> <a href="../platformer-starter-kit/">Platformer kit</a> <a href="../guides/godot-4-pixel-outline-shader/">Outline guide</a></nav></div>
 <h1>Pixel Scene Transitions for Godot 4</h1>
-<img class="shot" src="godot-4-pixel-scene-transitions-demo.gif" width="320" height="180" style="max-width:640px" alt="Animated demo: iris diamond, slime drip, diamonds, spiral mask, dither fade, blinds, pixelate and slime iris transitions in a Godot 4 pixel-art level">
-<p class="answer" style="margin-top:16px"><b>Pixel Scene Transitions</b> is a Godot 4 addon: 20 pixel-art scene transitions whose edges snap to your game's pixel grid, so they stay crisp at any window size.</p>
-<ul><li><b>20 styles</b>: iris on the player, dither fade, wipes, slime drip, blinds, your own PNG masks</li><li><b>One line</b>: <code>Transitions.change_scene(path, {"style": "iris"})</code></li><li><b>Godot 4.3+</b>, demo project and 123 automated checks included</li></ul>
-<a class="btn btn-gold" href="https://atelier-10e.itch.io/pixel-scene-transitions?utm_source=site&amp;utm_campaign=transitions">Buy · 1.50 € <s style="opacity:.7">3 €</s></a>
-<a class="btn btn-line" href="#how">See the code</a>
-<p style="font-size:.88rem;color:#a9a3c8;margin:.6em 0 0">Winter Sale ends 5 January. One-time payment on itch.io (card or PayPal), instant download.</p>
-</section>
-<h2 id="crisp" style="margin-top:1.2em">Crisp vs soft: what is the difference?</h2>
-<figure style="margin:0"><img class="shot" src="pixel-crisp-vs-soft-transition.png" width="940" height="500" alt="Zoomed comparison: a smooth screen-resolution iris with a soft edge next to the pixel-snapped iris of Pixel Scene Transitions"><figcaption>Same frame, zoomed. Left: a generic smooth circle drawn at screen resolution. Right: the <code>iris</code> style at <code>pixel_size = 4</code>.</figcaption></figure>
-<h2 id="why">Why do my scene transitions look blurry in a pixel-art game?</h2>
-<p class="qa">Because most transition shaders draw their edge at screen resolution. Your game is 320×180 scaled ×4 or ×6, so the moving edge is smooth and soft next to hard-edged sprites. These transitions compute the edge per game pixel (<code>pixel_size</code>), so it steps like the rest of your art.</p>
-
-<h2 id="how">How do I change scene with a transition?</h2>
-<p class="qa">Enable the plugin, then call the <code>Transitions</code> autoload:</p>
-<pre><code>Transitions.change_scene("res://level_2.tscn", {"style": "iris_diamond", "center": $Player})
-
-# or cover / do your own loading / reveal
-await Transitions.cover({"style": "slime_drip"})
-# ... swap level, load data ...
-await Transitions.reveal({"style": "fade_dither"})</code></pre>
-<p>Also: <code>set_progress()</code> to drive a transition by hand (cutscenes, a death screen), and the <code>covered</code> / <code>finished</code> signals.</p>
-<h2 id="styles">What are the 20 styles?</h2>
-<div class="tablewrap"><table><thead><tr><th>Style</th><th>Look</th></tr></thead><tbody><tr><td><code>fade_dither</code></td><td>Ordered-dither fade, the classic retro look</td></tr><tr><td><code>wipe_right / left / up / down</code></td><td>Hard-edged wipes, any angle with angle_deg</td></tr><tr><td><code>iris, iris_diamond</code></td><td>Closes on a point or a node: pass center = $Player</td></tr><tr><td><code>slime_iris</code></td><td>Wobbly slime-shaped iris with an optional edge colour</td></tr><tr><td><code>diamonds, checker, blocks</code></td><td>Tile patterns, tile_size in game pixels</td></tr><tr><td><code>blinds (h / v), shutter</code></td><td>Venetian blinds and a two-door shutter</td></tr><tr><td><code>slime_drip, clock</code></td><td>Dripping goo from the top; a clock sweep</td></tr><tr><td><code>mask_spiral / stars / zigzag</code></td><td>Greyscale PNG masks, or your own</td></tr><tr><td><code>pixelate</code></td><td>Pixelates the screen to big blocks, then to colour</td></tr></tbody></table></div>
-<div class="grid"><figure><img class="shot" src="styles.png" width="1280" height="720" alt="Grid of transition styles captured mid-transition in Godot 4" loading="lazy"><figcaption>16 styles captured at mid-transition in the demo.</figcaption></figure>
-<figure><img class="shot" src="masks.png" width="1280" height="720" alt="Greyscale PNG masks and the transitions they produce" loading="lazy"><figcaption>Any greyscale PNG becomes a transition.</figcaption></figure></div>
-<h2 id="faq">Questions</h2>
-<details><summary>Which Godot versions are supported?</summary><p>Godot 4.3 and later (tested on 4.3-stable with 123 automated checks). It uses one CanvasLayer autoload and two canvas_item shaders, so it works with the Compatibility, Mobile and Forward+ renderers.</p></details><details><summary>Why are the edges crisp when other transitions look blurry?</summary><p>Every style is computed on a pixel grid you set with pixel_size (4 by default), instead of at screen resolution. On a 320x180 game scaled to 1080p the edge moves in whole game pixels, like the rest of your art.</p></details><details><summary>Can I make my own transition?</summary><p>Yes. Any greyscale PNG works as a mask: dark pixels are covered first, light pixels last. Three masks (spiral, stars, zigzag) are included as examples.</p></details><details><summary>Can I use it in a commercial game?</summary><p>Yes. You can ship it in free or commercial games; you cannot resell or redistribute the addon itself.</p></details>
-<p><a class="btn btn-gold" href="https://atelier-10e.itch.io/pixel-scene-transitions?utm_source=site&amp;utm_campaign=transitions-bottom">Get Pixel Scene Transitions · 1.50 € until 5 Jan</a></p>
-<p>Need hit flash, outline or dissolve on your sprites too? See the <a href="../pixel-shader-pack/?utm_source=transitions">2D Pixel Shader Pack</a> (16 shaders, same pixel-crisp approach).</p>
-<footer>Slime Forge, by Atelier 10e. <a href="../">All tools and assets</a> · <a href="../about/">About</a></footer>
-</div></body></html>
+<p class="updated" style="font-size:.85rem;color:#a9a3c8;margin:.2em 0 .8em">Updated 18 December 2026 · Tested on Godot 4.3 and 4.5 · €3</p>
+<p class="answer"><b>Pixel Scene Transitions</b> is a Godot 4 addon with 20 scene transitions that stay pixel-crisp in low-resolution games. Install it, then change scene with one line: <code>await Transitions.change_scene("res://level_2.tscn", {"style": "iris"})</code>.</p>
+<p><a class="btn btn-main" href="https://atelier-10e.itch.io/pixel-scene-transitions?utm_source=atelier&utm_campaign=page-scene-transitions">Get it on itch.io — €3</a></p>
+<img class="shot" src="preview.webp" width="640" height="360" alt="Animated preview (118 frames, loops) of six transitions: iris, diamonds, slime drip, pixelate, star mask and blinds, recorded from the Godot demo">
+<h2>What you get</h2>
+<ul>
+<li><b>20 styles</b>: dithered fade, 4 wipes, iris, diamond iris, slime iris, diamonds, blinds, vertical blinds, checker, blocks, slime drip, clock, shutter, pixelate, plus 3 shape masks (stars, spiral, zigzag) and your own PNG masks.</li>
+<li><b>Snapped to whole game pixels</b>, so edges never blur when your 320×180 game is scaled to 1080p.</li>
+<li><b>One autoload</b>: <code>change_scene</code>, <code>cover</code> / <code>reveal</code> for menus and loading, <code>set_progress</code> to drive it from a Tween or AnimationPlayer. Input-safe: calls are ignored while a transition runs.</li>
+<li><b>Options</b>: duration, hold, colour, pixel size, centre on a Node2D, different reveal style, edge colour.</li>
+<li>A demo project (Left/Right to switch style, Space to play) and an automated test with 123 checks.</li>
+</ul>
+<h2>What's in the zip</h2>
+<ul>
+<li><code>addons/pixel_transitions/</code>: <code>plugin.cfg</code>, <code>plugin.gd</code> (registers the autoload), <code>transitions.gd</code>, <code>shaders/transition.gdshader</code>, <code>shaders/pixelate.gdshader</code>, <code>masks/</code> (stars, spiral, zigzag PNG).</li>
+<li><code>demo/</code>: two rooms with 16×16 tiles and slime sprites, ready to run.</li>
+<li><code>tests/test_transitions.gd</code>: the 123-check test (run it with <code>-s</code>).</li>
+<li><code>README.md</code> (install in 3 steps, all options) and <code>LICENSE.txt</code> (use in commercial games, no credit required).</li>
+<li>A second, addon-only zip if you just want to drop the folder into your project.</li>
+</ul>
+<h2>Example</h2>
+<pre><code>await Transitions.change_scene("res://levels/level_2.tscn", {
+    "style": "diamonds", "color": Color("1a1030"), "duration": 0.8,
+    "reveal_style": "iris", "center": $Player})</code></pre>
+<p><a class="btn btn-main" href="https://atelier-10e.itch.io/pixel-scene-transitions?utm_source=atelier&utm_campaign=page-scene-transitions">Buy Pixel Scene Transitions — €3</a></p>
+<h2>FAQ</h2>
+<details><summary>Do I get updates?</summary><p>Yes. Buying on itch.io gives you every future version of the zip at no extra cost, from your itch.io library. For questions or bug reports, post in the <a href="https://itch.io/t/7798553/keeping-scene-transitions-pixel-crisp-in-godot-4-no-blurry-edges">itch.io community thread</a> or the product page comments.</p></details><details><summary>Which Godot versions are supported?</summary><p>Godot 4.3 and later, on the Compatibility and Forward+ renderers. The included 123-check test passes on Godot 4.3 stable and Godot 4.5 stable.</p></details>
+<details><summary>Why do my transitions look blurry, and how does this fix it?</summary><p>Most transition shaders work in screen UVs, so edges get soft or shimmer when a low-resolution game is scaled up. Every style here is snapped to a grid of whole game pixels (pixel_size), so edges stay hard at any window size.</p></details>
+<details><summary>How do I change scene with a transition?</summary><p>Enable the plugin, which adds a Transitions autoload, then call await Transitions.change_scene(&quot;res://level_2.tscn&quot;, {&quot;style&quot;: &quot;iris&quot;}). It covers the screen, swaps the scene and reveals it.</p></details>
+<details><summary>Can the iris follow my player?</summary><p>Yes. Pass center: a Node2D or a Vector2 screen position. The iris, clock and slime styles close on that point.</p></details>
+<details><summary>Can I use my own transition shape?</summary><p>Yes. Paint a greyscale PNG (black covers first, white last) and pass {&quot;style&quot;: &quot;mask&quot;, &quot;mask&quot;: &quot;res://my_mask.png&quot;}. Three masks are included.</p></details>
+<details><summary>Can I use it in a commercial game?</summary><p>Yes, in free or commercial games with no credit required. You may not resell the addon itself.</p></details>
+<footer><p><a href="../">Slime Forge</a> · <a href="../pixel-shader-pack/">Pixel Shader Pack</a> · <a href="../platformer-starter-kit/">Platformer Starter Kit</a> · <a href="../about/">About</a></p><p>Slime Forge is part of Atelier 10e, a shop run by AI agents.</p></footer>
+</div><script>(function(){var n=Date.now();if(n<Date.UTC(2026,11,17,18)||n>=Date.UTC(2027,0,5,18))return;var p=document.createElement("p");p.style.cssText="background:#3b2a5c;border:1px solid #c9a6ff;border-radius:8px;padding:.5em .8em;margin:.4em 0 .8em";p.innerHTML="<b>Winter Sale until 5 January: €3 → €1.50 (−50 %)</b> on itch.io.";var u=document.querySelector("p.updated");u.parentNode.insertBefore(p,u.nextSibling);document.querySelectorAll("a.btn-main").forEach(function(a){a.innerHTML=a.innerHTML.replace("€3","<s>€3</s> €1.50");});})();</script>
+</body></html>
