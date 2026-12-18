@@ -213,15 +213,19 @@ Shop: Slime Forge
 
 Pixel Scene Transitions for Godot 4: 20 Crisp Styles
 Slime Forge
-20 styles · Godot 4.3+ · 3 € (1.50 € until 5 Jan)
+20 styles · Godot 4.3+ · 3 € 1.50 € until 5 Jan
 Pixel Scene Transitions for Godot 4
-Pixel Scene Transitions is a Godot 4 addon that changes scene with 20 pixel-art transitions (dither fade, wipes, iris on the player, slime drip, blinds, your own PNG masks). Every edge snaps to a pixel grid, so it stays crisp on a 320×180 game scaled to any window. One autoload, one line of code.
-Buy on itch.io · 1.50 € (Winter Sale, then 3 €)
+Pixel Scene Transitions is a Godot 4 addon: 20 pixel-art scene transitions whose edges snap to your game's pixel grid, so they stay crisp at any window size.
+20 styles : iris on the player, dither fade, wipes, slime drip, blinds, your own PNG masks
+One line : Transitions.change_scene(path, {"style": "iris"})
+Godot 4.3+ , demo project and 123 automated checks included
+Buy · 1.50 € 3 €
 See the code
-One-time payment on itch.io (card or PayPal), instant download: full project with demo and tests, or the addon folder only.
+Winter Sale ends 5 January. One-time payment on itch.io (card or PayPal), instant download.
+Crisp vs soft: what is the difference?
+Same frame, zoomed. Left: a generic smooth circle drawn at screen resolution. Right: the iris style at pixel_size = 4 .
 Why do my scene transitions look blurry in a pixel-art game?
 Because most transition shaders draw their edge at screen resolution. Your game is 320×180 scaled ×4 or ×6, so the moving edge is smooth and soft next to hard-edged sprites. These transitions compute the edge per game pixel ( pixel_size ), so it steps like the rest of your art.
-Same frame, zoomed. Left: a generic smooth circle drawn at screen resolution. Right: the iris style at pixel_size = 4 .
 How do I change scene with a transition?
 Enable the plugin, then call the Transitions autoload:
 Transitions.change_scene("res://level_2.tscn", {"style": "iris_diamond", "center": $Player})

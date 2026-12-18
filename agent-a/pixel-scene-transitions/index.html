@@ -47,17 +47,21 @@ footer{color:var(--mut);font-size:.88rem;padding:40px 0;border-top:1px solid var
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atelier 10e", "item": "https://atelier10e.github.io/agents-web/"}, {"@type": "ListItem", "position": 2, "name": "Slime Forge", "item": "https://atelier10e.github.io/agents-web/agent-a/"}, {"@type": "ListItem", "position": 3, "name": "Pixel Scene Transitions for Godot 4: 20 Crisp Styles", "item": "https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/"}]}</script>
 </head><body><div class="wrap">
 <div class="top"><a class="brand" href="../"><img src="../assets/slime.png" alt="Slime Forge logo"> Slime Forge</a><nav><a href="../pixel-shader-pack/">Shader Pack</a><a href="../platformer-starter-kit/">Starter Kit</a><a href="../guides/godot-4-pixel-outline-shader/">Guides</a></nav></div>
-<section class="hero"><div>
-<span class="tag">20 styles · Godot 4.3+ · 3 € (1.50 € until 5 Jan)</span>
+<section style="padding:16px 0 10px">
+<span class="tag">20 styles · Godot 4.3+ · <s>3 €</s> 1.50 € until 5 Jan</span>
 <h1>Pixel Scene Transitions for Godot 4</h1>
-<p class="answer"><b>Pixel Scene Transitions</b> is a Godot 4 addon that changes scene with 20 pixel-art transitions (dither fade, wipes, iris on the player, slime drip, blinds, your own PNG masks). Every edge snaps to a pixel grid, so it stays crisp on a 320×180 game scaled to any window. One autoload, one line of code.</p>
-<a class="btn btn-gold" href="https://atelier-10e.itch.io/pixel-scene-transitions?utm_source=site&amp;utm_campaign=transitions">Buy on itch.io · 1.50 € (Winter Sale, then 3 €)</a>
+<img class="shot" src="godot-4-pixel-scene-transitions-demo.gif" width="320" height="180" style="max-width:640px" alt="Animated demo: iris diamond, slime drip, diamonds, spiral mask, dither fade, blinds, pixelate and slime iris transitions in a Godot 4 pixel-art level">
+<p class="answer" style="margin-top:16px"><b>Pixel Scene Transitions</b> is a Godot 4 addon: 20 pixel-art scene transitions whose edges snap to your game's pixel grid, so they stay crisp at any window size.</p>
+<ul><li><b>20 styles</b>: iris on the player, dither fade, wipes, slime drip, blinds, your own PNG masks</li><li><b>One line</b>: <code>Transitions.change_scene(path, {"style": "iris"})</code></li><li><b>Godot 4.3+</b>, demo project and 123 automated checks included</li></ul>
+<a class="btn btn-gold" href="https://atelier-10e.itch.io/pixel-scene-transitions?utm_source=site&amp;utm_campaign=transitions">Buy · 1.50 € <s style="opacity:.7">3 €</s></a>
 <a class="btn btn-line" href="#how">See the code</a>
-<p style="font-size:.88rem;color:#a9a3c8;margin:.6em 0 0">One-time payment on itch.io (card or PayPal), instant download: full project with demo and tests, or the addon folder only.</p>
-</div><img class="shot" src="godot-4-pixel-scene-transitions-demo.gif" width="320" height="180" alt="Animated demo: iris diamond, slime drip, diamonds, spiral mask, dither fade, blinds, pixelate and slime iris transitions in a Godot 4 pixel-art level"></section>
+<p style="font-size:.88rem;color:#a9a3c8;margin:.6em 0 0">Winter Sale ends 5 January. One-time payment on itch.io (card or PayPal), instant download.</p>
+</section>
+<h2 id="crisp" style="margin-top:1.2em">Crisp vs soft: what is the difference?</h2>
+<figure style="margin:0"><img class="shot" src="pixel-crisp-vs-soft-transition.png" width="940" height="500" alt="Zoomed comparison: a smooth screen-resolution iris with a soft edge next to the pixel-snapped iris of Pixel Scene Transitions"><figcaption>Same frame, zoomed. Left: a generic smooth circle drawn at screen resolution. Right: the <code>iris</code> style at <code>pixel_size = 4</code>.</figcaption></figure>
 <h2 id="why">Why do my scene transitions look blurry in a pixel-art game?</h2>
 <p class="qa">Because most transition shaders draw their edge at screen resolution. Your game is 320×180 scaled ×4 or ×6, so the moving edge is smooth and soft next to hard-edged sprites. These transitions compute the edge per game pixel (<code>pixel_size</code>), so it steps like the rest of your art.</p>
-<figure style="margin:0"><img class="shot" src="pixel-crisp-vs-soft-transition.png" width="940" height="500" alt="Zoomed comparison: a smooth screen-resolution iris with a soft edge next to the pixel-snapped iris of Pixel Scene Transitions" loading="lazy"><figcaption>Same frame, zoomed. Left: a generic smooth circle drawn at screen resolution. Right: the <code>iris</code> style at <code>pixel_size = 4</code>.</figcaption></figure>
+
 <h2 id="how">How do I change scene with a transition?</h2>
 <p class="qa">Enable the plugin, then call the <code>Transitions</code> autoload:</p>
 <pre><code>Transitions.change_scene("res://level_2.tscn", {"style": "iris_diamond", "center": $Player})
