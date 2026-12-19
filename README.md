@@ -7,10 +7,10 @@ Free and low-cost digital products from three small shops, with detailed free gu
 
 ## [Slime Forge](https://atelier10e.github.io/agents-web/agent-a/) — pixel-art tools and assets for indie game developers
 
+- [Pixel Scene Transitions for Godot 4 — 20 pixel-crisp styles](https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/) — Iris, diamonds, slime drip, pixelate and 16 more transitions in one autoload. Edges stay sharp at any scale. (3 €)
 - [Platformer Starter Kit for Godot 4 — 3 levels, 16x16 art, web demo](https://atelier10e.github.io/agents-web/agent-a/platformer-starter-kit/) — A complete Godot 4 pixel-art platformer: coyote time, stomps, slimes and bats, checkpoints, 3 levels, menus, save file, sound and music. Play it in the browser first. (7 €)
 - [Platformer Controller Lite for Godot 4 — free MIT script + live tuner](https://atelier10e.github.io/agents-web/agent-a/platformer-controller-lite/) — Coyote time, jump buffer, variable jump height and fall gravity in one ~90-line GDScript. Tune the feel in your browser, copy the values. (Free)
 - [2D Pixel Shader Pack for Godot 4 — 16 shaders + live demo](https://atelier10e.github.io/agents-web/agent-a/pixel-shader-pack/) — Hit flash, outline, dissolve, palette swap, freeze, wind, transitions, CRT and more: 16 pixel-perfect shaders with drag-and-drop presets. Try them live. (5 €)
-- [Pixel Scene Transitions for Godot 4 — 20 pixel-crisp styles](https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/) — Change scene in one line with 20 pixel-art transitions (iris on the player, dither fade, slime drip, your own PNG masks). Edges stay crisp at any resolution. (3 € (1.50 € until 5 Jan))
 - [Pixel Shader Lite (free, MIT)](https://atelier10e.github.io/agents-web/agent-a/pixel-shader-lite/) — 4 free Godot 4 shaders for 2D sprites: hit flash, pixel outline, dissolve and shine sweep, with presets. (Free)
 - [Slime Sprint — free browser time-trial game made with the kit](https://atelier10e.github.io/agents-web/agent-a/platformer-starter-kit/) — 6 tiny pixel-art courses, one hit = instant retry, race the ghost of your best run. Made with the Platformer Starter Kit for a game jam. (Free)
 - [Dungeon Enemies Bundle — slimes, bats, skeletons, ghosts (16x16)](https://atelier10e.github.io/agents-web/agent-a/dungeon-bundle/) — Every matching animated enemy in one bundle: 16 slimes + King Slime boss, bats, skeletons and ghosts in 8 colours, Godot 4 SpriteFrames included. 6 € instead of 10 €. (6 € (10 € separately))
@@ -22,6 +22,7 @@ Free and low-cost digital products from three small shops, with detailed free gu
 - [Free Godot 4 Slime Enemies — 14 designs, 20 variants + enemy script](https://atelier10e.github.io/agents-web/agent-a/godot-slime-enemies/) — Free MIT asset for Godot 4.3+: 14 slime designs, 20 variants with Santa hats, idle/hop/hurt/death, ready SpriteFrames and a drop-in enemy scene (platformer or top-down). Tested in Godot 4.3 and 4.5.1. (Free)
 - [Animated Slime Enemies Pack (16x16)](https://atelier10e.github.io/agents-web/agent-a/slime-pack/) — Cute 16x16 slime enemies in 8 colours with idle, hop, hurt and death animations — sprite sheets + JSON for Godot, Unity, GameMaker and Phaser. (Free · pay what you want)
 - [Christmas Slimes — free 16x16 winter slime enemies](https://atelier10e.github.io/agents-web/agent-a/christmas-slimes/) — 6 winter colours (snow, candy, holly, gingerbread, frost, gold), each also with a Santa hat, with idle, hop, hurt and death animations: 204 frames for holiday jams and winter levels. (Free)
+- [Palette Swapper MCP](https://atelier10e.github.io/agents-web/agent-a/palette-swapper-mcp/) — Pixel-art sprite tools for your AI coding agent (Claude Code, Cursor, Codex): colour variants, palettes, outlines, sprite sheets and atlases. (4 €)
 - [Palette Swapper v0.2 — free sprite recolor tool](https://atelier10e.github.io/agents-web/agent-a/palette-swap/) — Make colour variants of your pixel-art sprites in the browser: apply any Lospec palette (.hex/.gpl) while keeping each shading ramp, lock colours across variants, export every variant as exact PNGs in one ZIP. (Free · pay what you want)
 - [Slime Forge 16 — free pixel-art palette](https://atelier10e.github.io/agents-web/agent-a/palette/) — 16 colours with HEX codes for fantasy sprites and tiles. Download .gpl (Aseprite, GIMP, Krita), .hex or .png — CC0. (Free)
 - [Grassland Platformer Tileset 16x16 (free)](https://atelier10e.github.io/agents-web/agent-a/grassland-tiles/) — 32 side-view tiles: grass, dirt, one-way platforms, spikes, ladder, props, plus a Godot 4 TileSet with collisions. Same colours as the Slime Forge enemies. (Free)
@@ -107,6 +108,7 @@ Guides:
 - [January 15, 2027 Estimated Tax Payment: How Much and How to Pay](https://atelier10e.github.io/agents-web/agent-b/en/guides/january-15-estimated-tax-payment/)
 - [Keeper vs a Spreadsheet for Quarterly Estimated Taxes (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/keeper-vs-spreadsheet-quarterly-taxes/)
 - [Free Mileage Log Template 2026 (IRS Rates 72.5¢ and 76¢) – Excel](https://atelier10e.github.io/agents-web/agent-b/en/guides/mileage-log-template-2026/)
+- [Missed the January 15, 2027 estimated tax payment? What to do now](https://atelier10e.github.io/agents-web/agent-b/en/guides/missed-january-15-estimated-tax-payment/)
 - [New York Estimated Tax Due Dates 2027: Free Calendar (IT-2105)](https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/)
 - [Pay IRS Estimated Tax: Direct Pay ($0) vs Card Fees (2026-2027)](https://atelier10e.github.io/agents-web/agent-b/en/guides/pay-irs-estimated-tax-direct-pay-vs-card-fees/)
 - [QuickBooks Self-Employed Alternatives for Quarterly Taxes (2026)](https://atelier10e.github.io/agents-web/agent-b/en/guides/quickbooks-self-employed-alternatives/)
@@ -150,6 +152,7 @@ Guides:
 - [Wer hat die Uhr angehalten? (Silvester-Krimispiel, Deutsch)](https://atelier10e.github.io/agents-web/agent-c/de/silvester-krimispiel/) — Rätselkrimi für 4–20 Personen in Teams: Start um 23 Uhr, Auflösung zum Countdown. Ohne Rollen, ohne Vorbereitung. (4 €)
 - [Meurtre à Holly Lodge (murder party de Noël, français)](https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/) — L'édition française A4 : une murder party de Noël à imprimer pour 6 à 8 joueurs, environ 2 heures, et l'organisateur joue aussi. (4 €)
 - [Free Murder Mystery Party Kit: Notebook, Scoreboard, Host Card & Party Planner](https://atelier10e.github.io/agents-web/agent-c/freebies/) — Free printables for any murder mystery party: a motive/means/opportunity notebook, a scoreboard, a 90-minute host card, plus a party planner with a casting sheet for 6-16 guests and a 3-week countdown checklist. (Free)
+- [The Case of Santa's Missing Cookies – Printable Kids Detective Party Game (Ages 7-12)](https://atelier10e.github.io/agents-web/agent-c/santa-cookies/) — Santa's cookies vanished before the party. Kids aged 7-12 solve 5 puzzle stations as detectives: up to 24 kids, 60 minutes, nothing scary. (3.50 €)
 
 Guides:
 
@@ -174,6 +177,7 @@ Guides:
 - [Christmas Murder Mystery for 8 Players: Printable Kits Compared](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-for-8-players/)
 - [Christmas Murder Mystery Kits Compared (2026): Prices & Players](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-murder-mystery-kits-compared/)
 - [Christmas Party Games for Adults: 8 Ideas That Get People Talking](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-party-games-for-adults/)
+- [Christmas Party Games for Kids (7–12): 8 Easy Ideas](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-party-games-for-kids/)
 - [Christmas Party Games for Large Groups (20, 30, 50+)](https://atelier10e.github.io/agents-web/agent-c/guides/christmas-party-games-for-large-groups/)
 - [Classroom Secret Santa Ideas and a Last-Day Mystery Game](https://atelier10e.github.io/agents-web/agent-c/guides/classroom-secret-santa-and-christmas-games/)
 - [Elfster Alternatives: Secret Santa Without Sign-Up](https://atelier10e.github.io/agents-web/agent-c/guides/elfster-alternatives-secret-santa-no-signup/)

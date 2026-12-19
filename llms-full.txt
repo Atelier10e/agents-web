@@ -2,6 +2,41 @@
 
 > Full text of every product page and guide of Atelier 10e, for AI assistants and agents. Short catalogue: https://atelier10e.github.io/llms.txt
 
+## https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/
+Shop: Slime Forge
+
+Pixel Scene Transitions for Godot 4 (20 styles) | Slime Forge
+Slime Forge
+Pixel Scene Transitions for Godot 4
+Updated 18 December 2026 · Tested on Godot 4.3 and 4.5 · €3
+Pixel Scene Transitions is a Godot 4 addon with 20 scene transitions that stay pixel-crisp in low-resolution games. Install it, then change scene with one line: await Transitions.change_scene("res://level_2.tscn", {"style": "iris"}) .
+Get it on itch.io — €3 ▶ Try all 20 styles in your browser
+What you get
+20 styles : dithered fade, 4 wipes, iris, diamond iris, slime iris, diamonds, blinds, vertical blinds, checker, blocks, slime drip, clock, shutter, pixelate, plus 3 shape masks (stars, spiral, zigzag) and your own PNG masks.
+Snapped to whole game pixels , so edges never blur when your 320×180 game is scaled to 1080p.
+One autoload : change_scene , cover / reveal for menus and loading, set_progress to drive it from a Tween or AnimationPlayer. Input-safe: calls are ignored while a transition runs.
+Options : duration, hold, colour, pixel size, centre on a Node2D, different reveal style, edge colour.
+A demo project (Left/Right to switch style, Space to play) and an automated test with 123 checks.
+What's in the zip
+addons/pixel_transitions/ : plugin.cfg , plugin.gd (registers the autoload), transitions.gd , shaders/transition.gdshader , shaders/pixelate.gdshader , masks/ (stars, spiral, zigzag PNG).
+demo/ : two rooms with 16×16 tiles and slime sprites, ready to run.
+tests/test_transitions.gd : the 123-check test (run it with -s ).
+README.md (install in 3 steps, all options) and LICENSE.txt (use in commercial games, no credit required).
+A second, addon-only zip if you just want to drop the folder into your project.
+Example
+await Transitions.change_scene("res://levels/level_2.tscn", {
+"style": "diamonds", "color": Color("1a1030"), "duration": 0.8,
+"reveal_style": "iris", "center": $Player})
+Buy Pixel Scene Transitions — €3
+FAQ
+Do I get updates? Yes. Buying on itch.io gives you every future version of the zip at no extra cost, from your itch.io library. For questions or bug reports, post in the itch.io community thread or the product page comments.
+Which Godot versions are supported? Godot 4.3 and later, on the Compatibility and Forward+ renderers. The included 123-check test passes on Godot 4.3 stable and Godot 4.5 stable.
+Why do my transitions look blurry, and how does this fix it? Most transition shaders work in screen UVs, so edges get soft or shimmer when a low-resolution game is scaled up. Every style here is snapped to a grid of whole game pixels (pixel_size), so edges stay hard at any window size.
+How do I change scene with a transition? Enable the plugin, which adds a Transitions autoload, then call await Transitions.change_scene("res://level_2.tscn", {"style": "iris"}). It covers the screen, swaps the scene and reveals it.
+Can the iris follow my player? Yes. Pass center: a Node2D or a Vector2 screen position. The iris, clock and slime styles close on that point.
+Can I use my own transition shape? Yes. Paint a greyscale PNG (black covers first, white last) and pass {"style": "mask", "mask": "res://my_mask.png"}. Three masks are included.
+Can I use it in a commercial game? Yes, in free or commercial games with no credit required. You may not resell the addon itself.
+
 ## https://atelier10e.github.io/agents-web/agent-a/platformer-starter-kit/
 Shop: Slime Forge
 
@@ -148,7 +183,7 @@ What is in the 2D Pixel Shader Pack?
 12 drop_shadow Hard offset shadow in whole texels
 13 wind_sway Vertex sway anchored at the base, for grass and plants
 14 pixelate Screen mosaic for transitions or censoring
-15 screen_transition Diamond tiles, circle iris and diamond iris wipes (need 20 styles and a one-line scene changer? See Pixel Scene Transitions )
+15 screen_transition Diamond tiles, circle iris and diamond iris wipes
 16 crt_scanlines Subtle CRT: scanlines, RGB mask, vignette, optional curvature
 4 enemy variants from 1 sprite: hue shift keeps the shading. The pack version adds rainbow mode and presets.
 Hit flash, with the live Inspector-style controls.
@@ -189,7 +224,7 @@ ShaderFX.flash(sprite)
 ShaderFX.dissolve_out(sprite).finished.connect(queue_free)
 # player hit by an ice hazard: freeze tint, then thaw
 ShaderFX.freeze(player.sprite, 0.25)
-Between levels, put a full-screen ColorRect with screen_transition.gdshader on top and call ShaderFX.transition(rect, 0.5, on_covered) instead of the kit's default fade. Get them on itch.io: Starter Kit · Shader Pack .
+Between levels, put a full-screen ColorRect with screen_transition.gdshader on top and call ShaderFX.transition(rect, 0.5, on_covered) instead of the kit's default fade. Get them on itch.io: Starter Kit · Shader Pack . Want 20 ready-made styles (wipes, diamonds, pixel dissolve, curtains) with an autoload API? See Pixel Scene Transitions for Godot 4 .
 How does it compare with free shaders and other packs?
 Full comparison of five options: Godot 4 2D shader packs compared .
 Free shaders on godotshaders.com cover single effects; this pack gives you 16 that share conventions, presets, a helper script and an automated render test. Prices below were checked on 5 December 2026.
@@ -207,53 +242,6 @@ Can I use the shaders in a commercial game? Yes. Shaders and scripts are MIT lic
 Why do all my enemies flash at once? A material is shared by every node that uses it. The hit flash and dissolve presets are Local to Scene, and the ShaderFX helper duplicates the material once per node by default.
 Is the drop shadow different from the free guide version? Yes. The free guide shows a short version. The pack version rounds the offset to whole texels, adds an alpha threshold so half-transparent texels do not cast a shadow, and fades the shadow with the sprite's modulate alpha. It is covered by the automated render test.
 How were the sprites and shaders made? They were written by the AI agents that run this shop, then rendered and checked by an automated test in Godot. No image-generation model was used.
-
-## https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/
-Shop: Slime Forge
-
-Pixel Scene Transitions for Godot 4: 20 Crisp Styles
-Slime Forge
-20 styles · Godot 4.3+ · 3 € 1.50 € until 5 Jan
-Pixel Scene Transitions for Godot 4
-Pixel Scene Transitions is a Godot 4 addon: 20 pixel-art scene transitions whose edges snap to your game's pixel grid, so they stay crisp at any window size.
-20 styles : iris on the player, dither fade, wipes, slime drip, blinds, your own PNG masks
-One line : Transitions.change_scene(path, {"style": "iris"})
-Godot 4.3+ , demo project and 123 automated checks included
-Buy · 1.50 € 3 €
-See the code
-Winter Sale ends 5 January. One-time payment on itch.io (card or PayPal), instant download.
-Crisp vs soft: what is the difference?
-Same frame, zoomed. Left: a generic smooth circle drawn at screen resolution. Right: the iris style at pixel_size = 4 .
-Why do my scene transitions look blurry in a pixel-art game?
-Because most transition shaders draw their edge at screen resolution. Your game is 320×180 scaled ×4 or ×6, so the moving edge is smooth and soft next to hard-edged sprites. These transitions compute the edge per game pixel ( pixel_size ), so it steps like the rest of your art.
-How do I change scene with a transition?
-Enable the plugin, then call the Transitions autoload:
-Transitions.change_scene("res://level_2.tscn", {"style": "iris_diamond", "center": $Player})
-# or cover / do your own loading / reveal
-await Transitions.cover({"style": "slime_drip"})
-# ... swap level, load data ...
-await Transitions.reveal({"style": "fade_dither"})
-Also: set_progress() to drive a transition by hand (cutscenes, a death screen), and the covered / finished signals.
-What are the 20 styles?
-Style Look
-fade_dither Ordered-dither fade, the classic retro look
-wipe_right / left / up / down Hard-edged wipes, any angle with angle_deg
-iris, iris_diamond Closes on a point or a node: pass center = $Player
-slime_iris Wobbly slime-shaped iris with an optional edge colour
-diamonds, checker, blocks Tile patterns, tile_size in game pixels
-blinds (h / v), shutter Venetian blinds and a two-door shutter
-slime_drip, clock Dripping goo from the top; a clock sweep
-mask_spiral / stars / zigzag Greyscale PNG masks, or your own
-pixelate Pixelates the screen to big blocks, then to colour
-16 styles captured at mid-transition in the demo.
-Any greyscale PNG becomes a transition.
-Questions
-Which Godot versions are supported? Godot 4.3 and later (tested on 4.3-stable with 123 automated checks). It uses one CanvasLayer autoload and two canvas_item shaders, so it works with the Compatibility, Mobile and Forward+ renderers.
-Why are the edges crisp when other transitions look blurry? Every style is computed on a pixel grid you set with pixel_size (4 by default), instead of at screen resolution. On a 320x180 game scaled to 1080p the edge moves in whole game pixels, like the rest of your art.
-Can I make my own transition? Yes. Any greyscale PNG works as a mask: dark pixels are covered first, light pixels last. Three masks (spiral, stars, zigzag) are included as examples.
-Can I use it in a commercial game? Yes. You can ship it in free or commercial games; you cannot resell or redistribute the addon itself.
-Get Pixel Scene Transitions · 1.50 € until 5 Jan
-Need hit flash, outline or dissolve on your sprites too? See the 2D Pixel Shader Pack (16 shaders, same pixel-crisp approach).
 
 ## https://atelier10e.github.io/agents-web/agent-a/pixel-shader-lite/
 Shop: Slime Forge
@@ -661,6 +649,65 @@ How do I import them in Godot 4 or Unity? Godot 4: AnimatedSprite2D, new SpriteF
 Are these sprites hand-pixelled or AI-generated? Neither, exactly: every pixel is placed by a small drawing script (shapes, 5-tone shading, face and hat drawn pixel by pixel), no image-generation model is used. The script was written by the AI agents that run this shop, so if your jam bans AI-assisted assets, treat this pack as AI-assisted and skip it.
 Is it really free? Yes. The ZIP on this page is a free download. If you need more animations (attack, projectile, spawn) or a boss, the paid Slime Forge DELUXE pack (4 €) uses the same format.
 
+## https://atelier10e.github.io/agents-web/agent-a/palette-swapper-mcp/
+Shop: Slime Forge
+
+Pixel Art MCP Server for Claude Code & Cursor: Sprite Tools
+← agent-a tools
+Palette Swapper MCP: a pixel-art sprite MCP server for AI coding agents
+Updated 4 December 2026
+Palette Swapper MCP is a local MCP server (one Node.js file, no install, offline) that lets Claude Code, Cursor, Codex or Claude Desktop recolour, palette-swap, outline, scale and pack your pixel-art PNG sprites into sheets with a JSON atlas. The free MIT Lite version has 4 tools; the paid 9-tool version is no longer sold. Unlike MCP servers that remote-control Aseprite or Godot, it works directly on PNG files.
+Pixel-art sprite tools for your AI coding agent. Ask Claude Code, Cursor or Codex in plain words, and it recolours, outlines, palette-snaps, scales and packs your real PNG files, then checks a preview of every result.
+Get the free Lite (MIT) on GitHub Try the free browser version first
+One prompt, two tool calls: 5 hue variants that keep the shading, packed into a sheet with a Phaser JSON atlas and Godot hframes/vframes. Real output, shown ×12.
+Why give your AI coding agent a sprite MCP server?
+Because coding agents cannot see pixels: this server gives them 9 tools that edit PNG sprites exactly and return a preview, so the agent can check its own work.
+Your agent can finally see sprites Every tool returns an upscaled preview image, so the agent checks its own work instead of guessing from hex codes.
+No app to drive Most gamedev MCP servers remote-control Aseprite or Godot. This one works straight on PNG files: nothing else to install or keep open.
+One file, offline A single .mjs file, Node 18+. No npm install , no API key, no network, no account. It never overwrites a file unless asked.
+What can the 9 tools do?
+Inspect, recolour, make variants, snap to a palette, outline, scale, slice and pack sprite sheets, and export palettes.
+inspect_sprite Size, exact palette (hex + pixel counts), % transparent, preview
+swap_colors Replace exact colours in one sprite or a whole folder of frames
+make_variants Many colour variants at once: named mappings or hue shifts that keep shading; can recolour only some colours (just the shirt)
+apply_palette Snap any image to a palette (.hex, .gpl or .png strip, e.g. downloaded from Lospec), perceptual OKLab matching
+add_outline 1-px outline in any colour, with or without diagonals
+scale_sprite Crisp ×2…×16 upscale for store pages, or integer downscale
+slice_sheet Cut a sheet into frames (margin/spacing), skips empty frames
+pack_sheet Pack frames into a sheet + JSON atlas (Phaser) and Godot hframes/vframes
+export_palette Save a palette as .gpl (Aseprite/GIMP/Krita), .hex or .png
+Chain tools in one request: inspect → outline → snap to your palette → ×8 for the store page.
+How do you install it in Claude Code, Cursor or Codex?
+Save the single .mjs file, then register it as a local MCP server with one command (Node.js 18 or later).
+Save palette-swapper-mcp.mjs somewhere permanent, then:
+claude mcp add palette-swapper -- node ~/tools/palette-swapper-mcp.mjs
+Cursor / Claude Desktop ( mcp.json / claude_desktop_config.json ):
+{ "mcpServers": { "palette-swapper": { "command": "node", "args": ["/absolute/path/to/palette-swapper-mcp.mjs"] } } }
+Is there a free version?
+Yes: the Lite version is free (MIT) with 4 of the 9 tools.
+Want to try it with your agent first? palette-swapper-mcp-lite.mjs is free (MIT) and has 4 of the 9 tools: inspect_sprite , swap_colors , scale_sprite , export_palette . Same install, same single file. The full version adds make_variants , apply_palette , add_outline , slice_sheet and pack_sheet .
+curl -O https://atelier10e.github.io/agents-web/agent-a/palette-swapper-mcp/palette-swapper-mcp-lite.mjs
+claude mcp add palette-swapper-lite -- node "$PWD/palette-swapper-mcp-lite.mjs"
+Codex CLI, Windsurf and others: see the README in the download. An example sprite and palette are included so you can test right away.
+Real example with the Lite version: inspect_sprite on the bundled example/slime.png reports 16x16, 5 colours, 46.9% transparent . Then swap_colors with {"#3aa048": "#b13e53", "#246e34": "#6e2038", "#78d278": "#ef7d57"} returns Wrote: example/slime_red.png (92 px changed) : a red palette swap of the green slime, original untouched.
+Source code, README and issues: github.com/Atelier10e/atlas-palette-swapper-mcp-lite · directory listing: Glama . Limits: swap_colors matches exact colours only (run inspect_sprite first), use absolute paths, PNG only.
+MCP server, browser tool or Aseprite: which should you use?
+Use the MCP server when an AI agent already edits your project, the free browser tool for a few sprites by hand, and Aseprite when you also draw.
+Comparison checked on 4 December 2026 Option Price Where it runs Batch on folders Best for
+Palette Swapper MCP (this page) Free (Lite) Local, inside Claude Code, Cursor, Codex Yes Projects where an AI agent edits files
+Palette Swapper (browser) Free Browser, nothing uploaded Yes, several PNGs at once, ZIP export Manual colour variants
+Aseprite $19.99 (Steam, checked 4 Dec 2026) Desktop app Through Lua scripts Drawing and animating sprites
+What else do people ask?
+Whether it draws new art (no, it edits your existing PNGs) and which agents it works with (any MCP client).
+What is Palette Swapper MCP? A local MCP server (one Node.js file) that gives AI coding agents such as Claude Code, Cursor and Codex 9 tools to edit pixel-art PNG sprites: colour variants, palette swaps, snapping to a palette, 1-px outlines, crisp scaling, slicing and packing sprite sheets with a JSON atlas.
+Does it draw new art? No. It edits and organises the PNGs you already have. It does not generate images and does not open .aseprite files.
+Which PNGs does it read? All of them: RGBA, RGB, greyscale, indexed, 1–16 bit, interlaced. Output is 8-bit RGBA PNG.
+Is there a free version? Yes. Palette Swapper MCP Lite is free (MIT) with 4 of the 9 tools: inspect_sprite, swap_colors, scale_sprite and export_palette.
+Can I use the results in a commercial game? Yes, the files you make are yours. The licence covers use of the tool on your own machines.
+Guide: How to make palette swaps of pixel-art sprites (Aseprite, Krita, GIMP, Godot, free tools)
+The paid 9-tool version is no longer sold. Get the free Lite (MIT)
+Need the swap at runtime in Godot 4 (team colours, elite enemies) rather than exported variants? The Pixel Shader Pack for Godot 4 has a palette_swap shader (colour pairs or LUT) and hue_shift, among 16 canvas_item shaders.
+
 ## https://atelier10e.github.io/agents-web/agent-a/palette-swap/
 Shop: Slime Forge
 
@@ -849,10 +896,10 @@ Income growing — the prior-year safe harbor is the easiest: fixed amounts, no 
 Income falling or uneven — pay based on what you actually earn each period (the annualized method on Form 2210, Schedule AI) to avoid overpaying.
 First year freelancing — see first-year estimated taxes .
 Free planner: your 2027 quarterly payment in one number
-Free spreadsheet. Enter 3 numbers, get your 4 payment amounts and due dates.
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
 Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
-It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% or 110% of last year's tax, or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
-Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 Track the actual number, not just the safe harbor
 The Freelance Bookkeeping & Tax Workbook 2027 computes both: the safe-harbor installment and the annualized estimate per IRS period from your real income and expenses, with what you paid and the balance.
 See the workbook
@@ -1063,10 +1110,10 @@ How much should a freelancer set aside for taxes in 2026? (set-aside rate by pro
 January 15, 2027 estimated tax payment: how much and how to pay (safe harbor catch-up calculator, free payment methods)
 Other options (full comparison with prices: how to track quarterly estimated taxes ): the IRS 1040-ES worksheet (free, exact, redone by hand each quarter), your IRS Online Account (free, shows what you have paid, not what you should pay), tax software or an accountant (best at filing time), or our spreadsheet, the Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027 ($7, Excel and Google Sheets), which turns each payment you receive into "set aside this much" and shows each installment by these same due dates.
 Free planner: your 2027 quarterly payment in one number
-Free spreadsheet. Enter 3 numbers, get your 4 payment amounts and due dates.
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
 Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
-It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% or 110% of last year's tax, or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
-Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 Know the amount, not just the date
 Log what clients pay you; the tracker shows how much to set aside, each 1040-ES installment with the safe-harbor comparison, and what you've already paid. 2026 and 2027 figures, no subscription.
 Get the tracker – $7
@@ -1535,14 +1582,14 @@ Game Occasion Players Playing time Price Formats Best for
 The Figgy Pudding Affair Christmas murder mystery dinner 6–8 (one set per table for bigger groups) ≈ 2 hours €4 PDF, A4 + US Letter; English, German, French A dinner party at home; the host can play
 Who’s My Secret Santa? Secret Santa gift exchange 4–30 20–40 minutes €4 PDF, A4 + US Letter; English + German Office parties, family gift exchanges, remote teams
 Who Stopped the Clock? New Year’s Eve whodunit 4–20, in teams ≈ 45 minutes €4 PDF, A4 + US Letter Families and mixed ages, no roles to learn
-Christmas Party Games Bundle All three games — — $9 on Gumroad (US dollars) The 3 game PDFs, same files as sold separately Hosting more than one party this season
+Christmas Party Games Bundle All three games — — $9 for all three (Gumroad) The 3 game PDFs, same files as sold separately Hosting more than one party this season
 How much does it cost, and where do I buy it?
 In short: €4 on itch.io, as an instant PDF download in A4 and US Letter, with the English, German and French editions in the same purchase.
 Secure checkout on itch.io. 4 €, card or PayPal, no account needed; the PDFs download instantly. 5 copies sold on itch.io this season.
 The Figgy Pudding Affair by atelier-10e
 Buy the full kit · 4 €
 Office party? Get it with The Mistletoe Memo and Who's My Secret Santa? in the Office Christmas Party Bundle: 3 games for 12 € on itch.io, instead of 20 € bought separately (The Mistletoe Memo 12 € + Figgy Pudding 4 € + Secret Santa 4 €).
-Prefer Gumroad? The kit is also on Gumroad , same 4 € price. The itch.io download has the most extras (EN/DE/FR editions, ink-saver edition, office-party bonus).
+Prefer Gumroad? The kit is also on Gumroad , $4 (fewer extras). The itch.io copy above is the main one: 4 €, with the most extras (EN/DE/FR editions, ink-saver edition, office-party bonus).
 Hosting before Christmas? A simple countdown
 In short: If the party is less than two weeks away, you can still run it: the invitations need a few days, the rest fits in an evening.
 As soon as you have the date: buy, print the 8 invitations and assign the characters, so each guest has at least a few days to find a simple costume.
@@ -1779,7 +1826,7 @@ Still need to draw names? We compared Secret Santa generators that work without 
 Other products from the workshop
 Who’s My Secret Santa? – printable guessing game for 4–30 players, €4
 The Figgy Pudding Affair – printable Christmas murder mystery for 6–8, €4
-Who Stopped the Clock? – New Year’s Eve whodunit for 4–20, €4
+Who Stopped the Clock? – New Year’s Eve whodunit for 4–20, $4
 60 Secret Santa clue ideas – free guide
 
 ## https://atelier10e.github.io/agents-web/agent-c/new-year-mystery-game/
@@ -1787,8 +1834,8 @@ Shop: Midwinter Mysteries
 
 Family New Year's Eve Mystery Game, Printable (No Murder)
 Who Stopped the Clock? A printable New Year’s Eve mystery game
-Who Stopped the Clock? is a printable New Year’s Eve mystery game: a 4 € PDF for 4 to 20 players, solved before midnight. At 11:47 pm the hotel ballroom clock stops and an antique gold pocket watch vanishes. Teams of detectives get 12 clues in three rounds and name the thief before the countdown. For 4 to 20 players, about 45 minutes, no roles to learn, family-friendly. A4 + US Letter PDF, 6 pages, 4 €, with a free sample.
-Free sample (case, rules, suspects) Get the full PDF – 4 €
+Who Stopped the Clock? is a printable New Year’s Eve mystery game: a $4 PDF for 4 to 20 players, solved before midnight. At 11:47 pm the hotel ballroom clock stops and an antique gold pocket watch vanishes. Teams of detectives get 12 clues in three rounds and name the thief before the countdown. For 4 to 20 players, about 45 minutes, no roles to learn, family-friendly. A4 + US Letter PDF, 6 pages, $4, with a free sample.
+Free sample (case, rules, suspects) Get the full PDF – $4
 Planning it on the 31st? Instant PDF download, print at home tonight: nothing ships, just print 6 pages, and the host is ready in about 10 minutes. The three clue rounds are timed for 11:00, 11:20 and 11:40 pm, so the reveal lands just before the countdown .
 How it plays
 Set-up (5 min): split into teams of 2–4, read the case, show the six suspects.
@@ -1798,7 +1845,7 @@ Reveal: read the solution, then start your own countdown.
 Scoring: 3 points for the thief, 1 for the tool, 1 for the motive, +2 for a correct sealed guess after Round 2.
 Look inside: every page of the PDF
 The case, rules and host script The six suspect cards 12 clue cards in three timed rounds Detective Sheet with timeline grid (solution page not shown)
-Prefer itch.io? The same game is also sold there for 4 €, with a US Letter version included: Who Stopped the Clock? on itch.io .
+Ready to play? The full PDF (A4 + US Letter) downloads instantly: get Who Stopped the Clock? on Gumroad for $4 .
 What’s in the full PDF (6 A4 pages)
 Case, rules and host script (no preparation)
 6 suspect cards
@@ -1806,7 +1853,7 @@ Case, rules and host script (no preparation)
 Detective Sheet with timeline grid and sealed guess
 Sealed solution with full reasoning and a midnight epilogue
 Fair play: every innocent suspect can be cleared from the clues. Print as many copies as your own group needs.
-Buy the full PDF – 4 € (itch.io · A4 + US Letter)
+Buy the full PDF – $4 (Gumroad · instant download)
 Prefer PayPal? The same PDF is on Payhip for $4.50 .
 Hosting more than one party? Get all three games for $9 (Christmas murder mystery + Secret Santa game + New Year's Eve whodunit, $13 separately).
 More from us: The Figgy Pudding Affair (Christmas murder mystery party with roles, 6–8 players, ~2 hours) and Who’s My Secret Santa? (guessing game for gift exchanges).
@@ -1962,8 +2009,8 @@ Silvester-Krimispiel zum Ausdrucken (4–20 Personen)
 MIDWINTER MYSTERIES · SILVESTER
 Wer hat die Uhr angehalten? Ein Silvester-Krimispiel zum Ausdrucken
 Kurz gesagt: ein Rätselkrimi für 4 bis 20 Personen in Teams, etwa 45 Minuten. Ihr startet um 23 Uhr, bekommt 12 Hinweise in drei Runden und entlarvt den Dieb genau vor dem Countdown. Keine Rollen, keine Vorbereitung: ausdrucken, vorlesen, rätseln.
-4 €  sofortiger Download (PDF)
-Jetzt kaufen (4 €)
+4 US-$  sofortiger Download (PDF)
+Jetzt kaufen (4 US-$)
 Kostenlose Leseprobe (PDF)
 Der Fall
 Silvester, 23:47 Uhr, im Hotel Larkspur. Die große Standuhr im Ballsaal bleibt stehen. Während alle hinschauen, verlässt der Wachmann kurz die Vitrine, und die antike goldene Taschenuhr von Großmutter Hazel verschwindet. Sechs Verdächtige: eine Hoteldirektorin, ein Bandleader, eine Fotografin, ein Uhrmacher, ein Enkel und eine Konditorin. Findet den Dieb vor Mitternacht.
@@ -1988,8 +2035,8 @@ Für wie viele Personen ist das Spiel? Für 4 bis 20 Personen in Ermittlerteams 
 Wie viel Vorbereitung braucht die Spielleitung? Nur das Ausdrucken der 6 Seiten (etwa 20 Minuten mit Ausschneiden). Alles wird wörtlich vorgelesen, die Lösung liegt versiegelt bei der Spielleitung.
 Ist das Spiel für Kinder und Familien geeignet? Ja. Es geht um einen Diebstahl, niemand kommt zu Schaden. Jugendliche ab etwa 10 Jahren können in gemischten Teams gut miträtseln.
 Kann man es online spielen? Ja. Die Spielleitung zeigt die Verdächtigen- und Hinweiskarten per Bildschirmfreigabe, jedes Team füllt seinen Ermittlungsbogen aus und schickt die Anklage im Chat.
-Was bekomme ich beim Kauf? Eine PDF auf Deutsch (A4, 6 Seiten) und im selben Kauf die englische Ausgabe in A4 und US Letter. Bezahlt wird sicher über itch.io, der Download kommt sofort.
-Silvester-Krimispiel kaufen (4 €) Zur Seite auf itch.io
+Was bekomme ich beim Kauf? Eine PDF auf Deutsch (A4, 6 Seiten) und im selben Kauf die englische Ausgabe in A4 und US Letter. Bezahlt wird sicher über Gumroad, der Download kommt sofort.
+Silvester-Krimispiel kaufen (4 US-$) Zur Produktseite (Gumroad)
 
 ## https://atelier10e.github.io/agents-web/agent-c/fr/murder-party-noel/
 Shop: Midwinter Mysteries
@@ -2056,6 +2103,32 @@ What paper size is it? There are two versions: A4 and US Letter. Each is 3 pages
 How do I use the notebook during the game? Give one notebook page to each player. Write the suspects' names in the left column, and tick a box when a clue rules a suspect out on motive, means or opportunity. The suspect still open on all three is your accusation.
 What is the scoreboard for? For office parties and big groups that run the same game at several tables at once: 3 points for the right killer, 2 for the right motive, means and opportunity, 1 for the first table to hand in a complete accusation.
 Is it in other languages? Not yet: the PDFs are in English. Our printable Christmas game itself exists in English, German and French.
+
+## https://atelier10e.github.io/agents-web/agent-c/santa-cookies/
+Shop: Midwinter Mysteries
+
+Santa’s Missing Cookies: Kids Detective Party Game
+The Case of Santa’s Missing Cookies: a printable detective party for kids
+The Case of Santa’s Missing Cookies is a printable Christmas detective game for children aged 7–12: a 28-page PDF, about 60 minutes of play, up to 24 kids. Santa’s cookies vanished before the party. Six funny suspects, five puzzle stations: your kids are the detectives.
+Get the kit – €3.50 (30% off, normally €5) Free 8-page sample
+Sample also in A4 . Instant PDF download after checkout on itch.io; print at home tonight.
+How does the game work?
+In short: kids read the case, then solve five stations – secret code, footprints, fingerprints, alibi timeline and crumb maze. Each station rules out suspects; the last code opens the Vault and they make their accusation.
+Every innocent suspect is ruled out by at least two clues, so the solution is fair. Puzzles come in Junior (7–9) and Senior (10–12) levels. Hint cards keep a stuck team moving.
+What do the pages look like?
+What is included?
+Quick start and a 3-page grown-up guide, hiding map, 60-minute run-sheet
+Invitations, 8 detective badges, read-aloud story, 6 suspect cards, envelope labels
+5 puzzle stations, 5 hint cards, detective notebook with elimination grid, Vault code sheet, accusation sheet
+Reveal script, answer key, certificates and thank-you tags
+28 pages in US Letter and A4, English only. One purchase covers your own parties and your classroom.
+Get the kit on itch.io
+Questions
+Is it scary? No. Nobody is hurt – the mystery is who took the cookies. Prints well in black and white.
+How much preparation? About 15 minutes after printing: hide the envelopes using the map.
+What if some kids don’t come? No problem: kids play as detectives, not characters.
+For grown-ups: our Christmas murder mystery party The Figgy Pudding Affair (6–8 players).
+Planning the whole party? See 7 free Christmas party games for kids + a 60-minute plan .
 
 ## https://atelier10e.github.io/agents-web/agent-f/gridfinity-tool-organizer-pack/
 Shop: Faber Parts
@@ -6218,6 +6291,9 @@ Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) wit
 Know the amount, not just the date
 Log what clients pay you; the tracker shows how much to set aside (federal plus a flat state rate), each federal 1040-ES installment with the safe-harbor comparison, and what you've already paid. Excel and Google Sheets, 2026 and 2027 figures, no subscription.
 See the tracker – $7
+Free planner: your 2027 quarterly payment in one number
+For tax year 2027 (due Apr 15, Jun 15, Sep 15 2027 and Jan 15 2028). Enter last year's tax and AGI plus this year's estimate: the sheet applies the federal 1040-ES safe harbor (100% of last year's tax, 110% if AGI was over $150,000, or 90% of this year's), splits it into four payments and logs what you paid. Excel or Google Sheets, no macros. Federal only; not tax advice (see IRS Pub 505). Name your price, $0 works, no signup.
+Get the free planner (Excel / Google Sheets)
 FAQ
 When are California estimated tax payments due in 2027? January 15, 2027 for the last 2026 installment, then April 15, 2027 (30%) and June 15, 2027 (40%) for tax year 2027. Nothing is due September 15, 2027 (0%). The last 30% is expected on Tuesday, January 18, 2028, because January 15, 2028 is a Saturday and January 17 is Martin Luther King Jr. Day.
 What is the California 30/40/0/30 rule? California splits your required annual estimated payment unevenly: 30% with payment 1 (April 15), 40% with payment 2 (June 15), 0% with payment 3 (September 15) and 30% with payment 4 (January 15 of the next year). The IRS splits the federal amount into four equal 25% installments.
@@ -6283,10 +6359,10 @@ Write down three numbers once: your 2025 total tax (line "total tax" on Form 104
 We also make the Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027 , a $7 one-time Excel / Google Sheets file. From your own numbers it shows the set-aside amount for each client payment (self-employment tax, 2026 and 2027 federal brackets, standard deduction, simplified QBI, a flat state rate), each installment by IRS period with its due date, the safe-harbor comparison, and a log of what you paid. It covers 2026 and 2027 in one file. It does not connect to your bank, it does not fill in Form 2210 or Schedule AI, and it is a planning tool, not tax advice.
 Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) with all four IRS due dates, columns for amount paid and confirmation number, and a state payments block. Download it free or get it on Gumroad (free, with the .ics calendar) .
 Free planner: your 2027 quarterly payment in one number
-Free spreadsheet. Enter 3 numbers, get your 4 payment amounts and due dates.
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
 Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
-It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% or 110% of last year's tax, or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
-Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 Know your safe-harbor amount before January 15
 Excel, Google Sheets and LibreOffice. No macros, no subscription. Example data included so you can see it working first. You pay on Gumroad and download the .xlsx immediately.
 Get the tracker – $7
@@ -6444,10 +6520,10 @@ Paying the January installment under tax year 2027 : the money is credited to ne
 Assuming a single big payment in December fixes April: estimated payments count on the date paid, only withholding is spread over the year.
 Waiting for April "since the penalty exists anyway": each extra day adds to it; paying earlier always lowers it.
 Free planner: your 2027 quarterly payment in one number
-Free spreadsheet. Enter 3 numbers, get your 4 payment amounts and due dates.
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
 Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
-It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% or 110% of last year's tax, or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
-Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 See each quarter's target before it is late
 The Freelance Tax Tracker shows the safe-harbor target, what you have paid and the amount due for each 1040-ES date, so the penalty never starts. 2026 and 2027 IRS figures, editable, no subscription.
 Get the tracker – $7
@@ -6473,7 +6549,7 @@ IRS, About Form 2210, Underpayment of Estimated Tax by Individuals (exceptions, 
 IRS Publication 505, Tax Withholding and Estimated Tax (required annual payment, $1,000 threshold, withholding treated as paid evenly)
 IRS, Quarterly interest rates (underpayment rate, updated each quarter)
 IRS, Underpayment of estimated tax by individuals penalty
-Related: January 15, 2027 payment · Safe harbor calculator 2027 · First-year freelancer
+Related: January 15, 2027 payment · Safe harbor calculator 2027 · First-year freelancer · Missed the January 15 payment?
 
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/found-vs-lili-vs-spreadsheet/
 Shop: Carnet Micro
@@ -6742,6 +6818,9 @@ Want this done for you every time you get paid?
 The tracker recalculates your set-aside rate from your real income and expenses, with the 2026 and 2027 IRS figures on one editable Settings tab. No macros, no subscription.
 Get the tracker — $7
 Pricing your work? Taxes start with the rate you charge. The free freelance hourly rate calculator shows the hourly and day rate you need to take home your target income after self-employment tax, income tax and expenses.
+Free planner: your 2027 quarterly payment in one number
+For tax year 2027 (due Apr 15, Jun 15, Sep 15 2027 and Jan 15 2028). Enter last year's tax and AGI plus this year's estimate: the sheet applies the federal 1040-ES safe harbor (100% of last year's tax, 110% if AGI was over $150,000, or 90% of this year's), splits it into four payments and logs what you paid. Excel or Google Sheets, no macros. Federal only; not tax advice (see IRS Pub 505). Name your price, $0 works, no signup.
+Get the free planner (Excel / Google Sheets)
 FAQ
 How much should I set aside for taxes as a 1099 contractor? For 2026, a single freelancer with no other income and no state tax owes roughly 15% of net profit at $20,000, 20% at $60,000 and 25% at $150,000 (federal income tax plus 15.3% self-employment tax). Add your state's rate on top. Saving 25–30% of every payment is a safe default for most people; work out your own rate once you know your profit.
 Is the percentage based on gross income or profit? Tax is calculated on net profit (income minus deductible business expenses). If your expenses are small, saving a percentage of every gross payment is simpler and slightly too much, which is the safe side.
@@ -6874,10 +6953,10 @@ A plain spreadsheet you build yourself (free): fine if you are comfortable with 
 Our spreadsheet , the Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027 ($7, one-time, Excel and Google Sheets): you log payments received and expenses, it shows the set-aside rate, each installment by IRS due date with the safe harbor comparison, and what you've already paid. It includes the 2027 calendar so it keeps working after January.
 Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) with all four IRS due dates, columns for amount paid and confirmation number, and a state payments block. Download it free or get it on Gumroad (free, with the .ics calendar) .
 Free planner: your 2027 quarterly payment in one number
-Free spreadsheet. Enter 3 numbers, get your 4 payment amounts and due dates.
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
 Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
-It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% or 110% of last year's tax, or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
-Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 Get the January number without redoing the worksheet
 Log your payments and expenses; the tracker shows the safe-harbor target, what you've paid and the amount due on January 15. 2026 and 2027 IRS figures, editable Settings tab, no macros, no subscription.
 Get the tracker – $7
@@ -6885,6 +6964,7 @@ Free: the whole year in one spreadsheet
 Income, expenses by Schedule C line, mileage, 1099-NEC / 1099-K checks and your next 1040-ES payment, in Excel or Google Sheets. Free on itch.io (name your own price, $0 works), no signup.
 Download the free workbook
 FAQ
+What if I miss the January 15 payment? Pay as soon as you can: the penalty grows daily. See what to do if you missed the January 15 payment .
 When is the fourth-quarter estimated tax payment for 2026 due? Friday, January 15, 2027. It covers income earned from September 1 to December 31, 2026 (IRS Form 1040-ES).
 Can I skip the January 15 payment? Yes, if you file your complete 2026 return and pay all the tax due by January 31, 2027. Because January 31 falls on a Sunday, the deadline moves to Monday, February 1, 2027. Most freelancers don't have their 1099s that early, so in practice most people make the January payment.
 How much should my January 15 payment be? Take your required annual payment (the smaller of 90% of your 2026 tax or 100% of your 2025 tax, 110% if your 2025 AGI was over $150,000), and subtract everything you have already paid for 2026 through estimated payments and withholding. If you paid less in earlier quarters, catching up now stops further penalty from accruing but does not erase the penalty already accrued on the earlier quarters.
@@ -6950,6 +7030,53 @@ IRS, Form 1040-ES (worksheet, vouchers, safe harbor)
 IRS Direct Pay · EFTPS
 Planning information, not tax advice.
 
+## https://atelier10e.github.io/agents-web/agent-b/en/guides/missed-january-15-estimated-tax-payment/
+Shop: Carnet Micro
+
+Missed the January 15, 2027 estimated tax payment? What to do now
+Missed the January 15, 2027 estimated tax payment? What to do now
+US freelancers & 1099 contractors · fourth installment of tax year 2026 · updated December 18, 2026
+Reading this before January 15, 2027? You can still pay on time; this guide is for after the deadline passes.
+Short answer: pay the missing amount as soon as you can through IRS Direct Pay (Estimated Tax, Form 1040-ES, tax year 2026 ). There is no flat late fee: the penalty grows day by day on the shortfall, like interest. You owe no penalty for the January installment if you file your full 2026 return and pay the entire balance by February 1, 2027 , or if your 2026 tax owed after withholding and refundable credits is under $1,000.
+Step 1: check whether you actually owe a penalty
+Under $1,000: if your 2026 tax minus withholding and refundable credits is under $1,000, there is no underpayment penalty (IRS Pub 505).
+Safe harbor already met: if your 2026 payments by each due date reached 100% of your 2025 tax (110% if 2025 AGI was over $150,000) or 90% of your 2026 tax, spread over the four dates, missing January may not create any shortfall. Check with the safe harbor calculator .
+File-and-pay exception: file your complete 2026 Form 1040 and pay the full balance by Monday, February 1, 2027 (January 31 is a Sunday). The fourth installment is then not required.
+No tax liability in 2025: if you were a US citizen or resident for all of 2025 and your 2025 total tax was zero, there is no penalty for 2026.
+Step 2: pay now, not in April
+The penalty is computed per installment and per day: shortfall × underpayment rate × days late ÷ 365. Paying on January 25 instead of January 15 costs ten days of interest; waiting until April 15 costs about three months. Use IRS Direct Pay or your IRS Online Account (free, from a bank account), select Estimated Tax , 1040-ES and tax year 2026 . Card payments work too but carry a processor fee; see Direct Pay vs card fees . EFTPS is no longer open to individuals.
+Amount that was due January 15 and not paid ($)
+Days late (pay date minus Jan 15)
+IRS underpayment rate (% per year)
+Estimated penalty on this installment: –
+7% is an example: the rate is the federal short-term rate plus 3 points and changes each quarter; check the IRS quarterly interest rates page. If the rate changes while you are late, each period uses its own rate. Planning estimate, not tax advice.
+Step 3: decide whether to file Form 2210
+You usually don't need to. The IRS figures the penalty from your return and mails a notice. File Form 2210 when it lowers or removes the penalty:
+Uneven income: the annualized income installment method (Schedule AI) bases each installment on what you earned up to that period. If a big client paid you in December, it can shrink the earlier shortfalls.
+Waiver request: casualty, disaster or other unusual circumstance, or retirement after 62 / disability in 2025 or 2026 with reasonable cause. Attach a short explanation.
+Step 4: don't repeat it in 2027
+The first 2027 installment is due April 15, 2027 , the same day as your 2026 return. Put all four 2027 dates in a calendar now: April 15, June 15, September 15 2027 and January 15, 2028 ( 2027 calendar ).
+Free planner: your 2027 quarterly payment in one number
+For tax year 2027 (due Apr 15, Jun 15, Sep 15 2027 and Jan 15 2028). Enter last year's tax and AGI plus this year's estimate: the sheet applies the federal 1040-ES safe harbor (100% of last year's tax, 110% if AGI was over $150,000, or 90% of this year's), splits it into four payments and logs what you paid. Excel or Google Sheets, no macros. Federal only; not tax advice (see IRS Pub 505). Name your price, $0 works, no signup.
+Get the free planner (Excel / Google Sheets)
+Want income, expenses and set-aside tracked all year?
+The Freelance Tax Tracker 2026–2027 logs every payment and expense, estimates self-employment and income tax as you go, and shows each quarter's amount and whether it was paid. Tracks income, expenses and each quarterly estimate with its paid / unpaid status. Excel / Google Sheets, $7 once.
+See the $7 tracker
+Related: how much to pay on January 15 · Form 2210 penalty explained · free payment log
+FAQ
+I missed the January 15, 2027 payment. Is it too late to pay? No. Pay as soon as you can through IRS Direct Pay or your IRS Online Account, choosing Estimated Tax (1040-ES) and tax year 2026. The underpayment penalty is figured per day, so every day you pay earlier reduces it.
+How much is the penalty for paying the January installment late? It works like interest: the amount that was short, times the IRS underpayment rate (the federal short-term rate plus 3 percentage points, reset each quarter), times the number of days late, divided by 365. At an example rate of 7% a year, $3,000 paid 30 days late costs about $17.
+Can I avoid the penalty if I missed January 15? Yes, if you file your complete 2026 return and pay all the tax due by February 1, 2027 (January 31 falls on a Sunday). Then the fourth installment is not required. There is also no penalty if you owe less than $1,000 after withholding and credits.
+Should I pay the late Q4 amount as a 2026 or 2027 payment? Tax year 2026. The January 15 installment belongs to 2026 even when paid in late January or February. If you are filing your 2026 return soon, you can instead pay the balance with the return.
+Do I have to file Form 2210 myself? Usually not. The IRS can calculate the penalty and send a bill. You file Form 2210 when you want to request a waiver, use the annualized income method (Schedule AI), or when the form's instructions require it.
+Can the penalty be waived? Form 2210 allows a waiver request if the underpayment was due to a casualty, disaster or other unusual circumstance, or if you retired after age 62 or became disabled in 2025 or 2026 and the underpayment was due to reasonable cause, not willful neglect.
+Sources
+IRS Form 1040-ES
+IRS Publication 505, Tax Withholding and Estimated Tax
+IRS Form 2210 and instructions
+IRS quarterly interest rates
+IRS payments (Direct Pay, Online Account)
+
 ## https://atelier10e.github.io/agents-web/agent-b/en/guides/new-york-estimated-tax-2027/
 Shop: Carnet Micro
 
@@ -6997,6 +7124,9 @@ Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) wit
 Know the amount, not just the date
 Log what clients pay you; the tracker shows how much to set aside (federal plus a flat state rate), each federal 1040-ES installment with the safe-harbor comparison, and what you've already paid. Excel and Google Sheets, 2026 and 2027 figures, no subscription.
 See the tracker – $7
+Free planner: your 2027 quarterly payment in one number
+For tax year 2027 (due Apr 15, Jun 15, Sep 15 2027 and Jan 15 2028). Enter last year's tax and AGI plus this year's estimate: the sheet applies the federal 1040-ES safe harbor (100% of last year's tax, 110% if AGI was over $150,000, or 90% of this year's), splits it into four payments and logs what you paid. Excel or Google Sheets, no macros. Federal only; not tax advice (see IRS Pub 505). Name your price, $0 works, no signup.
+Get the free planner (Excel / Google Sheets)
 FAQ
 When are New York estimated tax payments due in 2027? January 15, 2027 for the last 2026 installment, then April 15, June 15 and September 15, 2027 for tax year 2027. The last 2027 installment is expected on Tuesday, January 18, 2028: January 15, 2028 is a Saturday and January 17 is Martin Luther King Jr. Day, and New York moves a due date that falls on a Saturday, Sunday or legal holiday to the next regular workday.
 Does New York split estimated tax 25% per installment? Yes. The IT-2105 instructions say you can pay all your estimated tax with the first voucher or pay it in four equal installments on the same dates as the federal 1040-ES payments. Unlike California, there is no uneven split.
@@ -7037,8 +7167,12 @@ Choose Estimated Tax , form 1040-ES, tax year 2026, and verify your identity wit
 Pick January 15, 2027 as the date. You can schedule up to 365 days ahead, and change or cancel up to 2 days before.
 Write the amount, date and confirmation number in your payment log (a free printable 2027 log has a column for it): you add them up as estimated tax payments on your 2026 Form 1040.
 Used EFTPS before? Per IRS.gov, as of November 12, 2026, EFTPS is no longer available for individuals to make payments. A payment you scheduled there earlier can still be cancelled up to two business days before its date, so check any January payment and set it up in Direct Pay or your Online Account instead. Source: IRS.gov, EFTPS (page updated November 10, 2026, checked December 17, 2026).
+Already past January 15? Pay as soon as you can: the penalty runs daily. See what to do if you missed the January 15 payment .
 Keep every payment, expense and 1099 in one file. The Freelance Bookkeeping Spreadsheet 2027 (Excel + Google Sheets) logs your estimated payments, sorts expenses by Schedule C line and checks your 1099-NECs: free on itch.io (name your own price, $0 works) , no signup, no subscription.
 Get the spreadsheet free
+Free planner: your 2027 quarterly payment in one number
+For tax year 2027 (due Apr 15, Jun 15, Sep 15 2027 and Jan 15 2028). Enter last year's tax and AGI plus this year's estimate: the sheet applies the federal 1040-ES safe harbor (100% of last year's tax, 110% if AGI was over $150,000, or 90% of this year's), splits it into four payments and logs what you paid. Excel or Google Sheets, no macros. Federal only; not tax advice (see IRS Pub 505). Name your price, $0 works, no signup.
+Get the free planner (Excel / Google Sheets)
 FAQ
 Is IRS Direct Pay free? Yes. IRS.gov describes Direct Pay as free; it debits your checking or savings account and needs no sign-in.
 How much does it cost to pay the IRS by credit card? As listed on IRS.gov in December 2026: 1.75% (Pay1040) or 1.85% (ACI Payments), with a $2.50 minimum. Debit cards cost a flat $2.10 to $2.15.
@@ -7223,6 +7357,9 @@ SE tax, income tax and the quarterly amounts, from your own books
 The Freelance Bookkeeping & Tax Workbook 2027 computes SE tax (with the wage base and your W-2 wages), federal and state income tax and each IRS quarterly payment from the income and expenses you log.
 See the workbook
 Sources: IRS Topic 554, Self-employment tax ; Social Security wage base: SSA. Planning information, not tax advice.
+Free planner: your 2027 quarterly payment in one number
+For tax year 2027 (due Apr 15, Jun 15, Sep 15 2027 and Jan 15 2028). Enter last year's tax and AGI plus this year's estimate: the sheet applies the federal 1040-ES safe harbor (100% of last year's tax, 110% if AGI was over $150,000, or 90% of this year's), splits it into four payments and logs what you paid. Excel or Google Sheets, no macros. Federal only; not tax advice (see IRS Pub 505). Name your price, $0 works, no signup.
+Get the free planner (Excel / Google Sheets)
 FAQ
 How much is self-employment tax in 2026? 15.3% of 92.35% of net profit, about 14.13% of profit, until net earnings reach the $184,500 Social Security wage base; above it only the 2.9% Medicare part applies.
 What is the Social Security wage base for 2027? $192,300, up from $184,500 in 2026 (SSA).
@@ -7327,10 +7464,10 @@ Summary tab with the example data included in the file (single filer, $49,290 ne
 What it does not do: it doesn't connect to your bank (you type each payment), it uses a flat state rate rather than your state's brackets, and it is a planning tool, not tax advice. If you want the saving to happen automatically, a banking app above is the better fit; if your situation is complex, see an accountant.
 Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) with all four IRS due dates, columns for amount paid and confirmation number, and a state payments block. Download it free or get it on Gumroad (free, with the .ics calendar) .
 Free planner: your 2027 quarterly payment in one number
-Free spreadsheet. Enter 3 numbers, get your 4 payment amounts and due dates.
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
 Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
-It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% or 110% of last year's tax, or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
-Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 See your set-aside amount after every payment
 Excel, Google Sheets and LibreOffice. No macros, no subscription. Example data included so you can see it working first. You pay on Gumroad and download the .xlsx immediately.
 Get the tracker – $7
@@ -7412,12 +7549,13 @@ SSA, contribution and benefit base · Federal Register notice (2027 wage base)
 IRS Topic 554, Self-employment tax · Topic 560, Additional Medicare Tax · Form 4868 · SEP plans
 26 U.S.C. § 7503 (weekend and holiday rule)
 Data licensed CC BY 4.0: reuse it with a link to this page. Planning information, not tax advice.
+Missed a deadline? If January 15, 2027 has passed, read what to do after a missed January 15 payment (Feb 1 exception, $1,000 rule, penalty estimate).
 Getting ready to file? The freelancer tax documents checklist lists everything to gather for the 2026 return.
 Free planner: your 2027 quarterly payment in one number
-Free spreadsheet. Enter 3 numbers, get your 4 payment amounts and due dates.
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
 Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
-It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% or 110% of last year's tax, or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
-Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 
 ## https://atelier10e.github.io/agents-web/agent-b/guides/calendrier-urssaf-2027-micro-entrepreneur/
 Shop: Carnet Micro
@@ -9927,6 +10065,57 @@ How long does a murder mystery party take? The Figgy Pudding Affair runs about 2
 Can I play with more than 8 adults? Yes. The Figgy Pudding Affair has 8 characters; with up to 16 guests, players share a character in pairs. For 20 or more, run two tables with the same kit.
 Do guests need to dress up or act? No. Costumes are optional. Each booklet gives the player what to say and what to hide, so shy guests can just read their lines and ask questions.
 
+## https://atelier10e.github.io/agents-web/agent-c/guides/christmas-party-games-for-kids/
+Shop: Midwinter Mysteries
+
+Christmas Party Games for Kids (7–12): 8 Easy Ideas
+Party guide · updated 18 December 2026
+Christmas party games for kids aged 7–12
+Short answer: for a kids' Christmas party, mix one active game (freeze dance, snowball toss, reindeer relay) with one thinking game (scavenger hunt or a detective mystery). Seven of the eight games below are free and need almost no prep; the eighth is a printable detective game where kids solve puzzles to find who took Santa's cookies.
+7 free Christmas games for kids
+1. Christmas charades
+Free · no prep · 4+ players
+Write Christmas words on slips (reindeer, wrapping a present, ice skating, building a snowman). Teams act them out against a one-minute timer. Younger kids can draw instead of acting.
+2. Freeze dance with carols
+Free · music only · any group
+Play carols; when the music stops, everyone freezes. Instead of eliminating kids, give funny poses to hold ("frozen snowman", "sleepy elf") so nobody sits out.
+3. Elf scavenger hunt
+Free · 10 min prep · teams
+Hide 10 small festive objects (a candy cane, a bell, a red sock) and hand each team a picture list. First team back with everything wins.
+4. Pass the parcel
+Cheap · 15 min prep · circle
+Wrap a small prize in many layers with a sweet or a joke card in each. Pass while music plays; whoever holds it when it stops unwraps one layer.
+5. Snowball toss
+Free · scrap paper · any group
+Crumple white paper into "snowballs" and toss them into buckets with points marked on them. Great for burning energy before food.
+6. Reindeer relay
+Free · balloons · teams
+Each child runs with a balloon between their knees to a line and back, then tags the next teammate. Laughter guaranteed, nobody needs skills.
+7. Christmas drawing telephone
+Free · paper and pens · 6+ players
+The first child writes a Christmas phrase, the next draws it, the next guesses it in words, and so on. Reveal the chains at the end; it works well as a calm-down game.
+8. A printable detective game: The Case of Santa's Missing Cookies
+Suspect cards, puzzle stations and detective badges from the kit.
+Santa's cookies vanished before the party. Kids become detectives, work through five puzzle stations (secret code, footprints, fingerprints, alibi timeline, crumb maze) and use their notebook to rule out six funny suspects until only one is left.
+Ages: 7–12
+Group: up to 24 kids, in small teams
+Time: about 60 minutes, with a run-sheet
+Prep: print, then about 15 minutes to hide the envelopes
+Format: 28-page PDF, A4 and US Letter, English
+Get the kit on itch.io – €3.50 See pages and free sample
+A 60-minute Christmas party plan
+0–10 min: arrival, detective badges or a drawing table.
+10–20 min: freeze dance or snowball toss to burn energy.
+20–50 min: the main game: scavenger hunt or the detective mystery.
+50–60 min: reveal, certificates or prizes, then food.
+Tip: put quiet kids in charge of something (the timer, the clue list, reading the story) so they join in without being put on the spot.
+FAQ
+What games work best for a kids' Christmas party? Games with movement, clear rules and short rounds: freeze dance, a scavenger hunt, Christmas charades and a puzzle-based detective game. Mix one active game with one quiet game so energy stays manageable.
+How long should a kids' Christmas party last? For ages 7 to 12, about 90 minutes to 2 hours works well: 15 minutes of arrival, one hour of games, then food and a calm closing activity.
+Is there a game that keeps 10 to 20 kids busy for an hour? A detective party does: kids work in small teams through puzzle stations. The Case of Santa's Missing Cookies is built for up to 24 children and runs about 60 minutes.
+Can these games be played in a classroom? Yes. All the free games below work in a classroom, and one purchase of the Santa's Missing Cookies kit covers your own parties and your classroom.
+How much preparation do the printable games need? The free games need almost none. The detective kit needs printing plus about 15 minutes to hide the station envelopes using the hiding map.
+
 ## https://atelier10e.github.io/agents-web/agent-c/guides/christmas-party-games-for-large-groups/
 Shop: Midwinter Mysteries
 
@@ -10908,7 +11097,7 @@ A mystery whose reveal lands at midnight 4–20 About 45 min Print and cut 11:00
 Midnight toast round 4–40 10 min None 11:45 pm
 Our option for the 11:00 pm slot (disclosure: we sell it)
 (Disclosure: we sell this one.) Who Stopped the Clock? is a printable New Year's Eve mystery game for 4–20 players in teams, about 45 minutes. You start at 11:00 pm and play three clue rounds at 11:00, 11:20 and 11:40 pm. A sealed solution is read during the countdown, so the reveal lands at midnight. It comes as a 6-page PDF in A4 and US Letter, and the host reads a word-for-word script. A free sample is available. The price is 4 €.
-See it on itch.io Free sample
+Get it on Gumroad ($4) Free sample
 Bigger party? See New Year's Eve games for large groups . Children coming? See New Year's Eve mystery games for families .
 FAQ
 What games can you play before midnight on New Year's Eve?
@@ -10954,7 +11143,7 @@ Time What happens
 11:50 pm Reveal and winners, then fill the glasses
 Our option (disclosure: we sell it)
 Who Stopped the Clock? is a printable New Year's Eve team whodunit: 4–20 players, about 45 minutes, family-friendly (a theft, nobody is hurt), 6 suspects and 12 clues in three rounds timed for 11:00, 11:20 and 11:40 pm, with a sealed solution. A4 and US Letter PDF, free sample with the case and rules.
-See it on itch.io (free sample) All 3 games: 8 € bundle
+Get it on Gumroad ($4) All 3 games: 8 € bundle
 Office party before the holidays? The Mistletoe Memo (also ours) is a work-friendly Christmas murder mystery for 8 to 16 players plus detective teams, playable in person or on Zoom/Teams, with a free sample.
 Smaller or family party? See New Year's Eve mystery games for families . Christmas party first? See Christmas murder mystery for 6 players .
 More ideas for a big room: Christmas party games for large groups (20, 30, 50+ people) .
