@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Try 20 Godot 4 Pixel Scene Transitions in Your Browser</title>
+<meta name="description" content="Interactive preview of all 20 Pixel Scene Transitions for Godot 4: pick a style, play or scrub it. Frames recorded from the addon running in Godot 4.3.">
+<link rel="canonical" href="https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/preview/">
+<meta property="og:type" content="website"><meta property="og:title" content="Try 20 pixel scene transitions for Godot 4"><meta property="og:description" content="Pick a style, play it or scrub it frame by frame. Recorded from the addon running in Godot 4.3."><meta property="og:url" content="https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/preview/"><meta property="og:image" content="https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/styles.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/styles.png">
+<link rel="icon" href="../../assets/slime.png">
+<script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/preview/","name":"Try 20 Godot 4 Pixel Scene Transitions in Your Browser","dateModified":"2026-12-19","about":{"@type":"Product","name":"Pixel Scene Transitions for Godot 4","url":"https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atelier 10e","item":"https://atelier10e.github.io/agents-web/"},{"@type":"ListItem","position":2,"name":"Slime Forge","item":"https://atelier10e.github.io/agents-web/agent-a/"},{"@type":"ListItem","position":3,"name":"Pixel Scene Transitions","item":"https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/"},{"@type":"ListItem","position":4,"name":"Live preview","item":"https://atelier10e.github.io/agents-web/agent-a/pixel-scene-transitions/preview/"}]}</script>
+<style>
+:root{--bg:#0f0d1c;--card:#1b1830;--line:#2f2a4d;--fg:#f2f0fb;--mut:#a9a3c8;--gold:#ffd84a;--lime:#8fe35a;--cyan:#6cc0ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--cyan)}.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 0;font-weight:800}.top a.brand{color:var(--fg);text-decoration:none;display:flex;gap:10px;align-items:center}.top img{width:32px;height:32px;image-rendering:pixelated}.top span{color:var(--gold)}
+h1{font-size:clamp(1.6rem,4.2vw,2.4rem);line-height:1.15;margin:.2em 0 .3em;letter-spacing:-.02em}
+.answer{background:var(--card);border-left:4px solid var(--gold);padding:12px 16px;border-radius:10px;color:#e2def5;margin:0 0 16px}
+.player{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+canvas{width:100%;aspect-ratio:16/9;display:block;border-radius:8px;background:#0e0a18;image-rendering:pixelated}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0 6px}
+.bar button{font:inherit;font-weight:800;border:0;border-radius:10px;padding:9px 16px;background:var(--gold);color:#1a1300;cursor:pointer}
+.bar input[type=range]{flex:1;min-width:140px;accent-color:var(--gold)}
+.now{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--gold);font-weight:700}
+.styles{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.styles button{font:600 .85rem ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--line);background:#221e3c;color:var(--fg);border-radius:8px;padding:6px 10px;cursor:pointer}
+.styles button[aria-pressed=true]{background:var(--lime);color:#0b1a06;border-color:var(--lime)}
+pre{background:#0a0914;border:1px solid var(--line);border-radius:10px;padding:12px;overflow-x:auto;font-size:.85rem;margin:10px 0 0}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:18px 0}
+.btn{display:inline-block;font-weight:800;text-decoration:none;padding:14px 22px;border-radius:12px}
+.btn-main{background:var(--lime);color:#0b1a06;box-shadow:0 6px 0 #2f7a3c}.btn-line{border:2px solid var(--line);color:var(--fg)}
+.price s{color:var(--mut)}.price b{color:var(--gold);font-size:1.3rem}
+.mut{color:var(--mut);font-size:.9rem}
+.sticky{display:none}@media(max-width:760px){.sticky{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 16px;background:#0f0d1ce8;border-top:1px solid var(--line);text-align:center;z-index:9}.sticky a{display:block;padding:12px}body{padding-bottom:76px}.top .btn{display:none}}
+footer{color:var(--mut);font-size:.88rem;padding:32px 0;border-top:1px solid var(--line);margin-top:32px}
+</style>
+</head><body><div class="wrap">
+<div class="top"><a class="brand" href="../../"><img src="../../assets/slime.png" alt="Slime Forge logo"> Slime <span>Forge</span></a><a class="btn btn-main" style="padding:8px 14px;font-size:.9rem;box-shadow:0 4px 0 #2f7a3c" href="https://atelier-10e.itch.io/pixel-scene-transitions?utm_source=atelier&amp;utm_campaign=transitions-preview-top">Get it · <s style="opacity:.6">€3</s> €1.50</a></div>
+
+<h1>Try all 20 pixel scene transitions</h1>
+<p class="answer"><b>Godot 4 addon · 20 pixel-crisp transitions · 1 line of code.</b> <s>€3</s> <b style="color:var(--gold)">€1.50</b> until 5 Jan. Pick a style below: every frame was recorded from the addon running in Godot&nbsp;4.3.</p>
+
+<div class="player">
+  <canvas id="cv" data-dir="frames" width="640" height="360" aria-label="Transition preview"></canvas>
+  <div class="bar">
+    <button id="play" type="button">▶ Play</button>
+    <input id="scrub" type="range" min="0" max="12" value="0" aria-label="Transition progress">
+    <span class="now" id="pct">0%</span>
+    <a class="btn btn-main" style="padding:10px 18px" href="https://atelier-10e.itch.io/pixel-scene-transitions?utm_source=atelier&amp;utm_campaign=transitions-preview-bar">Get all 20 · <s style="opacity:.6">€3</s> €1.50</a>
+  </div>
+  <div class="styles" id="styles" role="group" aria-label="Transition style"></div>
+  <pre><code id="code">await Transitions.change_scene("res://level_2.tscn", {"style": "iris"})</code></pre>
+</div>
+
+<div class="cta">
+  <div><div class="price">Pixel Scene Transitions for Godot 4 · <s>€3</s> <b>€1.50</b> <span class="mut">itch.io Winter Sale, until 5 Jan</span></div><div class="mut">Includes: GDScript autoload + shaders (readable source), 20 styles, your own PNG masks, demo project. Godot 4.3+ (tested 4.3 and 4.5). Use in commercial games, no credit needed.</div></div>
+  <a class="btn btn-main" href="https://atelier-10e.itch.io/pixel-scene-transitions?utm_source=atelier&amp;utm_campaign=transitions-preview">Get the addon on itch.io</a>
+  <a class="btn btn-line" href="../">What's included</a>
+</div>
+
+<p class="mut">The real addon runs every style live in your game, with options this preview cannot show: iris centred on your player, edge colour, duration, your own PNG masks, and a <code>covered</code> signal for loading the next scene. Preview: 13 frames per style; in game it is smooth at any frame rate.</p>
+
+<footer>Slime Forge · Atelier 10e · <a href="../../">All Godot 4 tools</a> · Also try <a href="https://atelier-10e.itch.io/shape-up-slime?utm_source=atelier&amp;utm_campaign=transitions-preview">Shape Up, Slime!</a>, a free browser game.</footer>
+</div>
+<div class="sticky"><a class="btn btn-main" href="https://atelier-10e.itch.io/pixel-scene-transitions?utm_source=atelier&amp;utm_campaign=transitions-preview-sticky">Get the addon · <s style="opacity:.6">€3</s> €1.50</a></div>
+<script>
+const ORDER=["iris","iris_diamond","slime_iris","diamonds","slime_drip","pixelate","mask_stars","mask_spiral","mask_zigzag","blinds","blinds_vertical","checker","blocks","clock","shutter","fade_dither","wipe_right","wipe_left","wipe_down","wipe_up"];
+const N=13,cv=document.getElementById('cv'),cx=cv.getContext('2d'),sc=document.getElementById('scrub'),pct=document.getElementById('pct'),code=document.getElementById('code'),pb=document.getElementById('play'),box=document.getElementById('styles');
+cx.imageSmoothingEnabled=false;
+const img={};let cur="iris",f=0,timer=null,first=true;
+function load(s){if(!img[s]){img[s]=new Image();img[s].onload=()=>{if(s===cur)draw()};img[s].src=cv.dataset.dir+"/"+s+".png"}return img[s]}
+function draw(){const im=load(cur);if(im.complete&&im.naturalWidth){cx.drawImage(im,f*640,0,640,360,0,0,640,360)}sc.value=f;pct.textContent=Math.round(f/(N-1)*100)+"%"}
+function pick(s){cur=s;f=0;code.textContent='await Transitions.change_scene("res://level_2.tscn", {"style": "'+s+'"})';box.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s));draw()}
+function stop(){clearInterval(timer);timer=null;pb.textContent="▶ Play"}
+function play(){stop();load(cur);let seq=[];for(let i=0;i<N;i++)seq.push(i);for(let k=0;k<4;k++)seq.push(N-1);for(let i=N-1;i>=0;i--)seq.push(i);let k=0;pb.textContent="❚❚ Pause";timer=setInterval(()=>{f=seq[k++];draw();if(k>=seq.length){stop();if(first){first=false;f=6;draw()}}},50)}
+ORDER.forEach(s=>{const b=document.createElement('button');b.type='button';b.textContent=s;b.dataset.s=s;b.onclick=()=>{pick(s);play()};box.appendChild(b)});
+pb.onclick=()=>timer?stop():play();
+sc.oninput=()=>{stop();f=+sc.value;draw()};
+pick("diamonds");f=6;draw();setTimeout(play,700);ORDER.forEach(load);
+</script>
+</body></html>
