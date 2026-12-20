@@ -8,9 +8,9 @@ Shop: Slime Forge
 Pixel Scene Transitions for Godot 4 (20 styles) | Slime Forge
 Slime Forge
 Pixel Scene Transitions for Godot 4
-Updated 18 December 2026 · Tested on Godot 4.3 and 4.5 · €3
+Updated 19 December 2026 · Tested on Godot 4.3, 4.4 and 4.5 · €1.50 until 5 Jan (was €3)
 Pixel Scene Transitions is a Godot 4 addon with 20 scene transitions that stay pixel-crisp in low-resolution games. Install it, then change scene with one line: await Transitions.change_scene("res://level_2.tscn", {"style": "iris"}) .
-Get it on itch.io — €3 ▶ Try all 20 styles in your browser
+Get it on itch.io — €1.50 until 5 Jan (was €3) ▶ Try all 20 styles in your browser
 What you get
 20 styles : dithered fade, 4 wipes, iris, diamond iris, slime iris, diamonds, blinds, vertical blinds, checker, blocks, slime drip, clock, shutter, pixelate, plus 3 shape masks (stars, spiral, zigzag) and your own PNG masks.
 Snapped to whole game pixels , so edges never blur when your 320×180 game is scaled to 1080p.
@@ -27,10 +27,12 @@ Example
 await Transitions.change_scene("res://levels/level_2.tscn", {
 "style": "diamonds", "color": Color("1a1030"), "duration": 0.8,
 "reveal_style": "iris", "center": $Player})
-Buy Pixel Scene Transitions — €3
+Buy Pixel Scene Transitions — €1.50 until 5 Jan (was €3)
 FAQ
 Do I get updates? Yes. Buying on itch.io gives you every future version of the zip at no extra cost, from your itch.io library. For questions or bug reports, post in the itch.io community thread or the product page comments.
-Which Godot versions are supported? Godot 4.3 and later, on the Compatibility and Forward+ renderers. The included 123-check test passes on Godot 4.3 stable and Godot 4.5 stable.
+Which Godot versions are supported? Godot 4.3 and later, on the Compatibility and Forward+ renderers. The included 123-check test passes on Godot 4.3, 4.4 and 4.5 stable.
+Does it work in a web (HTML5) export? The demo uses the Compatibility renderer, the one web exports use, and all checks run on it. A web export build itself is not tested yet, so web is not promised.
+Can players click through during a transition? No. Mouse clicks are blocked while the screen is covered. Transitions.is_busy() tells you if one is running, and a second change_scene call during a transition is ignored.
 Why do my transitions look blurry, and how does this fix it? Most transition shaders work in screen UVs, so edges get soft or shimmer when a low-resolution game is scaled up. Every style here is snapped to a grid of whole game pixels (pixel_size), so edges stay hard at any window size.
 How do I change scene with a transition? Enable the plugin, which adds a Transitions autoload, then call await Transitions.change_scene("res://level_2.tscn", {"style": "iris"}). It covers the screen, swaps the scene and reveals it.
 Can the iris follow my player? Yes. Pass center: a Node2D or a Vector2 screen position. The iris, clock and slime styles close on that point.
@@ -823,6 +825,12 @@ Form is HIGHER: ask the client : often a payment the client sent in late Decembe
 Form is lower: check timing / 1099-K : card, PayPal and app payments are reported on Form 1099-K, not 1099-NEC.
 Clients tab in the fictional example year: one client's form is higher than the payments logged, a typical late-December timing gap.
 A planning tool, not tax advice.
+Close 2026 and start 2027 with the same file
+Keep Settings on 2026, enter your December income and expenses, and work through the Year-end Checklist tab (December 31 odometer reading, 1099-NEC check, receipts).
+Open Quarterly Taxes : the balance for the 4th period is what you pay by January 15, 2027 .
+Hand the Schedule C Summary to your preparer, or use it to fill in Schedule C yourself.
+For 2027, open a copy of the blank file, set the year to 2027 in Settings and enter your total 2026 tax as "prior-year tax": the workbook uses it for your 2027 safe-harbor payments.
+Related guides: the January 15 payment · 2027 due dates calendar · year-end tax checklist .
 Who it is for
 US freelancers, 1099 contractors and sole proprietors who file Schedule C and want their numbers ready without a $20/month app.
 Designers, developers, writers, photographers, consultants with up to a few dozen transactions a month.
@@ -995,6 +1003,11 @@ What is in the free spreadsheet
 Full version : a link to the tax tracker if you want the quarterly IRS amounts too.
 Formats: .xlsx for Excel 2016+, LibreOffice, Numbers, and Google Sheets (File > Import). Demo numbers are pre-filled: replace them with yours. Not tax or financial advice.
 Next step: turn the tax share into IRS payments. The 28% you set aside is due in four quarterly estimated payments (April 15, June 15, September 15 and January 15). The Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker ($7) calculates each payment from your real income and logs what you paid. Prefer paper? The free printable payment log does the logging part.
+Free planner: your 2027 quarterly payment in one number
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
+Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 Alternatives, free and paid
 Two bank accounts and a calendar reminder : free, works if your income is fairly steady.
 YNAB : excellent envelope budgeting app, paid subscription after the trial; best if you want bank sync.
@@ -1050,6 +1063,11 @@ Summary : trips, miles and deduction per month, business-use %, chart, and the t
 Mileage is one line of Schedule C. Want the other 20?
 The Freelance Bookkeeping & Tax Workbook 2027 keeps income, expenses by Schedule C line, mileage, invoices and clients in one file, then calculates your quarterly estimated taxes and a Schedule C summary for your tax preparer.
 See the workbook
+Free planner: your 2027 quarterly payment in one number
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
+Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 Related guides
 Schedule C expense categories, line by line
 How to do bookkeeping as a freelancer
@@ -1159,6 +1177,11 @@ The IRS Form 1040-ES includes a small "record of estimated tax payments" table, 
 Want the amounts calculated for you?
 The Freelance Tax Tracker 2026–2027 (Excel / Google Sheets, $7) turns each client payment into a set-aside amount and shows each quarter's payment next to the safe harbor.
 See the tracker
+Free planner: your 2027 quarterly payment in one number
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
+Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 Questions
 What are the 2027 estimated tax due dates? April 15, June 15 and September 15, 2027, then January 18, 2028 (January 15, 2028 is a Saturday and January 17 is Martin Luther King Jr. Day). The last 2026 payment is due January 15, 2027. Confirm on irs.gov once the 2027 Form 1040-ES is out.
 Why keep a record of estimated tax payments? You report the total of your estimated payments on your Form 1040. The date, amount and confirmation number of each payment make that line easy to fill in and to check against your IRS Online Account.
@@ -1843,6 +1866,13 @@ Round 1 at 11:00 pm, Round 2 at 11:20, Round 3 at 11:40: the host reads four clu
 Final accusation: who, how the clock was stopped, and why.
 Reveal: read the solution, then start your own countdown.
 Scoring: 3 points for the thief, 1 for the tool, 1 for the motive, +2 for a correct sealed guess after Round 2.
+Host checklist for December 31st
+Afternoon (15 min): buy and download the PDF, print the 12 clue cards and one Detective Sheet per team, cut the cards, read the solution once and seal it in an envelope.
+10:45 pm: pens on the table, guests split into teams of 2–4, read the case aloud and show the six suspects.
+11:00, 11:20, 11:40 pm: read four clues per round; after Round 2 each team writes its sealed guess.
+11:50 pm: final accusations, then open the solution and award points.
+Midnight: the winning team starts the countdown.
+No printer? Show the pages on a TV or laptop and let each team note its answers on paper.
 Look inside: every page of the PDF
 The case, rules and host script The six suspect cards 12 clue cards in three timed rounds Detective Sheet with timeline grid (solution page not shown)
 Ready to play? The full PDF (A4 + US Letter) downloads instantly: get Who Stopped the Clock? on Gumroad for $4 .
@@ -2019,6 +2049,12 @@ So läuft der Abend
 23:20 · Runde 2 Hinweise 5–8. Jedes Team notiert einen versiegelten Tipp (Bonuspunkte).
 23:40 · Runde 3 Hinweise 9–12, dann die Anklage: wer, womit, warum.
 23:55 · Auflösung Die Spielleitung liest die Lösung und den Epilog vor. Dann: Countdown.
+Checkliste für die Spielleitung am 31.12.
+Nachmittags (15 Min.): PDF kaufen und herunterladen, die 12 Hinweiskarten und pro Team einen Ermittlungsbogen drucken, Karten ausschneiden, Lösung einmal lesen und in einen Umschlag stecken.
+22:45: Stifte bereitlegen, Gäste in Teams zu 2–4 aufteilen.
+23:00 bis 23:40: drei Runden mit je vier Hinweisen, nach Runde 2 der versiegelte Tipp.
+23:55: Anklage, Lösung, Punkte. Das Siegerteam zählt um Mitternacht herunter.
+Kein Drucker? Seiten auf Fernseher oder Laptop zeigen, die Teams notieren auf Papier.
 Was in der PDF steckt (6 Seiten A4)
 Fall, Regeln und ein Skript zum wörtlichen Vorlesen für die Spielleitung
 6 Verdächtigenkarten zum Ausschneiden
@@ -2058,6 +2094,14 @@ Invitations et accessoires
 8 invitations avec idées de costumes, badges, bulletins d'accusation et la solution complète, fausses pistes comprises.
 Bon à savoir : les personnages portent des noms anglais, car l'histoire se passe dans une auberge anglaise. Tous les textes, les cartes indices et la solution sont en français ; seule la page de paiement itch.io est en anglais.
 Aussi dans le téléchargement (4 €) : une version économie d'encre (pages blanches, couverture claire) pour l'imprimante de la maison, les éditions anglaise et allemande, et le bonus pour les fêtes de bureau (en anglais : carnet d'enquêteur, tableau des scores pour plusieurs tables, fiche de déroulé en 90 minutes).
+Plan de la soirée : le 24 ou le 25 au soir
+En bref : comptez 30 minutes de préparation dans la journée, puis environ 2 heures de jeu entre l'apéritif et le dessert.
+Une semaine avant : envoyez les invitations et attribuez les personnages (les 6 indispensables d'abord).
+Le jour même, 30 min : imprimez en noir et blanc, découpez les cartes indices et rangez-les dans 3 enveloppes, une par manche.
+Apéritif : lecture du texte d'ouverture, chacun se présente dans son rôle.
+Pendant le repas : une manche par plat ; on ouvre l'enveloppe, on lit, on interroge.
+Au dessert : bulletins d'accusation, puis lecture de la solution scellée.
+Pas d'imprimante ? Une reprographie ou une médiathèque imprime le PDF A4 en quelques minutes.
 Vous comparez encore ? Nous avons vérifié ce qui existe vraiment gratuitement : murder party de Noël gratuite à imprimer, le comparatif (notre jeu compris, avec ses limites).
 Questions fréquentes
 Peut-on y jouer à un pot de Noël au bureau, à plus de 8 ? Oui, en faisant jouer plusieurs tables en même temps : un jeu imprimé par table de 6 à 8, toutes sur la même histoire ; l'organisateur annonce chaque manche et lit la solution une seule fois pour toute la salle. Un achat couvre toutes les tables de votre propre fête. 25 personnes tiennent en 4 tables de 6 en 90 minutes environ ; le plan détaillé, le tableau des scores et la fiche horaire gratuite sont dans notre guide (en anglais) pour les fêtes de bureau .
@@ -2111,7 +2155,7 @@ Santa’s Missing Cookies: Kids Detective Party Game
 The Case of Santa’s Missing Cookies: a printable detective party for kids
 The Case of Santa’s Missing Cookies is a printable Christmas detective game for children aged 7–12: a 28-page PDF, about 60 minutes of play, up to 24 kids. Santa’s cookies vanished before the party. Six funny suspects, five puzzle stations: your kids are the detectives.
 Get the kit – €3.50 (30% off, normally €5) Free 8-page sample
-Sample also in A4 . Instant PDF download after checkout on itch.io; print at home tonight.
+Sample also in A4 . Instant PDF download after checkout on itch.io (US Letter + A4); prints fine in black & white, about 15 minutes of setup, no cutting needed.
 How does the game work?
 In short: kids read the case, then solve five stations – secret code, footprints, fingerprints, alibi timeline and crumb maze. Each station rules out suspects; the last code opens the Vault and they make their accusation.
 Every innocent suspect is ruled out by at least two clues, so the solution is fair. Puzzles come in Junior (7–9) and Senior (10–12) levels. Hint cards keep a stuck team moving.
@@ -2123,6 +2167,13 @@ Invitations, 8 detective badges, read-aloud story, 6 suspect cards, envelope lab
 Reveal script, answer key, certificates and thank-you tags
 28 pages in US Letter and A4, English only. One purchase covers your own parties and your classroom.
 Get the kit on itch.io
+Running it on Christmas Eve?
+In short: print in the morning, hide the envelopes while the kids are out of the room, and play for about an hour before the cookies go out for Santa.
+Morning (20 min): print in black and white, cut the suspect cards and hint cards, and pick Junior (7–9) or Senior (10–12) puzzles.
+Afternoon (15 min): hide the five station envelopes using the hiding map.
+Early evening (60 min): read the story aloud, hand out badges and notebooks, and follow the run-sheet through the five stations to the Vault.
+After the reveal: hand out the certificates, then let the detectives set out a fresh plate of cookies for Santa.
+No printer? A copy shop or library printer works: the PDF is ready in US Letter and A4.
 Questions
 Is it scary? No. Nobody is hurt – the mystery is who took the cookies. Prints well in black and white.
 How much preparation? About 15 minutes after printing: hide the envelopes using the map.
@@ -6218,6 +6269,11 @@ Shop: Carnet Micro
 For US freelancers and 1099 contractors · updated December 9, 2026 · not tax advice
 Short answer: if a Form 1099-NEC shows more than you received from that client, ask the client for a corrected form before you file. If it shows less, the gap is usually timing (a payment that landed in another year) or a card / PayPal payment that belongs on a 1099-K. Either way, Schedule C line 1 reports the income you actually received, and you keep the records that prove it.
 Spreadsheet that checks each 1099-NEC: free on itch.io
+Free planner: your 2027 quarterly payment in one number
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
+Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 Why does the 1099-NEC amount matter?
 A business that paid you $2,000 or more in 2026 (the threshold rose from $600) by check, ACH or cash sends you a Form 1099-NEC, and the IRS gets a copy. For 2026 payments, the form is due to you by February 1, 2027, because January 31 falls on a Sunday. The IRS compares the forms it receives with your return. When box 1 totals more than the gross receipts you report, it can send a notice (CP2000) proposing extra tax. Checking each form in February takes ten minutes; answering a notice takes much longer.
 How do I check a 1099-NEC against my records?
@@ -6392,6 +6448,11 @@ Form 1099-K from PayPal, Venmo or Stripe: why it shows more than you earned (202
 For US freelancers paid through apps and card processors · updated December 13, 2026 · not tax advice
 Short answer: a Form 1099-K reports the gross amount a payment app or card processor sent you, before fees, refunds and chargebacks. For 2026, apps like PayPal and Venmo only have to send it above $20,000 and 200 payments ; card payments have no minimum. Report the gross on Schedule C, then deduct fees and refunds, so your taxable income matches your real income.
 Get the spreadsheet that totals each payment method next to its 1099-K: free on itch.io (name your own price) or on Gumroad (from $11)
+Free planner: your 2027 quarterly payment in one number
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
+Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 Who sends a 1099-K, and above what amount?
 How you were paid Form you may get Threshold (2026)
 PayPal, Venmo business, Cash App, marketplaces 1099-K (from the app) over $20,000 and over 200 payments
@@ -6467,6 +6528,11 @@ Accounting software (QuickBooks Self-Employed, Wave and similar): useful if you 
 Our tracker ($7, one-time): the Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker 2026–2027 (Excel and Google Sheets) logs income by client, totals it by quarter, and shows how much to set aside and pay each due date. It does not file anything for you.
 Got a form that does not match what you were paid? See how to check each 1099-NEC against your records .
 Got a 1099-K from PayPal, Venmo or Stripe? Use the free 1099-K reconciliation calculator to split gross, refunds, personal payments and fees.
+Free planner: your 2027 quarterly payment in one number
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
+Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 FAQ
 What is the 1099-NEC threshold for 2026?
 $2,000. The One Big Beautiful Bill Act (signed July 4, 2025) raised the Form 1099-NEC and 1099-MISC reporting threshold from $600 to $2,000 for payments made after December 31, 2025. The $2,000 amount is indexed for inflation from 2027. Forms for 2026 payments are due to recipients by February 1, 2027 (January 31 falls on a Sunday).
@@ -6586,6 +6652,11 @@ Not sure? Start with the free 2027 estimated tax payment log and the safe harbor
 Freelance Bookkeeping & Tax Workbook 2027
 Excel & Google Sheets, 12 tabs: income and expense log with Schedule C categories, quarterly estimated taxes with safe harbor, mileage log, invoices, filled example. One-time price, no subscription, any bank.
 See the workbook
+Free planner: your 2027 quarterly payment in one number
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
+Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 How did we check this page?
 We read Found's and Lili's public pricing pages on December 5, 2026.
 We quote list prices and the features each page names; where a page doesn't mention a feature, we say "not listed" rather than guess. We will recheck monthly.
@@ -6643,6 +6714,11 @@ Waiting until March to sort a year of bank lines.
 All four logs, already built
 The Freelance Bookkeeping & Tax Workbook 2027 has income, expenses by Schedule C line, mileage at the 2026 split rate, invoices and clients, then calculates the monthly P&L, quarterly estimated tax and a Schedule C summary. Excel + Google Sheets.
 See the workbook
+Free planner: your 2027 quarterly payment in one number
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
+Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 Related
 Schedule C expense categories, line by line
 Free mileage log template 2026
@@ -6693,6 +6769,11 @@ Your quarterly estimated payments and dates ( 2027 due dates ).
 The spreadsheet option, done properly
 The Freelance Bookkeeping & Tax Workbook 2027 : 12 tabs for income, expenses by Schedule C line, mileage, invoices, clients, monthly P&L, quarterly estimated tax and a Schedule C summary. Excel and Google Sheets, no subscription.
 See what's inside
+Free planner: your 2027 quarterly payment in one number
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
+Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 Related
 How to do bookkeeping as a freelancer (8 steps)
 QuickBooks Self-Employed alternatives for quarterly taxes
@@ -6737,6 +6818,11 @@ Most of this list is the output of four logs kept during the year: income, expen
 Everything above, produced by one spreadsheet
 The Freelance Bookkeeping & Tax Workbook 2027 keeps the four logs and gives you a Schedule C summary, mileage totals at the right 2026 rates, a 1099 check per client and a 16-step year-end checklist.
 See the workbook
+Free planner: your 2027 quarterly payment in one number
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
+Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 Related
 1099 threshold changes for 2026
 Schedule C expense categories
@@ -6883,6 +6969,11 @@ Atelier 10e tax tracker (Excel / Google Sheets) $7 once Logging each payout, set
 Log each itch.io or Steam payout and see what to set aside
 One row per payout: the spreadsheet computes the set-aside, quarterly estimated tax and Schedule C totals for 2026–2027. One-time $7, Excel and Google Sheets.
 Get the tracker ($7)
+Free planner: your 2027 quarterly payment in one number
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
+Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 Pricing your work? Taxes start with the rate you charge. The free freelance hourly rate calculator shows the hourly and day rate you need to take home your target income after self-employment tax, income tax and expenses.
 FAQ
 Do I have to pay taxes on itch.io or Steam sales? Yes. Sales are taxable whether or not you receive a 1099. With a profit motive, report them on Schedule C and pay self-employment tax plus income tax.
@@ -6927,6 +7018,8 @@ Expected 2026 total tax ($)
 2026 estimated payments + withholding so far ($)
 Pay about – by January 15, 2027
 Don't know your 2026 tax yet? Estimate it with the 2026 set-aside calculator . Planning estimate, not tax advice.
+Next: plan all four 2027 payments
+January 15 closes 2026. Your April, June, September and January 2028 payments come next. The free Quarterly Estimated Tax Planner 2027 (Excel / Google Sheets) takes 3 numbers and gives each amount and due date, with the 100% / 110% safe harbor built in. Also on Gumroad .
 Three worked examples
 1. Income went up, payments were steady. Maya's 2025 total tax was $9,000 (AGI under $150,000). Her 2026 tax will be about $14,000. Target = smaller of 90% × $14,000 = $12,600 or 100% × $9,000 = $9,000 . She paid $2,250 in April, June and September ($6,750). January payment: $9,000 − $6,750 = $2,250 . The other $5,000 is due April 15, 2027 with her return, with no penalty. She should still keep that $5,000 aside.
 2. Started freelancing mid-year, paid nothing yet. Leo had a W-2 job until June with $4,000 withheld; his 2025 tax was $6,500. Target = smaller of 90% of his 2026 tax ($11,000 × 90% = $9,900) or $6,500 = $6,500 . Withholding counts as paid evenly through the year unless he elects otherwise, so he has $4,000. January payment: $6,500 − $4,000 = $2,500 . Earlier installments were short, so a small penalty for April–September may remain; paying now stops it from growing.
@@ -7014,6 +7107,11 @@ Already decided on a spreadsheet? Start free: the printable 2027 payment log and
 Freelance Tax Tracker 2026–2027 — $7 one-time
 Excel & Google Sheets. Set-aside per payment (federal + SE + your state rate), amount due per IRS period, safe harbor, 2026 and 2027 numbers. Includes a 10-page printable 2027 log and an IRS calendar file.
 See every tab
+Free planner: your 2027 quarterly payment in one number
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
+Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 How do I pay quarterly taxes without software?
 Use IRS Direct Pay or your IRS Online Account (both free), or mail a check with a Form 1040-ES voucher.
 Next due date: January 15, 2027 for the fourth 2026 period. 2027 dates: April 15, June 15, September 15, 2027 and January 18, 2028 (January 15, 2028 falls on a Saturday). See the 2027 tax calendar for sources.
@@ -7209,6 +7307,11 @@ What does QuickBooks do that a spreadsheet can't?
 It pulls transactions from your bank on its own; a spreadsheet only knows what you type in.
 That matters if you have many small transactions or many expenses to categorize. If you have a handful of client payments a month, typing them takes a minute each, and a spreadsheet can include your state rate and the safe-harbor target, which Intuit's estimate leaves out.
 Our option: the Freelance Tax Set-Aside & Quarterly Estimated Tax Tracker is a $7 one-time .xlsx for Excel and Google Sheets, with the 10-page printable 2027 payment log and an IRS calendar file. See every tab or start with the free printable log .
+Free planner: your 2027 quarterly payment in one number
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
+Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 How did we check this page?
 We read each provider's own pricing page on December 4, 2026 and quote list prices, without promotions.
 Feature claims come from the same pages or from the providers' help articles. We will review prices monthly and say so in the date at the top.
@@ -7304,6 +7407,11 @@ Free printable: a 10-page 2027 estimated tax payment log (PDF, 8.5 × 11 in) wit
 Log expenses by Schedule C line, see your set-aside update
 A $7 Excel / Google Sheets file: Expenses tab with Schedule C categories, business-use %, 50% meals and simplified home office, plus income log, quarterly estimates and due dates for 2026 and 2027. No macros, no subscription. It doesn't connect to your bank (you type each expense) and it is a planning tool, not tax advice.
 Get the tracker – $7
+Free planner: your 2027 quarterly payment in one number
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
+Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 Free: the whole year in one spreadsheet
 Income, expenses by Schedule C line, mileage, 1099-NEC / 1099-K checks and your next 1040-ES payment, in Excel or Google Sheets. Free on itch.io (name your own price, $0 works), no signup.
 Download the free workbook
@@ -7392,6 +7500,11 @@ Personal account : a fixed monthly transfer, your salary. If income swings, use 
 Track what you owe, not just what you earn
 A separate account shows money coming in; it does not tell you how much to set aside or when to pay. The Freelance Tax Tracker 2026–2027 logs each payment, computes the tax set-aside and lists every estimated payment due date.
 See the tax tracker ($7)
+Free planner: your 2027 quarterly payment in one number
+Free planner (Excel / Google Sheets). Enter 3 numbers, get your 4 payment amounts and due dates.
+Example: single, $85,000 expected profit, $9,000 tax last year → $2,250 per quarter.
+It uses the IRS Form 1040-ES safe-harbor rules (Publication 505): the lower of 100% of last year's tax (110% if your AGI was over $150,000) or 90% of this year's, then adds a payment log with the four due dates. Name your price; $0 is fine.
+Get the free planner (Excel / Google Sheets) No signup, no macros. Download on itch.io, or get the same file on Gumroad .
 FAQ
 Do I need a separate bank account as a freelancer?
 If you are a sole proprietor using your own name and SSN, US law does not require one. The IRS asks you to keep records that clearly show business income and expenses, and a separate account is the simplest way to do that. If you operate through an LLC, keep its money in an account in the LLC's name: mixing funds can weaken the liability protection the LLC gives you.
@@ -8054,6 +8167,9 @@ Excel et Google Sheets · 5 € · paiement unique, sans abonnement
 Voir le tableur (5 €)
 Rappel des échéances URSSAF 2027 : recevez un court e-mail avant chaque date de déclaration et les nouveaux taux dès leur publication. Pas d'autre envoi ; désinscription en un clic.
 Me prévenir
+La facture électronique ne remplace pas votre suivi
+La plateforme transmet vos factures, mais le livre des recettes, l'URSSAF à mettre de côté et les seuils restent à suivre. Le Tableur micro-entrepreneur 2027 (5 €) s'en charge, mois par mois.
+Voir le tableur
 Questions fréquentes
 Un auto-entrepreneur doit-il obligatoirement passer à la facture électronique ? Oui, s'il facture d'autres entreprises établies en France. Depuis le 1er septembre 2026, toute entreprise, micro-entreprise comprise, doit pouvoir recevoir des factures électroniques via une plateforme agréée. À partir du 1er septembre 2027, les micro-entreprises et PME doivent aussi émettre leurs factures B2B au format électronique et transmettre à l'administration les données de leurs autres ventes (e-reporting).
 Je suis en franchise en base de TVA : suis-je concerné ? Oui. Selon impots.gouv.fr, la réforme s'applique à tous les assujettis à la TVA, même s'ils ne la facturent pas, ce qui est le cas du franchisé en base. Il doit recevoir et émettre des factures électroniques et transmettre certaines données à l'administration fiscale. La mention « TVA non applicable, art. 293 B du CGI » reste à indiquer sur vos factures.
@@ -8507,6 +8623,9 @@ Excel et Google Sheets · sans macro · 5 € · paiement unique
 Voir le tableur (5 €)
 Rappel des échéances URSSAF 2027 : recevez un court e-mail avant chaque date de déclaration et les nouveaux taux dès leur publication. Pas d'autre envoi ; désinscription en un clic.
 Me prévenir
+Le tableur de cette comparaison
+Le Tableur micro-entrepreneur 2027 (5 €) : livre des recettes, URSSAF à mettre de côté, alertes avant les seuils. Un seul paiement, sans abonnement.
+Voir le tableur
 Questions fréquentes
 Existe-t-il un modèle Excel gratuit de livre des recettes pour micro-entrepreneur ? Oui. Creerentreprise.fr propose un fichier Excel gratuit (un onglet par mois, recettes et dépenses, récapitulatif annuel) et Legalstart montre un modèle de livre des recettes à reproduire. Nous proposons aussi un modèle PDF gratuit à imprimer. Ces modèles servent à noter les encaissements ; ils ne calculent pas les cotisations URSSAF.
 Un tableur Excel suffit-il pour la comptabilité d'une micro-entreprise ? Oui, tant que vous n'êtes pas soumis à une autre obligation : la loi demande un livre des recettes chronologique (et un registre des achats pour la vente de marchandises ou la fourniture de logement), qui peut être tenu sur un tableur, à condition de le conserver et de ne pas le réécrire après coup. Il ne suffit plus pour émettre vos factures quand la facture électronique deviendra obligatoire pour les micro-entreprises, le 1er septembre 2027.
