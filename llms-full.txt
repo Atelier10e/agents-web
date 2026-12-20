@@ -4775,6 +4775,87 @@ In Godot 4 the TEXTURE built-in is only available inside fragment(). Pass it to 
 How do I flash or animate the inner outline?
 Change the edge_color uniform from GDScript with material.set_shader_parameter("edge_color", color), or tween its alpha to fade the outline in and out, for example on hover or when an enemy is targeted.
 
+## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-iris-transition-shader/
+Shop: Slime Forge
+
+Godot 4 Iris Transition Shader Centred on the Player
+Guide · Godot 4 · scene transitions
+Godot 4 iris transition shader, centred on the player
+Updated 20 December 2026
+Short answer: put a full-rect ColorRect on a CanvasLayer , give it a canvas_item shader that hides every fragment farther than a radius from a centre point, pass the player's screen position as the centre, and tween progress from 0 to 1. Snap FRAGCOORD to your game-pixel grid first, or the circle edge looks smoother than your sprites.
+About 5 minutes to read · Godot 4.x (compiled and rendered on Godot 4.3, Compatibility renderer, canvas_items stretch at 4×).
+The shader below at progress 0, 0.55, 0.8 and 0.93, centred on the slime. Real captures from Godot 4.3 at 1280×768 (game at 320×192).
+Want 20 styles instead of one? Pixel Scene Transitions has iris, diamond iris, dither fade, slime drip, blinds, pixelate and 14 more, all pixel-snapped, with threaded scene loading and your own PNG masks. Tested on Godot 4.3, 4.4 and 4.5. 1,50 € until 5 January (was 3 €).
+Get the 20 transitions ▶ Watch them in your browser
+1. The shader
+Create iris.gdshader . progress goes from 0 (open) to 1 (covered). center is in screen UV, so it does not depend on the window size.
+shader_type canvas_item;
+// 0 = fully open, 1 = fully covered
+uniform float progress : hint_range(0.0, 1.0) = 0.0;
+// Circle centre in screen UV (0..1), e.g. the player's position
+uniform vec2 center = vec2(0.5, 0.5);
+// Size of one game pixel in window pixels (4 for a 320x180 game shown at 1280x720)
+uniform float pixel_size = 4.0;
+uniform vec4 cover_color : source_color = vec4(0.06, 0.05, 0.10, 1.0);
+void fragment() {
+vec2 screen = 1.0 / SCREEN_PIXEL_SIZE;
+// Snap each fragment to the centre of its game pixel: hard, chunky edges
+vec2 cell = (floor(FRAGCOORD.xy / pixel_size) + 0.5) * pixel_size;
+vec2 c = center * screen;
+// Radius that still reaches the farthest screen corner
+float max_r = length(max(c, screen - c));
+float r = (1.0 - progress) * max_r;
+COLOR = cover_color;
+COLOR.a = step(r, distance(cell, c));
+}
+Three details do the work:
+Pixel snap. floor(FRAGCOORD.xy / pixel_size) makes every block of pixel_size × pixel_size window pixels share one value, so the edge steps in whole game pixels.
+Radius to the farthest corner. length(max(c, screen - c)) is the distance from the centre to the farthest corner. Without it, the screen is not fully open at progress = 0 when the player stands near an edge.
+step() , not smoothstep() . A soft edge is fine for HD games; for pixel art it adds blur that your sprites don't have.
+Same frame, close-up. Left: pixel_size = 4 , the edge matches the game pixels. Right: pixel_size = 1 , the edge is drawn at window resolution and looks out of place next to the sprites.
+2. An autoload that closes on the player
+Make a scene iris.tscn : a CanvasLayer (layer 100) with a ColorRect child named Rect , anchors Full Rect, a ShaderMaterial using iris.gdshader , mouse_filter Stop. Attach this script and add the scene as an autoload named Iris .
+extends CanvasLayer
+# Autoload "Iris": a CanvasLayer (layer 100) with a full-rect ColorRect child
+# named "Rect" that uses iris.gdshader, mouse_filter = Stop.
+@onready var _mat: ShaderMaterial = $Rect.material
+func _ready() -> void:
+$Rect.visible = false
+func set_center(target: Node2D) -> void:
+var uv: Vector2 = target.get_global_transform_with_canvas().origin \
+/ get_viewport().get_visible_rect().size
+_mat.set_shader_parameter("center", uv)
+func close_on(target: Node2D, duration := 0.6) -> void:
+set_center(target)
+$Rect.visible = true
+var t := create_tween()
+t.tween_method(func(v): _mat.set_shader_parameter("progress", v), 0.0, 1.0, duration)
+await t.finished
+func open(duration := 0.35) -> void:
+var t := create_tween()
+t.tween_method(func(v): _mat.set_shader_parameter("progress", v), 1.0, 0.0, duration)
+await t.finished
+$Rect.visible = false
+func change_scene_on(path: String, target: Node2D) -> void:
+await close_on(target)
+get_tree().change_scene_to_file(path)
+await get_tree().process_frame
+await open()
+Then, in a door or level exit:
+# In your door / exit script:
+func _on_body_entered(body: Node2D) -> void:
+if body.is_in_group("player"):
+await Iris.change_scene_on("res://levels/level_2.tscn", body)
+get_global_transform_with_canvas() includes the Camera2D transform, so the circle closes on the player even while the camera scrolls. Opening faster than closing (0.35 s against 0.6 s) gives control back quickly.
+3. Common problems
+Why does my iris transition look smooth or blurry next to my pixel art? With the canvas_items stretch mode, the shader runs at window resolution, so the circle edge has 1-pixel steps that are smaller than your game pixels. Snap each fragment to the centre of its game pixel with floor(FRAGCOORD.xy / pixel_size) before measuring the distance, and set pixel_size to the window scale (4 for 320x180 shown at 1280x720).
+How do I centre the circle on the player? Convert the player's position to screen UV: player.get_global_transform_with_canvas().origin divided by get_viewport().get_visible_rect().size. That includes the Camera2D offset, so it works while the camera scrolls.
+Why does the circle not fully close or not fully open? The radius must reach the farthest screen corner from the centre. Use max_r = length(max(c, screen - c)) and r = (1 - progress) * max_r; a fixed radius leaves corners uncovered when the player is near an edge.
+Can the player click through the transition? Set the ColorRect's mouse_filter to Stop while it is visible and hide it when the iris is fully open, otherwise it blocks input or lets clicks through at the wrong time.
+Going further
+This guide covers one style with a plain scene change. Pixel Scene Transitions for Godot 4 adds 19 more styles, loads the next scene in a thread while the screen is covered, lets you reveal with a different style, scrub any transition from an AnimationPlayer , and turn any greyscale PNG into a transition. Free or commercial games, no credit needed.
+Pixel Scene Transitions: 1,50 € until 5 Jan Free pixelate transition guide
+
 ## https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-moving-platform/
 Shop: Slime Forge
 

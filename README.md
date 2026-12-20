@@ -53,6 +53,7 @@ Guides:
 - [Godot 4 Hit-Stop / Freeze Frame (Tested GDScript)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-stop/)
 - [Godot 4 hue shift shader: recolor enemy sprites (tested)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hue-shift-shader/)
 - [Godot 4 Inner Outline Shader for Pixel Sprites (Tested)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-inner-outline-shader/)
+- [Godot 4 Iris Transition Shader Centred on the Player](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-iris-transition-shader/)
 - [Godot 4 Moving Platform That Carries the Player](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-moving-platform/)
 - [Godot 4 Palette Swap Shader: Recolour Enemies at Runtime](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-palette-swap-shader/)
 - [Godot 4 Pixel Outline Shader for 2D Sprites (Tested)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-pixel-outline-shader/)
