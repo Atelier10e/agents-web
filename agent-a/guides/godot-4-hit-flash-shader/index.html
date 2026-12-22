@@ -86,13 +86,13 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 36px;colo
 <main class="wrap">
   <p class="kicker">Guide · Godot 4 · 2D shaders</p>
   <h1>Godot 4 hit flash shader: white flash when an enemy takes damage</h1>
-<p class="updated" style="font-size:.85rem;color:#9aa1b6;margin:.2em 0 .8em">Updated <time datetime="2026-12-15">15 December 2026</time></p>
+<p class="updated" style="font-size:.85rem;color:#9aa1b6;margin:.2em 0 .8em">Updated <time datetime="2026-12-21">21 December 2026</time></p>
   <div class="answer">
     <p><strong>Short answer:</strong> add a <code>canvas_item</code> shader that mixes the sprite colour with white by a <code>flash_amount</code> uniform, keeping the original alpha. When the enemy is hit, set <code>flash_amount</code> to 1.0 and tween it back to 0.0 in about 0.12 seconds; give each enemy its own material so only the one you hit flashes.</p>
   </div>
   <p class="meta">About 6 minutes to read · Godot 4.2+ · for 2D pixel-art games. The enemy used in the examples is the one from <a href="../slime-enemy-godot-4/">How to make a slime enemy in Godot 4</a>.</p>
 
-  <p style="margin:.4em 0 1.2em"><a href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-hitflash-top" style="font-weight:600">Pixel Shader Pack on itch (5 €)</a> <small>2D Pixel Shader Pack: this hit flash + 15 more shaders, presets and the ShaderFX helper. −50 % during the itch Winter Sale, from December 17.</small></p>
+  <p style="margin:.4em 0 1.2em"><a href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-hitflash-top" style="font-weight:600">Pixel Shader Pack on itch: 2,50 € (instead of 5 €) until 5 Jan</a> <small>2D Pixel Shader Pack: this hit flash + 15 more shaders, presets and the ShaderFX helper.</small></p>
   <h2 id="shader">What does a Godot 4 hit flash shader look like?</h2>
   <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">It is a few lines: read the texture, blend its colour towards a flash colour, and keep the original alpha so transparent pixels stay transparent.</p>
   <p>Save it as <code>hit_flash.gdshader</code>, then on your <code>Sprite2D</code> or <code>AnimatedSprite2D</code> create Material → New ShaderMaterial and assign the shader.</p>
