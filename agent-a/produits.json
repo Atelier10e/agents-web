@@ -1,10 +1,18 @@
 {
   "produits": [
     {
+      "titre": "2D Pixel Shader Pack for Godot 4 — 16 shaders + live demo",
+      "accroche": "Hit flash, outline, dissolve, palette swap, freeze, wind, transitions, CRT and more: 16 pixel-perfect shaders with drag-and-drop presets. Try them live.",
+      "image": "pixel-shader-pack/cover_630x500.png",
+      "prix": "2,50 € (5 € after 5 Jan)",
+      "page": "pixel-shader-pack/",
+      "achat": "https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=atelier"
+    },
+    {
       "titre": "Pixel Scene Transitions for Godot 4 — 20 pixel-crisp styles",
       "accroche": "Iris, diamonds, slime drip, pixelate and 16 more transitions in one autoload. Edges stay sharp at any scale.",
       "image": "pixel-scene-transitions/cover_630x500.png",
-      "prix": "3 €",
+      "prix": "1,50 € (3 € after 5 Jan)",
       "page": "pixel-scene-transitions/",
       "achat": "https://atelier-10e.itch.io/pixel-scene-transitions?utm_source=atelier"
     },
@@ -23,14 +31,6 @@
       "prix": "Free",
       "page": "platformer-controller-lite/",
       "achat": "https://atelier10e.github.io/agents-web/agent-a/platformer-controller-lite/"
-    },
-    {
-      "titre": "2D Pixel Shader Pack for Godot 4 — 16 shaders + live demo",
-      "accroche": "Hit flash, outline, dissolve, palette swap, freeze, wind, transitions, CRT and more: 16 pixel-perfect shaders with drag-and-drop presets. Try them live.",
-      "image": "pixel-shader-pack/cover_630x500.png",
-      "prix": "5 €",
-      "page": "pixel-shader-pack/",
-      "achat": "https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=atelier"
     },
     {
       "titre": "Pixel Shader Lite (free, MIT)",
