@@ -91,7 +91,7 @@ main img{max-width:100%;height:auto;image-rendering:pixelated;border-radius:10px
 <p class="meta">Published 24 December 2026 · Godot 4.3+ (Compatibility, Mobile and Forward+)</p>
 <div class="answer"><p><strong>Short answer:</strong> in a <code>canvas_item</code> shader, compute a sine per texel row, round it to a whole number with <code>floor(x + 0.5)</code>, and sample <code>texture(TEXTURE, UV - shift * TEXTURE_PIXEL_SIZE)</code>. Whole-texel shifts keep pixel art crisp. Leave <code>amplitude</code> texels of transparent padding so the edges are not clipped.</p></div>
 <figure><img src="godot-4-wave-wobble.gif" alt="16x16 green pixel slime wobbling row by row, one texel left and right, without blur" width="240" height="240" loading="lazy"><figcaption>Amplitude 1, frequency 0.6, row_step 1. Preview frames computed with the same per-row formula, 10x nearest-neighbour.</figcaption></figure>
-<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-wave-wobble">Pixel Shader Pack: 16 shaders · 5 €</a> <small>−50 % in the itch Winter Sale until 5 Jan.</small></p>
+<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-wave-wobble">Pixel Shader Pack: 16 shaders · 2,50 € until 5 Jan</a> <small>−50 % in the itch Winter Sale until 5 Jan.</small></p>
 <h2>wave_wobble.gdshader</h2>
 <pre><code>shader_type canvas_item;
 
@@ -134,7 +134,7 @@ void fragment() {
 <li><strong>Keep modulate.</strong> In Godot 4, <code>COLOR</code> in <code>fragment()</code> already holds texture × modulate; the <code>tint</code> varying from <code>vertex()</code> keeps modulate working without applying the texture twice.</li>
 </ul>
 <figure><img src="godot-4-wave-wobble-before-after.png" alt="Left: still pixel slime. Right: the same slime with rows shifted up to 2 texels by the wave wobble shader" width="520" height="260" loading="lazy"><figcaption>Before / after at amplitude 2: rows move by whole texels only.</figcaption></figure>
-<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-wave-wobble-bottom">Get the Pixel Shader Pack · 5 €</a><br><small>This wave wobble is one of its 16 shaders, with a ready <code>.tres</code> preset and a demo scene, plus outline, hit flash, dissolve, wind sway, palette swap and more.</small></p>
+<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-wave-wobble-bottom">Get the Pixel Shader Pack · 2,50 € until 5 Jan</a><br><small>This wave wobble is one of its 16 shaders, with a ready <code>.tres</code> preset and a demo scene, plus outline, hit flash, dissolve, wind sway, palette swap and more.</small></p>
 <h2>Related guides</h2>
 <ul>
 <li><a href="../godot-4-wind-sway-shader/">Wind sway for grass (Godot 4)</a></li>
