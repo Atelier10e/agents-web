@@ -20,7 +20,11 @@
 - [Free 16x16 ghost enemy sprite sheet](https://atelier10e.github.io/agents-web/agent-a/ghost-pack/): floating ghost, float/wail attack/hurt/fade-out death, PNG + JSON + Godot 4 SpriteFrames, free, commercial use allowed.
 
 ## Guides
-- [Why Godot 4 shaders make pixel art blurry: 5 fixes](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-pixel-art-shader-blurry-fix/): Nearest filter, texel-snapped UV, COLOR vs texture(), sprite sheet frame remap, integer scaling; before/after rendered in Godot 4.3.
+- [Godot 4 wave wobble shader for pixel sprites](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-wave-wobble-shader/): row-by-row wobble in whole texels for underwater, heat haze and jelly, with full canvas_item code and padding rule.
+- [Godot 4 wind sway shader for grass and trees](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-wind-sway-shader/): base stays put, top bends, gusts roll across the level; smooth and pixel-crisp versions.
+- [Godot 4 shine sweep shader for coins and pickups](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-shine-sweep-shader/): pixel-crisp diagonal glint with a pause between sweeps and per-instance desync.
+- [Godot 4 CRT scanlines shader for pixel art](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-crt-scanlines-shader/): scanlines and soft vignette over the whole 2D game with one ColorRect, plus an options toggle.
+- [Godot 4 drop shadow shader for 2D sprites](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-drop-shadow-shader-2d/): pixel-perfect drop shadow under any sprite in the same draw call.
 - [Godot 4 2D shader packs compared (2026)](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-2d-shader-packs-compared/): godotshaders.com, Binbun, Dragonforge, inkharbor and Slime Forge by price, effects and weaknesses, checked 5 December 2026.
 - [Godot 4 dissolve shader for 2D pixel art](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-dissolve-shader-2d/): per-texel hash dissolve with a glowing edge, death tween and comparison of techniques, rendered on Godot 4.3.
 - [Godot 4 coyote time and jump buffer](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-coyote-time-jump-buffer/): tested CharacterBody2D script with coyote time, jump buffering and variable jump height, default values and a headless test.

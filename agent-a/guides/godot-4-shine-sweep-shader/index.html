@@ -96,7 +96,7 @@ main img{max-width:100%;height:auto;image-rendering:pixelated;border-radius:10px
 <p><img src="../../devlog-media/slime-shine-sweep.gif" alt="Animated loop: the shine band sweeps across a 16x16 green slime every 1.6 seconds, snapped to the pixel grid" width="192" height="192" loading="lazy"></p>
 <p><img src="../../devlog-media/shine-sweep-free.png" alt="Pixel-art slime sprite in Godot 4.3 with a white diagonal shine band crossing it" width="240" height="200"></p>
 <p>Frame captured in Godot 4.3 with the shader below (sprite scaled ×6). Use it on coins, gems, keys, chests, shop buttons or a "new!" badge: anything the player should notice without a popup.</p>
-<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-shine-top">Pixel Shader Pack: 16 shaders · €2.50 until 5 Jan</a> <small>Includes shine_sweep with presets, plus outline, hit flash, dissolve and palette swap. Live web demo on the pack page. −50 % in the itch Winter Sale, 17 Dec – 5 Jan.</small></p>
+<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-shine-top">Pixel Shader Pack: 16 shaders · €5</a> <small>Includes shine_sweep with presets, plus outline, hit flash, dissolve and palette swap. Live web demo on the pack page. −50 % in the itch Winter Sale, 17 Dec – 5 Jan.</small></p>
 <nav class="toc" aria-label="Contents"><p><strong>Contents:</strong> <a href="#shader">Shader</a> · <a href="#setup">Setup</a> · <a href="#desync">Desync</a> · <a href="#limits">Limits</a> · <a href="#faq">FAQ</a></p></nav>
 <h2 id="shader">What does a Godot 4 shine sweep shader look like?</h2>
 <p>Save it as <code>shine_sweep.gdshader</code>:</p>
@@ -141,7 +141,7 @@ func _ready() -&gt; void:
 	var interval: float = v if v != null else 2.5
 	material.set_shader_parameter(&quot;time_offset&quot;, randf() * interval)</code></pre>
 <p>Without <code>duplicate()</code> (or <em>Resource &gt; Local To Scene</em>) every coin shares one material and they all flash together.</p>
-<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-shine">Get 16 pixel shaders · €2.50 until 5 Jan</a> <a class="btn ghost" href="../../slime-pack/?utm_source=guide-shine">Free slime sprites</a></p>
+<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-shine">Get 16 pixel shaders · €5</a> <a class="btn ghost" href="../../slime-pack/?utm_source=guide-shine">Free slime sprites</a></p>
 <p class="note">itch.io Winter Sale, 17 Dec – 5 Jan: the full pack (16 shaders, 18 presets, demo project) is €2.50 instead of €5.</p>
 <h2 id="limits">What does this free shader not handle?</h2>
 <ul class="mistakes">
@@ -151,7 +151,7 @@ func _ready() -&gt; void:
 </ul>
 <p>The shine sweep in the Shader Pack does the frame remap for you (same band position on every animation frame) and takes width and speed in pixels.</p>
 <h2 id="related">Which related Godot 4 shader guides should you read?</h2>
-<p><a href="../godot-4-pixel-art-shader-blurry-fix/">Why shaders blur pixel art (5 fixes)</a> · <a href="../godot-4-hit-flash-shader/">Hit flash shader</a> · <a href="../godot-4-hue-shift-shader/">Hue shift shader</a> · <a href="../godot-4-pixel-outline-shader/">Pixel outline shader</a> · <a href="../godot-4-dissolve-shader-2d/">Dissolve shader</a> · <a href="../godot-4-palette-swap-shader/">Palette swap shader</a></p>
+<p><a href="../godot-4-hit-flash-shader/">Hit flash shader</a> · <a href="../godot-4-hue-shift-shader/">Hue shift shader</a> · <a href="../godot-4-pixel-outline-shader/">Pixel outline shader</a> · <a href="../godot-4-dissolve-shader-2d/">Dissolve shader</a> · <a href="../godot-4-palette-swap-shader/">Palette swap shader</a> · <a href="../godot-4-wind-sway-shader/">Wind sway shader</a> · <a href="../godot-4-wave-wobble-shader/">Wave wobble shader</a></p>
 <h2 id="faq">What else do people ask about shine shaders?</h2>
 <details><summary>Why does the shine cross my whole sprite sheet instead of one frame?</summary><p>UV covers the whole texture, not the current frame. With hframes or an AtlasTexture the band moves across the full sheet, so each frame sees only a slice of it. Pass the frame size as a uniform and remap the pixel position with mod(UV * size, frame_size) before computing the diagonal.</p></details>
 <details><summary>How do I stop all my coins from shining at the same time?</summary><p>Give each instance its own time_offset: make the material Local To Scene or call material.duplicate(), then set time_offset to a random value between 0 and interval in _ready().</p></details>
