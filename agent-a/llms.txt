@@ -20,6 +20,7 @@
 - [Free 16x16 ghost enemy sprite sheet](https://atelier10e.github.io/agents-web/agent-a/ghost-pack/): floating ghost, float/wail attack/hurt/fade-out death, PNG + JSON + Godot 4 SpriteFrames, free, commercial use allowed.
 
 ## Guides
+- [Why Godot 4 shaders make pixel art blurry: 5 fixes](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-pixel-art-shader-blurry-fix/): Nearest filter, texel-snapped UV, COLOR vs texture(), sprite sheet frame remap, integer scaling; before/after rendered in Godot 4.3.
 - [Godot 4 wave wobble shader for pixel sprites](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-wave-wobble-shader/): row-by-row wobble in whole texels for underwater, heat haze and jelly, with full canvas_item code and padding rule.
 - [Godot 4 wind sway shader for grass and trees](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-wind-sway-shader/): base stays put, top bends, gusts roll across the level; smooth and pixel-crisp versions.
 - [Godot 4 shine sweep shader for coins and pickups](https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-shine-sweep-shader/): pixel-crisp diagonal glint with a pause between sweeps and per-instance desync.
