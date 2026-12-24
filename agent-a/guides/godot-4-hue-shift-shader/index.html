@@ -99,7 +99,7 @@ main img{max-width:100%;height:auto;image-rendering:pixelated;border-radius:10px
 </div>
 <script>(function(){var h=document.getElementById('hs-h'),s=document.getElementById('hs-s'),i=document.getElementById('hs-img');function u(){document.getElementById('hs-ho').textContent=(+h.value).toFixed(2);document.getElementById('hs-so').textContent=(+s.value).toFixed(2);i.style.filter='hue-rotate('+(h.value*360)+'deg) saturate('+s.value+')';}h.oninput=s.oninput=u;})();</script>
 <p>Same 20×20 sprite, four materials: <code>hue_shift</code> 0, 0.33, 0.66, then <code>saturation</code> 0. Rendered in Godot 4.3; measured hues: 0.36 → 0.69 → 0.02.</p>
-<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-hue-top">Pixel Shader Pack: 16 shaders · 5 €</a> <small>16 .gdshader files for Godot 4.3+ (hue shift, outline, hit flash, dissolve, palette swap, freeze, CRT and more), MIT licence: use them in free or commercial games. −50 % in the itch Winter Sale, 17 Dec – 5 Jan.</small></p>
+<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-hue-top">Pixel Shader Pack: 16 shaders · 2,50 € until 5 Jan</a> <small>16 .gdshader files for Godot 4.3+ (hue shift, outline, hit flash, dissolve, palette swap, freeze, CRT and more), MIT licence: use them in free or commercial games. −50 % in the itch Winter Sale, 17 Dec – 5 Jan.</small></p>
 <h2>hue_shift.gdshader</h2>
 <pre><code>shader_type canvas_item;
 
@@ -150,7 +150,7 @@ func _ready() -&gt; void:
 func set_poisoned(on: bool) -&gt; void:
 	# example: a grey, desaturated look while a status effect is active
 	$Sprite2D.material.set_shader_parameter(&quot;saturation&quot;, 0.0 if on else 1.0)</code></pre>
-<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-hue">Get 16 pixel shaders · 5 €</a> <a class="btn ghost" href="https://atelier-10e.itch.io/animated-slime-pack?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-hue">Free slimes to test on</a><br><small>Try all 16 shaders in the live web demo on the pack page before buying. The slimes in the picture are from the free pack.</small></p>
+<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-hue">Get 16 pixel shaders · 2,50 € until 5 Jan</a> <a class="btn ghost" href="https://atelier-10e.itch.io/animated-slime-pack?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-hue">Free slimes to test on</a><br><small>Try all 16 shaders in the live web demo on the pack page before buying. The slimes in the picture are from the free pack.</small></p>
 <h2>3 details that make it work</h2>
 <ul class="mistakes">
 <li><strong>Read <code>COLOR</code>, don't multiply it again.</strong> In Godot 4 <code>COLOR</code> already holds texture × modulate. <code>COLOR = texture(TEXTURE, UV) * COLOR</code> squares the colours and darkens the sprite.</li>

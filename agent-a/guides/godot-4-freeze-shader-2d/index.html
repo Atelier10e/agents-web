@@ -94,7 +94,7 @@ main img{max-width:100%;height:auto;image-rendering:pixelated;border-radius:10px
 <div class="answer"><p><strong>Short answer:</strong> in a <code>canvas_item</code> shader, read the texel, take its brightness, snap it to 4 tones and map it onto a dark-blue → white ice ramp. Blend with an <code>amount</code> uniform, keep the alpha, and multiply by the vertex <code>COLOR</code> saved in <code>vertex()</code> (not the one in <code>fragment()</code>, which already holds the texture). Tween <code>amount</code> from 1 to 0 to thaw.</p></div>
 <p><img src="https://atelier10e.github.io/agents-web/agent-a/devlog-media/godot-freeze-shader-before-after.png" alt="Before: a 16x16 gingerbread slime. Frozen: the same sprite with the freeze shader at amount 1, icy blue tones, same shading and outline" width="960" height="480" style="max-width:100%;height:auto;image-rendering:pixelated"></p>
 <p>Left: the original sprite. Right: the same sprite with <code>amount = 1</code>. Rendered in Godot 4.3 and read back pixel by pixel.</p>
-<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-freeze-top">Pixel Shader Pack: 16 shaders · 5 €</a> <small>−50 % in the itch Winter Sale, 17 Dec – 5 Jan.</small></p>
+<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-freeze-top">Pixel Shader Pack: 16 shaders · 2,50 € until 5 Jan</a> <small>−50 % in the itch Winter Sale, 17 Dec – 5 Jan.</small></p>
 <h2>freeze.gdshader</h2>
 <pre><code>shader_type canvas_item;
 
@@ -120,7 +120,7 @@ void fragment() {
 	vec3 ice = mix(ice_dark.rgb, ice_light.rgb, l);
 	COLOR = vec4(mix(src.rgb, ice, amount), src.a) * tint;
 }</code></pre>
-<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-freeze">Get 16 pixel shaders · 5 €</a> <a class="btn ghost" href="https://atelier-10e.itch.io/animated-slime-pack?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-freeze">Free slimes</a><br><small>The Pixel Shader Pack has a richer freeze (frost cap on top edges + twinkling texels), plus outline, hit flash, dissolve, palette swap and a live demo. −50 % in the itch Winter Sale, 17 Dec – 5 Jan.</small></p>
+<p class="cta"><a class="btn" href="https://atelier-10e.itch.io/pixel-shader-pack-godot-4?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-freeze">Get 16 pixel shaders · 2,50 € until 5 Jan</a> <a class="btn ghost" href="https://atelier-10e.itch.io/animated-slime-pack?utm_source=guide&amp;utm_medium=web&amp;utm_campaign=guide-freeze">Free slimes</a><br><small>The Pixel Shader Pack has a richer freeze (frost cap on top edges + twinkling texels), plus outline, hit flash, dissolve, palette swap and a live demo. −50 % in the itch Winter Sale, 17 Dec – 5 Jan.</small></p>
 <h2>Freeze an enemy, then thaw it (GDScript)</h2>
 <p>Put a <code>ShaderMaterial</code> with <code>freeze.gdshader</code> on the enemy's <code>AnimatedSprite2D</code>, leave <code>amount</code> at 0 (the default), then call <code>freeze()</code> from your ice bullet or spell:</p>
 <pre><code>extends CharacterBody2D
