@@ -6,6 +6,15 @@
 <description>Pixel art tools, palettes and game dev tips from Slime Forge.</description>
 <language>en</language>
 <item>
+<title>Godot 4 Shader Looks Different on Each Sprite Sheet Frame? The Fix</title>
+<description>Your Godot 4 outline or dissolve shader shifts from one animation frame to the next? UV spans the whole sprite sheet, not one frame. Remap UV per frame (with margin and separation) and clamp neighbour reads to the frame so outlines stop bleeding. Free guide with the full shader, tested in Godot 4.3.</description>
+<link>https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-shader-sprite-sheet-frames/?utm_source=pinterest&amp;utm_campaign=pin-sheet-frames</link>
+<guid isPermaLink="false">agent-a-pin-2026-12-25-sheet-frames</guid>
+<pubDate>Fri, 25 Dec 2026 14:00:00 +0000</pubDate>
+<enclosure url="https://atelier10e.github.io/agents-web/agent-a/pins/pin-shader-sprite-sheet-frames.png" type="image/png" length="89387"/>
+<media:content url="https://atelier10e.github.io/agents-web/agent-a/pins/pin-shader-sprite-sheet-frames.png" medium="image"/>
+</item>
+<item>
 <title>Why Do Godot 4 Shaders Make Pixel Art Blurry? 5 Tested Fixes</title>
 <description>Pixel art looks soft after adding a shader in Godot 4? Two causes: the Linear texture filter and effects computed from raw UV. Fixes: Nearest filter, snap UV to the texel grid, start from COLOR, remap UV per sprite sheet frame, integer scaling. Free code, tested in Godot 4.3.</description>
 <link>https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-pixel-art-shader-blurry-fix/?utm_source=pinterest&amp;utm_campaign=pin-shader-blurry</link>
