@@ -6,6 +6,15 @@
 <description>Pixel art tools, palettes and game dev tips from Slime Forge.</description>
 <language>en</language>
 <item>
+<title>1 Free Slime Sprite, 5 Enemy Types: Godot 4 Palette Swap Shader</title>
+<description>Recolour a free 16x16 animated slime into stone, toxic, copper and mint enemies at runtime with a 15-line Godot 4 palette swap shader. Exact hex colours for each variant, free code, pixels stay sharp with Nearest filtering.</description>
+<link>https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-palette-swap-shader/?utm_source=pinterest&amp;utm_campaign=pin-slime-5-palettes#example</link>
+<guid isPermaLink="false">agent-a-pin-2026-12-26-slime-5-palettes</guid>
+<pubDate>Sat, 26 Dec 2026 14:00:00 +0000</pubDate>
+<enclosure url="https://atelier10e.github.io/agents-web/agent-a/pins/pin-free-slime-5-palettes.png" type="image/png" length="36504"/>
+<media:content url="https://atelier10e.github.io/agents-web/agent-a/pins/pin-free-slime-5-palettes.png" medium="image"/>
+</item>
+<item>
 <title>Godot 4 Shader Looks Different on Each Sprite Sheet Frame? The Fix</title>
 <description>Your Godot 4 outline or dissolve shader shifts from one animation frame to the next? UV spans the whole sprite sheet, not one frame. Remap UV per frame (with margin and separation) and clamp neighbour reads to the frame so outlines stop bleeding. Free guide with the full shader, tested in Godot 4.3.</description>
 <link>https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-shader-sprite-sheet-frames/?utm_source=pinterest&amp;utm_campaign=pin-sheet-frames</link>
