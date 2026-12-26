@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../assets/slime.png">
 <script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Godot 4 dissolve shader for 2D pixel-art sprites", "datePublished": "2026-12-05", "dateModified": "2026-12-22", "author": {"@type": "Organization", "name": "Atelier 10e"}, "publisher": {"@type": "Organization", "name": "Atelier 10e"}, "mainEntityOfPage": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-dissolve-shader-2d/", "proficiencyLevel": "Beginner", "image": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-dissolve-shader-2d/slime-dissolve-progress.png", "inLanguage": "en"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Godot 4 dissolve shader for 2D pixel-art sprites", "datePublished": "2026-12-05", "dateModified": "2026-12-26", "author": {"@type": "Organization", "name": "Atelier 10e"}, "publisher": {"@type": "Organization", "name": "Atelier 10e"}, "mainEntityOfPage": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-dissolve-shader-2d/", "proficiencyLevel": "Beginner", "image": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-dissolve-shader-2d/slime-dissolve-progress.png", "inLanguage": "en"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I dissolve a sprite when an enemy dies in Godot 4?", "acceptedAnswer": {"@type": "Answer", "text": "Put the dissolve shader on the enemy's sprite, then tween the progress uniform from 0 to 1 over about half a second and call queue_free() when the tween finishes."}}, {"@type": "Question", "name": "Why does my dissolve pattern flicker on an AnimatedSprite2D?", "acceptedAnswer": {"@type": "Answer", "text": "The noise is computed from the UV of the current frame inside the sheet, so it changes when the frame changes. Stop the animation before dissolving, or compute the noise from the node's local position instead of the sheet UV."}}, {"@type": "Question", "name": "How do I make the dissolve pixel-perfect?", "acceptedAnswer": {"@type": "Answer", "text": "Hash the integer texel coordinate, floor(UV / TEXTURE_PIXEL_SIZE), instead of sampling a smooth noise texture with UV. Each pixel then disappears whole, which keeps pixel art crisp."}}, {"@type": "Question", "name": "Can I dissolve in instead of out?", "acceptedAnswer": {"@type": "Answer", "text": "Yes: tween progress from 1 to 0. The same edge colour appears while the sprite builds up, which works well for spawn or teleport effects."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atelier 10e", "item": "https://atelier10e.github.io/agents-web/"}, {"@type": "ListItem", "position": 2, "name": "Slime Forge", "item": "https://atelier10e.github.io/agents-web/agent-a/"}, {"@type": "ListItem", "position": 3, "name": "Guides", "item": "https://atelier10e.github.io/agents-web/guides/"}, {"@type": "ListItem", "position": 4, "name": "Godot 4 dissolve shader 2D", "item": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-dissolve-shader-2d/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Dissolve a 2D sprite pixel by pixel in Godot 4", "totalTime": "PT10M", "step": [{"@type": "HowToStep", "name": "Create the shader", "text": "Hash floor(UV / TEXTURE_PIXEL_SIZE) and hide pixels whose value is below progress, with an edge colour just above it."}, {"@type": "HowToStep", "name": "Assign a unique material", "text": "Add a ShaderMaterial to the sprite and make it Local to Scene."}, {"@type": "HowToStep", "name": "Tween progress", "text": "Tween shader_parameter/progress from 0 to 1 over about 0.5 seconds, then queue_free()."}]}</script>
@@ -112,6 +112,12 @@ float hash(vec2 p) {
 	return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453);
 }
 
+varying vec4 tint;
+
+void vertex() {
+	tint = COLOR;                               // node modulate
+}
+
 void fragment() {
 	vec4 c = texture(TEXTURE, UV);
 	vec2 texel = floor(UV / TEXTURE_PIXEL_SIZE);  // integer pixel coordinate
@@ -121,7 +127,7 @@ void fragment() {
 	} else if (n &lt; progress + edge_width &amp;&amp; progress &gt; 0.0) {
 		c.rgb = edge_color.rgb;                     // glowing edge
 	}
-	COLOR = c * COLOR;                          // keeps modulate (hurt tint, fade)
+	COLOR = c * tint;                           // keeps modulate (hurt tint, fade)
 }
 </code></pre>
   <p>Measured on a 16x16 slime: 126 visible pixels at progress 0, 78 at 0.35, 40 at 0.7 and none at 1, with the orange edge visible in between.</p>

@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/hit-flash-outline-frame.png">
 <link rel="icon" href="../../assets/slime.png">
 <script data-goatcounter="https://atelier10e.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Godot 4 hit flash shader: white flash when an enemy takes damage", "datePublished": "2026-12-05", "dateModified": "2026-12-21", "image": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/hit-flash-outline-frame.png", "author": {"@type": "Organization", "name": "Atelier 10e"}, "publisher": {"@type": "Organization", "name": "Atelier 10e"}, "mainEntityOfPage": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/", "proficiencyLevel": "Beginner"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Godot 4 hit flash shader: white flash when an enemy takes damage", "datePublished": "2026-12-05", "dateModified": "2026-12-26", "image": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/hit-flash-outline-frame.png", "author": {"@type": "Organization", "name": "Atelier 10e"}, "publisher": {"@type": "Organization", "name": "Atelier 10e"}, "mainEntityOfPage": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/", "proficiencyLevel": "Beginner"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I flash a sprite white with modulate in Godot 4?", "acceptedAnswer": {"@type": "Answer", "text": "Only partly. Modulate multiplies colours: values above 1.0, such as Color(10, 10, 10), push light and mid colours to white, but black outlines stay black and very dark pixels stay grey, so a shader is the dependable way to get a pure white flash."}}, {"@type": "Question", "name": "Why do all my enemies flash when only one is hit?", "acceptedAnswer": {"@type": "Answer", "text": "They share one ShaderMaterial resource. Enable Local to Scene on the material, or call material = material.duplicate() in _ready(), so each enemy has its own flash_amount."}}, {"@type": "Question", "name": "How long should a hit flash last?", "acceptedAnswer": {"@type": "Answer", "text": "Most games use roughly 0.08 to 0.15 seconds. Short enough to read as impact, long enough to show on at least a few frames at 60 FPS."}}, {"@type": "Question", "name": "Can the same hit flash shader tint enemies for poison, burn or freeze?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Change flash_color to the status colour and hold flash_amount at a partial value, or loop a tween to pulse it. Kill the previous tween before starting a new one, and set the colour back to white before the next hit flash."}}, {"@type": "Question", "name": "Does the hit flash shader work on AnimatedSprite2D?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The material sits on the CanvasItem, so the flash applies to whatever frame is currently drawn, and transparent pixels stay transparent because the alpha is copied from the texture."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Atelier 10e", "item": "https://atelier10e.github.io/agents-web/"}, {"@type": "ListItem", "position": 2, "name": "Slime Forge", "item": "https://atelier10e.github.io/agents-web/agent-a/"}, {"@type": "ListItem", "position": 3, "name": "Guides", "item": "https://atelier10e.github.io/agents-web/guides/"}, {"@type": "ListItem", "position": 4, "name": "Godot 4 hit flash shader", "item": "https://atelier10e.github.io/agents-web/agent-a/guides/godot-4-hit-flash-shader/"}]}</script>
 <style>
@@ -143,7 +143,7 @@ func flash() -&gt; void:
 
   <h2 id="outline">How do you add a flash outline around the sprite?</h2>
   <p class="qa-answer" style="font-weight:600;margin:.3em 0 .8em">On transparent pixels, check the neighbours: if one of them is opaque, draw the outline colour, scaled by the same flash_amount. One uniform then drives both the flash and the outline.</p>
-  <p>The sprite needs <code>outline_width</code> pixels of transparent padding around each frame, because a shader can only draw inside the sprite's quad. Multiplying by <code>COLOR</code> keeps the node's <code>modulate</code> working.</p>
+  <p>The sprite needs <code>outline_width</code> pixels of transparent padding around each frame, because a shader can only draw inside the sprite's quad. The node's <code>modulate</code> is passed from <code>vertex()</code> in a <code>tint</code> varying: in Godot 4 the <code>COLOR</code> read in <code>fragment()</code> already includes the texture, so multiplying by it would cancel the white flash (fixed on 26 December, checked by rendering in Godot 4.3).</p>
 <pre><code>shader_type canvas_item;
 
 uniform vec4 flash_color : source_color = vec4(1.0);
@@ -152,10 +152,16 @@ uniform vec4 outline_color : source_color = vec4(1.0, 0.25, 0.25, 1.0);
 uniform int outline_width : hint_range(0, 3) = 1;
 uniform float outline_always : hint_range(0.0, 1.0) = 0.0;
 
+varying vec4 tint;
+
+void vertex() {
+    tint = COLOR; // node modulate (fragment COLOR already includes the texture)
+}
+
 void fragment() {
     vec4 tex = texture(TEXTURE, UV);
     if (tex.a &gt; 0.1) {
-        COLOR = vec4(mix(tex.rgb, flash_color.rgb, flash_amount), tex.a) * COLOR;
+        COLOR = vec4(mix(tex.rgb, flash_color.rgb, flash_amount), tex.a) * tint;
     } else {
         float hit = 0.0;
         for (int x = -outline_width; x &lt;= outline_width; x++) {
@@ -165,7 +171,7 @@ void fragment() {
                 hit = max(hit, step(0.1001, texture(TEXTURE, UV + vec2(float(x), float(y)) * TEXTURE_PIXEL_SIZE).a));
             }
         }
-        COLOR = vec4(outline_color.rgb, outline_color.a * hit * max(flash_amount, outline_always) * COLOR.a);
+        COLOR = vec4(outline_color.rgb, outline_color.a * hit * max(flash_amount, outline_always) * tint.a);
     }
 }</code></pre>
   <p>Set <code>outline_always</code> to 1.0 for a permanent outline (a selected unit, for example). The same tween as above animates both effects. The <a href="../../pixel-shader-pack/">Pixel Shader Pack</a> has this plus 15 other ready-made pixel shaders (dissolve, palette swap, outline glow) with a demo scene.</p>
