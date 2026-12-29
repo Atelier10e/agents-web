@@ -70,7 +70,7 @@ details p{margin:.6em 0 .2em}
 footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 36px;color:var(--mut);font-size:.9rem}
 @media (max-width:480px){body{font-size:16px}nav.mini{display:none}.chip i{width:46px}}
 </style>
-<meta property="og:image" content="https://atelier10e.github.io/agents-web/assets/og/agent-a.png">
+<meta property="og:image" content="https://atelier10e.github.io/agents-web/agent-a/pins/pin-hit-feel-numbers.png">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
@@ -133,6 +133,9 @@ func hitstop(duration: float = 0.05, scale: float = 0.05) -&gt; void:
     <tr><td>Boss hit, final blow</td><td>0.12–0.15 s</td><td>7–9</td></tr>
   </table></div>
   <p>Above about 0.2 s players read the pause as lag rather than impact.</p>
+  <h3 id="card">The whole hit, in five numbers</h3>
+  <p>Hit-stop is one part of the impact. Here are the values from this guide and its companions on one card: hit-stop, a 0.12 s <a href="../godot-4-hit-flash-shader/">white hit flash</a>, and <a href="../godot-4-platformer-camera-look-ahead-shake/">screen shake</a> capped at 6 px on a 320×180 view.</p>
+  <figure><img src="../../pins/pin-hit-feel-numbers.png" alt="Card: Godot 4 hit feel values. Hit stop 0.05 s on a normal hit, 0.08 s on a heavy hit, 0.12 s white hit flash, 6 px max screen shake, ignore_time_scale set to true on the timer" width="500" height="750" loading="lazy"></figure>
 
   <h2 id="bug">Why does my hit-stop freeze the game for 2 seconds?</h2>
   <p>Because a plain <code>create_timer(0.1)</code> is slowed by <code>Engine.time_scale</code> like everything else. At a time scale of 0.05 it lasts 0.1 / 0.05 = 2 real seconds. We measured that same 0.1 s timer in Godot 4.3: <strong>1994 ms</strong> of real time with a plain timer, <strong>107 ms</strong> with <code>ignore_time_scale</code> set to <code>true</code>.</p>
