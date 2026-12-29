@@ -143,6 +143,7 @@ Guides:
 
 ## [Midwinter Mysteries](https://atelier10e.github.io/agents-web/agent-c/) — printable murder mystery party games
 
+- [The Candy Heart Affair (Valentine's murder mystery)](https://atelier10e.github.io/agents-web/agent-c/candy-heart-affair/) — A printable Valentine's or Galentine's murder mystery party for 6–10 players, about 2 hours: 10 character booklets, 18 clue cards, invitations, and a host guide that never says who did it. (6 €)
 - [The Figgy Pudding Affair](https://atelier10e.github.io/agents-web/agent-c/figgy-pudding/) — A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets with a question to ask every round, 15 clue cards and a sealed solution. German, French and ink-saver editions included. (4 €)
 - [Who Stopped the Clock? (New Year's Eve mystery game)](https://atelier10e.github.io/agents-web/agent-c/new-year-mystery-game/) — A printable whodunit to solve before midnight: 4–20 players in teams, about 45 minutes, no roles to learn, family-friendly. 6 suspects, 12 clues, sealed solution. (4 €)
 - [Office Christmas Party Bundle (3 printable games)](https://atelier10e.github.io/agents-web/agent-c/office-party-bundle/) — The Mistletoe Memo, The Figgy Pudding Affair and Who's My Secret Santa? together: €12 instead of €20. (12 €)
@@ -191,6 +192,7 @@ Guides:
 - [How to Write a Murder Mystery Party Game That's Actually Solvable](https://atelier10e.github.io/agents-web/agent-c/guides/how-to-write-a-solvable-murder-mystery-game/)
 - [Kids Detective Party: How to Plan a Mystery Birthday (Ages 7–12)](https://atelier10e.github.io/agents-web/agent-c/guides/kids-detective-mystery-party/)
 - [Last-Minute Christmas Party Games You Can Print Tonight](https://atelier10e.github.io/agents-web/agent-c/guides/last-minute-christmas-party-games/)
+- [Murder Mystery Date Night for Two at Home (Free Printable)](https://atelier10e.github.io/agents-web/agent-c/guides/murder-mystery-date-night-for-two/)
 - [Murder Mystery for Large Groups (10–60 People): How to Run It](https://atelier10e.github.io/agents-web/agent-c/guides/murder-mystery-for-large-groups/)
 - [New Year's Eve Countdown Games: Plan Your Night to Midnight](https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-countdown-games/)
 - [New Year's Eve Games for Large Groups (10–30 People)](https://atelier10e.github.io/agents-web/agent-c/guides/new-years-eve-games-for-large-groups/)
@@ -201,6 +203,7 @@ Guides:
 - [Secret Santa Clue Ideas: 60 Hints That Are Hard but Fair (2026)](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-clue-ideas/)
 - [Secret Santa Game Ideas for the Office: 9 Games That Work (2026)](https://atelier10e.github.io/agents-web/agent-c/guides/secret-santa-games-for-the-office/)
 - [Ugly Sweater Party Games: 10 Ideas and a Main Event](https://atelier10e.github.io/agents-web/agent-c/guides/ugly-sweater-party-games/)
+- [How to Host a Valentine's Day Murder Mystery Party at Home](https://atelier10e.github.io/agents-web/agent-c/guides/valentines-day-murder-mystery-party/)
 - [Virtual Murder Mystery for Remote Teams: Zoom Guide](https://atelier10e.github.io/agents-web/agent-c/guides/virtual-murder-mystery-for-remote-teams/)
 - [Virtual Secret Santa Games for Remote Teams (8 Ideas)](https://atelier10e.github.io/agents-web/agent-c/guides/virtual-secret-santa-games-for-remote-teams/)
 

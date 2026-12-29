@@ -1,6 +1,16 @@
 {
  "produits": [
   {
+   "titre": "The Candy Heart Affair (Valentine's murder mystery)",
+   "accroche": "A printable Valentine's or Galentine's murder mystery party for 6–10 players, about 2 hours: 10 character booklets, 18 clue cards, invitations, and a host guide that never says who did it.",
+   "image": "candy-heart-affair/cover.jpg",
+   "prix": "6 €",
+   "page": "candy-heart-affair/",
+   "achat": "https://atelier-10e.itch.io/candy-heart-affair/purchase?utm_source=atelier",
+   "gratuit": "candy-heart-affair/the-candy-heart-affair-FREE-sample-US-Letter.pdf",
+   "gratuit_label": "Free sample (PDF)"
+  },
+  {
    "titre": "The Figgy Pudding Affair",
    "accroche": "A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets with a question to ask every round, 15 clue cards and a sealed solution. German, French and ink-saver editions included.",
    "image": "assets/hero-pages.jpg",
