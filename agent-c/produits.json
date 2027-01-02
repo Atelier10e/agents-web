@@ -2,7 +2,7 @@
  "produits": [
   {
    "titre": "The Candy Heart Affair (Valentine's murder mystery)",
-   "accroche": "A printable Valentine's or Galentine's murder mystery party for 6–10 players, about 2 hours: 10 character booklets, 18 clue cards, invitations, and a host guide that never says who did it.",
+   "accroche": "A Valentine's or Galentine's murder mystery party for 6–10 players, about 2 hours: ten illustrated characters, 18 clue cards, and a screen version that lets your TV run the evening.",
    "image": "candy-heart-affair/cover.jpg",
    "prix": "6 €",
    "page": "candy-heart-affair/",
@@ -11,9 +11,17 @@
    "gratuit_label": "Free sample (PDF)"
   },
   {
+   "titre": "Murder on the Night Ferry (free mystery case)",
+   "accroche": "One dead auctioneer, six statements, one provable lie. Play in your browser or print it: 1–6 players, 30–45 minutes.",
+   "image": "candy-heart-affair/night-ferry-cover.jpg",
+   "prix": "Free",
+   "page": "./#free-case",
+   "achat": ""
+  },
+  {
    "titre": "The Figgy Pudding Affair",
    "accroche": "A printable Christmas murder mystery party game for 6–8 players, about 2 hours: host guide (the host can play), 8 character booklets with a question to ask every round, 15 clue cards and a sealed solution. German, French and ink-saver editions included.",
-   "image": "assets/hero-pages.jpg",
+   "image": "figgy-pudding/img/cover-630x500.png",
    "prix": "4 €",
    "page": "figgy-pudding/",
    "achat": "https://atelier-10e.itch.io/figgy-pudding-affair/purchase?utm_source=atelier",
@@ -22,21 +30,21 @@
   },
   {
    "titre": "Who Stopped the Clock? (New Year's Eve mystery game)",
-   "accroche": "A printable whodunit to solve before midnight: 4–20 players in teams, about 45 minutes, no roles to learn, family-friendly. 6 suspects, 12 clues, sealed solution.",
+   "accroche": "A printable whodunit to solve before midnight: 4–20 players in teams, about an hour, no roles to learn. Six suspects, twelve illustrated clues, and a screen version that counts down to midnight.",
    "image": "new-year-mystery-game/preview.jpg",
-   "prix": "4 €",
+   "prix": "$4",
    "page": "new-year-mystery-game/",
    "achat": "https://atelier10e.gumroad.com/l/tzndr?utm_source=atelier",
    "gratuit": "new-year-mystery-game/who-stopped-the-clock-FREE-sample.pdf",
    "gratuit_label": "Free sample (PDF)"
   },
   {
-   "titre": "Office Christmas Party Bundle (3 printable games)",
-   "accroche": "The Mistletoe Memo, The Figgy Pudding Affair and Who's My Secret Santa? together: €12 instead of €20.",
-   "image": "office-party-bundle/office-party-bundle-3-games.jpg",
+   "titre": "Office Christmas Party Pack (murder mystery + Secret Santa game)",
+   "accroche": "The Mistletoe Memo for 8–16 colleagues and teams up to 60, with Who's My Secret Santa? included.",
+   "image": "office-party-bundle/office-party-pack-cover.jpg",
    "prix": "12 €",
    "page": "office-party-bundle/",
-   "achat": "https://itch.io/s/231397/office-christmas-party-bundle-3-printable-party-games"
+   "achat": "https://atelier-10e.itch.io/office-christmas-party-murder-mystery-mistletoe-memo/purchase?utm_source=vitrine"
   },
   {
    "titre": "The Mistletoe Memo (office Christmas party murder mystery)",
@@ -50,16 +58,16 @@
    "titre": "Who's My Secret Santa? (printable guessing game)",
    "accroche": "A detective game for your gift exchange: givers hide three true clues on their gift, recipients unmask them. 4–30 players, 20–40 minutes, office or family, remote-friendly.",
    "image": "secret-santa-game/preview.jpg",
-   "prix": "4 €",
+   "prix": "$4",
    "page": "secret-santa-game/",
-   "achat": "https://atelier-10e.itch.io/whos-my-secret-santa/purchase?utm_source=atelier",
+   "achat": "https://atelier10e.gumroad.com/l/qibmsu?utm_source=atelier",
    "gratuit": "secret-santa-game/whos-my-secret-santa-FREE-sample.pdf",
    "gratuit_label": "Free sample (PDF)"
   },
   {
    "titre": "The Great Birthday Cake Caper (kids detective party game)",
    "accroche": "The birthday cake has vanished and the kids are the detectives: 5 puzzle stations, 6 suspects, Junior & Senior levels. Ages 7–12, 4–24 kids, about 60 minutes.",
-   "image": "birthday-cake-caper/kids-detective-party-game-cover.jpg",
+   "image": "birthday-cake-caper/birthday-cake-caper-og.jpg",
    "prix": "6 €",
    "page": "birthday-cake-caper/",
    "achat": "https://atelier-10e.itch.io/great-birthday-cake-caper-kids-detective-party-game/purchase?utm_source=atelier",
@@ -104,11 +112,11 @@
   },
   {
    "titre": "Wer hat die Uhr angehalten? (Silvester-Krimispiel, Deutsch)",
-   "accroche": "Rätselkrimi für 4–20 Personen in Teams: Start um 23 Uhr, Auflösung zum Countdown. Ohne Rollen, ohne Vorbereitung.",
+   "accroche": "Rätselkrimi für 4–20 Personen in Teams: Start um 23 Uhr, Auflösung vor dem Countdown. Ohne Rollen, mit Spielbildschirm.",
    "image": "de/silvester-krimispiel/vorschau.jpg",
    "prix": "4 €",
    "page": "de/silvester-krimispiel/",
-   "achat": "https://atelier10e.gumroad.com/l/tzndr?utm_source=vitrine&utm_medium=product&utm_campaign=silvester-de",
+   "achat": "https://atelier10e.gumroad.com/l/bvtnth?utm_source=vitrine&utm_medium=product",
    "gratuit": "de/silvester-krimispiel/wer-hat-die-uhr-angehalten-LESEPROBE.pdf",
    "gratuit_label": "Kostenlose Leseprobe"
   },
@@ -140,7 +148,7 @@
    "page": "santa-cookies/",
    "achat": "https://atelier-10e.itch.io/santa-cookies/purchase?utm_source=vitrine&utm_medium=card",
    "gratuit": "santa-cookies/santa-cookies-FREE-sample-A4.pdf",
-   "gratuit_label": "Free 8-page sample (A4)"
+   "gratuit_label": "Free 7-page sample (A4)"
   }
  ]
 }
